@@ -74,7 +74,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     vomax : 0.7;
   }
   cell (AND2x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 364.925;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -465,7 +465,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AND3x1) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 340.774;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -1217,7 +1217,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AND4x1) {
-    area : 0;
+    area : 0.03528;
     cell_leakage_power : 308.528;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -2594,7 +2594,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AOI21x1) {
-    area : 0;
+    area : 0.02016;
     cell_leakage_power : 236.439;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -3677,7 +3677,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AOI221x1) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 264.163;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -8460,7 +8460,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AOI222x1) {
-    area : 0;
+    area : 0.04032;
     cell_leakage_power : 343.7;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -18627,7 +18627,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AOI22x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 295.135;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -21296,7 +21296,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AOI311x1) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 217.077;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -25118,7 +25118,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (AOI31x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 239.199;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -27157,7 +27157,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx1) {
-    area : 0;
+    area : 0.02016;
     cell_leakage_power : 342.099;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -27335,7 +27335,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx10) {
-    area : 0;
+    area : 0.10584;
     cell_leakage_power : 3420.98;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -27513,7 +27513,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx2) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 684.198;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -27691,7 +27691,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx3) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 855.25;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -27869,7 +27869,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx4) {
-    area : 0;
+    area : 0.04536;
     cell_leakage_power : 1368.4;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -28047,7 +28047,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx5) {
-    area : 0;
+    area : 0.0504;
     cell_leakage_power : 1539.45;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -28225,7 +28225,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx6) {
-    area : 0;
+    area : 0.06552;
     cell_leakage_power : 2052.59;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -28403,7 +28403,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx7) {
-    area : 0;
+    area : 0.07056;
     cell_leakage_power : 2223.64;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -28581,7 +28581,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (BUFx8) {
-    area : 0;
+    area : 0.08568;
     cell_leakage_power : 2736.79;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -28759,7 +28759,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (DFFHQNx1) {
-    area : 0;
+    area : 0.08568;
     cell_leakage_power : 1337.83;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -29299,7 +29299,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (DFFHx1) {
-    area : 0;
+    area : 0.12096;
     cell_leakage_power : 1454.68;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -31934,7 +31934,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (DHLx1) {
-    area : 0;
+    area : 0.08568;
     cell_leakage_power : 963.841;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -32467,7 +32467,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx1) {
-    area : 0;
+    area : 0.01008;
     cell_leakage_power : 171.047;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -32645,7 +32645,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx10) {
-    area : 0;
+    area : 0.05544;
     cell_leakage_power : 1710.47;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -32823,7 +32823,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx12) {
-    area : 0;
+    area : 0.06552;
     cell_leakage_power : 2052.56;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -33001,7 +33001,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx14) {
-    area : 0;
+    area : 0.0756;
     cell_leakage_power : 2394.65;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -33179,7 +33179,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx16) {
-    area : 0;
+    area : 0.08568;
     cell_leakage_power : 2736.73;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -33357,7 +33357,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx2) {
-    area : 0;
+    area : 0.01512;
     cell_leakage_power : 342.094;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -33535,7 +33535,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx3) {
-    area : 0;
+    area : 0.02016;
     cell_leakage_power : 513.141;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -33713,7 +33713,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx4) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 684.188;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -33891,7 +33891,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx5) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 855.234;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -34069,7 +34069,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx6) {
-    area : 0;
+    area : 0.03528;
     cell_leakage_power : 1026.28;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -34247,7 +34247,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx7) {
-    area : 0;
+    area : 0.04032;
     cell_leakage_power : 1197.33;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -34425,7 +34425,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (INVx8) {
-    area : 0;
+    area : 0.04536;
     cell_leakage_power : 1368.37;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -34603,7 +34603,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (MUX2x1) {
-    area : 0;
+    area : 0.03528;
     cell_leakage_power : 486.135;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -35900,7 +35900,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NAND2x1) {
-    area : 0;
+    area : 0.01512;
     cell_leakage_power : 191.195;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -36291,7 +36291,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NAND2x2) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 382.389;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -36682,7 +36682,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NAND3x1) {
-    area : 0;
+    area : 0.02016;
     cell_leakage_power : 165.705;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -37434,7 +37434,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NAND3x2) {
-    area : 0;
+    area : 0.03528;
     cell_leakage_power : 331.41;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -38218,7 +38218,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NAND4x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 132.792;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -39595,7 +39595,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NOR2x1) {
-    area : 0;
+    area : 0.01512;
     cell_leakage_power : 190.246;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -39986,7 +39986,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NOR2x2) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 380.492;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -40377,7 +40377,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NOR3x1) {
-    area : 0;
+    area : 0.02016;
     cell_leakage_power : 163.73;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -41129,7 +41129,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NOR3x2) {
-    area : 0;
+    area : 0.03528;
     cell_leakage_power : 327.459;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -41913,7 +41913,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (NOR4x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 129.971;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -43290,7 +43290,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OAI21x1) {
-    area : 0;
+    area : 0.02016;
     cell_leakage_power : 236.408;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -44373,7 +44373,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OAI221x1) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 264.091;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -49156,7 +49156,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OAI222x1) {
-    area : 0;
+    area : 0.04032;
     cell_leakage_power : 343.578;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -59323,7 +59323,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OAI22x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 294.33;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -61992,7 +61992,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OAI311x1) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 217.658;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -65814,7 +65814,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OAI31x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 238.341;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -67853,7 +67853,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OR2x1) {
-    area : 0;
+    area : 0.0252;
     cell_leakage_power : 358.625;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -68244,7 +68244,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OR3x1) {
-    area : 0;
+    area : 0.03024;
     cell_leakage_power : 330.77;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -68996,7 +68996,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (OR4x1) {
-    area : 0;
+    area : 0.03528;
     cell_leakage_power : 296.342;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -70373,7 +70373,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (XNOR2x1) {
-    area : 0;
+    area : 0.04536;
     cell_leakage_power : 681.439;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -70950,7 +70950,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (XNOR3x1) {
-    area : 0;
+    area : 0.0756;
     cell_leakage_power : 1362.91;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -72539,7 +72539,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (XOR2x1) {
-    area : 0;
+    area : 0.04536;
     cell_leakage_power : 681.439;
     pg_pin (VDD) {
       pg_type : primary_power;
@@ -73116,7 +73116,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (XOR3x1) {
-    area : 0;
+    area : 0.0756;
     cell_leakage_power : 1362.91;
     pg_pin (VDD) {
       pg_type : primary_power;
