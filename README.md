@@ -65,6 +65,25 @@ We gratefully acknowledge the following contributors:
 | Sungwoo Jung (Georgia Tech) | PDK update and documentation |
 | Zheng Yang (Georgia Tech) | OpenROAD setup and compatibility |
 
+## Known Issues
+
+Last updated: 2026-12. Please report new issues on GitHub.
+
+### Standard-cell timing (Liberty)
+1. **BPR input pin capacitance is ~2x FSPR.** Re-characterization of the BPR Liberty library is planned.
+2. **Uniform load limits across cells.** `max_capacitance` (23.04 fF) and `max_transition` (160 ps) are the last NLDM lookup-table points rather than per-cell drive limits. Please set design-level limits in your synthesis/PnR scripts.
+3. **Single corner and Vt.** The released Liberty files cover RVT at TT, 0.7 V, 25 °C. LVT SPICE models are available in `PDK Development/*/MODEL`.
+
+### Cell views
+4. **FSPR OpenAccess layout views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout, whereas the released LEF and Liberty use 6-track (144 nm) cells. Use the released LEF; a matching 144 nm GDS is in progress (#12).
+5. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
+6. **`MUX2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`.
+
+### Technology & library scope
+7. **No mask colors.** The technology files do not currently model multi-patterning colors.
+8. **No backside pad or RDL** below `MB2` in the dual-side (BPR) kit.
+9. **Library cell scope.** Tap, filler, tie, clock-gate (ICG), and delay cells are not currently included.
+
 ## Future Plans
 We plan to support the following contents in the future:
 - USC-3N-3D: 3nm PDK, ADK, and scripts for 3D IC design and simulation
