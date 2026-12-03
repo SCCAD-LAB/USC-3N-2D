@@ -4,7 +4,7 @@ Technology {
 	dielectric = 3.73e-05
 	gridResolution = 1
 	unitLengthName = "micron"
-	lengthPrecision = 10000
+	lengthPrecision = 20000
 	unitTimeName = "ns"
 	timePrecision = 1000
 	unitCapacitanceName = "pf"
