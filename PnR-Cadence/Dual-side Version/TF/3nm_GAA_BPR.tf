@@ -922,10 +922,10 @@ ContactCode	"MBPR_MB1" {
 		upperLayer			= "MBPR"
 		cutWidth			= 0.060
 		cutHeight			= 0.060
-		upperLayerEncWidth		= 0
+		upperLayerEncWidth		= 0.003
 		upperLayerEncHeight		= 0
 		lowerLayerEncWidth		= 0
-		lowerLayerEncHeight		= 0
+		lowerLayerEncHeight		= 0.003
 		unitMinResistance		= 0
 		unitNomResistance		= 0
 		unitMaxResistance		= 0
@@ -940,10 +940,10 @@ ContactCode	"MB1_MB2" {
 		upperLayer			= "MB1"
 		cutWidth			= 0.040
 		cutHeight			= 0.040
-		upperLayerEncWidth		= 0
-		upperLayerEncHeight		= 0
-		lowerLayerEncWidth		= 0
-		lowerLayerEncHeight		= 0
+		upperLayerEncWidth		= 0.01
+		upperLayerEncHeight		= 0.025
+		lowerLayerEncWidth		= 0.025
+		lowerLayerEncHeight		= 0.01
 		unitMinResistance		= 0
 		unitNomResistance		= 0
 		unitMaxResistance		= 0
