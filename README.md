@@ -77,7 +77,7 @@ Last updated: 2026-12 (v1.1.0). Please report new issues on GitHub.
 
 ### Cell views
 5. **FSPR OpenAccess views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout. The LEF and Liberty use 6-track (144 nm) cells. Use the 144 nm GDS and CDL in `PDK Development/Front-side Version/GDS` and `CDL`.
-6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. Known mismatches with the BPR LEF: `DHLx1` LEF `SIZE` is wider than the layout (0.714 vs 0.504 µm), `OAI21x1` LEF pin and OBS M1 shapes differ from the layout metal by 3–6 nm, and `XNOR3x1` has no boundary shape. A fix is planned for the next major release.
+6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. Known mismatches with the BPR LEF: `DHLx1` LEF `SIZE` is wider than the layout (0.714 vs 0.504 µm), `OAI21x1` LEF pin and OBS M1 shapes differ from the layout metal by 3–6 nm, and `XNOR3x1` has no boundary shape. Set `DHLx1` as `dont_use` for BPR P&R in this release. `INVx1`, `INVx2` and `INVx3` have a 20 nm GCut rail (other cells use 26 nm), so they fail `GCUT.3` when placed next to other cells. Fixes are planned for the next major release.
 7. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
 8. **`MUX2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`.
 
@@ -86,7 +86,7 @@ Last updated: 2026-12 (v1.1.0). Please report new issues on GitHub.
 10. **No backside pad or RDL** below `MB2` in the dual-side (BPR) kit (#31).
 11. **`MBPR_MB1` via is wider than the MBPR rail** (60 nm vs 25 nm) (#29).
 12. **Synopsys TF pitches** for M1–M3 (and MBPR in BPR) differ from the tech LEF.
-13. **Library cell scope.** FSPR has no tap, filler, tie, clock-gate (ICG) or delay cells. BPR has tie and filler cells (`TIEHIx1`, `TIELOx1`, `FILLx1/2/4/8`) in add-on files named `*_tiefill.*`; load them in addition to the main LEF and Liberty. `FILLx1` alone violates the select minimum-width rule; it is clean when placed next to other cells. BPR has no tap, ICG or delay cells.
+13. **Library cell scope.** FSPR has no tap, filler, tie, clock-gate (ICG) or delay cells. BPR has tie and filler cells (`TIEHIx1`, `TIELOx1`, `FILLx1/2/4/8`) in add-on files named `*_tiefill.*`; load them in addition to the main LEF and Liberty. `FILLx1` alone violates the select minimum-width rule; it is clean when placed between other cells, except next to `INVx1`/`INVx2`/`INVx3` (see item 6). BPR has no tap, ICG or delay cells.
 
 ## Future Plans
 We plan to support the following contents in the future:
