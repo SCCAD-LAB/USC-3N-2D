@@ -2699,7 +2699,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -4022,7 +4022,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(B & C & ~D & ~E)";
@@ -9125,7 +9125,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(B & C & ~D & E & ~F)";
@@ -18812,7 +18812,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(B & C & ~D)";
@@ -21641,7 +21641,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -25303,7 +25303,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -34708,7 +34708,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(B & ~S)";
@@ -36787,7 +36787,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -38403,7 +38403,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -39660,7 +39660,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -40482,7 +40482,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -42098,7 +42098,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -43395,7 +43395,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -44718,7 +44718,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(~B & C & D & E)";
@@ -49821,7 +49821,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(~B & C & D & E & F)";
@@ -59508,7 +59508,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(~B & C & D)";
@@ -62337,7 +62337,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -65999,7 +65999,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         timing_sense : negative_unate;
@@ -70438,7 +70438,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "B";
@@ -71055,7 +71055,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(B & C) | (~B & ~C)";
@@ -72604,7 +72604,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "~B";
@@ -73221,7 +73221,7 @@ library (3nm_GAA_FSPR_rvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
       related_ground_pin : VSS;
       related_power_pin : VDD;
-      max_capacitance : 23.04;
+      max_capacitance : 11.52;
       timing () {
         related_pin : "A";
         sdf_cond : "(B & C) | (~B & ~C)";
