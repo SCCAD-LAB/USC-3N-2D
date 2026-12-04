@@ -15,7 +15,7 @@
 ** OPERATING_TEMPERATURE 25
 ** GLOBAL_TEMPERATURE 25
 ** 
-** TCAD_GRD_FILE /cedar/cedar_coe/ece-limsk/yhuang861/GRO/.planning/experiments_migrated_20261022/usc144_github_release_20261103/sources/github_FSPR.nxtgrd
+** TCAD_GRD_FILE 3nm_GAA_FSPR.nxtgrd (PnR-Synopsys/Front-side Version/ITF)
 **   TCAD_TIME_STAMP Tue Mar 31 05:07:55 2026
 **   TCADGRD_VERSION 89
 
