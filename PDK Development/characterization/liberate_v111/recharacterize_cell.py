@@ -57,11 +57,11 @@ def relocate_tcl(source, work, spectre, threads=None):
         text, count = re.subn(r"^(char_library\s+.*?-thread\s+)\d+", lambda m: m[1] + str(threads), text, flags=re.MULTILINE)
         if count != 1:
             raise ValueError("Expected one char_library -thread option")
-    if re.search(r"^\s*(source|exec)\s", text, re.MULTILINE):
-        raise ValueError("run.tcl must not source or exec other files")
+    if re.search(r"(^|[\s;{\[])(source|exec|open|cd)\s", text, re.MULTILINE):
+        raise ValueError("run.tcl must not source, exec, open or cd")
     other = "\n".join(line for line in text.splitlines() if not line.startswith(PATH_LINES))
-    if re.search(r"(^|[\s{])/(?!/)", other):
-        raise ValueError("run.tcl has an absolute path outside the relocated lines")
+    if re.search(r"(^|[\s;{\[\"'=])[/~]", other, re.MULTILINE):
+        raise ValueError("run.tcl has an absolute or home path outside the relocated lines")
     return text
 
 
@@ -86,8 +86,14 @@ def main():
         p.error("missing input file(s) in %s: %s" % (inputs, ", ".join(missing)))
     source = {n: (inputs / n).read_bytes() for n in INPUT_FILES}
 
-    spectre = shutil.which(args.spectre) or args.spectre
-    liberate = shutil.which(args.liberate) or args.liberate
+    def resolve(exe):
+        found = shutil.which(exe)
+        if found:
+            return os.path.abspath(found)
+        return os.path.abspath(exe) if os.sep in exe else exe
+
+    spectre = resolve(args.spectre)
+    liberate = resolve(args.liberate)
     if args.run:
         for name, exe in (("--spectre", spectre), ("--liberate", liberate)):
             if not (os.path.isfile(exe) and os.access(exe, os.X_OK)):

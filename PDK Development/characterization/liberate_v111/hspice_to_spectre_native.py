@@ -6,7 +6,9 @@ No parameter fitting. The converter:
 - joins '+' continuation lines,
 - requires every .MODEL to be NMOS/PMOS with LEVEL=72,
 - drops LEVEL and the model-level nf, maps version 111.2.1 -> 111.21,
-- fails on a duplicate parameter or on a .MODEL it cannot parse.
+- converts HSPICE scale suffixes (e.g. 340M = 0.34) to plain numbers,
+- fails on a duplicate parameter, an unknown suffix, a stray line,
+  or a .MODEL it cannot parse.
 """
 from __future__ import annotations
 
@@ -17,6 +19,26 @@ from pathlib import Path
 
 DROP_KEYS = {"nf", "level"}
 VERSION_MAP = {"111.2.1": "111.21"}
+NUMBER = re.compile(r"[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?")
+# HSPICE scale suffixes (case-insensitive). 'm' is milli in HSPICE but mega in Spectre.
+SUFFIX = {"t": 1e12, "g": 1e9, "meg": 1e6, "x": 1e6, "k": 1e3, "mil": 25.4e-6,
+          "m": 1e-3, "u": 1e-6, "n": 1e-9, "p": 1e-12, "f": 1e-15, "a": 1e-18}
+
+
+def spectre_value(key: str, val: str) -> str:
+    """Return a value Spectre reads the same way HSPICE does."""
+    if key == "version":
+        return VERSION_MAP.get(val, val)
+    m = NUMBER.match(val)
+    if not m:
+        raise ConvertError("Non-numeric value %s=%s" % (key, val))
+    rest = val[m.end():]
+    if not rest:
+        return val
+    for suffix in sorted(SUFFIX, key=len, reverse=True):
+        if rest.lower().startswith(suffix):
+            return "%.12g" % (float(m.group(0)) * SUFFIX[suffix])
+    raise ConvertError("Unknown unit suffix in %s=%s" % (key, val))
 PARAM = re.compile(r"([A-Za-z_][A-Za-z0-9_]*)\s*=\s*([^\s()=]+)")
 
 
@@ -38,8 +60,10 @@ def logical_lines(text: str) -> list[str]:
             out[-1] += " " + stripped[1:]
         elif out and out[-1].count("(") > out[-1].count(")"):
             out[-1] += " " + stripped  # inside an open '(' (e.g. a closing ')' line)
-        else:
+        elif stripped.startswith("."):
             out.append(stripped)
+        else:
+            raise ConvertError("Line is not a '.' statement, '+' continuation or comment: " + raw.strip()[:60])
     return out
 
 
@@ -81,9 +105,7 @@ def spectre_model_line(name: str, typ: str, ordered: list[tuple[str, str]]) -> s
     for key, val in ordered:
         if key in DROP_KEYS:
             continue
-        if key == "version":
-            val = VERSION_MAP.get(val, val)
-        parts.append("%s=%s" % (key, val))
+        parts.append("%s=%s" % (key, spectre_value(key, val)))
     return " ".join(parts)
 
 

@@ -39,7 +39,10 @@ cards back to a v110 deck for this flow.
 Do not run it directly. The driver rewrites these five lines into `--work`:
 `extsim_cmd`, `extsim_deck_dir`, `extsim_model_include`, `read_spice` and
 `write_library`. With `--threads N`, it also sets `char_library -thread N`.
-It stops with an error if `run.tcl` has another absolute path or a `source`/`exec` line.
+It stops with an error if `run.tcl` has another absolute or `~` path, or uses
+`source`, `exec`, `open` or `cd`. This is a simple text check, not a Tcl sandbox:
+review any `run.tcl` you did not write. Relative `--spectre`/`--liberate` paths are
+made absolute.
 
 ```bash
 python3 recharacterize_cell.py \
@@ -72,9 +75,11 @@ python3 hspice_to_spectre_native.py \
 ```
 
 The converter removes comments, drops `LEVEL` and the model-level `nf`, and
-maps `version=111.2.1` to Spectre `111.21`. Other parameters are copied
-unchanged. It stops with an error on a card that is not `LEVEL=72`, on a
-duplicate parameter, or on text it cannot parse.
+maps `version=111.2.1` to Spectre `111.21`. Values with an HSPICE scale
+suffix are written as plain numbers (HSPICE `340M` is 0.34; Spectre would read
+`M` as mega). Other values are copied unchanged. It stops with an error on a
+card that is not `LEVEL=72`, a duplicate parameter, an unknown suffix, a line
+that is not a `.` statement or `+` continuation, or text it cannot parse.
 
 The RVT and LVT cards use the same model names (`NMOS_LVT`/`PMOS_LVT`).
 Include only one card at a time.
