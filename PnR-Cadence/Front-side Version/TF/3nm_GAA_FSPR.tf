@@ -3,7 +3,7 @@ Technology {
 	dielectric = 3.73e-05
 	gridResolution = 1
 	unitLengthName = "micron"
-	lengthPrecision = 10000
+	lengthPrecision = 20000
 	unitTimeName = "ns"
 	timePrecision = 1000
 	unitCapacitanceName = "pf"
@@ -681,7 +681,7 @@ ContactCode	"M8_M7" {
 		cutWidth			= 0.024
 		cutHeight			= 0.024
 		upperLayerEncWidth		= 0.009
-		upperLayerEncHeight		= 0
+		upperLayerEncHeight		= 0.004
 		lowerLayerEncWidth		= 0
 		lowerLayerEncHeight		= 0.007
 		unitMinResistance		= 0
@@ -717,7 +717,7 @@ ContactCode	"M6_M5" {
 		cutWidth			= 0.018
 		cutHeight			= 0.018
 		upperLayerEncWidth		= 0.007
-		upperLayerEncHeight		= 0
+		upperLayerEncHeight		= 0.003
 		lowerLayerEncWidth		= 0
 		lowerLayerEncHeight		= 0.005
 		unitMinResistance		= 0
@@ -753,7 +753,7 @@ ContactCode	"M4_M3" {
 		cutWidth			= 0.012
 		cutHeight			= 0.012
 		upperLayerEncWidth		= 0.005
-		upperLayerEncHeight		= 0
+		upperLayerEncHeight		= 0.003
 		lowerLayerEncWidth		= 0
 		lowerLayerEncHeight		= 0.003
 		unitMinResistance		= 0
