@@ -46,8 +46,9 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
   NAND2x1 gives `MBPR.3` (2) and `GATE.2` (1). At the layout width
   (0.504 um) the same row is clean. Recommendation for this release: set
   DHLx1 `dont_use` for place and route.
-- OAI21x1: the M1 pin shapes in the layout are 3 nm shorter than the LEF
-  pin rectangles (for example A: layout y 0.045-0.098, LEF y 0.042-0.102).
+- OAI21x1: the layout M1 pin and OBS shapes are 3-6 nm inside the LEF
+  rectangles at one or both ends (for example pin A: layout y 0.045-0.098,
+  LEF y 0.042-0.102, so the layout pin is 7 nm shorter).
 
 ## Known layout issues (in the source layout, not fixed here)
 
