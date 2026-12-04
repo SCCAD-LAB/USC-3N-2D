@@ -68,6 +68,10 @@ separate files, so the 57-cell files above do not change.
 
 - The TIE cells use the INVx1 rules: same rails, well, select, gate pitch,
   LISD/SDT/VBPR source ties, LIG/V0 gate contact and 12 nm M1.
+- The GCut rail of all six cells is 26 nm (y -13..13 nm and 107..133 nm),
+  the same as 54 of the 57 cells. It is not the 20 nm INVx1/2/3 rail. So
+  these cells abut the 54 cells cleanly. Next to INVx1/2/3 they give
+  `GCUT.3`, the same as any other cell (see the known layout issues above).
 - LVS source netlist: `3nm_GAA_BPR_tiefill.cdl` (device W = 30 nm, L = 12 nm,
   same as the other cell netlists).
 - Generator: `../SCRIPTS/gen_bpr_tiefill_gds.py` (gdstk). It writes the
@@ -78,4 +82,5 @@ separate files, so the 57-cell files above do not change.
 
 Note: FILLx1 is 42 nm wide. Alone, its Nselect/Pselect is narrower than the
 84 nm minimum (Nsel.2/Psel.2). When it abuts other cells, the select merges
-with its neighbors and the rule passes (every other cell is >= 84 nm wide).
+with its neighbors and Nsel.2/Psel.2 pass (every other cell is >= 84 nm
+wide). Do not put FILLx1 alone at a row end with no neighbor.
