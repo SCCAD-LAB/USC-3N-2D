@@ -67,22 +67,26 @@ We gratefully acknowledge the following contributors:
 
 ## Known Issues
 
-Last updated: 2026-12. Please report new issues on GitHub.
+Last updated: 2026-12 (v1.1.0). Please report new issues on GitHub.
 
 ### Standard-cell timing (Liberty)
-1. **BPR input pin capacitance is ~2x FSPR.** Re-characterization of the BPR Liberty library is planned.
-2. **Uniform load limits across cells.** `max_capacitance` (23.04 fF) and `max_transition` (160 ps) are the last NLDM lookup-table points rather than per-cell drive limits. Please set design-level limits in your synthesis/PnR scripts.
-3. **Single corner and Vt.** The released Liberty files cover RVT at TT, 0.7 V, 25 °C. LVT SPICE models are available in `PDK Development/*/MODEL`.
+1. **BPR input pin capacitance is ~2x FSPR** (#19). Re-characterization of the BPR Liberty library is in progress.
+2. **Load limits.** FSPR: output `max_capacitance` is set per cell from the 160 ps transition point (#32). Cells whose tables never reach 160 ps keep the last table point (23.04 fF). BPR: `max_capacitance` is 23.04 fF for all cells. `max_transition` is 160 ps in both libraries.
+3. **Single corner and Vt.** The released Liberty files cover RVT at TT, 0.7 V, 25 °C. LVT SPICE models are in `PDK Development/*/MODEL`. The RVT and LVT cards use the same model names (`NMOS_LVT`/`PMOS_LVT`), so include only one card at a time. There are no HVT or SS/FF models (#28).
+4. **Cell `area` is 0** in the FSPR and BPR Liberty files. Synthesis area reports are 0. Use the LEF `SIZE` for cell area.
 
 ### Cell views
-4. **FSPR OpenAccess layout views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout, whereas the released LEF and Liberty use 6-track (144 nm) cells. Use the released LEF; a matching 144 nm GDS is in progress (#12).
-5. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
-6. **`MUX2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`.
+5. **FSPR OpenAccess views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout. The LEF and Liberty use 6-track (144 nm) cells. Use the 144 nm GDS and CDL in `PDK Development/Front-side Version/GDS` and `CDL`.
+6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. Known mismatches with the BPR LEF: `DHLx1` LEF `SIZE` is wider than the layout (0.714 vs 0.504 µm), `OAI21x1` LEF pins are 3 nm longer than the metal, and `XNOR3x1` has no boundary shape. A fix is planned for the next major release.
+7. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
+8. **`MUX2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`.
 
 ### Technology & library scope
-7. **No mask colors.** The technology files do not currently model multi-patterning colors.
-8. **No backside pad or RDL** below `MB2` in the dual-side (BPR) kit.
-9. **Library cell scope.** Tap, filler, tie, clock-gate (ICG), and delay cells are not currently included.
+9. **No mask colors** (#30). The technology files do not model multi-patterning colors.
+10. **No backside pad or RDL** below `MB2` in the dual-side (BPR) kit (#31).
+11. **`MBPR_MB1` via is wider than the MBPR rail** (60 nm vs 25 nm) (#29).
+12. **Synopsys TF pitches** for M1–M3 (and MBPR in BPR) differ from the tech LEF.
+13. **Library cell scope.** FSPR has no tap, filler, tie, clock-gate (ICG) or delay cells. BPR has tie and filler cells (`TIEHIx1`, `TIELOx1`, `FILLx1/2/4/8`) in add-on files named `*_tiefill.*`; load them in addition to the main LEF and Liberty. `FILLx1` alone violates the select minimum-width rule; it is clean when placed next to other cells. BPR has no tap, ICG or delay cells.
 
 ## Future Plans
 We plan to support the following contents in the future:
