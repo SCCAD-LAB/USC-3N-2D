@@ -51,6 +51,6 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
 - INVx1, INVx2 and INVx3: the GCut rail is 20 nm high, but in the other
   54 cells it is 26 nm. When one of these three cells abuts any other cell,
   the merged GCut rail has a step, and ICV DRC gives `GCUT.3` (GCUT may not
-  bend). Example: NAND2x1 + INVx1 + NAND2x1 gives `GCUT.3` (3). Rows that
+  bend). Example: NAND2x1 + INVx1 + NAND2x1 gives `GCUT.3` (2). Rows that
   use only INVx1/2/3, or only the other 54 cells, are clean. The GDS keeps
   the source geometry, so this issue is not fixed here.
