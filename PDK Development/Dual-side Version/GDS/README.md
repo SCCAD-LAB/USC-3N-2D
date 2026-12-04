@@ -7,8 +7,11 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
 
 ## Source
 
-- Layouts: `../STD-CELLS/<cell>/layout/layout.oa` (the library tech is
-  inside the library; no separate tech library is needed).
+- Layouts: `../STD-CELLS/<cell>/layout/layout.oa`. They were streamed out
+  with the original BPR technology library, which is not in this
+  repository. The `../STD-CELLS/asap3lib` tech database cannot be used for
+  stream-out (it gives empty structures). Use this GDS instead of
+  streaming the OA views yourself.
 - Layer map: `../STD-CELLS/sccad_3nm.layermap` (unchanged).
 - Tool: Cadence XStream Out (`strmout -library <lib> -view layout
   -layerMap sccad_3nm.layermap -case preserve -ignoreCurrentTimestamp`).
