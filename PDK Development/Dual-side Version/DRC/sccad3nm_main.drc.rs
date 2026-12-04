@@ -17,12 +17,12 @@ tSDT	    = assign_text({ { 88 } });
 aNsel       = assign({ { 12 } });
 aPsel       = assign({ { 13 } });
 aVBPR       = assign({ { 14 } });
-aMBPR       = assign({ { 103 } });
-tMBPR       = assign_text({ { 103 } });
+aMBPR       = assign({ { 15 } });
+tMBPR       = assign_text({ { 15 } });
 aV0         = assign({ { 18 } });
 aM1         = assign({ { 19 } });
 tM1	        = assign_text({ { 19 } });
-aV1	        = assign({ { 25 } });
+aV1	        = assign({ { 21 } });
 aM2	        = assign({ { 20 } });
 tM2	        = assign_text({ { 20 } });
 aV2         = assign({ { 25 } });
@@ -35,8 +35,8 @@ aV4         = assign({ { 45 } });
 aM5         = assign({ { 50 } }); 
 tM5         = assign_text({ { 50 } }); 
 aV5         = assign({ { 55 } }); 
-aM6         = assign({ { 65 } }); 
-tM6         = assign_text({ { 65 } }); 
+aM6         = assign({ { 60 } }); 
+tM6         = assign_text({ { 60 } }); 
 
 
 CONNECT_DB : connect_database = NULL_CONNECT_DATABASE;
