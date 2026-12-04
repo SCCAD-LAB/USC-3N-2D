@@ -1,0 +1,915 @@
+* USC-3N-2D Front-side (FSPR) 144 nm standard cells: LVS source netlist.
+* One .SUBCKT per cell in 3nm_GAA_FSPR_144nm.gds. Port order matches the LEF/Liberty pin set.
+* Device W and L are the values that ICV extracts from the GDS (LVS/ICV_3nm.rs).
+* 3-terminal devices (drain gate source model), as the LVS deck extracts them.
+
+.SUBCKT AND2x1 A B VDD VSS Y
+MMM4 Y MM1_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y MM1_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM1_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM1_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AND2x1
+
+.SUBCKT AND3x1 A B C VDD VSS Y
+MMM7 Y MM2_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y MM2_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 MM2_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM4 MM2_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM2_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AND3x1
+
+.SUBCKT AND4x1 A B C D VDD VSS Y
+MMM9 Y MM3_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 MM3_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM3_DRN D MM2_DRN nmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM8 Y MM3_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM7 MM3_DRN D VDD pmos_rvt l=0.012u w=0.040u
+MMM6 MM3_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM5 MM3_DRN B VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AND4x1
+
+.SUBCKT AOI21x1 A B C VDD VSS Y
+MMM8 Y C VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y B MM10_SRC nmos_rvt l=0.012u w=0.040u
+MMM11 MM10_SRC A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y C MM3_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM3_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM3_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AOI21x1
+
+.SUBCKT AOI221x1 A B C D E VDD VSS Y
+MMM3 Y D MM3_SRC nmos_rvt l=0.012u w=0.040u
+MMM5 MM5_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM4 MM3_SRC C VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y E VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y D MM7_DRN pmos_rvt l=0.012u w=0.040u
+MMM8 Y C MM7_DRN pmos_rvt l=0.012u w=0.040u
+MMM7 MM7_DRN E MM5_DRN pmos_rvt l=0.012u w=0.040u
+MMM6 MM5_DRN B VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AOI221x1
+
+.SUBCKT AOI222x1 A B C D E F VDD VSS Y
+MMM4 Y F MM4_SRC nmos_rvt l=0.012u w=0.040u
+MMM8 MM10_SRC C MM6_DRN pmos_rvt l=0.012u w=0.040u
+MMM7 MM6_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM6 MM6_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC E VSS nmos_rvt l=0.012u w=0.040u
+MMM3 MM2_SRC D VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM2_SRC nmos_rvt l=0.012u w=0.040u
+MMM1 Y B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM11 Y F MM10_SRC pmos_rvt l=0.012u w=0.040u
+MMM10 Y E MM10_SRC pmos_rvt l=0.012u w=0.040u
+MMM9 MM10_SRC D MM6_DRN pmos_rvt l=0.012u w=0.040u
+.ENDS AOI222x1
+
+.SUBCKT AOI22x1 A B C D VDD VSS Y
+MMM3 MM2_SRC D VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM2_SRC nmos_rvt l=0.012u w=0.040u
+MMM1 Y B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y D MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM6 Y C MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AOI22x1
+
+.SUBCKT AOI311x1 A B C D E VDD VSS Y
+MMM4 Y E VSS nmos_rvt l=0.012u w=0.040u
+MMM5 MM5_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y D VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y E MM8_DRN pmos_rvt l=0.012u w=0.040u
+MMM8 MM8_DRN D MM5_DRN pmos_rvt l=0.012u w=0.040u
+MMM7 MM5_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM6 MM5_DRN B VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AOI311x1
+
+.SUBCKT AOI31x1 A B C D VDD VSS Y
+MMM3 Y D VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y D MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM6 MM4_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS AOI31x1
+
+.SUBCKT BUFx1 A VDD VSS Y
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS BUFx1
+
+.SUBCKT BUFx10 A VDD VSS Y
+MMM21 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM39 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM37 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM34 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM32 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM31 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM28 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM27 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM24 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM23 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM19 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM20 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM18 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM16 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM14 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM17 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM38 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM36 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM35 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM33 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM30 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM29 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM26 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM25 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM22 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+.ENDS BUFx10
+
+.SUBCKT BUFx2 A VDD VSS Y
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM6 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM7 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS BUFx2
+
+.SUBCKT BUFx3 A VDD VSS Y
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM8 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM9 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS BUFx3
+
+.SUBCKT BUFx4 A VDD VSS Y
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM14 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM13 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM15 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM12 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM11 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+.ENDS BUFx4
+
+.SUBCKT BUFx5 A VDD VSS Y
+MMM10 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM11 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM16 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM15 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM17 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM14 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM13 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS BUFx5
+
+.SUBCKT BUFx6 A VDD VSS Y
+MMM12 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM16 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM15 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM13 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM22 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM21 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM18 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM17 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM14 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM23 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM20 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM19 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS BUFx6
+
+.SUBCKT BUFx7 A VDD VSS Y
+MMM15 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM20 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM19 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM16 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM14 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM25 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM22 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM21 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM18 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM17 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM24 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM23 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS BUFx7
+
+.SUBCKT BUFx8 A VDD VSS Y
+MMM17 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM28 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM27 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM24 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM23 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM20 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM19 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM16 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM14 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM11 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM30 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM29 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM26 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM25 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM22 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM21 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM18 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM31 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS BUFx8
+
+.SUBCKT DFFHQNx1 CK D QN VDD VSS
+MMM17 QN MM10_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC D VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM10_GATE MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN CK VSS nmos_rvt l=0.012u w=0.040u
+MMM16 QN MM10_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM18 MM18_DRN MM10_DRN VDD pmos_rvt l=0.012u w=0.020u
+MMM20 MM20_DRN MM18_DRN VDD pmos_rvt l=0.012u w=0.020u
+MMM21 MM10_DRN MM10_GATE MM20_DRN pmos_rvt l=0.012u w=0.020u
+MMM9 MM10_DRN MM0_DRN MM10_SRC pmos_rvt l=0.012u w=0.020u
+MMM8 MM10_SRC MM11_GATE VDD pmos_rvt l=0.012u w=0.020u
+MMM12 MM12_DRN MM10_SRC VDD pmos_rvt l=0.012u w=0.020u
+MMM19 MM18_DRN MM10_DRN VSS nmos_rvt l=0.012u w=0.020u
+MMM13 MM11_GATE MM0_DRN MM12_DRN pmos_rvt l=0.012u w=0.020u
+MMM5 MM11_GATE MM10_GATE MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN D VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM10_GATE MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM0_DRN CK VDD pmos_rvt l=0.012u w=0.040u
+MMM23 MM22_SRC MM18_DRN VSS nmos_rvt l=0.012u w=0.020u
+MMM22 MM10_DRN MM0_DRN MM22_SRC nmos_rvt l=0.012u w=0.020u
+MMM10 MM10_DRN MM10_GATE MM10_SRC nmos_rvt l=0.012u w=0.020u
+MMM11 MM10_SRC MM11_GATE VSS nmos_rvt l=0.012u w=0.020u
+MMM15 MM14_SRC MM10_SRC VSS nmos_rvt l=0.012u w=0.020u
+MMM14 MM11_GATE MM10_GATE MM14_SRC nmos_rvt l=0.012u w=0.020u
+MMM6 MM11_GATE MM0_DRN MM6_SRC nmos_rvt l=0.012u w=0.040u
+.ENDS DFFHQNx1
+
+.SUBCKT DFFHx1 CK D QN RESET SET VDD VSS
+MMM40 QN MM27_SRC VSS nmos_rvt l=0.012u w=0.040u
+MMM29 MM24_SRC RESET VSS nmos_rvt l=0.012u w=0.020u
+MMM25 MM24_SRC MM19_DRN VSS nmos_rvt l=0.012u w=0.020u
+MMM24 MH_10 CK MM24_SRC nmos_rvt l=0.012u w=0.020u
+MMM15 MH_10 MM11_DRN MM15_SRC nmos_rvt l=0.012u w=0.040u
+MMM18 MM15_SRC D VSS nmos_rvt l=0.012u w=0.040u
+MMM13 MM13_DRN MM11_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM12 MM11_DRN CK VSS nmos_rvt l=0.012u w=0.040u
+MMM39 QN MM27_SRC VDD pmos_rvt l=0.012u w=0.040u
+MMM37 MM27_SRC MM13_DRN MM36_DRN pmos_rvt l=0.012u w=0.020u
+MMM36 MM36_DRN MM30_DRN MM36_SRC pmos_rvt l=0.012u w=0.020u
+MMM35 MM27_SRC MM11_DRN MM33_DRN nmos_rvt l=0.012u w=0.020u
+MMM38 MM36_SRC SET VDD pmos_rvt l=0.012u w=0.020u
+MMM28 MM28_DRN RESET VDD pmos_rvt l=0.012u w=0.020u
+MMM5 MM30_DRN MM27_SRC MM28_DRN pmos_rvt l=0.012u w=0.020u
+MMM27 MM19_DRN MM11_DRN MM27_SRC pmos_rvt l=0.012u w=0.020u
+MMM19 MM19_DRN MH_10 MM19_SRC pmos_rvt l=0.012u w=0.020u
+MMM1 MM19_SRC SET VDD pmos_rvt l=0.012u w=0.020u
+MMM22 MM21_SRC RESET VDD pmos_rvt l=0.012u w=0.020u
+MMM21 MM21_DRN MM19_DRN MM21_SRC pmos_rvt l=0.012u w=0.020u
+MMM23 MH_10 MM11_DRN MM21_DRN pmos_rvt l=0.012u w=0.020u
+MMM16 MH_10 CK MM16_SRC pmos_rvt l=0.012u w=0.040u
+MMM33 MM33_DRN MM30_DRN VSS nmos_rvt l=0.012u w=0.020u
+MMM17 MM16_SRC D VDD pmos_rvt l=0.012u w=0.040u
+MMM14 MM13_DRN MM11_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM11 MM11_DRN CK VDD pmos_rvt l=0.012u w=0.040u
+MMM34 MM33_DRN SET VSS nmos_rvt l=0.012u w=0.020u
+MMM31 MM30_DRN RESET VSS nmos_rvt l=0.012u w=0.020u
+MMM30 MM30_DRN MM27_SRC VSS nmos_rvt l=0.012u w=0.020u
+MMM26 MM19_DRN MM13_DRN MM27_SRC nmos_rvt l=0.012u w=0.019u
+MMM20 MM19_DRN MH_10 VSS nmos_rvt l=0.012u w=0.020u
+MMM32 MM19_DRN SET VSS nmos_rvt l=0.012u w=0.020u
+.ENDS DFFHx1
+
+.SUBCKT DHLx1 CK D Q VDD VSS
+MMM17 Q MM11_GATE VSS nmos_rvt l=0.012u w=0.040u
+MMM8 MM11_DRN MM11_GATE VDD pmos_rvt l=0.012u w=0.020u
+MMM12 MM12_DRN MM11_DRN VDD pmos_rvt l=0.012u w=0.020u
+MMM13 MM11_GATE MM13_GATE MM12_DRN pmos_rvt l=0.012u w=0.020u
+MMM5 MM11_GATE MM0_DRN MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN D VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM13_GATE MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM0_DRN CK VDD pmos_rvt l=0.012u w=0.040u
+MMM11 MM11_DRN MM11_GATE VSS nmos_rvt l=0.012u w=0.020u
+MMM15 MM14_SRC MM11_DRN VSS nmos_rvt l=0.012u w=0.020u
+MMM14 MM11_GATE MM0_DRN MM14_SRC nmos_rvt l=0.012u w=0.020u
+MMM6 MM11_GATE MM13_GATE MM6_SRC nmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC D VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM13_GATE MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN CK VSS nmos_rvt l=0.012u w=0.040u
+MMM16 Q MM11_GATE VDD pmos_rvt l=0.012u w=0.040u
+.ENDS DHLx1
+
+.SUBCKT INVx1 A VDD VSS Y
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx1
+
+.SUBCKT INVx10 A VDD VSS Y
+MMM18 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM19 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM16 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM14 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM17 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM7 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS INVx10
+
+.SUBCKT INVx12 A VDD VSS Y
+MMM22 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM23 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM20 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM19 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM16 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM14 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM21 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM12 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM18 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM17 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS INVx12
+
+.SUBCKT INVx14 A VDD VSS Y
+MMM27 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM26 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM25 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM23 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM20 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM19 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM24 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM16 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM14 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM22 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM21 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM18 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM17 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS INVx14
+
+.SUBCKT INVx16 A VDD VSS Y
+MMM31 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM30 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM29 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM26 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM28 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM25 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM23 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM20 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM19 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM16 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM14 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM27 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM24 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM22 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM21 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM18 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM17 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y A VSS nmos_rvt l=0.012u w=0.040u
+.ENDS INVx16
+
+.SUBCKT INVx2 A VDD VSS Y
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx2
+
+.SUBCKT INVx3 A VDD VSS Y
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx3
+
+.SUBCKT INVx4 A VDD VSS Y
+MMM7 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM0 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx4
+
+.SUBCKT INVx5 A VDD VSS Y
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM7 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx5
+
+.SUBCKT INVx6 A VDD VSS Y
+MMM11 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx6
+
+.SUBCKT INVx7 A VDD VSS Y
+MMM12 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM7 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM13 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx7
+
+.SUBCKT INVx8 A VDD VSS Y
+MMM7 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM14 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM13 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM12 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM11 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM15 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS INVx8
+
+.SUBCKT MUX2x1 A B S VDD VSS Y
+MMM9 Y B MM6_DRN nmos_rvt l=0.012u w=0.040u
+MMM3 Y A MM2_DRN pmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN MM6_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN S VSS nmos_rvt l=0.012u w=0.040u
+MMM7 MM6_DRN S VSS nmos_rvt l=0.012u w=0.040u
+MMM6 MM6_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y MM0_DRN MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN S VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN S VDD pmos_rvt l=0.012u w=0.040u
+.ENDS MUX2x1
+
+.SUBCKT NAND2x1 A B VDD VSS Y
+MMM1 Y B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NAND2x1
+
+.SUBCKT NAND2x2 A B VDD VSS Y
+MMM6 Y B MM6_SRC nmos_rvt l=0.012u w=0.040u
+MMM4 Y B MM4_SRC nmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM0 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM1 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NAND2x2
+
+.SUBCKT NAND3x1 A B C VDD VSS Y
+MMM2 Y C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 Y C VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NAND3x1
+
+.SUBCKT NAND3x2 A B C VDD VSS Y
+MMM4 MM3_SRC C MM4_SRC nmos_rvt l=0.012u w=0.040u
+MMM8 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM7 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y A VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y B MM3_SRC nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC A VSS nmos_rvt l=0.012u w=0.040u
+MMM11 Y C VDD pmos_rvt l=0.012u w=0.040u
+MMM9 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM10 Y C VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NAND3x2
+
+.SUBCKT NAND4x1 A B C D VDD VSS Y
+MMM3 Y D MM2_DRN nmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN C MM1_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y D VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y C VDD pmos_rvt l=0.012u w=0.040u
+MMM5 Y B VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NAND4x1
+
+.SUBCKT NOR2x1 A B VDD VSS Y
+MMM1 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y B MM2_DRN pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NOR2x1
+
+.SUBCKT NOR2x2 A B VDD VSS Y
+MMM7 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM6 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y B MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM3 Y B MM2_DRN pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NOR2x2
+
+.SUBCKT NOR3x1 A B C VDD VSS Y
+MMM5 Y C VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM1_DRN pmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN pmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NOR3x1
+
+.SUBCKT NOR3x2 A B C VDD VSS Y
+MMM5 Y C VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN pmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 MM7_SRC A VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM11 Y C VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC C MM7_SRC pmos_rvt l=0.012u w=0.040u
+MMM6 Y B MM6_SRC pmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM1_DRN pmos_rvt l=0.012u w=0.040u
+.ENDS NOR3x2
+
+.SUBCKT NOR4x1 A B C D VDD VSS Y
+MMM3 Y D VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C VSS nmos_rvt l=0.012u w=0.040u
+MMM1 Y B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y D MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC C MM5_SRC pmos_rvt l=0.012u w=0.040u
+MMM6 MM5_SRC B MM6_SRC pmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS NOR4x1
+
+.SUBCKT OAI21x1 A B C VDD VSS Y
+MMM5 Y C MM3_DRN nmos_rvt l=0.012u w=0.040u
+MMM4 MM3_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM3 MM3_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM2 Y C VDD pmos_rvt l=0.012u w=0.040u
+MMM1 Y B MM0_DRN pmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS OAI21x1
+
+.SUBCKT OAI221x1 A B C D E VDD VSS Y
+MMM9 Y D MM7_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 Y C MM7_DRN nmos_rvt l=0.012u w=0.040u
+MMM7 MM7_DRN E MM5_DRN nmos_rvt l=0.012u w=0.040u
+MMM6 MM5_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM5 MM5_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y D MM3_DRN pmos_rvt l=0.012u w=0.040u
+MMM3 MM3_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y E VDD pmos_rvt l=0.012u w=0.040u
+MMM1 Y B MM0_DRN pmos_rvt l=0.012u w=0.040u
+.ENDS OAI221x1
+
+.SUBCKT OAI222x1 A B C D E F VDD VSS Y
+MMM5 Y F MM2_DRN nmos_rvt l=0.012u w=0.040u
+MMM9 Y C MM8_DRN pmos_rvt l=0.012u w=0.040u
+MMM7 Y B MM6_DRN pmos_rvt l=0.012u w=0.040u
+MMM6 MM6_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM4 Y E MM2_DRN nmos_rvt l=0.012u w=0.040u
+MMM3 MM2_DRN D MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN C MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM11 Y F MM10_DRN pmos_rvt l=0.012u w=0.040u
+MMM10 MM10_DRN E VDD pmos_rvt l=0.012u w=0.040u
+MMM8 MM8_DRN D VDD pmos_rvt l=0.012u w=0.040u
+.ENDS OAI222x1
+
+.SUBCKT OAI22x1 A B C D VDD VSS Y
+MMM3 Y D MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM6 MM6_DRN D VDD pmos_rvt l=0.012u w=0.040u
+MMM7 Y C MM6_DRN pmos_rvt l=0.012u w=0.040u
+MMM5 Y B MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS OAI22x1
+
+.SUBCKT OAI311x1 A B C D E VDD VSS Y
+MMM9 Y E MM8_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM8 MM8_DRN D MM5_DRN nmos_rvt l=0.012u w=0.040u
+MMM7 MM5_DRN C VSS nmos_rvt l=0.012u w=0.040u
+MMM6 MM5_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM5 MM5_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y E VDD pmos_rvt l=0.012u w=0.040u
+MMM3 Y D VDD pmos_rvt l=0.012u w=0.040u
+MMM2 Y C MM1_DRN pmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN pmos_rvt l=0.012u w=0.040u
+.ENDS OAI311x1
+
+.SUBCKT OAI31x1 A B C D VDD VSS Y
+MMM3 Y D MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM2 MM0_DRN C VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y D VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y C MM5_DRN pmos_rvt l=0.012u w=0.040u
+MMM5 MM5_DRN B MM4_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM4_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS OAI31x1
+
+.SUBCKT OR2x1 A B VDD VSS Y
+MMM5 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM0_DRN B MM2_DRN pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS OR2x1
+
+.SUBCKT OR3x1 A B C VDD VSS Y
+MMM6 Y MM2_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM5 MM2_DRN C VSS nmos_rvt l=0.012u w=0.040u
+MMM4 MM2_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM3 MM2_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM7 Y MM2_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN C MM1_DRN pmos_rvt l=0.012u w=0.040u
+MMM1 MM1_DRN B MM0_DRN pmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VDD pmos_rvt l=0.012u w=0.040u
+.ENDS OR3x1
+
+.SUBCKT OR4x1 A B C D VDD VSS Y
+MMM9 Y MM0_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC A VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM0_DRN D VSS nmos_rvt l=0.012u w=0.040u
+MMM2 MM0_DRN C VSS nmos_rvt l=0.012u w=0.040u
+MMM1 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM8 Y MM0_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM4 MM0_DRN D MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC C MM5_SRC pmos_rvt l=0.012u w=0.040u
+MMM6 MM5_SRC B MM6_SRC pmos_rvt l=0.012u w=0.040u
+.ENDS OR4x1
+
+.SUBCKT XNOR2x1 A B VDD VSS Y
+MMM11 MM11_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y B MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 MM10_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM10_DRN MM2_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 Y MM11_DRN MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM10 MM10_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM8 MM11_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC MM11_DRN VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM10_DRN MM6_SRC pmos_rvt l=0.012u w=0.040u
+.ENDS XNOR2x1
+
+.SUBCKT XNOR3x1 A B C VDD VSS Y
+MMM21 MM1_GATE C VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y MM14_GATE MM8_DRN nmos_rvt l=0.012u w=0.040u
+MMM8 MM8_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM16 MM10_GATE A VSS nmos_rvt l=0.012u w=0.040u
+MMM20 MM1_GATE C VDD pmos_rvt l=0.012u w=0.040u
+MMM6 MM6_DRN MM1_GATE VDD pmos_rvt l=0.012u w=0.040u
+MMM7 MM11_GATE MM18_DRN MM6_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM11_GATE C MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC B VDD pmos_rvt l=0.012u w=0.040u
+MMM19 MM18_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM22 MM14_GATE MM11_GATE VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM2_SRC C VSS nmos_rvt l=0.012u w=0.040u
+MMM14 MM14_DRN MM14_GATE VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y MM10_GATE MM14_DRN pmos_rvt l=0.012u w=0.040u
+MMM12 Y MM11_GATE MM12_SRC pmos_rvt l=0.012u w=0.040u
+MMM13 MM12_SRC A VDD pmos_rvt l=0.012u w=0.040u
+MMM17 MM10_GATE A VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM11_GATE MM18_DRN MM2_SRC nmos_rvt l=0.012u w=0.040u
+MMM1 MM11_GATE MM1_GATE MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM18 MM18_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM23 MM14_GATE MM11_GATE VSS nmos_rvt l=0.012u w=0.040u
+MMM11 MM10_SRC MM11_GATE VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y MM10_GATE MM10_SRC nmos_rvt l=0.012u w=0.040u
+.ENDS XNOR3x1
+
+.SUBCKT XOR2x1 A B VDD VSS Y
+MMM11 MM11_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM4 Y MM11_DRN MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC A VDD pmos_rvt l=0.012u w=0.040u
+MMM9 MM10_DRN A VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM2_DRN MM11_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM3 Y MM10_DRN MM2_DRN nmos_rvt l=0.012u w=0.040u
+MMM1 Y B MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM10 MM10_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM8 MM11_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM7 MM6_SRC B VDD pmos_rvt l=0.012u w=0.040u
+MMM6 Y MM10_DRN MM6_SRC pmos_rvt l=0.012u w=0.040u
+.ENDS XOR2x1
+
+.SUBCKT XOR3x1 A B C VDD VSS Y
+MMM21 MM20_DRN C VSS nmos_rvt l=0.012u w=0.040u
+MMM9 Y MM14_GATE MM8_DRN nmos_rvt l=0.012u w=0.040u
+MMM8 MM8_DRN A VSS nmos_rvt l=0.012u w=0.040u
+MMM16 MM10_GATE A VSS nmos_rvt l=0.012u w=0.040u
+MMM20 MM20_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM6 MM6_DRN C VDD pmos_rvt l=0.012u w=0.040u
+MMM7 MM14_GATE MM18_DRN MM6_DRN pmos_rvt l=0.012u w=0.040u
+MMM4 MM14_GATE MM20_DRN MM4_SRC pmos_rvt l=0.012u w=0.040u
+MMM5 MM4_SRC B VDD pmos_rvt l=0.012u w=0.040u
+MMM19 MM18_DRN B VDD pmos_rvt l=0.012u w=0.040u
+MMM22 MM11_GATE MM14_GATE VDD pmos_rvt l=0.012u w=0.040u
+MMM3 MM2_SRC MM20_DRN VSS nmos_rvt l=0.012u w=0.040u
+MMM14 MM14_DRN MM14_GATE VDD pmos_rvt l=0.012u w=0.040u
+MMM15 Y MM10_GATE MM14_DRN pmos_rvt l=0.012u w=0.040u
+MMM12 Y MM11_GATE MM12_SRC pmos_rvt l=0.012u w=0.040u
+MMM13 MM12_SRC A VDD pmos_rvt l=0.012u w=0.040u
+MMM17 MM10_GATE A VDD pmos_rvt l=0.012u w=0.040u
+MMM2 MM14_GATE MM18_DRN MM2_SRC nmos_rvt l=0.012u w=0.040u
+MMM1 MM14_GATE C MM0_DRN nmos_rvt l=0.012u w=0.040u
+MMM0 MM0_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM18 MM18_DRN B VSS nmos_rvt l=0.012u w=0.040u
+MMM23 MM11_GATE MM14_GATE VSS nmos_rvt l=0.012u w=0.040u
+MMM11 MM10_SRC MM11_GATE VSS nmos_rvt l=0.012u w=0.040u
+MMM10 Y MM10_GATE MM10_SRC nmos_rvt l=0.012u w=0.040u
+.ENDS XOR3x1
