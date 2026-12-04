@@ -77,7 +77,7 @@ Last updated: 2026-12 (v1.1.0). Please report new issues on GitHub.
 
 ### Cell views
 5. **FSPR OpenAccess views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout. The LEF and Liberty use 6-track (144 nm) cells. Use the 144 nm GDS and CDL in `PDK Development/Front-side Version/GDS` and `CDL`.
-6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. Known mismatches with the BPR LEF: `DHLx1` LEF `SIZE` is wider than the layout (0.714 vs 0.504 µm), `OAI21x1` LEF pins are 3 nm longer than the metal, and `XNOR3x1` has no boundary shape. A fix is planned for the next major release.
+6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. Known mismatches with the BPR LEF: `DHLx1` LEF `SIZE` is wider than the layout (0.714 vs 0.504 µm), `OAI21x1` LEF pin and OBS M1 shapes differ from the layout metal by 3–6 nm, and `XNOR3x1` has no boundary shape. A fix is planned for the next major release.
 7. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
 8. **`MUX2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`.
 
