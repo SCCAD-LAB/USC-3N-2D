@@ -42,11 +42,11 @@ CDL W and L equal the layout W and L in the ICV cross-reference netlist.
 - DRC: `../DRC/sccad3nm_main.drc.rs` with the layer-number fix in #33: 57/57 clean.
 - Innovus 25.1: tech LEF + cell LEF load with 0 errors (57 cells).
 
-Example LVS run:
+Example LVS run (ICV does not accept paths with spaces such as `Front-side Version`; copy the GDS, CDL and `LVS/ICV_3nm.rs` to a directory without spaces first):
 
 ```
 icv -i 3nm_GAA_FSPR_144nm.gds -c INVx1 -f GDSII \
-    -s ../CDL/3nm_GAA_FSPR_144nm.cdl -sf SPICE -stc INVx1 ../LVS/ICV_3nm.rs
+    -s 3nm_GAA_FSPR_144nm.cdl -sf SPICE -stc INVx1 ICV_3nm.rs
 ```
 
 The OpenAccess views in `../STD-CELLS` are older 5-track (120 nm) layouts. Use this GDS with the LEF.
