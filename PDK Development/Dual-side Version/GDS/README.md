@@ -22,12 +22,35 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
 - Each cell has a `BOUNDARY` (100/0) shape at (0,0)-(W,H), where W and H
   are the LEF SIZE. Exceptions: XNOR3x1 has no BOUNDARY shape in the source
   layout, and DHLx1 (see below).
-- Gate, GCut, LIG and MBPR extend 9 nm past the cell edge in X and
-  13 nm (12.5 nm for INVx1/2/3) past it in Y. This is the normal abutment
-  overlap.
+- Shapes extend past the cell edge (BOUNDARY) by these amounts, measured
+  on all cells that have a BOUNDARY:
+
+  | Layer | X (left/right) | Y (bottom/top) |
+  |-------|----------------|----------------|
+  | Gate, Dummy | 6 nm | 5 nm |
+  | GCut | 9 nm | 13 nm (10 nm for INVx1/2/3) |
+  | LIG, MBPR | 9 nm | 12.5 nm |
+
+  The GCut rail is 26 nm (y -13..13 nm and 107..133 nm) in 54 of the 57
+  cells. INVx1, INVx2 and INVx3 have a 20 nm rail (y -10..10 nm and
+  110..130 nm). See the known issues below.
 
 ## Known mismatches with the LEF (not fixed here)
 
-- DHLx1: the layout is 0.504 um wide. The LEF SIZE is 0.714 um.
+- DHLx1: the layout is 0.504 um wide. The LEF SIZE is 0.714 um. If a
+  placer puts DHLx1 at the LEF width, the merged GDS has a 210 nm gap in
+  the MBPR rails and gates. ICV DRC of NAND2x1 + DHLx1 (at 0.714 um) +
+  NAND2x1 gives `MBPR.3` (2) and `GATE.2` (1). At the layout width
+  (0.504 um) the same row is clean. Recommendation for this release: set
+  DHLx1 `dont_use` for place and route.
 - OAI21x1: the M1 pin shapes in the layout are 3 nm shorter than the LEF
   pin rectangles (for example A: layout y 0.045-0.098, LEF y 0.042-0.102).
+
+## Known layout issues (in the source layout, not fixed here)
+
+- INVx1, INVx2 and INVx3: the GCut rail is 20 nm high, but in the other
+  54 cells it is 26 nm. When one of these three cells abuts any other cell,
+  the merged GCut rail has a step, and ICV DRC gives `GCUT.3` (GCUT may not
+  bend). Example: NAND2x1 + INVx1 + NAND2x1 gives `GCUT.3` (3). Rows that
+  use only INVx1/2/3, or only the other 54 cells, are clean. The GDS keeps
+  the source geometry, so this issue is not fixed here.
