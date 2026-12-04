@@ -51,7 +51,10 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
   at their ends (for example pin A: layout y 0.045-0.098, LEF y
   0.042-0.102, 7 nm shorter in total). The
   horizontal part of Y and the M1 OBS are shifted by 3 nm, so 3 nm of
-  layout M1 is outside the LEF shapes, next to a 12 nm LEF gap.
+  layout M1 is outside the LEF shapes (Y horizontal: layout y 0.087-0.099,
+  LEF y 0.090-0.102; OBS: layout y 0.021-0.033, LEF y 0.018-0.030). Along
+  most of these edges the LEF shows free space, so a router wire at minimum
+  spacing from the LEF shape is only 9 nm from the real metal (`M1.4`).
 
 ## Known layout issues (in the source layout, not fixed here)
 
