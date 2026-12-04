@@ -31934,7 +31934,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
     }
   }
   cell (DHLx1) {
-    area : 0.08568;
+    area : 0.06048;
     cell_leakage_power : 963.841;
     pg_pin (VDD) {
       pg_type : primary_power;
