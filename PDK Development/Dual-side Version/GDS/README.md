@@ -47,8 +47,9 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
   (0.504 um) the same row is clean. Recommendation for this release: set
   DHLx1 `dont_use` for place and route.
 - OAI21x1: the layout M1 pin and OBS shapes differ from the LEF rectangles
-  by 3-6 nm. Pins A, B, C and the vertical part of Y are 3-6 nm shorter
-  (for example pin A: layout y 0.045-0.098, LEF y 0.042-0.102). The
+  by 3-6 nm. Pins A, B, C and the vertical part of Y are inset by 3-6 nm
+  at their ends (for example pin A: layout y 0.045-0.098, LEF y
+  0.042-0.102, 7 nm shorter in total). The
   horizontal part of Y and the M1 OBS are shifted by 3 nm, so 3 nm of
   layout M1 is outside the LEF shapes, next to a 12 nm LEF gap.
 
