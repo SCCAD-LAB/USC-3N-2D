@@ -4,6 +4,8 @@ These scripts set the per-cell load index (`index_2`) and the output pin
 `max_capacitance` of the FSPR RVT Liberty library
 (`3nm_GAA_FSPR_rvt_nldm.lib`).
 
+This folder was `fspr_rvt_load_index` in v1.2.0. Links to v1.2.0 use that name.
+
 ## Validity limit
 
 `max_transition` is 160 ps. It is the last input-slew index point (`index_1`).
