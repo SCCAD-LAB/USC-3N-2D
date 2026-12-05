@@ -1,17 +1,38 @@
 name: Std-cell docs
 
-# Builds the standard-cell library docs (HTML + PDF) from the .lib / LEF files on every
-# push and pull request. The build fails if a documented function no longer matches the
-# .lib or a page has a Sphinx warning. On main, the result is published to GitHub Pages
-# (enable it once under Settings → Pages → Source: GitHub Actions).
+# Builds the standard-cell library docs (HTML + PDF) from the .lib / LEF files on pushes to main
+# and on pull requests that touch the docs or the library files. The build fails if a documented
+# function no longer matches the .lib or a page has a Sphinx warning.
+# Deployment to GitHub Pages is off by default. To turn it on (see docs/stdcells/README.md):
+# enable Pages (Settings → Pages → Source: GitHub Actions), then set the repository variable
+# STDCELL_DOCS_DEPLOY to "true".
 
 on:
   push:
+    branches: [main]
+    paths:
+      - "docs/stdcells/**"
+      - ".github/workflows/stdcell-docs.yml"
+      - "PnR-Cadence/*/LIB/**"
+      - "PnR-Cadence/*/LEF/**"
+      - "PnR-Cadence/*/TECH-LEF/**"
+      - "PDK Development/*/STD-CELLS/**"
   pull_request:
+    paths:
+      - "docs/stdcells/**"
+      - ".github/workflows/stdcell-docs.yml"
+      - "PnR-Cadence/*/LIB/**"
+      - "PnR-Cadence/*/LEF/**"
+      - "PnR-Cadence/*/TECH-LEF/**"
+      - "PDK Development/*/STD-CELLS/**"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: stdcell-docs-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   build:
@@ -59,11 +80,13 @@ jobs:
           retention-days: 14
 
       - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.STDCELL_DOCS_DEPLOY == 'true'
         with:
           path: docs/stdcells/build/html
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    # Runs only when a maintainer has enabled Pages and set STDCELL_DOCS_DEPLOY = true.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.STDCELL_DOCS_DEPLOY == 'true'
     needs: build
     runs-on: ubuntu-latest
     permissions:
