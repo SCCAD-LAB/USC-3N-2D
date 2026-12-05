@@ -7,7 +7,8 @@ generated from the Liberty (`.lib`) and LEF files on every build, so they always
 Requirements:
 
 - Python 3.11 or later (`generate.py` uses `tomllib`). If `python3` is older, run
-  `make -C docs/stdcells venv PYTHON3=python3.11`.
+  `make -C docs/stdcells venv PYTHON3=python3.11`. If `docs/stdcells/.venv` was made with an
+  older Python, remove it first (`rm -rf docs/stdcells/.venv`); `make` stops with this hint.
 - For `make pdf`: XeLaTeX and `latexmk`, the TeX Gyre and DejaVu fonts, and these LaTeX packages:
   polyglossia, newunicodechar, wrapfig, capt-of, needspace, tabulary, varwidth, parskip, hypcap,
   cmap, upquote, colortbl, fancyhdr, titlesec, pdflscape, pict2e, ellipse.
