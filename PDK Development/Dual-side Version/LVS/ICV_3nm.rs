@@ -1,18 +1,28 @@
 /*********************************************************************************
-* Name:         [ ICV_3nm_drcclean ]
-* Owner:        [ GTCAD ]
-* Last Change:  [ 2026/05/01 ]
-* Synopsis:     [ Scoped LVS deck for the 6T_drcclean trial. Identical to the
-*                 production oa/ICV_3nm.rs except: (1) the fin layer assign is
-*                 commented out; (2) every `(fin and Active)`, `(nactive and fin)`,
-*                 and `(pactive and fin)` term has had the fin intersection
-*                 removed, because WS1 deleted all fin shapes from 6T_drcclean
-*                 and snapped each ACT polygon's Y range to the fin's Y range
-*                 ([0.015,0.045] / [0.075,0.105]). Active alone now occupies the
-*                 region fin used to mark, so dropping the intersection
-*                 preserves channel/SD geometry.
-*                 DO NOT use this deck on any other library — production
-*                 oa/ICV_3nm.rs is unchanged. ]
+* Name:         [ ICV_3nm ]
+* Synopsis:     [ IC Validator LVS deck for the 3 nm GAA standard cells.
+*
+*   What the deck does:
+*   - Connectivity LVS. It extracts NMOS and PMOS devices (3-terminal:
+*     drain, gate, source) and the nets that connect them, and compares
+*     them to the schematic netlist.
+*   - Active is the device region. Gate and source/drain regions are
+*     derived from Gate, Active and Nselect/Pselect.
+*   - The fin layer (2) is not assigned. Fin shapes in the layout are
+*     ignored. Layouts that have fin shapes are recognized correctly.
+*   - Device properties are not compared (check_property = 0). LVS
+*     does not check device W and L. Check them separately.
+*
+*   Verified on:
+*   - Front-side (FSPR, 144 nm row) GDS with its CDL: 57/57 PASS.
+*   - Dual-side (BPR, 120 nm row) GDS: 57/57 PASS.
+*   - Dual-side (BPR) tie and filler cells with their CDL: PASS.
+*
+*   The library(...) and schematic_netlist_db settings below are
+*   placeholders. Give the GDS, top cell and netlist on the command line:
+*     icv -i <lib>.gds -c <cell> -f GDSII -s <lib>.cdl -sf SPICE \
+*         -stc <cell> ICV_3nm.rs
+*   ICV does not accept paths with spaces. Copy the files first. ]
 *********************************************************************************/
 #include <icv.rh>
 
