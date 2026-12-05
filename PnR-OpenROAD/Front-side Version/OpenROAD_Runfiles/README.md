@@ -106,3 +106,23 @@ The helper scripts provide the common OpenROAD flow procedures used by this run.
 The `3nm/3nm.vars` file defines platform variables and paths for this GitHub folder layout.
 The ECG config points to `Sample Designs/PnR Sample-OpenROAD/ecg`.
 The OpenPiton config points to `Sample Designs/PnR Sample-OpenROAD/openpiton`.
+
+## Loading the ECG sample DEF in ICC2
+
+The routed ECG sample (`ecg_3nm_route-tcl.def` and `ecg_3nm_route-tcl.v`) uses the site `coreSite`.
+The FSPR TF and NDM call the same site `core`. Both sites have the same size (0.042 x 0.144 um).
+Without a site conversion, ICC2 reads the DEF but drops all 520 rows (`DEFR-065`).
+The units already match (20000 DBU per micron), so no unit conversion is necessary.
+Use `-convert_sites` on `read_def`.
+Copy the files to a path without spaces first:
+
+```tcl
+create_lib -technology 3nm_GAA_FSPR.tf -ref_libs 3nm_GAA_FSPR.ndm ecg_lib
+read_verilog -top point_scalar_mult ecg_3nm_route-tcl.v
+link_block
+read_def -convert_sites {{coreSite core}} ecg_3nm_route-tcl.def
+```
+
+The TF is in `PnR-Synopsys/Front-side Version/TF`. The NDM is in `PnR-Synopsys/Front-side Version/NDM`.
+ICC2 then reads all 520 rows, and `check_legality` reports 0 violations.
+One site name in all flows is a possible future change. It is outside this release.

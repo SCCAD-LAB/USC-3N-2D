@@ -89,6 +89,8 @@ The scripts read fixed input file names from the run directory. The repository i
 
 To run your own netlist, give it and its SDC the same file names.
 
+To load the routed OpenROAD ECG sample DEF in ICC2, use `read_def -convert_sites {{coreSite core}}`. See [Loading the ECG sample DEF in ICC2](../../../PnR-OpenROAD/Front-side%20Version/OpenROAD_Runfiles/README.md#loading-the-ecg-sample-def-in-icc2).
+
 ---
 
 ## 3. Usage
