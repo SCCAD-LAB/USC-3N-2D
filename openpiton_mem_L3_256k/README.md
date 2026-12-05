@@ -39,6 +39,13 @@ The script first checks that `lc_shell` and `lm_shell` are on `PATH`. If a
 check or a step fails, the script prints an `ERROR:` message, exits with
 status 1, and does not change `2d_hard_ndm/`.
 
+`build_ndm.tcl` sets `lib.physical_model.block_all false` and
+`lib.physical_model.preserve_metal_blockage true`. The frame view then keeps
+the LEF OBS as is, the same as Innovus. With the default settings, the frame
+view blocks the open strip along the pin edge of each macro, and it drops the
+M4 OBS that extends above the top edge of `HD_1024X128M8B2` and
+`HD_1024X32M8B2`. This caused many route shorts at the macro pins in ICC2.
+
 The script uses a temporary work directory `build_ndm_work/` and removes it at
 the end. Set `KEEP_WORK=1` to keep the logs and the `.db` files. If the script
 fails, it keeps the work directory, so that you can read the logs. The `.db`

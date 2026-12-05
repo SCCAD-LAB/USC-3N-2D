@@ -2,6 +2,12 @@
 # Run from the build work directory (see build_ndm.sh).
 # The scale factor matches the FSPR standard-cell NDM (lengthPrecision 20000).
 set macros $::env(SRAM_MACROS)
+# Keep the LEF OBS as is in the frame view, so that ICC2 sees the same
+# blockages as Innovus. The default for macros (block_all used_layers) blocks
+# the full cell except the pin shapes, also the open pin-access strip along the
+# pin edge. The default trimming drops OBS outside the cell boundary.
+set_app_options -as_user_default -name lib.physical_model.block_all -value false
+set_app_options -as_user_default -name lib.physical_model.preserve_metal_blockage -value true
 foreach m $macros {
     set lib "${m}_tt_0p80v_0p80v_25c"
     if {[catch {
