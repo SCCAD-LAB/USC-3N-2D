@@ -3,8 +3,10 @@
 
 Header (units, operating conditions, attributes) is copied from the main Liberty. The
 lu_table_template section is rebuilt from the per-cell files. Cell order follows main.
-Output pin max_capacitance = min(0.9 * C160, last index_2), where C160 is the load at
-which max(rise_transition, fall_transition) = 160 ps at the 160 ps input slew (worst arc).
+Output pin max_capacitance = min(0.9 * C160_pin, last index_2). C160_pin is the minimum over the
+pin's arcs (worst arc) of the load where max(rise_transition, fall_transition) = 160 ps at the
+160 ps input slew. (C160_table, the maximum over all arcs of the cell, sets k; see scale_rule.py.)
+New templates that no cell uses are dropped; the templates of the main Liberty are kept.
 Usage: merge.py <main.lib> <runs_dir> <out.lib> <compare.md>
 (per-cell files: <runs_dir>/<cell>/LIBRARY/<cell>.lib, written by make_cell_run.py runs)
 """
@@ -59,6 +61,30 @@ def mid_delays(cell, slew=20.0, load=5.76):
     return best
 
 
+def grid_diff(old, new):
+    """Max relative change of delay/transition values at load points present in both tables."""
+    worst = 0.0
+    kinds = ("cell_rise", "cell_fall", "rise_transition", "fall_transition")
+    def tabs(cell):
+        d = {}
+        for pin in cell.find("pin"):
+            for t in pin.find("timing"):
+                key = (pin.name, t.attrs.get("related_pin"), t.attrs.get("timing_type"), t.attrs.get("when"))
+                for k in kinds:
+                    for g in t.find(k):
+                        d[key + (k,)] = g
+        return d
+    to, tn = tabs(old), tabs(new)
+    for key in to.keys() & tn.keys():
+        go, gn = to[key], tn[key]
+        for jo, lo in enumerate(go.attrs["index_2"]):
+            for jn, ln in enumerate(gn.attrs["index_2"]):
+                if abs(lo - ln) < 1e-9:
+                    for ro, rn in zip(go.attrs["values"], gn.attrs["values"]):
+                        worst = max(worst, abs(rn[jn] - ro[jo]) / max(abs(ro[jo]), 1e-9))
+    return worst
+
+
 def pin_caps(cell):
     r = {}
     for pin in cell.find("pin"):
@@ -96,7 +122,9 @@ def main():
         k = float(m.group(1).replace("p", ".")) if m else 0.0
         return (re.sub(r"_x[0-9p]+$", "", name), k)
     # main templates first (same order), then new ones grouped by family and k
-    tnames = [n for n in main_tpl if n in templates] + sorted([n for n in templates if n not in main_tpl], key=tkey)
+    body = "".join(newblocks[c] for c in order)
+    used = {n for n in templates if re.search(r"\(%s\)" % re.escape(n), body)}
+    tnames = [n for n in main_tpl if n in templates] + sorted([n for n in templates if n not in main_tpl and n in used], key=tkey)
 
     rows = []
     old_cells = lib_cells(library(mtext))
@@ -115,12 +143,9 @@ def main():
         for pin in new_cell.find("pin"):
             if pin.attrs.get("direction") != "output":
                 continue
-            c160 = min(a[3] for a in arcs if a[0] == pin.name)
+            c160_pin = min(a[3] for a in arcs if a[0] == pin.name)
             assert all(a[4] == "inside" for a in arcs if a[0] == pin.name), c
-            newcap[pin.name] = (round(min(DERATE * c160, last), 3), c160)
-
-        def setcap(m):
-            return m.group(0)
+            newcap[pin.name] = (round(min(DERATE * c160_pin, last), 3), c160_pin)
         out_lines, cur_pin = [], None
         for line in blk.splitlines(keepends=True):
             pm = re.match(r"^    pin \((\S+)\) \{", line)
@@ -140,10 +165,11 @@ def main():
         capdiff = max(abs(nc[k] - oc[k]) / max(abs(oc[k]), 1e-9) for k in oc) if oc else 0.0
         assert set(oc) == set(nc), c
         od, nd = mid_delays(old_cell), mid_delays(new_cell)
+        gdiff = grid_diff(old_cell, new_cell)
         oldmax = {p.name: float(p.attrs.get("max_capacitance", "nan")) for p in old_cell.find("pin") if p.attrs.get("direction") == "output"}
-        for p, (v, c160) in newcap.items():
-            rows.append(dict(cell=c, pin=p, last=last, c160=c160, old=oldmax[p], new=v,
-                             od=od, nd=nd, capdiff=capdiff))
+        for p, (v, c160_pin) in newcap.items():
+            rows.append(dict(cell=c, pin=p, last=last, c160=c160_pin, old=oldmax[p], new=v,
+                             od=od, nd=nd, capdiff=capdiff, gdiff=gdiff))
 
     tpl_text = "".join(templates[n] for n in tnames)
     hdr_a = header_a
@@ -152,17 +178,18 @@ def main():
     tail = mtext[mtext.rfind("\n}") :]
     out.write_text(hdr_a + tpl_text + header_b + "".join(final_blocks) + tail.lstrip("\n"))
 
-    lines = ["| Cell/pin | last index_2 (fF) | C160 (fF) | max_cap old | max_cap new | cell_rise old/new (ps) | cell_fall old/new (ps) | max pin-cap diff |",
+    lines = ["| Cell/pin | last index_2 (fF) | C160_pin (fF) | max_cap old | max_cap new | cell_rise old/new (ps) | cell_fall old/new (ps) | max pin-cap diff |",
              "|---|---|---|---|---|---|---|---|"]
     for r in rows:
         lines.append(f"| {r['cell']}/{r['pin']} | {r['last']:g} | {r['c160']:.2f} | {r['old']:g} | {r['new']:g} | "
                      f"{r['od'].get('cell_rise', 0):.2f} / {r['nd'].get('cell_rise', 0):.2f} | {r['od'].get('cell_fall', 0):.2f} / {r['nd'].get('cell_fall', 0):.2f} | {100*r['capdiff']:.3f}% |")
     worst_d = max(max(abs(r['nd'][k] - r['od'][k]) / r['od'][k] for k in r['od']) for r in rows)
     worst_c = max(r['capdiff'] for r in rows)
+    worst_g = max(r['gdiff'] for r in rows)
     lines.append("")
-    lines.append(f"Delay point: input slew 20 ps, load 5.76 fF (bilinear, max over arcs). Worst delay change {100*worst_d:.2f}%. Worst pin-cap change {100*worst_c:.4f}%.")
+    lines.append(f"Delay point: input slew 20 ps, load 5.76 fF (bilinear, max over arcs). Worst delay change {100*worst_d:.2f}%. Worst pin-cap change {100*worst_c:.4f}%. Worst delay/transition change at common grid points (same slew and load) {100*worst_g:.2f}%.")
     cmp_md.write_text("\n".join(lines) + "\n")
-    print(f"cells={len(order)} templates={len(tnames)} worst_delay={100*worst_d:.3f}% worst_pincap={100*worst_c:.4f}%")
+    print(f"cells={len(order)} templates={len(tnames)} worst_delay_mid={100*worst_d:.3f}% worst_grid={100*worst_g:.3f}% worst_pincap={100*worst_c:.4f}%")
 
 
 if __name__ == "__main__":

@@ -10,26 +10,41 @@ These scripts set the per-cell load index (`index_2`) and the output pin
 It is the characterization validity limit of the library. Do not use the
 tables above 160 ps.
 
+## Terms
+
+- `C160` of one timing arc: the load where max(`rise_transition`,
+  `fall_transition`) is 160 ps in the 160 ps input-slew row. Linear
+  interpolation between load points.
+- `C160_table` of a cell: the **maximum** of `C160` over all output arcs of
+  the cell. It sets `k`.
+- `C160_pin` of an output pin: the **minimum** of `C160` over the arcs of that
+  pin (worst arc). It sets `max_capacitance`.
+
 ## Load index rule
 
-1. Base load index: `0.36 0.72 1.44 2.88 5.76 11.52 23.04` fF.
-2. For each output timing arc, use the slowest input-slew row (160 ps).
-   Take the point-wise maximum of `rise_transition` and `fall_transition`.
-   `C160` is the load where this maximum is 160 ps.
-   - Inside the table: linear interpolation.
-   - Beyond the table: linear extrapolation from the last load point. Use the
-     larger result of two slopes: the last two points of the 160 ps row, and
-     the last two points of the 2.5 ps row.
-3. Cell `C160` = maximum over all output arcs. Every arc must reach 160 ps
-   inside the table.
-4. Cell index = `k` x base index. `k` is the smallest value in
-   `1, 1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32` with `23.04 x k >= 1.3 x C160`.
-   `k` is never less than 1. Weak cells keep the base index.
-5. After characterization, each arc is checked again on the new table. It must
-   reach 160 ps inside the table, with the last load point at least 1.2 x
-   `C160`. All 57 cells passed with the first `k`.
+The cell index is `k` x base index, base = `0.36 0.72 1.44 2.88 5.76 11.52 23.04` fF.
+`k` is a step of `1, 1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32`.
 
-The `k` values came from the v1.1.0 Liberty (`scale_rule.py`):
+A step `k` passes when, on the tables characterized with that `k`:
+- every output arc reaches 160 ps inside the table, and
+- the last load point `23.04 x k >= 1.3 x C160_table`.
+
+Final `k` = the smallest step that passes on its own tables. `k` is never
+less than 1, so weak cells keep the base index.
+
+Procedure (what was run):
+1. Start estimate `k0` from the v1.1.0 Liberty (`scale_rule.py`). Outside the
+   v1.1.0 table, `C160` is extrapolated linearly from the last load point,
+   with the larger result of two slopes (160 ps row and 2.5 ps row).
+2. Characterize at `k0`. While the step does not pass, go one step up and
+   characterize again.
+3. While `k > 1` and the next lower step passes on its own run, take the
+   lower step.
+
+The procedure took 91 one-cell runs. Three cells moved from `k0`: INVx7 (6 to 8),
+INVx10 (8 to 12) and BUFx6 (8 to 6). For every cell with `k > 1`, the next
+lower step was characterized and failed. Final headroom (last point /
+`C160_table`) is 1.33 to 4.09.
 
 | k | index_2 (fF) | Cells |
 | --- | --- | --- |
@@ -38,34 +53,45 @@ The `k` values came from the v1.1.0 Liberty (`scale_rule.py`):
 | 2 | 0.72, 1.44, 2.88, 5.76, 11.52, 23.04, 46.08 | INVx2 |
 | 3 | 1.08, 2.16, 4.32, 8.64, 17.28, 34.56, 69.12 | BUFx2, INVx3 |
 | 4 | 1.44, 2.88, 5.76, 11.52, 23.04, 46.08, 92.16 | BUFx3, INVx4 |
-| 6 | 2.16, 4.32, 8.64, 17.28, 34.56, 69.12, 138.24 | BUFx4, BUFx5, INVx5, INVx6, INVx7 |
-| 8 | 2.88, 5.76, 11.52, 23.04, 46.08, 92.16, 184.32 | BUFx6, BUFx7, BUFx8, INVx8, INVx10 |
-| 12 | 4.32, 8.64, 17.28, 34.56, 69.12, 138.24, 276.48 | BUFx10, INVx12, INVx14, INVx16 |
+| 6 | 2.16, 4.32, 8.64, 17.28, 34.56, 69.12, 138.24 | BUFx4, BUFx5, BUFx6, INVx5, INVx6 |
+| 8 | 2.88, 5.76, 11.52, 23.04, 46.08, 92.16, 184.32 | BUFx7, BUFx8, INVx7, INVx8 |
+| 12 | 4.32, 8.64, 17.28, 34.56, 69.12, 138.24, 276.48 | BUFx10, INVx10, INVx12, INVx14, INVx16 |
 
-Templates are named `delay_template_7x7_x<k>` and `power_template_7x7_x<k>`
-(`x1p5` for k = 1.5). The `x1` templates are the v1.1.0 templates.
+Templates are named `delay_template_7x7_x<k>`, `power_template_7x7_x<k>` and
+`passive_power_template_7x1_x<k>` (`x1p5` for k = 1.5). Only templates that a
+cell uses are written. The `x1` templates are the v1.1.0 templates.
 
 ## max_capacitance rule
 
-Output pin `max_capacitance` = min(0.9 x `C160`, last `index_2` point).
-Here `C160` is the minimum over the arcs of the pin (worst arc), from the new
-tables, with linear interpolation.
+Output pin `max_capacitance` = min(0.9 x `C160_pin`, last `index_2` point),
+from the final tables.
 
 ## Characterization
 
-Only `index_2` changed. The simulator settings, netlists, model card, slew
-index and thresholds are the same as in the v1.1.0 characterization (Liberate,
-built-in SKI simulator, one cell per run). A replay of the v1.1.0 settings
-with the v1.1.0 index gave cell groups identical to the v1.1.0 Liberty for
-`INVx1` and `DFFHQNx1`. Cells with k = 1 are identical to v1.1.0 except
-`max_capacitance`. Input pin capacitance of rescaled cells changes by at most
-0.9 % (`BUFx10`), because Liberate measures it during the delay simulations.
+Only the delay/power load index changed. The simulator settings, netlists,
+model card, slew index and thresholds are the same as in the v1.1.0
+characterization (Liberate, built-in SKI simulator, one cell per run).
+
+- Constraint and `min_pulse_width` simulations use a fixed output load of
+  0.36 fF (`set_var constraint_output_load 0.36e-15`). This is the load that
+  v1.1.0 used (Liberate default `min` = first `index_2` point). Without this
+  setting, the constraints change with `k`. All constraint and
+  `min_pulse_width` groups of DFFHx1, DFFHQNx1 and DHLx1 are identical to
+  v1.1.0.
+- A replay of the v1.1.0 settings with the v1.1.0 index gave cell groups
+  identical to the v1.1.0 Liberty for `INVx1` and `DFFHQNx1`.
+- Cells with k = 1 are identical to v1.1.0 except `max_capacitance`.
+- Rescaled cells: delay and transition change by up to 1.06 % at the same
+  slew and load point (re-simulation on the new load points), and up to 1.3 %
+  at 20 ps / 5.76 fF (re-simulation and table interpolation). Input pin
+  capacitance changes by at most 0.9 % (`BUFx10`), because Liberate measures
+  it during the delay simulations.
 
 ## Files
 
 | File | Role |
 | --- | --- |
-| `scale_rule.py` | `C160` and `k` per cell from an existing Liberty |
+| `scale_rule.py` | `C160_table`, start estimate `k0` and the pass check |
 | `make_cell_run.py` | Write the one-cell Liberate script with the scaled index |
 | `merge.py` | Merge the per-cell Liberty files, set `max_capacitance`, write an old/new comparison |
 | `libparse.py` | Small Liberty reader used by the scripts |

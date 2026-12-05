@@ -41,6 +41,9 @@ set_var measure_slew_upper_fall 0.9
 set_var max_transition 0.16e-09
 set_var input_output_voltage 1
 set_var alspice_option "sim_method=trap sim_gmin=1e-14 sim_step=1e-14"
+# Constraint and min_pulse_width output load: the first point of the base load index (0.36 fF),
+# the Liberate default (min) of the original run, so constraints do not depend on k.
+set_var constraint_output_load 0.36e-15
 define_template -type delay -index_1 {{{SLEW_NS}}} -index_2 {{{idx2}}} delay_template_7x7_x{tag}
 define_template -type power -index_1 {{{SLEW_NS}}} -index_2 {{{idx2}}} power_template_7x7_x{tag}
 define_template -type constraint -index_1 {{{SLEW_NS}}} -index_2 {{{SLEW_NS}}} constraint_template_7x7
