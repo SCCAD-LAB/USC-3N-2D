@@ -67,6 +67,30 @@ latex_elements = {
     "papersize": "a4paper",
     "pointsize": "10pt",
     "classoptions": ",openany,oneside",
+    # With the LaTeX format 2026/06/01 or later (TeX Live 2026), array >= 2026/02/24 and
+    # colortbl v1.0l break the 'colorrows' table style of Sphinx < 9.1.1: every table stops with
+    # "TeX capacity exceeded" (sphinx-doc/sphinx#14465). Work-around from the Sphinx
+    # development branch (sphinx-doc/sphinx#14889): before sphinx.sty loads them, load the
+    # 2024-06-01 array release (date-based roll-back) and longtable v4.13, then make
+    # \LT@p@ftntext \long again as hyperref expects.
+    # The roll-back runs only if the format is 2026/06/01 or later and both roll-back files
+    # exist. With the normal TeX Live 2025 format (xelatex), this code loads nothing, also when
+    # the latex-dev files are installed. The TeX Live 2025 latex-dev format (xelatex-dev)
+    # reports 2026-06-01, so there the roll-back runs; that build also works.
+    "passoptionstopackages": r"""
+\makeatletter
+\newif\ifusc@tblrollback
+\@ifl@t@r\fmtversion{2026/06/01}{%
+  \IfFileExists{array-2024-06-01.sty}{%
+    \IfFileExists{longtable-2020-01-07.sty}{\usc@tblrollbacktrue}{}}{}}{}
+\ifusc@tblrollback
+  \RequirePackage{array}[=2024-06-01]
+  \RequirePackage{longtable}[=v4.13]
+  \long\expandafter\def\expandafter\LT@p@ftntext\expandafter#\expandafter1\expandafter
+    {\LT@p@ftntext{#1}}
+\fi
+\makeatother
+""",
     "fontpkg": r"""
 % Fonts: TeX Live (e.g. MacTeX) ships them as files in its own tree, found by file name.
 % Debian / Ubuntu ship them as system fonts (fonts-texgyre, fonts-dejavu-*), found by name.
