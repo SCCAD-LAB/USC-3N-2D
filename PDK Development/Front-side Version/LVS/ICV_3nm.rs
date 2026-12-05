@@ -50,7 +50,7 @@ net_options (
 
 well       = assign({{1}});
 well_text  = assign_text({{1, 251}});
-// fin     = assign({{2}});  // disabled for 6T_drcclean: WS1 deleted fin shapes
+// Fin layer (2) is not assigned. Active is the device region.
 
 P_SUB      = assign({{3}});
 P_SUB_text = assign_text({{3, 251}});
@@ -109,37 +109,16 @@ pactive = Active and Pselect;
 
 ActGate = Gate not GCut;
 
-// 2026-05-02: Dummy marker support added (Path D in DUMMY_LAYER_FEASIBILITY.md).
-// Each dummy gate has a Dummy rectangle drawn over it (same X/Y as the Gate
-// stripe). To prevent dummy gates from extracting as transistors when ACT
-// happens to overlap them, exclude Dummy from the polysilicon set and from
-// source/drain regions — exactly matching the GT3 reference deck pattern
-// (gt3_main.lvs.rs lines 164, 168, 174).
-//
-// Original deck had `(fin and Active)` here; rewritten to `Active` for
-// 6T_drcclean because WS1 snapped ACT Y to the former fin Y range and
-// deleted fin shapes.
-//
-// History (kept as commented context):
-// ngate = ActGate and nactive;
-// pgate = ActGate and pactive;
-// ngate = (ActGate interacting nactive) and Nselect and fin;
-// pgate = (ActGate interacting pactive) and Pselect and fin;
-// ngate = (ActGate interacting nactive) and Nselect and (fin and Active);  // production
-// pgate = (ActGate interacting pactive) and Pselect and (fin and Active);  // production
-// ngate = (ActGate interacting nactive) and Nselect and Active;            // pre-Dummy
-// pgate = (ActGate interacting pactive) and Pselect and Active;            // pre-Dummy
+// Each dummy gate has a Dummy rectangle over it (same X/Y as the Gate
+// stripe). Dummy is removed from the gate set and from the source/drain
+// regions, so dummy gates do not extract as transistors where Active
+// overlaps them.
 
 gPolyReal = ActGate not Dummy;
 ngate = (gPolyReal interacting nactive) and Nselect and Active;
 pgate = (gPolyReal interacting pactive) and Pselect and Active;
 fpoly = gPolyReal not (ngate or pgate);
 
-// History (pre-Dummy):
-// nsd = (nactive and fin) not ngate;  // production
-// psd = (pactive and fin) not pgate;  // production
-// nsd = nactive not ngate;             // pre-Dummy
-// psd = pactive not pgate;             // pre-Dummy
 nsd = (nactive not ngate) not Dummy;
 psd = (pactive not pgate) not Dummy;
 
