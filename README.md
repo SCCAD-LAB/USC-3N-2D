@@ -67,11 +67,11 @@ We gratefully acknowledge the following contributors:
 
 ## Known Issues
 
-Last updated: 2026-12 (v1.1.0). Please report new issues on GitHub.
+Last updated: 2026-12 (v1.2.0). Please report new issues on GitHub.
 
 ### Standard-cell timing (Liberty)
 1. **BPR input pin capacitance is ~2x FSPR** (#19). Re-characterization of the BPR Liberty library is in progress.
-2. **Load limits.** FSPR: output `max_capacitance` is set per cell from the 160 ps transition point (#32). Cells whose tables never reach 160 ps keep the last table point (23.04 fF). BPR: `max_capacitance` is 23.04 fF for all cells. `max_transition` is 160 ps in both libraries.
+2. **Load limits.** `max_transition` is 160 ps in both libraries. It is the last input-slew index point and the characterization validity limit. FSPR: each cell has a load index scaled to its drive strength, so every output reaches a 160 ps transition inside its table. Output `max_capacitance` = min(0.9 x the load where the output transition is 160 ps at a 160 ps input slew, the last load index point) (#48). Constraint and minimum pulse width tables are unchanged. See `PDK Development/characterization/fspr_rvt_load_index`. BPR: `max_capacitance` is 23.04 fF for all cells.
 3. **Single corner and Vt.** The released Liberty files cover RVT at TT, 0.7 V, 25 °C. LVT SPICE models are in `PDK Development/*/MODEL`. The RVT and LVT cards use the same model names (`NMOS_LVT`/`PMOS_LVT`), so include only one card at a time. There are no HVT or SS/FF models (#28).
 4. **Cell `area` is 0** in the FSPR and BPR Liberty files. Synthesis area reports are 0. Use the LEF `SIZE` for cell area.
 
