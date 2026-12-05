@@ -32,8 +32,14 @@ The script does these steps:
 1. `build_db.tcl` (`lc_shell`): compile each `.lib` file to a `.db` file.
 2. `build_ndm.tcl` (`lm_shell`): for each macro, create a workspace with the
    FSPR tech file, read the LEF and the `.db`, run `check_workspace`, and write
-   `2d_hard_ndm/<macro>.ndm`.
+   `<macro>.ndm` in the work directory.
+3. After all 10 NDMs are built, replace `2d_hard_ndm/` with the new NDMs.
+
+The script first checks that `lc_shell` and `lm_shell` are on `PATH`. If a
+check or a step fails, the script prints an `ERROR:` message, exits with
+status 1, and does not change `2d_hard_ndm/`.
 
 The script uses a temporary work directory `build_ndm_work/` and removes it at
-the end. Set `KEEP_WORK=1` to keep the logs and the `.db` files. The `.db`
+the end. Set `KEEP_WORK=1` to keep the logs and the `.db` files. If the script
+fails, it keeps the work directory, so that you can read the logs. The `.db`
 files are not stored in the repository, because the flows do not use them.

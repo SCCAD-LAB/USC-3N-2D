@@ -9,7 +9,7 @@ foreach m $macros {
         read_lef ../2d_hard_lef/${m}.lef
         read_db db/${lib}.db
         check_workspace
-        commit_workspace -output ../2d_hard_ndm/${m}.ndm
+        commit_workspace -output ndm/${m}.ndm
         remove_workspace
     } err]} {
         puts "ERROR: NDM build failed for $m: $err"
