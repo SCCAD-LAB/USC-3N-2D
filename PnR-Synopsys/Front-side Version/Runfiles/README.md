@@ -209,7 +209,7 @@ All four scripts set the tool-specific path variables from `PDK_ROOT`. A script 
 | `HARDNDM` | ICC2 | `$PDK_ROOT/openpiton_mem_L3_256k/2d_hard_ndm` (OpenPiton only) |
 | `build_name` | both | `point_scalar_mult` (ECG) / `tile` (OpenPiton). Controls input filenames. |
 
-To override one of the path variables, export it **before** you start the launcher. The script uses the value that you set. `build_name` is fixed in each script and is not read from the environment. The OpenPiton defaults for `HARDMACROLEF_DIR`, `HARDMACROLIB_DIR` and `HARDNDM` are used only when that directory exists.
+To override one of the path variables, export it **before** you start the launcher. The script uses the value that you set. `build_name` is fixed in each script and is not read from the environment. The OpenPiton defaults for `HARDMACROLEF_DIR`, `HARDMACROLIB_DIR` and `HARDNDM` are used only when that directory exists. At start-up, each script prints one `[INFO]` line per path variable with its value and its source (`from env` or `from PDK_ROOT`), or says that it is not set, so that a stale shell variable is visible.
 
 ### Example: override SRAM library path for OpenPiton
 

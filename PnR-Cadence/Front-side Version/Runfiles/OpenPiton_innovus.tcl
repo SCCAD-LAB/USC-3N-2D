@@ -42,6 +42,12 @@ if {![info exists ::env(PDK_ROOT)]} {
     exit 1
 }
 set techDir $::env(PDK_ROOT)
+# Note which path variables are already set in the environment.
+set pdkDirVars {TECHLEF_DIR MACROLEF_DIR MACROLIB_DIR TCH_DIR CAPTBL_DIR HARDMACROLEF_DIR HARDMACROLIB_DIR}
+set pdkDirsFromEnv {}
+foreach v $pdkDirVars {
+    if {[info exists ::env($v)]} { lappend pdkDirsFromEnv $v }
+}
 if {![info exists ::env(TECHLEF_DIR)]}  { set ::env(TECHLEF_DIR)  "$techDir/2d_tech_lef" }
 if {![info exists ::env(MACROLEF_DIR)]} { set ::env(MACROLEF_DIR) "$techDir/2d_lef" }
 if {![info exists ::env(MACROLIB_DIR)]} { set ::env(MACROLIB_DIR) "$techDir/2d_db" }
@@ -58,6 +64,16 @@ if {![info exists ::env(HARDMACROLEF_DIR)] && [file isdirectory "$techDir/openpi
 }
 if {![info exists ::env(HARDMACROLIB_DIR)] && [file isdirectory "$techDir/openpiton_mem_L3_256k/2d_hard_lib"]} {
     set ::env(HARDMACROLIB_DIR) "$techDir/openpiton_mem_L3_256k/2d_hard_lib"
+}
+# Print each resolved path, so that a stale shell variable is visible.
+foreach v $pdkDirVars {
+    if {![info exists ::env($v)]} {
+        puts "\[INFO\] $v is not set"
+    } elseif {[lsearch -exact $pdkDirsFromEnv $v] >= 0} {
+        puts "\[INFO\] $v = $::env($v) (from env)"
+    } else {
+        puts "\[INFO\] $v = $::env($v) (from PDK_ROOT)"
+    }
 }
 
 # Design name controls input filenames (.netlist.v, .sdc, etc.)
