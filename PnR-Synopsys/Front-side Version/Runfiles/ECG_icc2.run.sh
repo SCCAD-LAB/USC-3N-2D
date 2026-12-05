@@ -23,4 +23,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 mkdir -p impl log log/pnr output/global
 
-icc2_shell -f ECG_icc2.tcl -output_log_file icc2.normal2D.log
+# Source the script inside catch so that a Tcl error stops the tool with exit
+# status 1. Without this, icc2_shell exits with status 0 after an error.
+icc2_shell -output_log_file icc2.normal2D.log \
+    -x 'if {[catch {source ECG_icc2.tcl} err]} { puts "ERROR: ECG_icc2.tcl stopped on an error. $err"; exit 1 }; exit 0'
