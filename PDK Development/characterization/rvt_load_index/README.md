@@ -1,8 +1,11 @@
-# FSPR RVT per-cell load index and max_capacitance (v1.2.0)
+# RVT per-cell load index and max_capacitance
 
 These scripts set the per-cell load index (`index_2`) and the output pin
 `max_capacitance` of the FSPR RVT Liberty library
-(`3nm_GAA_FSPR_rvt_nldm.lib`).
+(`3nm_GAA_FSPR_rvt_nldm.lib`, v1.2.0, #48) and the BPR RVT Liberty library
+(`3nm_GAA_BPR_rvt_nldm.lib`, v1.3.0, #39). Both libraries use the same rule
+and the same scripts. The FSPR numbers are in the sections below. The BPR
+numbers are in the section "BPR RVT (v1.3.0)".
 
 This folder was `fspr_rvt_load_index` in v1.2.0. Links to v1.2.0 use that name.
 
@@ -92,15 +95,59 @@ characterization (Liberate, built-in SKI simulator, one cell per run).
   up to 1.2 % (`INVx16`), because Liberate measures it during the delay
   simulations.
 
+## BPR RVT (v1.3.0)
+
+The rule, the procedure and the `max_capacitance` rule are the same as for
+FSPR. The BPR replay uses the BPR v1.1.0 characterization settings:
+`make_cell_run.py <src> <run> <cell> <k> bpr`. The BPR flow differs from the
+FSPR flow only in the model card and the SKI options (`sim_method=gear`,
+`sim_gmin=1e-15`, `sim_step=1e-15`).
+
+- A replay of the v1.1.0 settings with the v1.1.0 index gave cell groups
+  identical to the v1.1.0 Liberty for `INVx1` and `DFFHQNx1`.
+- The procedure took 76 one-cell runs. Two cells moved from `k0`: INVx10
+  (6 to 8) and INVx16 (8 to 12). For every cell with `k > 1`, the next lower
+  step was characterized and failed. Final headroom (last point /
+  `C160_table`) is 1.31 to 6.18.
+- Constraint and `min_pulse_width` groups of DFFHx1, DFFHQNx1 and DHLx1 are
+  identical to v1.1.0 (fixed `constraint_output_load` of 0.36 fF).
+- DFFHx1 `removal_rising` from CK to RESET, `when "(!D * !SET)"` (2 timing
+  groups): Liberate cannot characterize this arc with the BPR card and
+  writes `inf`. In v1.1.0, these values were replaced after the Liberate run
+  by the FSPR values x 1.3. `merge.py` keeps the v1.1.0 group for each timing
+  group with `inf` values. The re-run DFFHx1 is identical to the v1.1.0
+  Liberate output before that patch.
+- Cells with k = 1 (38 cells) are identical to v1.1.0 except
+  `max_capacitance`.
+- Rescaled cells (19 INV/BUF cells): delay and transition change by up to
+  0.43 % at the same slew and load point. At 20 ps / 5.76 fF, delay changes
+  by up to 0.85 %. Input pin capacitance (`capacitance`, `rise_capacitance`,
+  `fall_capacitance`) changes by at most 0.88 % (`BUFx10`). The lower bound
+  of `capacitance_range` changes by up to 8 % (`INVx16`). Liberate takes this
+  bound as the minimum over the delay simulations, so it depends on the load
+  points.
+- Cell `area` is not changed (0, see #15).
+
+| k | index_2 (fF) | Cells |
+| --- | --- | --- |
+| 1 | 0.36, 0.72, 1.44, 2.88, 5.76, 11.52, 23.04 | AND2x1, AND3x1, AND4x1, AOI21x1, AOI22x1, AOI31x1, AOI221x1, AOI222x1, AOI311x1, BUFx1, DFFHx1, DFFHQNx1, DHLx1, INVx1, MUX2x1, NAND2x1, NAND2x2, NAND3x1, NAND3x2, NAND4x1, NOR2x1, NOR2x2, NOR3x1, NOR3x2, NOR4x1, OAI21x1, OAI22x1, OAI31x1, OAI221x1, OAI222x1, OAI311x1, OR2x1, OR3x1, OR4x1, XNOR2x1, XNOR3x1, XOR2x1, XOR3x1 |
+| 1.5 | 0.54, 1.08, 2.16, 4.32, 8.64, 17.28, 34.56 | BUFx2, INVx2 |
+| 3 | 1.08, 2.16, 4.32, 8.64, 17.28, 34.56, 69.12 | BUFx3, BUFx4, INVx3, INVx4 |
+| 4 | 1.44, 2.88, 5.76, 11.52, 23.04, 46.08, 92.16 | BUFx5, INVx5, INVx6 |
+| 6 | 2.16, 4.32, 8.64, 17.28, 34.56, 69.12, 138.24 | BUFx6, BUFx7, BUFx8, INVx7, INVx8 |
+| 8 | 2.88, 5.76, 11.52, 23.04, 46.08, 92.16, 184.32 | BUFx10, INVx10, INVx12, INVx14 |
+| 12 | 4.32, 8.64, 17.28, 34.56, 69.12, 138.24, 276.48 | INVx16 |
+
 ## Files
 
 | File | Role |
 | --- | --- |
 | `scale_rule.py` | `C160_table`, start estimate `k0` and the pass check |
-| `make_cell_run.py` | Write the one-cell Liberate script with the scaled index |
+| `make_cell_run.py` | Write the one-cell Liberate script with the scaled index (`fspr` or `bpr` flow) |
 | `merge.py` | Merge the per-cell Liberty files, set `max_capacitance`, write an old/new comparison |
 | `libparse.py` | Small Liberty reader used by the scripts |
 
-`make_cell_run.py` expects the v1.1.0 characterization inputs (`NETLIST/<cell>.spf`
-and `MODEL/3nm_GAA_FSPR_RVT_v1_v110_with_rvt.sp`) in its source directory.
+`make_cell_run.py` expects the v1.1.0 characterization inputs of the library
+(`NETLIST/<cell>.spf` and `MODEL/3nm_GAA_FSPR_RVT_v1_v110_with_rvt.sp` or
+`MODEL/3nm_GAA_BPR_RVT_v1_v110_with_rvt.sp`) in its source directory.
 These inputs are not in this repository.

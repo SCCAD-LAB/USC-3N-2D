@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Merge 57 per-cell Liberty files into the FSPR RVT library, set max_capacitance, compare to main.
+"""Merge 57 per-cell Liberty files into the FSPR RVT or BPR RVT library, set max_capacitance,
+compare to main.
 
 Header (units, operating conditions, attributes) is copied from the main Liberty. The
 lu_table_template section is rebuilt from the per-cell files. Cell order follows main.
@@ -7,6 +8,8 @@ Output pin max_capacitance = min(0.9 * C160_pin, last index_2). C160_pin is the 
 pin's arcs (worst arc) of the load where max(rise_transition, fall_transition) = 160 ps at the
 160 ps input slew. (C160_table, the maximum over all arcs of the cell, sets k; see scale_rule.py.)
 New templates that no cell uses are dropped; the templates of the main Liberty are kept.
+A timing group of a cell that Liberate could not characterize (values "inf") is replaced by the
+same group of the main Liberty (BPR RVT DFFHx1 RESET removal arc: patched after the original run).
 Usage: merge.py <main.lib> <runs_dir> <out.lib> <compare.md>
 (per-cell files: <runs_dir>/<cell>/LIBRARY/<cell>.lib, written by make_cell_run.py runs)
 """
@@ -35,6 +38,37 @@ def template_blocks(text):
     for m in re.finditer(r"^  (lu_table_template|power_lut_template) \((\S+)\) \{\n.*?^  \}\n", text, re.M | re.S):
         out[m.group(2)] = m.group(0)
     return out
+
+
+def timing_groups(blk):
+    """List of the '      timing () { ... }' groups of a cell block, in order."""
+    return re.findall(r"^      timing \(\) \{\n.*?^      \}\n", blk, re.M | re.S)
+
+
+FAILED = re.compile(r'[" ]inf[,"]')
+
+
+def keep_failed_from_main(new_blk, main_blk, cell):
+    """Replace each new timing group with "inf" values by the main group at the same position."""
+    new_t, main_t = timing_groups(new_blk), timing_groups(main_blk)
+    if not any(FAILED.search(t) for t in new_t):
+        return new_blk
+    if len(new_t) != len(main_t):
+        raise SystemExit(f"{cell}: timing group count differs from main")
+    head = lambda t: re.sub(r"values \(.*?\);", "", t, flags=re.S)
+    out, pos = [], 0
+    for tn, tm in zip(new_t, main_t):
+        i = new_blk.index(tn, pos)
+        out.append(new_blk[pos:i])
+        if FAILED.search(tn):
+            if head(tn) != head(tm) or FAILED.search(tm):
+                raise SystemExit(f"{cell}: failed group does not match main")
+            out.append(tm)
+        else:
+            out.append(tn)
+        pos = i + len(tn)
+    out.append(new_blk[pos:])
+    return "".join(out)
 
 
 def interp(idx1, idx2, vals, x, y):
@@ -130,7 +164,7 @@ def main():
     old_cells = lib_cells(library(mtext))
     final_blocks = []
     for c in order:
-        blk = newblocks[c]
+        blk = newblocks[c] = keep_failed_from_main(newblocks[c], mblocks[c], c)
         new_cell = lib_cells(library("library (x) {\n" + blk + "}\n"))[c]
         arcs = table_c160(new_cell)
         last = None
