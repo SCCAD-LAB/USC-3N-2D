@@ -64,3 +64,33 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
   bend). Example: NAND2x1 + INVx1 + NAND2x1 gives `GCUT.3` (2). Rows that
   use only INVx1/2/3, or only the other 54 cells, are clean. The GDS keeps
   the source geometry, so this issue is not fixed here.
+
+# Tie and filler cells (add-on)
+
+`3nm_GAA_BPR_120nm_tiefill.gds` holds six more Dual-side cells. They are in
+separate files, so the 57-cell files above do not change.
+
+| Cell | Width | Contents |
+|------|-------|----------|
+| TIEHIx1 | 0.084 um (2 CPP) | MM0 net0 net0 VSS (NMOS, diode), MM1 H net0 VDD (PMOS). Output `H` on M1. |
+| TIELOx1 | 0.084 um (2 CPP) | MM1 net0 net0 VDD (PMOS, diode), MM0 L net0 VSS (NMOS). Output `L` on M1. |
+| FILLx1/2/4/8 | 0.042/0.084/0.168/0.336 um | No devices. MBPR rails, well, Nselect/Pselect, dummy gates on each pitch, gate cut, BOUNDARY. |
+
+- The TIE cells use the INVx1 rules: same rails, well, select, gate pitch,
+  LISD/SDT/VBPR source ties, LIG/V0 gate contact and 12 nm M1.
+- The GCut rail of all six cells is 26 nm (y -13..13 nm and 107..133 nm),
+  the same as 54 of the 57 cells. It is not the 20 nm INVx1/2/3 rail. So
+  these cells abut the 54 cells cleanly. Next to INVx1/2/3 they give
+  `GCUT.3`, the same as any other cell (see the known layout issues above).
+- LVS source netlist: `3nm_GAA_BPR_tiefill.cdl` (device W = 30 nm, L = 12 nm,
+  same as the other cell netlists).
+- Generator: `../SCRIPTS/gen_bpr_tiefill_gds.py` (gdstk). It writes the
+  same bytes each time.
+- LEF: `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_tiefill.lef`
+  (FILL cells are `CLASS CORE SPACER`).
+- Liberty: `PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_tiefill.lib`.
+
+Note: FILLx1 is 42 nm wide. Alone, its Nselect/Pselect is narrower than the
+84 nm minimum (Nsel.2/Psel.2). When it abuts other cells, the select merges
+with its neighbors and Nsel.2/Psel.2 pass (every other cell is >= 84 nm
+wide). Do not put FILLx1 alone at a row end with no neighbor.

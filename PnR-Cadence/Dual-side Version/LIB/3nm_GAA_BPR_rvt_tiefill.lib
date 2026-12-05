@@ -1,0 +1,143 @@
+/* Dual-side (BPR, 5T, 120 nm) tie and filler cells, RVT, 0.7 V, 25 C.
+ * Add-on library. Use together with 3nm_GAA_BPR_rvt_nldm.lib.
+ * TIEHIx1/TIELOx1: StarRC DSPF (BPR nxtgrd) + Liberate 25.13 / Spectre 25.10,
+ *   BPR RVT BSIM-CMG card (wgaa = 20 nm). Leakage only; outputs are constant.
+ * FILLx*: no devices; area only, leakage 0.
+ */
+library (3nm_GAA_BPR_rvt_tiefill) {
+  comment : "";
+  revision : "1.0";
+  delay_model : table_lookup;
+  capacitive_load_unit (1,ff);
+  current_unit : "1mA";
+  leakage_power_unit : "1pW";
+  pulling_resistance_unit : "1kohm";
+  time_unit : "1ps";
+  voltage_unit : "1V";
+  default_cell_leakage_power : 0;
+  default_fanout_load : 1;
+  default_max_transition : 160;
+  default_output_pin_cap : 0;
+  in_place_swap_mode : match_footprint;
+  input_threshold_pct_fall : 50;
+  input_threshold_pct_rise : 50;
+  nom_process : 1;
+  nom_temperature : 25;
+  nom_voltage : 0.7;
+  output_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  slew_derate_from_library : 1;
+  slew_lower_threshold_pct_fall : 10;
+  slew_lower_threshold_pct_rise : 10;
+  slew_upper_threshold_pct_fall : 90;
+  slew_upper_threshold_pct_rise : 90;
+  voltage_map (VDD, 0.7);
+  voltage_map (VSS, 0);
+  voltage_map (GND, 0);
+  operating_conditions (PVT_0P7V_25C) {
+    process : 1;
+    temperature : 25;
+    voltage : 0.7;
+  }
+  default_operating_conditions : PVT_0P7V_25C;
+  cell (TIEHIx1) {
+    area : 0.01008;
+    cell_leakage_power : 2.69016e-05;
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+    leakage_power () {
+      value : 2.69016e-05;
+      related_pg_pin : VDD;
+    }
+    leakage_power () {
+      value : 0;
+      related_pg_pin : VSS;
+    }
+    pin (H) {
+      direction : output;
+      function : "1";
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+    }
+  }
+  cell (TIELOx1) {
+    area : 0.01008;
+    cell_leakage_power : 0;
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+    leakage_power () {
+      value : 0;
+      related_pg_pin : VDD;
+    }
+    leakage_power () {
+      value : 0;
+      related_pg_pin : VSS;
+    }
+    pin (L) {
+      direction : output;
+      function : "0";
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+    }
+  }
+  cell (FILLx1) {
+    area : 0.00504;
+    cell_leakage_power : 0;
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+  }
+  cell (FILLx2) {
+    area : 0.01008;
+    cell_leakage_power : 0;
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+  }
+  cell (FILLx4) {
+    area : 0.02016;
+    cell_leakage_power : 0;
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+  }
+  cell (FILLx8) {
+    area : 0.04032;
+    cell_leakage_power : 0;
+    pg_pin (VDD) {
+      pg_type : primary_power;
+      voltage_name : "VDD";
+    }
+    pg_pin (VSS) {
+      pg_type : primary_ground;
+      voltage_name : "VSS";
+    }
+  }
+}

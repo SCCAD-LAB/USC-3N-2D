@@ -1,0 +1,29 @@
+* Dual-side (BPR, 5T, 120 nm) tie and filler cells -- LVS source netlist
+*.SCALE METER
+.subckt TIEHIx1 H VDD VSS
+*.PININFO H:O VDD:B VSS:B
+MM0 net0 net0 VSS nmos_rvt W=30.0n L=12n M=1
+MM1 H net0 VDD pmos_rvt W=30.0n L=12n M=1
+.ends TIEHIx1
+
+.subckt TIELOx1 L VDD VSS
+*.PININFO L:O VDD:B VSS:B
+MM0 L net0 VSS nmos_rvt W=30.0n L=12n M=1
+MM1 net0 net0 VDD pmos_rvt W=30.0n L=12n M=1
+.ends TIELOx1
+
+.subckt FILLx1 VDD VSS
+*.PININFO VDD:B VSS:B
+.ends FILLx1
+
+.subckt FILLx2 VDD VSS
+*.PININFO VDD:B VSS:B
+.ends FILLx2
+
+.subckt FILLx4 VDD VSS
+*.PININFO VDD:B VSS:B
+.ends FILLx4
+
+.subckt FILLx8 VDD VSS
+*.PININFO VDD:B VSS:B
+.ends FILLx8
