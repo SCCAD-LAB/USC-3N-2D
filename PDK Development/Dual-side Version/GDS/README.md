@@ -72,8 +72,8 @@ separate files, so the 57-cell files above do not change.
 
 | Cell | Width | Contents |
 |------|-------|----------|
-| TIEHIx1 | 0.084 um (2 CPP) | MN0 net0 net0 VSS (diode), MP0 H net0 VDD. Output `H` on M1. |
-| TIELOx1 | 0.084 um (2 CPP) | MP0 net0 net0 VDD (diode), MN0 L net0 VSS. Output `L` on M1. |
+| TIEHIx1 | 0.084 um (2 CPP) | MM0 net0 net0 VSS (NMOS, diode), MM1 H net0 VDD (PMOS). Output `H` on M1. |
+| TIELOx1 | 0.084 um (2 CPP) | MM1 net0 net0 VDD (PMOS, diode), MM0 L net0 VSS (NMOS). Output `L` on M1. |
 | FILLx1/2/4/8 | 0.042/0.084/0.168/0.336 um | No devices. MBPR rails, well, Nselect/Pselect, dummy gates on each pitch, gate cut, BOUNDARY. |
 
 - The TIE cells use the INVx1 rules: same rails, well, select, gate pitch,
