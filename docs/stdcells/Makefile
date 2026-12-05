@@ -1,11 +1,12 @@
 # Build the USC-3N-2D standard-cell library documentation.
 #
-#   make venv    create .venv with Sphinx and the theme (once)
+#   make venv    create .venv with Sphinx and the theme (once; needs Python >= 3.11)
 #   make html    -> build/html/index.html
 #   make pdf     -> one PDF per datasheet in build/latex/, also copied into build/html/
 #   make serve   build the HTML and serve it on http://localhost:8000
 #   make clean
 
+PYTHON3     ?= python3
 VENV        ?= .venv
 PYTHON      ?= $(VENV)/bin/python
 SPHINXBUILD ?= $(VENV)/bin/sphinx-build
@@ -19,7 +20,8 @@ all: html pdf
 
 venv: $(VENV)/.installed
 $(VENV)/.installed: requirements.txt
-	python3 -m venv $(VENV)
+	@$(PYTHON3) -c 'import sys; sys.exit(sys.version_info < (3, 11) and "Python >= 3.11 is required (tomllib). Use: make venv PYTHON3=python3.11")'
+	$(PYTHON3) -m venv $(VENV)
 	$(VENV)/bin/pip install -q --upgrade pip
 	$(VENV)/bin/pip install -q -r requirements.txt
 	touch $@

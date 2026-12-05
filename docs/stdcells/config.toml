@@ -31,7 +31,7 @@ pdf_name = "usc-3n-2d-stdcells"
 [library]
 title = "USC-3N-2D Standard Cell Library"
 # Links to source files (descriptions, .lib, LEF) point here.
-repo_url = "https://github.com/anujic/USC-3N-2D/blob/main"
+repo_url = "https://github.com/SCCAD-LAB/USC-3N-2D/blob/main"
 # Operating point at which the timing and power tables are evaluated (interpolated in the .lib tables).
 nominal_slew_ps = 20.0
 nominal_load_ff = 1.44
