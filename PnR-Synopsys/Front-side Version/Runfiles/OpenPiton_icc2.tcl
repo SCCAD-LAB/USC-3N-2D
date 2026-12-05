@@ -36,17 +36,19 @@
 #=====================================================================
 # Set PDK_ROOT before invoking this script:
 #   export PDK_ROOT=/path/to/sccad_fspr
-# All other paths derive from PDK_ROOT.
+# All other paths derive from PDK_ROOT.  To use a different directory for
+# one of the *_DIR variables below, export it before invoking the script.
+# The script sets a *_DIR variable only when it is not already set.
 
 if { ![info exists ::env(PDK_ROOT)] } {
     puts "ERROR: please set PDK_ROOT to the released PDK root before sourcing this script"
     exit 1
 }
 set techDir $::env(PDK_ROOT)
-set ::env(NDM_DIR)     "$techDir/2d_ndm"
-set ::env(TF_DIR)      "$techDir/2d_tf"
-set ::env(TLU_DIR)     "$techDir/2d_tluplus"
-set ::env(MACRODB_DIR) "$techDir/2d_db"
+if { ![info exists ::env(NDM_DIR)] }     { set ::env(NDM_DIR)     "$techDir/2d_ndm" }
+if { ![info exists ::env(TF_DIR)] }      { set ::env(TF_DIR)      "$techDir/2d_tf" }
+if { ![info exists ::env(TLU_DIR)] }     { set ::env(TLU_DIR)     "$techDir/2d_tluplus" }
+if { ![info exists ::env(MACRODB_DIR)] } { set ::env(MACRODB_DIR) "$techDir/2d_db" }
 
 # Design name controls input filenames (.netlist.v, .sdc, etc.)
 set ::env(build_name) "tile"
@@ -311,14 +313,16 @@ proc prc_ICC_setupConfig { } {
 # Create the design lib for normal2D
 proc prc_ICC_createLibs { } {
     uplevel \#0 {
-        set cellNdm ""
+        # cellNdm is a Tcl list. Each path stays one element, also when
+        # the path contains spaces.
+        set cellNdm [list]
         set techFile ""
-        set techFile "[glob -d $::env(TF_DIR) *.tf]"
+        set techFile [lindex [glob -d $::env(TF_DIR) *.tf] 0]
         foreach fileName [glob -d "$::env(NDM_DIR)" *.ndm] { lappend cellNdm "$fileName" }
 
         if { [info exists ::env(HARDNDM)] } {
             set hardNdm "$::env(HARDNDM)"
-            foreach fileName [glob -d $hardNdm *.ndm] { append cellNdm " $fileName " }
+            foreach fileName [glob -d $hardNdm *.ndm] { lappend cellNdm $fileName }
         }
 
         echo $cellNdm
@@ -338,12 +342,14 @@ proc prc_ICC_mcmmConfig { } {
         set tlu "$::env(TLU_DIR)"
 
         if { $tlu != "" } {
-            catch { set tluFile ""; set tluFile "[glob -d $tlu *.tluplus]" }
-            catch { set nxtGrd ""; set nxtGrd "[glob -d $tlu *.nxtgrd]" }
+            catch { set tluFile ""; set tluFile [lindex [glob -d $tlu *.tluplus] 0] }
+            catch { set nxtGrd ""; set nxtGrd [lindex [glob -d $tlu *.nxtgrd] 0] }
+            # -tlup reads its value as a Tcl list: [list] keeps a path
+            # with spaces as one file.
             if { $tluFile != "" } {
-                read_parasitic_tech -tlup "$tluFile" -name nomTLU
+                read_parasitic_tech -tlup [list $tluFile] -name nomTLU
             } elseif { $nxtGrd != "" } {
-                read_parasitic_tech -tlup "$nxtGrd" -name nomTLU
+                read_parasitic_tech -tlup [list $nxtGrd] -name nomTLU
             }
         }
 
@@ -533,7 +539,7 @@ if { [check_get_var vars(Target_latency,CTS)] == 1 } {
     set_clock_tree_options -target_latency $vars(Target_latency,CTS)
 }
 if { [check_get_var vars(Max_trans,CTS)] == 1 } {
-    set_max_transition $vars(Max_trans,CTS) [get_clocks CK] -clock_path
+    set_max_transition $vars(Max_trans,CTS) [all_clocks] -clock_path
 }
 
 # Clock-tree synthesis + post-CTS optimization
