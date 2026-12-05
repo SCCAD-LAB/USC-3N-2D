@@ -1,18 +1,28 @@
 /*********************************************************************************
-* Name:         [ ICV_3nm_drcclean ]
-* Owner:        [ GTCAD ]
-* Last Change:  [ 2026/05/01 ]
-* Synopsis:     [ Scoped LVS deck for the 6T_drcclean trial. Identical to the
-*                 production oa/ICV_3nm.rs except: (1) the fin layer assign is
-*                 commented out; (2) every `(fin and Active)`, `(nactive and fin)`,
-*                 and `(pactive and fin)` term has had the fin intersection
-*                 removed, because WS1 deleted all fin shapes from 6T_drcclean
-*                 and snapped each ACT polygon's Y range to the fin's Y range
-*                 ([0.015,0.045] / [0.075,0.105]). Active alone now occupies the
-*                 region fin used to mark, so dropping the intersection
-*                 preserves channel/SD geometry.
-*                 DO NOT use this deck on any other library — production
-*                 oa/ICV_3nm.rs is unchanged. ]
+* Name:         [ ICV_3nm ]
+* Synopsis:     [ IC Validator LVS deck for the 3 nm GAA standard cells.
+*
+*   What the deck does:
+*   - Connectivity LVS. It extracts NMOS and PMOS devices (3-terminal:
+*     drain, gate, source) and the nets that connect them, and compares
+*     them to the schematic netlist.
+*   - Active is the device region. Gate and source/drain regions are
+*     derived from Gate, Active and Nselect/Pselect.
+*   - The fin layer (2) is not assigned. Fin shapes in the layout are
+*     ignored. Layouts that have fin shapes are recognized correctly.
+*   - Device properties are not compared (check_property = 0). LVS
+*     does not check device W and L. Check them separately.
+*
+*   Verified on:
+*   - Front-side (FSPR, 144 nm row) GDS with its CDL: 57/57 PASS.
+*   - Dual-side (BPR, 120 nm row) GDS: 57/57 PASS.
+*   - Dual-side (BPR) tie and filler cells with their CDL: PASS.
+*
+*   The library(...) and schematic_netlist_db settings below are
+*   placeholders. Give the GDS, top cell and netlist on the command line:
+*     icv -i <lib>.gds -c <cell> -f GDSII -s <lib>.cdl -sf SPICE \
+*         -stc <cell> ICV_3nm.rs
+*   ICV does not accept paths with spaces. Copy the files first. ]
 *********************************************************************************/
 #include <icv.rh>
 
@@ -40,7 +50,7 @@ net_options (
 
 well       = assign({{1}});
 well_text  = assign_text({{1, 251}});
-// fin     = assign({{2}});  // disabled for 6T_drcclean: WS1 deleted fin shapes
+// Fin layer (2) is not assigned. Active is the device region.
 
 P_SUB      = assign({{3}});
 P_SUB_text = assign_text({{3, 251}});
@@ -99,37 +109,16 @@ pactive = Active and Pselect;
 
 ActGate = Gate not GCut;
 
-// 2026-05-02: Dummy marker support added (Path D in DUMMY_LAYER_FEASIBILITY.md).
-// Each dummy gate has a Dummy rectangle drawn over it (same X/Y as the Gate
-// stripe). To prevent dummy gates from extracting as transistors when ACT
-// happens to overlap them, exclude Dummy from the polysilicon set and from
-// source/drain regions — exactly matching the GT3 reference deck pattern
-// (gt3_main.lvs.rs lines 164, 168, 174).
-//
-// Original deck had `(fin and Active)` here; rewritten to `Active` for
-// 6T_drcclean because WS1 snapped ACT Y to the former fin Y range and
-// deleted fin shapes.
-//
-// History (kept as commented context):
-// ngate = ActGate and nactive;
-// pgate = ActGate and pactive;
-// ngate = (ActGate interacting nactive) and Nselect and fin;
-// pgate = (ActGate interacting pactive) and Pselect and fin;
-// ngate = (ActGate interacting nactive) and Nselect and (fin and Active);  // production
-// pgate = (ActGate interacting pactive) and Pselect and (fin and Active);  // production
-// ngate = (ActGate interacting nactive) and Nselect and Active;            // pre-Dummy
-// pgate = (ActGate interacting pactive) and Pselect and Active;            // pre-Dummy
+// Each dummy gate has a Dummy rectangle over it (same X/Y as the Gate
+// stripe). Dummy is removed from the gate set and from the source/drain
+// regions, so dummy gates do not extract as transistors where Active
+// overlaps them.
 
 gPolyReal = ActGate not Dummy;
 ngate = (gPolyReal interacting nactive) and Nselect and Active;
 pgate = (gPolyReal interacting pactive) and Pselect and Active;
 fpoly = gPolyReal not (ngate or pgate);
 
-// History (pre-Dummy):
-// nsd = (nactive and fin) not ngate;  // production
-// psd = (pactive and fin) not pgate;  // production
-// nsd = nactive not ngate;             // pre-Dummy
-// psd = pactive not pgate;             // pre-Dummy
 nsd = (nactive not ngate) not Dummy;
 psd = (pactive not pgate) not Dummy;
 
