@@ -27,5 +27,11 @@ mkdir -p impl log log/pnr output/global
 
 # Source the script inside catch so that a Tcl error stops the tool with exit
 # status 1. Without this, icc2_shell exits with status 0 after an error.
+# Most ICC2 command errors give an empty Tcl result. The real "Error:" line is
+# then printed just above the launcher message.
+# After an interrupt (Ctrl-C), ICC2 can skip the "exit 1" and go back to its
+# prompt. The prompt then reads "exit 1" from stdin, so the launcher does not
+# return 0. Normal runs exit from the -x script and do not read stdin.
 icc2_shell -output_log_file icc2.normal2D.log \
-    -x 'if {[catch {source OpenPiton_icc2.tcl} err]} { puts "ERROR: OpenPiton_icc2.tcl stopped on an error. $err"; exit 1 }; exit 0'
+    -x 'if {[catch {source OpenPiton_icc2.tcl} err]} { if {$err eq ""} { set err "See the Error: message above." }; puts "ERROR: OpenPiton_icc2.tcl stopped on an error. $err"; exit 1 }; exit 0' \
+    <<< 'exit 1'
