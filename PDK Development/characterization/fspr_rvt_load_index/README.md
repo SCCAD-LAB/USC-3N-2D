@@ -41,7 +41,7 @@ Procedure (what was run):
 3. While `k > 1` and the next lower step passes on its own run, take the
    lower step.
 
-The procedure took 91 one-cell runs. Three cells moved from `k0`: INVx7 (6 to 8),
+The procedure took 89 one-cell runs. Three cells moved from `k0`: INVx7 (6 to 8),
 INVx10 (8 to 12) and BUFx6 (8 to 6). For every cell with `k > 1`, the next
 lower step was characterized and failed. Final headroom (last point /
 `C160_table`) is 1.33 to 4.09.
@@ -82,10 +82,13 @@ characterization (Liberate, built-in SKI simulator, one cell per run).
   identical to the v1.1.0 Liberty for `INVx1` and `DFFHQNx1`.
 - Cells with k = 1 are identical to v1.1.0 except `max_capacitance`.
 - Rescaled cells: delay and transition change by up to 1.06 % at the same
-  slew and load point (re-simulation on the new load points), and up to 1.3 %
-  at 20 ps / 5.76 fF (re-simulation and table interpolation). Input pin
-  capacitance changes by at most 0.9 % (`BUFx10`), because Liberate measures
-  it during the delay simulations.
+  slew and load point (re-simulation on the new load points). At 20 ps /
+  5.76 fF (re-simulation and table interpolation), delay changes by up to
+  1.3 % and transition by up to 1.4 % (`INVx12` fall_transition). Input pin
+  capacitance (`capacitance`, `rise_capacitance`, `fall_capacitance`) changes
+  by at most 0.9 % (`BUFx10`), and the lower bound of `capacitance_range` by
+  up to 1.2 % (`INVx16`), because Liberate measures it during the delay
+  simulations.
 
 ## Files
 
