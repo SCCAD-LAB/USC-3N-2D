@@ -43,29 +43,51 @@ Expected PDK layout under `$PDK_ROOT/`:
 
 ```
 $PDK_ROOT/
-├── 2d_tech_lef/                  # Innovus tech LEF, ICC2 .tf
-├── 2d_lef/                       # Standard-cell LEF
-├── 2d_db/                        # Liberty .lib / .db
-├── 2d_tch/                       # Innovus QRC techfiles
-├── 2d_ndm/                       # ICC2 NDM (tech + lib)
-├── 2d_tluplus/                   # ICC2 TLU+ parasitics
+├── 2d_tech_lef/                  # Tech LEF (Innovus)
+├── 2d_lef/                       # Standard-cell LEF (Innovus)
+├── 2d_db/                        # Liberty .lib (Innovus) and .db
+├── 2d_tch/                       # QRC techfile + layermap (Innovus)
+├── 2d_ndm/                       # Standard-cell NDM (ICC2)
+├── 2d_tf/                        # Technology file .tf (ICC2)
+├── 2d_tluplus/                   # TLU+ parasitics (ICC2)
 └── openpiton_mem_L3_256k/        # OpenPiton SRAM hard macros (only needed for OpenPiton)
-    ├── 2d_hard_lef/              # SRAM LEF
-    └── 2d_hard_lib/              # SRAM Liberty / NDM
+    ├── 2d_hard_lef/              # SRAM LEF (Innovus)
+    ├── 2d_hard_lib/              # SRAM Liberty (Innovus)
+    └── 2d_hard_ndm/              # SRAM NDM (ICC2)
 ```
 
-Innovus consumes `2d_tech_lef`, `2d_lef`, `2d_db`, `2d_tch`. ICC2 consumes `2d_ndm`, `2d_tluplus`, `2d_db`. The scripts derive these paths from `PDK_ROOT`; see §4 if your PDK uses a different directory layout.
+Innovus reads `2d_tech_lef`, `2d_lef`, `2d_db` and `2d_tch`. ICC2 reads `2d_ndm`, `2d_tf` and `2d_tluplus`. The scripts derive these paths from `PDK_ROOT`; see §4 if your PDK uses a different directory layout.
+
+### Build `PDK_ROOT` from this repository
+
+The repository does not keep the files in this layout. The script `scripts/setup_pdk_root.sh` (at the repository root) builds the layout. It copies the Front-side files from `PnR-Cadence/Front-side Version/`, `PnR-Synopsys/Front-side Version/` and `openpiton_mem_L3_256k/` into the directory that you give. It does not make symbolic links. You can run it from any directory.
+
+```bash
+cd /path/to/USC-3N-2D
+# The .db Liberty file is stored with Git LFS:
+git lfs pull --include="PnR-Synopsys/Front-side Version/LIB_DB/*.db"
+scripts/setup_pdk_root.sh /path/to/sccad_fspr
+export PDK_ROOT=/path/to/sccad_fspr
+```
+
+The script prints each file and directory that it creates. It stops with an error if a source file is still a Git LFS pointer, or if a destination subdirectory exists and is not empty. If the repository has no `openpiton_mem_L3_256k/2d_hard_ndm/`, the script skips it and prints a note. ICC2 OpenPiton runs then need `HARDNDM` (see §4).
+
+**Paths with spaces.** Innovus cannot read a LEF or Liberty file whose path contains a space. This is also true through a symbolic link, because Innovus reads the real path. In this case the Innovus scripts stop with an `[ERROR]` message. Thus, for Innovus, use a `PDK_ROOT` path without spaces. Do not point `PDK_ROOT`, or symbolic links in it, into the repository: the repository directories contain spaces (`Front-side Version`). The ICC2 scripts accept PDK paths with spaces.
 
 ### Sample design inputs
 
-Inputs are **not shipped** with this release. Place them in the run directory alongside the script before launch:
+The scripts read fixed input file names from the run directory. The repository includes sample inputs for both designs. Copy them to the run directory with the names below. §3, Step 2 gives the commands.
 
-| Design | Files needed | Source |
-|---|---|---|
-| ECG | `point_scalar_mult.netlist.v`, `point_scalar_mult.sdc` | ECG `point_scalar_mult` reference design (10 GHz target, see SDC for clock period) |
-| OpenPiton | `tile.netlist.v`, `tile.sdc`, `tile.pin.tcl`, `impl/FloorPlan.def` | OpenPiton 1-core `tile` block (synthesized at user's target frequency) |
+| Design | File name that the script reads | Source for Innovus | Source for ICC2 |
+|---|---|---|---|
+| ECG | `point_scalar_mult.netlist.v` | `Sample Designs/PnR Sample-Cadence/ecg/ecg.netlist.v` | `Sample Designs/PnR Sample-Synopsys/ecg/ecg.netlist.v` |
+| ECG | `point_scalar_mult.sdc` | `Sample Designs/PnR Sample-Cadence/ecg/ecg.sdc` | `Sample Designs/PnR Sample-Synopsys/ecg/ecg.sdc` |
+| OpenPiton | `tile.netlist.v` | `Sample Designs/PnR Sample-Cadence/openpiton/tile.netlist.v` | `Sample Designs/PnR Sample-Synopsys/openpiton/tile.netlist.v` |
+| OpenPiton | `tile.sdc` | `PnR-Cadence/Front-side Version/Runfiles/OpenPiton_1GHz.sdc` | `Sample Designs/PnR Sample-Synopsys/openpiton/tile.sdc` |
+| OpenPiton | `tile.pin.tcl` | `PnR-Cadence/Front-side Version/Runfiles/OpenPiton_innovus.pin.tcl` | `PnR-Synopsys/Front-side Version/Runfiles/OpenPiton_icc2.pin.tcl` |
+| OpenPiton | `impl/FloorPlan.def` | `PnR-Cadence/Front-side Version/Runfiles/OpenPiton_FloorPlan.def` | `PnR-Synopsys/Front-side Version/Runfiles/OpenPiton_FloorPlan.def` |
 
-A reference set used during sanity verification is available from the SCCAD-Lab release contact on request. For external users, point the scripts at synthesized netlists for your own builds of these designs.
+To run your own netlist, give it and its SDC the same file names.
 
 ---
 
@@ -74,6 +96,7 @@ A reference set used during sanity verification is available from the SCCAD-Lab 
 ### Step 1 — set environment
 
 ```bash
+# PDK_ROOT made by scripts/setup_pdk_root.sh (see §2). No spaces in the path for Innovus.
 export PDK_ROOT=/path/to/sccad_fspr_v_rvt
 # Optionally source your Cadence / Synopsys setup so innovus / icc2_shell are on PATH:
 # source /tools/software/cadence/setup.sh
@@ -82,30 +105,54 @@ export PDK_ROOT=/path/to/sccad_fspr_v_rvt
 
 ### Step 2 — assemble a run directory
 
+Use one run directory for each tool and design. The commands below copy the
+script, the launcher and the sample inputs from a clone of this repository.
+They also give the inputs the file names that the scripts read.
+
 ```bash
+REPO=/path/to/USC-3N-2D
+CAD="$REPO/PnR-Cadence/Front-side Version/Runfiles"
+SNP="$REPO/PnR-Synopsys/Front-side Version/Runfiles"
+SAMPLES="$REPO/Sample Designs"
 mkdir my_run && cd my_run
-
-# Copy the script + launcher for your tool / design:
-cp /path/to/release/ECG_innovus.tcl       .
-cp /path/to/release/ECG_innovus.run.sh    .
-
-# Drop in the design inputs:
-cp /path/to/my/point_scalar_mult.netlist.v .
-cp /path/to/my/point_scalar_mult.sdc       .
 ```
 
-For OpenPiton runs, additionally stage the pin file and the floorplan DEF:
+ECG with Innovus:
 
 ```bash
-# Innovus:
-cp /path/to/release/OpenPiton_innovus.pin.tcl ./tile.pin.tcl
+cp "$CAD/ECG_innovus.tcl" "$CAD/ECG_innovus.run.sh" .
+cp "$SAMPLES/PnR Sample-Cadence/ecg/ecg.netlist.v" ./point_scalar_mult.netlist.v
+cp "$SAMPLES/PnR Sample-Cadence/ecg/ecg.sdc"       ./point_scalar_mult.sdc
+```
 
-# ICC2:
-cp /path/to/release/OpenPiton_icc2.pin.tcl    ./tile.pin.tcl
+ECG with ICC2:
 
-# Both tools need the same SRAM-macro floorplan:
+```bash
+cp "$SNP/ECG_icc2.tcl" "$SNP/ECG_icc2.run.sh" .
+cp "$SAMPLES/PnR Sample-Synopsys/ecg/ecg.netlist.v" ./point_scalar_mult.netlist.v
+cp "$SAMPLES/PnR Sample-Synopsys/ecg/ecg.sdc"       ./point_scalar_mult.sdc
+```
+
+OpenPiton with Innovus (1 GHz reference setup):
+
+```bash
+cp "$CAD/OpenPiton_innovus.tcl" "$CAD/OpenPiton_innovus.run.sh" .
+cp "$SAMPLES/PnR Sample-Cadence/openpiton/tile.netlist.v" .
+cp "$CAD/OpenPiton_1GHz.sdc"        ./tile.sdc
+cp "$CAD/OpenPiton_innovus.pin.tcl" ./tile.pin.tcl
 mkdir -p impl
-cp /path/to/release/OpenPiton_FloorPlan.def ./impl/FloorPlan.def
+cp "$CAD/OpenPiton_FloorPlan.def"   ./impl/FloorPlan.def
+```
+
+OpenPiton with ICC2:
+
+```bash
+cp "$SNP/OpenPiton_icc2.tcl" "$SNP/OpenPiton_icc2.run.sh" .
+cp "$SAMPLES/PnR Sample-Synopsys/openpiton/tile.netlist.v" .
+cp "$SAMPLES/PnR Sample-Synopsys/openpiton/tile.sdc"       .
+cp "$SNP/OpenPiton_icc2.pin.tcl"    ./tile.pin.tcl
+mkdir -p impl
+cp "$SNP/OpenPiton_FloorPlan.def"   ./impl/FloorPlan.def
 ```
 
 ### Step 3 — run
@@ -144,7 +191,7 @@ Typical wall-clock on a 128-core host: ECG_innovus ≈ 2 h, ECG_icc2 ≈ 40 min,
 
 ### Internally-derived variables (set by the script)
 
-All four scripts auto-set the tool-specific path variables from `PDK_ROOT`. You do **not** need to set these unless your PDK uses a non-default directory layout.
+All four scripts set the tool-specific path variables from `PDK_ROOT`. A script sets a variable only when it is not already set in the environment. You do **not** need to set these unless your PDK uses a non-default directory layout.
 
 | Variable | Tool | Default value |
 |---|---|---|
@@ -156,13 +203,13 @@ All four scripts auto-set the tool-specific path variables from `PDK_ROOT`. You 
 | `HARDMACROLEF_DIR` | Innovus | `$PDK_ROOT/openpiton_mem_L3_256k/2d_hard_lef` (OpenPiton only) |
 | `HARDMACROLIB_DIR` | Innovus | `$PDK_ROOT/openpiton_mem_L3_256k/2d_hard_lib` (OpenPiton only) |
 | `NDM_DIR` | ICC2 | `$PDK_ROOT/2d_ndm` |
-| `TF_DIR` | ICC2 | `$PDK_ROOT/2d_tech_lef` |
+| `TF_DIR` | ICC2 | `$PDK_ROOT/2d_tf` |
 | `TLU_DIR` | ICC2 | `$PDK_ROOT/2d_tluplus` |
 | `MACRODB_DIR` | ICC2 | `$PDK_ROOT/2d_db` |
-| `HARDNDM` | ICC2 | `$PDK_ROOT/openpiton_mem_L3_256k/2d_hard_lib` (OpenPiton only) |
+| `HARDNDM` | ICC2 | `$PDK_ROOT/openpiton_mem_L3_256k/2d_hard_ndm` (OpenPiton only) |
 | `build_name` | both | `point_scalar_mult` (ECG) / `tile` (OpenPiton). Controls input filenames. |
 
-To override any of these, export the env var **before** invoking the launcher; the script honors pre-set values.
+To override one of the path variables, export it **before** you start the launcher. The script uses the value that you set. `build_name` is fixed in each script and is not read from the environment. The OpenPiton defaults for `HARDMACROLEF_DIR`, `HARDMACROLIB_DIR` and `HARDNDM` are used only when that directory exists.
 
 ### Example: override SRAM library path for OpenPiton
 
@@ -196,6 +243,7 @@ Detailed per-script QoR is in `VERIFICATION_REPORT.md`.
 3. **OpenPiton has a few minor pre-existing DRCs.** Both the consolidated and original pre-consolidation runs report 4 × `max_cap` and 5 × `max_tran` violations (worst −0.005 ps). These are intrinsic to the tile floorplan + SRAM placement and are not introduced by this script set. A final `optDesign -postRoute -drv` pass would clean them; the release scripts do not run it.
 4. **OpenPiton pin files are tool-specific.** Use `OpenPiton_innovus.pin.tcl` with Innovus only, `OpenPiton_icc2.pin.tcl` with ICC2 only. The ICC2 script wraps the `source` call in `catch`, so a syntax mismatch will not abort the run — it will fall back to `place_pins -self`, which gives a reasonable but different IO placement.
 5. **ICC2 is not bit-deterministic.** Re-running `ECG_icc2.tcl` will not produce identical WNS / TNS numbers each time; structural QoR (wirelength, cells, power) will be stable within ≤ 2 %. See `VERIFICATION_REPORT.md` §5.5.
+6. **Innovus cannot read PDK files from a path with spaces.** This is a tool limitation, also through symbolic links. The Innovus scripts stop with an `[ERROR]` message. Use `scripts/setup_pdk_root.sh` to copy the files to a path without spaces (§2). ICC2 accepts PDK paths with spaces.
 
 ---
 

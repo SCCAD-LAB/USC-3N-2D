@@ -30,17 +30,20 @@
 #=====================================================================
 # Set PDK_ROOT before invoking this script:
 #   export PDK_ROOT=/path/to/sccad_fspr
-# All other paths derive from PDK_ROOT.
+# All other paths derive from PDK_ROOT.  To use a different directory for
+# one of the *_DIR variables below, export it before invoking the script.
+# The script sets a *_DIR variable only when it is not already set.
+# The PDK paths must not contain spaces (Innovus cannot read such files).
 
 if {![info exists ::env(PDK_ROOT)]} {
     puts "ERROR: please set PDK_ROOT to the released PDK root before sourcing this script"
     exit 1
 }
 set techDir $::env(PDK_ROOT)
-set ::env(TECHLEF_DIR)  "$techDir/2d_tech_lef"
-set ::env(MACROLEF_DIR) "$techDir/2d_lef"
-set ::env(MACROLIB_DIR) "$techDir/2d_db"
-set ::env(TCH_DIR)      "$techDir/2d_tch"
+if {![info exists ::env(TECHLEF_DIR)]}  { set ::env(TECHLEF_DIR)  "$techDir/2d_tech_lef" }
+if {![info exists ::env(MACROLEF_DIR)]} { set ::env(MACROLEF_DIR) "$techDir/2d_lef" }
+if {![info exists ::env(MACROLIB_DIR)]} { set ::env(MACROLIB_DIR) "$techDir/2d_db" }
+if {![info exists ::env(TCH_DIR)]}      { set ::env(TCH_DIR)      "$techDir/2d_tch" }
 # CAPTBL_DIR is optional (some PDKs ship captbl files; FSPR uses QRC techfiles).
 # Uncomment if your PDK has a 2d_captbl dir:
 #   set ::env(CAPTBL_DIR) "$techDir/2d_captbl"
@@ -146,6 +149,27 @@ proc prc_toFSV { str } {
 # No-op (placeholder retained for compatibility with previous flow hooks)
 proc miv_tracking { dstage wmode } { return }
 
+# Innovus cannot read a LEF or Liberty file whose path contains a space.
+# This is also true through a symbolic link, because Innovus reads the
+# real path. Stop with a clear message instead of a run without timing
+# libraries.
+proc prc_checkNoSpace { files } {
+    foreach f $files {
+        set real [file normalize $f]
+        if { [file type $f] eq "link" } {
+            set real [file normalize [file join [file dirname $f] [file readlink $f]]]
+        }
+        if { [regexp {\s} $f] || [regexp {\s} $real] } {
+            puts "\n\[ERROR\] Innovus cannot read a file whose path contains a space:"
+            puts "        $f"
+            if { $real ne $f } { puts "        (real path: $real)" }
+            puts "        Copy the PDK files to a path without spaces, for example with"
+            puts "        scripts/setup_pdk_root.sh, and set PDK_ROOT to that path.\n"
+            exit 1
+        }
+    }
+}
+
 proc sumRpt { outFile } {
     if { [string range $outFile end-2 end] == ".gz" } {
         set outFile [string range $outFile 0 end-3]
@@ -164,13 +188,14 @@ proc prc_Enc_setupConfig { } {
         suppressMessage TECHLIB-459
         suppressMessage TECHLIB-436
 
-        set LEFfiles ""
+        # LEF and Liberty file lists are Tcl lists (one element per file).
+        set LEFfiles [list]
 
         # TECHLEF setup
         set techLEF "$::env(TECHLEF_DIR)"
         if { $techLEF != "" } {
             foreach fileName [glob -d $techLEF *lef] {
-                append LEFfiles " $fileName "
+                lappend LEFfiles $fileName
             }
         }
 
@@ -178,7 +203,7 @@ proc prc_Enc_setupConfig { } {
         set macroLEF "$::env(MACROLEF_DIR)"
         if { $macroLEF != "" } {
             foreach fileName [glob -d $macroLEF *lef] {
-                append LEFfiles " $fileName "
+                lappend LEFfiles $fileName
             }
         }
 
@@ -187,10 +212,12 @@ proc prc_Enc_setupConfig { } {
             set hardmacroLEF "$::env(HARDMACROLEF_DIR)"
             if { $hardmacroLEF != "" } {
                 foreach fileName [glob -d $hardmacroLEF *lef] {
-                    append LEFfiles " $fileName "
+                    lappend LEFfiles $fileName
                 }
             }
         }
+
+        prc_checkNoSpace $LEFfiles
 
         # SDC setup
         set SDCfile $::env(build_name).sdc
@@ -204,7 +231,7 @@ proc prc_Enc_setupConfig { } {
         setLibraryUnit -time $vars(LibUnit,Time) -cap $vars(LibUnit,Cap)
 
         set rda_Input(ui_settop) 0
-        set rda_Input(ui_leffile) "$LEFfiles"
+        set rda_Input(ui_leffile) $LEFfiles
 
         global init
         set init_design_uniquify 0
@@ -214,7 +241,7 @@ proc prc_Enc_setupConfig { } {
         set init_design_settop {0}
         set init_top_cell {}
         set init_io_file ""
-        set init_lef_file "$LEFfiles"
+        set init_lef_file $LEFfiles
         set delaycal_use_default_delay_limit {1000}
         set delaycal_default_net_delay {1000.0ps}
         set delaycal_default_net_load {0.5pf}
@@ -231,13 +258,13 @@ proc prc_Enc_setupConfig { } {
 # Single-corner MMMC: curRC / curLib / curCon / curDel / curAnal
 proc prc_Enc_mmmcConfig { } {
     uplevel \#0 {
-        set LIBfiles ""
+        set LIBfiles [list]
 
         # MACROLIB setup
         set macroLIB "$::env(MACROLIB_DIR)"
         if { $macroLIB != "" } {
             foreach fileName [glob -d $macroLIB *lib] {
-                append LIBfiles " $fileName "
+                lappend LIBfiles $fileName
             }
         }
 
@@ -246,10 +273,12 @@ proc prc_Enc_mmmcConfig { } {
             set hardmacroLIB "$::env(HARDMACROLIB_DIR)"
             if { $hardmacroLIB != "" } {
                 foreach fileName [glob -d $hardmacroLIB *lib] {
-                    append LIBfiles " $fileName "
+                    lappend LIBfiles $fileName
                 }
             }
         }
+
+        prc_checkNoSpace $LIBfiles
 
         set CAPfiles ""
         if { [info exists ::env(CAPTBL_DIR)] } {
@@ -308,7 +337,7 @@ proc prc_Enc_mmmcConfig { } {
         update_rc_corner -name curRC -preRoute_clkres   {0}
         update_rc_corner -name curRC -preRoute_res      $scaling_res2
         update_rc_corner -name curRC -T                 {25}
-        create_library_set    -name curLib  -timing "$LIBfiles"
+        create_library_set    -name curLib  -timing $LIBfiles
         create_constraint_mode -name curCon -sdc_files "$SDCfile"
         create_delay_corner   -name curDel  -library_set curLib -rc_corner curRC
         create_analysis_view  -name curAnal -constraint_mode curCon -delay_corner curDel
