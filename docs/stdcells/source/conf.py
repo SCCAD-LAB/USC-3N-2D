@@ -69,12 +69,12 @@ latex_elements = {
     "classoptions": ",openany,oneside",
     # With the LaTeX format 2026/06/01 or later (TeX Live 2026), array >= 2026/02/24 and
     # colortbl v1.0l break the 'colorrows' table style of Sphinx < 9.1.1: every table stops with
-    # "TeX capacity exceeded" (sphinx-doc/sphinx#14465). Work-around as in Sphinx 9.3.0: before
+    # "TeX capacity exceeded" (sphinx-doc/sphinx#14465). Work-around from the Sphinx development branch (sphinx-doc/sphinx#14889): before
     # sphinx.sty loads them, load the 2024-06-01 array release (date-based roll-back) and
     # longtable v4.13, then make \LT@p@ftntext \long again as hyperref expects.
     # The roll-back runs only if the format is 2026/06/01 or later and both roll-back files
-    # exist. With an older format (e.g. TeX Live 2025, also with the latex-dev tree, which has
-    # array-2024-06-01.sty as its current release), this code loads nothing.
+    # exist. With an older format (e.g. TeX Live 2025, also when its latex-dev tree provides
+    # array-2024-06-01.sty), this code loads nothing.
     "passoptionstopackages": r"""
 \makeatletter
 \newif\ifusc@tblrollback
