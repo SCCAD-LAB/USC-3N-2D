@@ -22,9 +22,9 @@
 #   openpiton_mem_L3_256k/                   (OpenPiton only)
 #     2d_hard_lef/  2d_hard_lib/  2d_hard_ndm/ (if present)
 #
-# Git LFS: the .db Liberty file is stored with Git LFS. Run
-# "git lfs pull" before this script. The script stops if a file is
-# still an LFS pointer.
+# Git LFS: the .db Liberty file and the SRAM NDMs (2d_hard_ndm/) are
+# stored with Git LFS. Run "git lfs pull" before this script. The
+# script stops if a file is still an LFS pointer.
 #=====================================================================
 set -euo pipefail
 
