@@ -485,7 +485,7 @@ MACRO AOI222x1
     USE POWER ;
     SHAPE ABUTMENT ;
     PORT
-      LAYER M1 ;
+      LAYER MBPR ;
         RECT -0.009 0.1075 0.345 0.1325 ;
     END
   END VDD
@@ -2703,7 +2703,7 @@ MACRO NAND2x2
     USE POWER ;
     SHAPE ABUTMENT ;
     PORT
-      LAYER M1 ;
+      LAYER MBPR ;
         RECT -0.009 0.1075 0.219 0.1325 ;
     END
   END VDD
