@@ -19,7 +19,7 @@ SPHINXOPTS  ?= -W --keep-going
 all: html pdf
 
 venv: $(VENV)/.installed
-	@$(PYTHON) -c 'import sys; sys.exit(sys.version_info < (3, 11) and "$(VENV) uses Python < 3.11. Remove it (rm -rf docs/stdcells/$(VENV)) and run: make -C docs/stdcells venv PYTHON3=python3.11")'
+	@$(PYTHON) -c 'import sys; sys.exit(sys.version_info < (3, 11) and "$(abspath $(VENV)) uses Python < 3.11. Remove it (rm -rf $(abspath $(VENV))) and run make venv again with PYTHON3 set to a Python >= 3.11, e.g. PYTHON3=python3.11")'
 $(VENV)/.installed: requirements.txt
 	@$(PYTHON3) -c 'import sys; sys.exit(sys.version_info < (3, 11) and "Python >= 3.11 is required (tomllib). Use: make -C docs/stdcells venv PYTHON3=python3.11")'
 	$(PYTHON3) -m venv $(VENV)

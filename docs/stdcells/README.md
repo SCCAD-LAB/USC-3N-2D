@@ -11,9 +11,10 @@ Requirements:
   older Python, remove it first (`rm -rf docs/stdcells/.venv`); `make` stops with this hint.
 - For `make pdf`: XeLaTeX and `latexmk`, the TeX Gyre and DejaVu fonts, and these LaTeX packages:
   polyglossia, newunicodechar, wrapfig, capt-of, needspace, tabulary, varwidth, parskip, hypcap,
-  cmap, upquote, colortbl, fancyhdr, titlesec, pdflscape, pict2e, ellipse.
+  cmap, upquote, colortbl, fancyhdr, titlesec, pdflscape, pict2e, ellipse, framed.
   On Debian/Ubuntu, the packages that the CI workflow installs give all of them. A minimal TeX Live
-  (e.g. TinyTeX) needs them installed with `tlmgr install`. The PDF build is tested with TeX Live
+  (e.g. TinyTeX) needs them installed with `tlmgr install`, together with the font packages
+  `tex-gyre` and `dejavu`. The PDF build is tested with TeX Live
   2025; TeX Live 2026 fails in `tabulary` (#55). If a PDF build fails, run
   `make -C docs/stdcells clean` before you try again.
 
