@@ -43,10 +43,26 @@ if { ![info exists ::env(PDK_ROOT)] } {
     exit 1
 }
 set techDir $::env(PDK_ROOT)
+# Note which path variables are already set in the environment.
+set pdkDirVars {NDM_DIR TF_DIR TLU_DIR MACRODB_DIR HARDNDM}
+set pdkDirsFromEnv {}
+foreach v $pdkDirVars {
+    if {[info exists ::env($v)]} { lappend pdkDirsFromEnv $v }
+}
 if { ![info exists ::env(NDM_DIR)] }     { set ::env(NDM_DIR)     "$techDir/2d_ndm" }
 if { ![info exists ::env(TF_DIR)] }      { set ::env(TF_DIR)      "$techDir/2d_tf" }
 if { ![info exists ::env(TLU_DIR)] }     { set ::env(TLU_DIR)     "$techDir/2d_tluplus" }
 if { ![info exists ::env(MACRODB_DIR)] } { set ::env(MACRODB_DIR) "$techDir/2d_db" }
+# Print each resolved path, so that a stale shell variable is visible.
+foreach v $pdkDirVars {
+    if {![info exists ::env($v)]} {
+        puts "\[INFO\] $v is not set"
+    } elseif {[lsearch -exact $pdkDirsFromEnv $v] >= 0} {
+        puts "\[INFO\] $v = $::env($v) (from env)"
+    } else {
+        puts "\[INFO\] $v = $::env($v) (from PDK_ROOT)"
+    }
+}
 
 # Design name controls input filenames (.netlist.v, .sdc, etc.)
 set ::env(build_name) "point_scalar_mult"
