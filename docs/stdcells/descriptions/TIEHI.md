@@ -1,7 +1,7 @@
 +++
 title = "Tie-high"
 category = "physical"
-function = "Y = 1"
+function = "H = 1"
 priority = "P0"
 planned_drives = ["x1"]
 +++

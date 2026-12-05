@@ -522,6 +522,10 @@ def code(s: str) -> str:
     return f"`{s}`"
 
 
+def as_list(x: str | list[str]) -> list[str]:
+    return [x] if isinstance(x, str) else list(x)
+
+
 # --------------------------------------------------------------------------------------
 # Page generation (MyST Markdown for Sphinx)
 # --------------------------------------------------------------------------------------
@@ -562,10 +566,15 @@ class Docs:
         self.lefs: dict[str, dict[str, Macro]] = {}
         self.sites: dict[str, tuple[float, float] | None] = {}
         for v in self.variants:
-            lib = parse_liberty((REPO / v["liberty"]).read_text(errors="replace"))
-            self.libs[v["key"]] = lib
-            self.cells[v["key"]], _ = parse_cells(lib)
-            self.lefs[v["key"]] = parse_lef(REPO / v["lef"])
+            # `liberty` / `lef` is one path or a list (main library first, then add-on libraries).
+            libs = [parse_liberty((REPO / p).read_text(errors="replace")) for p in as_list(v["liberty"])]
+            self.libs[v["key"]] = libs[0]  # units, corner and operating point come from the main library
+            self.cells[v["key"]] = {}
+            for lib in libs:
+                self.cells[v["key"]].update(parse_cells(lib)[0])
+            self.lefs[v["key"]] = {}
+            for p in as_list(v["lef"]):
+                self.lefs[v["key"]].update(parse_lef(REPO / p))
             self.sites[v["key"]] = parse_site(REPO / v["tech_lef"], v.get("site", "coreSite"))
         v0 = self.variants[0]
         self.variant = v0
@@ -682,8 +691,10 @@ class Docs:
         return msg
 
     def function_section(self, fam: str, cell: Cell) -> list[str]:
-        out = ["## Function", ""]
         readable = self.families[fam].meta.get("function")
+        if not readable and not cell.sequential and not any(p.function for p in cell.outputs):
+            return []  # e.g. fillers: no logic function
+        out = ["## Function", ""]
         if readable:
             out += [f"**{readable}**", ""]
         for p in cell.outputs:
@@ -878,7 +889,8 @@ class Docs:
                          " / ".join(fmt(c) for c in caps) if p.direction == "input" else "",
                          ", ".join(lim)])
         out += ["### Pins", "", md_table(["Pin", "Direction", "Function", "Cap (fF)", "Limits"],
-                                         prow, ["l", "l", "l", "r", "l"]), ""]
+                                         prow, ["l", "l", "l", "r", "l"]) if prow
+                else "No signal pins (power pins only).", ""]
 
         darcs = [a for a in ref.arcs if any(t in a.tables for t in TIMING_TABLES)]
         carcs = [a for a in ref.arcs if any(t in a.tables for t in CONSTRAINT_TABLES)]
@@ -970,8 +982,8 @@ class Docs:
             ["Threshold voltage", v.get("vt", "RVT")],
             ["Process corner", v.get("corner", "TT")],
             ["Site (W × H)", f"{fmt(site[0])} × {fmt(site[1])} µm" if site else "–"],
-            ["Liberty", self.src_link(v["liberty"], Path(v["liberty"]).name)],
-            ["Cell LEF", self.src_link(v["lef"], Path(v["lef"]).name)],
+            ["Liberty", ", ".join(self.src_link(p, Path(p).name) for p in as_list(v["liberty"]))],
+            ["Cell LEF", ", ".join(self.src_link(p, Path(p).name) for p in as_list(v["lef"]))],
             ["Tech LEF", self.src_link(v["tech_lef"], Path(v["tech_lef"]).name)],
         ], ["l", "l"]), ""]
         if L.get("naming"):
