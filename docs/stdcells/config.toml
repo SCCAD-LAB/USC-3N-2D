@@ -31,7 +31,7 @@ pdf_name = "usc-3n-2d-stdcells"
 [library]
 title = "USC-3N-2D Standard Cell Library"
 # Links to source files (descriptions, .lib, LEF) point here.
-repo_url = "https://github.com/anujic/USC-3N-2D/blob/main"
+repo_url = "https://github.com/SCCAD-LAB/USC-3N-2D/blob/main"
 # Operating point at which the timing and power tables are evaluated (interpolated in the .lib tables).
 nominal_slew_ps = 20.0
 nominal_load_ff = 1.44
@@ -44,6 +44,7 @@ naming = """
 Cells are named `<FAMILY>x<N>`, where `xN` is the drive strength relative to `x1` (e.g. `NAND2x2`).
 Inputs are named `A`, `B`, `C`, … in the order of the Boolean function, and the output is `Y`.
 Flip-flops and latches use `D`, `CK`, `Q` / `QN`, and `SET` / `RESET` for the asynchronous controls.
+Tie cells drive `H` (TIEHI) or `L` (TIELO). Filler cells have no signal pins.
 In grouped gates (AOI / OAI / AO / OA), the digits give the inputs per group. For example, AOI21 is
 `Y = !(A·B + C)`.
 
@@ -80,6 +81,7 @@ Otherwise it shows the default arc.
 
 # One datasheet (HTML section + PDF) per entry, named <key>_<vt>_<corner>_<voltage>_<temp>.
 # Voltage and temperature are read from the .lib (nom_voltage, nom_temperature).
+# `liberty` and `lef` take one path or a list of paths (main library first, then add-on libraries).
 [[variants]]
 key = "FSPR"
 vt = "RVT"
@@ -95,7 +97,14 @@ key = "BPR"
 vt = "RVT"
 corner = "TT"
 name = "Buried power rail, dual-side (5-track)"
-liberty = "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_nldm.lib"
-lef = "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef"
+# Main library first, then the tie/fill add-on library.
+liberty = [
+  "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_nldm.lib",
+  "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_tiefill.lib",
+]
+lef = [
+  "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef",
+  "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_tiefill.lef",
+]
 tech_lef = "PnR-Cadence/Dual-side Version/TECH-LEF/3nm_GAA_BPR.tech.lef"
 cell_views = "PDK Development/Dual-side Version/STD-CELLS"
