@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Merge 57 per-cell Liberty files into the FSPR RVT library, set max_capacitance, compare to main.
+
+Header (units, operating conditions, attributes) is copied from the main Liberty. The
+lu_table_template section is rebuilt from the per-cell files. Cell order follows main.
+Output pin max_capacitance = min(0.9 * C160, last index_2), where C160 is the load at
+which max(rise_transition, fall_transition) = 160 ps at the 160 ps input slew (worst arc).
+Usage: merge.py <main.lib> <runs_dir> <out.lib> <compare.md>
+(per-cell files: <runs_dir>/<cell>/LIBRARY/<cell>.lib, written by make_cell_run.py runs)
+"""
+import re, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from libparse import library, cells as lib_cells
+from scale_rule import table_c160
+
+DERATE = 0.9
+VALIDITY = ("  /* max_transition (160 ps) is the characterization validity limit of this library: the last\n"
+            "     input-slew index point. Output pin max_capacitance = min(0.9 x load where max(rise, fall)\n"
+            "     output transition = 160 ps at the 160 ps input slew, last load index point). */\n")
+
+
+def cell_blocks(text):
+    """Return dict cell -> text of '  cell (X) { ... }' block (two-space indent format)."""
+    out = {}
+    for m in re.finditer(r"^  cell \((\S+)\) \{\n.*?^  \}\n", text, re.M | re.S):
+        out[m.group(1)] = m.group(0)
+    return out
+
+
+def template_blocks(text):
+    out = {}
+    for m in re.finditer(r"^  (lu_table_template|power_lut_template) \((\S+)\) \{\n.*?^  \}\n", text, re.M | re.S):
+        out[m.group(2)] = m.group(0)
+    return out
+
+
+def interp(idx1, idx2, vals, x, y):
+    def bracket(a, v):
+        for i in range(len(a) - 1):
+            if v <= a[i + 1]:
+                return i
+        return len(a) - 2
+    i, j = bracket(idx1, x), bracket(idx2, y)
+    tx = (x - idx1[i]) / (idx1[i + 1] - idx1[i]); ty = (y - idx2[j]) / (idx2[j + 1] - idx2[j])
+    v00, v01, v10, v11 = vals[i][j], vals[i][j + 1], vals[i + 1][j], vals[i + 1][j + 1]
+    return (1 - tx) * (1 - ty) * v00 + (1 - tx) * ty * v01 + tx * (1 - ty) * v10 + tx * ty * v11
+
+
+def mid_delays(cell, slew=20.0, load=5.76):
+    """max cell_rise / cell_fall over arcs at (slew, load)."""
+    best = {}
+    for pin in cell.find("pin"):
+        for t in pin.find("timing"):
+            for kind in ("cell_rise", "cell_fall"):
+                for g in t.find(kind):
+                    v = interp(g.attrs["index_1"], g.attrs["index_2"], g.attrs["values"], slew, load)
+                    best[kind] = max(best.get(kind, 0.0), v)
+    return best
+
+
+def pin_caps(cell):
+    r = {}
+    for pin in cell.find("pin"):
+        for k in ("capacitance", "rise_capacitance", "fall_capacitance"):
+            if k in pin.attrs:
+                r[f"{pin.name}.{k}"] = float(pin.attrs[k])
+    return r
+
+
+def main():
+    main_lib, runs, out, cmp_md = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4])
+    mtext = main_lib.read_text()
+    mblocks = cell_blocks(mtext)
+    order = list(mblocks)
+    first_tpl = re.search(r"^  (lu_table_template|power_lut_template) \(", mtext, re.M).start()
+    after_tpl = re.search(r"^  input_voltage \(", mtext, re.M).start()
+    first_cell = re.search(r"^  cell \(", mtext, re.M).start()
+    header_a, header_b = mtext[:first_tpl], mtext[after_tpl:first_cell]
+    main_tpl = template_blocks(mtext[first_tpl:after_tpl])
+
+    templates, newblocks = {}, {}
+    for c in order:
+        t = (runs / c / "LIBRARY" / f"{c}.lib").read_text()
+        for name, blk in template_blocks(t).items():
+            if name in templates and templates[name] != blk:
+                raise SystemExit(f"template {name} differs between cells")
+            templates[name] = blk
+        newblocks[c] = cell_blocks(t)[c]
+    for name, blk in main_tpl.items():
+        if name in templates and templates[name] != blk:
+            raise SystemExit(f"template {name} differs from main")
+
+    def tkey(name):
+        m = re.search(r"_x([0-9p]+)$", name)
+        k = float(m.group(1).replace("p", ".")) if m else 0.0
+        return (re.sub(r"_x[0-9p]+$", "", name), k)
+    # main templates first (same order), then new ones grouped by family and k
+    tnames = [n for n in main_tpl if n in templates] + sorted([n for n in templates if n not in main_tpl], key=tkey)
+
+    rows = []
+    old_cells = lib_cells(library(mtext))
+    final_blocks = []
+    for c in order:
+        blk = newblocks[c]
+        new_cell = lib_cells(library("library (x) {\n" + blk + "}\n"))[c]
+        arcs = table_c160(new_cell)
+        last = None
+        for pin in new_cell.find("pin"):
+            for t in pin.find("timing"):
+                for g in t.find("rise_transition"):
+                    last = g.attrs["index_2"][-1]
+        # per output pin
+        newcap = {}
+        for pin in new_cell.find("pin"):
+            if pin.attrs.get("direction") != "output":
+                continue
+            c160 = min(a[3] for a in arcs if a[0] == pin.name)
+            assert all(a[4] == "inside" for a in arcs if a[0] == pin.name), c
+            newcap[pin.name] = (round(min(DERATE * c160, last), 3), c160)
+
+        def setcap(m):
+            return m.group(0)
+        out_lines, cur_pin = [], None
+        for line in blk.splitlines(keepends=True):
+            pm = re.match(r"^    pin \((\S+)\) \{", line)
+            if pm:
+                cur_pin = pm.group(1)
+            mm = re.match(r"^(\s*max_capacitance : )([0-9.eE+-]+);", line)
+            if mm and cur_pin in newcap:
+                v = newcap[cur_pin][0]
+                line = f"{mm.group(1)}{v:g};\n"
+            out_lines.append(line)
+        blk2 = "".join(out_lines)
+        if re.search(r"^\s*area : 0;", mblocks[c], re.M) and not re.search(r"^\s*area : 0;", blk2, re.M):
+            raise SystemExit(f"area changed in {c}")
+        final_blocks.append(blk2)
+        old_cell = old_cells[c]
+        oc, nc = pin_caps(old_cell), pin_caps(new_cell)
+        capdiff = max(abs(nc[k] - oc[k]) / max(abs(oc[k]), 1e-9) for k in oc) if oc else 0.0
+        assert set(oc) == set(nc), c
+        od, nd = mid_delays(old_cell), mid_delays(new_cell)
+        oldmax = {p.name: float(p.attrs.get("max_capacitance", "nan")) for p in old_cell.find("pin") if p.attrs.get("direction") == "output"}
+        for p, (v, c160) in newcap.items():
+            rows.append(dict(cell=c, pin=p, last=last, c160=c160, old=oldmax[p], new=v,
+                             od=od, nd=nd, capdiff=capdiff))
+
+    tpl_text = "".join(templates[n] for n in tnames)
+    hdr_a = header_a
+    if "characterization validity limit" not in hdr_a:
+        hdr_a = re.sub(r"(^  default_max_transition : [^\n]*\n)", lambda m: m.group(1) + VALIDITY, hdr_a, count=1, flags=re.M)
+    tail = mtext[mtext.rfind("\n}") :]
+    out.write_text(hdr_a + tpl_text + header_b + "".join(final_blocks) + tail.lstrip("\n"))
+
+    lines = ["| Cell/pin | last index_2 (fF) | C160 (fF) | max_cap old | max_cap new | cell_rise old/new (ps) | cell_fall old/new (ps) | max pin-cap diff |",
+             "|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        lines.append(f"| {r['cell']}/{r['pin']} | {r['last']:g} | {r['c160']:.2f} | {r['old']:g} | {r['new']:g} | "
+                     f"{r['od'].get('cell_rise', 0):.2f} / {r['nd'].get('cell_rise', 0):.2f} | {r['od'].get('cell_fall', 0):.2f} / {r['nd'].get('cell_fall', 0):.2f} | {100*r['capdiff']:.3f}% |")
+    worst_d = max(max(abs(r['nd'][k] - r['od'][k]) / r['od'][k] for k in r['od']) for r in rows)
+    worst_c = max(r['capdiff'] for r in rows)
+    lines.append("")
+    lines.append(f"Delay point: input slew 20 ps, load 5.76 fF (bilinear, max over arcs). Worst delay change {100*worst_d:.2f}%. Worst pin-cap change {100*worst_c:.4f}%.")
+    cmp_md.write_text("\n".join(lines) + "\n")
+    print(f"cells={len(order)} templates={len(tnames)} worst_delay={100*worst_d:.3f}% worst_pincap={100*worst_c:.4f}%")
+
+
+if __name__ == "__main__":
+    main()
