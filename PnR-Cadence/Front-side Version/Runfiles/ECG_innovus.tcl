@@ -41,7 +41,7 @@ if {![info exists ::env(PDK_ROOT)]} {
 }
 set techDir $::env(PDK_ROOT)
 # Note which path variables are already set in the environment.
-set pdkDirVars {TECHLEF_DIR MACROLEF_DIR MACROLIB_DIR TCH_DIR CAPTBL_DIR}
+set pdkDirVars {TECHLEF_DIR MACROLEF_DIR MACROLIB_DIR TCH_DIR CAPTBL_DIR HARDMACROLEF_DIR HARDMACROLIB_DIR}
 set pdkDirsFromEnv {}
 foreach v $pdkDirVars {
     if {[info exists ::env($v)]} { lappend pdkDirsFromEnv $v }
