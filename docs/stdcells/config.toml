@@ -1,0 +1,101 @@
+# Configuration for docs/stdcells/generate.py
+# Paths are relative to the repository root.
+
+# Order of the sections in the cell index. `category` in each description refers to `key`.
+categories = [
+  { key = "invbuf",     title = "Inverters and buffers" },
+  { key = "basic",      title = "Basic gates (NAND / NOR / AND / OR)" },
+  { key = "xor",        title = "XOR / XNOR" },
+  { key = "aoi",        title = "AND-OR-Invert / OR-AND-Invert" },
+  { key = "ao",         title = "AND-OR / OR-AND (non-inverting)" },
+  { key = "invin",      title = "Gates with inverted inputs" },
+  { key = "mux",        title = "Multiplexers" },
+  { key = "arith",      title = "Arithmetic" },
+  { key = "seq",        title = "Flip-flops and latches" },
+  { key = "clock",      title = "Clock cells" },
+  { key = "tristate",   title = "Tri-state" },
+  { key = "delay",      title = "Delay / hold buffers" },
+  { key = "physical",   title = "Physical and tie cells" },
+]
+
+# Items that apply to the whole library rather than one family.
+roadmap = [
+  { priority = "P2", item = "Low-drive sizes (below x1) for area and power." },
+  { priority = "P2", item = "More Vt flavours (LVT SPICE models already exist) and nanosheet widths." },
+]
+
+[output]
+# Base name of the PDFs: <pdf_name>_<datasheet>.pdf, one per datasheet.
+pdf_name = "usc-3n-2d-stdcells"
+
+[library]
+title = "USC-3N-2D Standard Cell Library"
+# Links to source files (descriptions, .lib, LEF) point here.
+repo_url = "https://github.com/anujic/USC-3N-2D/blob/main"
+# Operating point at which the timing and power tables are evaluated (interpolated in the .lib tables).
+nominal_slew_ps = 20.0
+nominal_load_ff = 1.44
+intro = """
+Datasheets for the standard cells of the USC-3N-2D 3 nm GAA (nanosheet) PDK. Timing, power, pins and
+functions come from the Liberty files. Footprints come from the cell LEFs. Every cell family has its own page
+with all its drive strengths. Cells that are planned but not in the library yet are marked **Planned**.
+"""
+naming = """
+Cells are named `<FAMILY>x<N>`, where `xN` is the drive strength relative to `x1` (e.g. `NAND2x2`).
+Inputs are named `A`, `B`, `C`, … in the order of the Boolean function, and the output is `Y`.
+Flip-flops and latches use `D`, `CK`, `Q` / `QN`, and `SET` / `RESET` for the asynchronous controls.
+In grouped gates (AOI / OAI / AO / OA), the digits give the inputs per group. For example, AOI21 is
+`Y = !(A·B + C)`.
+
+Notation in this document: `!` NOT, `·` AND, `+` OR, `⊕` XOR. In the `.lib`, Liberty syntax is used
+(`!`, `*`, `+`, `^`).
+"""
+howto = """
+The pages are generated from the `.lib` and LEF files on every build, so they always match the
+files in the repository. Nothing in the built HTML or PDF is edited by hand. Each cell family has one page
+with a section per drive strength. Planned families and drive strengths are marked **Planned**.
+
+| What | Where |
+| --- | --- |
+| Timing, power, pins, function | the Liberty file of the datasheet (see *Introduction*) |
+| Footprint and site width | cell LEF and tech LEF |
+| Description, readable function, category, priority, planned drive strengths | `docs/stdcells/descriptions/<FAMILY>.md` (TOML front matter between `+++` lines, then free Markdown) |
+| Notes for a single cell (optional) | `docs/stdcells/descriptions/cells/<CELL>.md` |
+| Datasheets (one per Liberty library), categories, planned library-wide additions | `docs/stdcells/config.toml` |
+
+Build the docs with:
+
+```sh
+make -C docs/stdcells venv   # once: Sphinx + theme into docs/stdcells/.venv
+make -C docs/stdcells html   # -> docs/stdcells/build/html/index.html
+make -C docs/stdcells pdf    # -> one PDF per datasheet in docs/stdcells/build/latex/ (needs LaTeX)
+```
+
+The build checks every readable `function` in a description against the `.lib` truth table, and
+fails if they differ. Planned cells get their full datasheet automatically once they appear in the `.lib`.
+A new family without a description file is still documented, with a warning. Where the `.lib`
+has only state-dependent (`when`) arcs, the datasheet shows the worst case over those arcs.
+Otherwise it shows the default arc.
+"""
+
+# One datasheet (HTML section + PDF) per entry, named <key>_<vt>_<corner>_<voltage>_<temp>.
+# Voltage and temperature are read from the .lib (nom_voltage, nom_temperature).
+[[variants]]
+key = "FSPR"
+vt = "RVT"
+corner = "TT"
+name = "Front-side power rail (6-track)"
+liberty = "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_rvt_nldm.lib"
+lef = "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR.lef"
+tech_lef = "PnR-Cadence/Front-side Version/TECH-LEF/3nm_GAA_FSPR.tech.lef"
+cell_views = "PDK Development/Front-side Version/STD-CELLS"
+
+[[variants]]
+key = "BPR"
+vt = "RVT"
+corner = "TT"
+name = "Buried power rail, dual-side (5-track)"
+liberty = "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_nldm.lib"
+lef = "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef"
+tech_lef = "PnR-Cadence/Dual-side Version/TECH-LEF/3nm_GAA_BPR.tech.lef"
+cell_views = "PDK Development/Dual-side Version/STD-CELLS"
