@@ -9,9 +9,11 @@ Requirements:
 - Python 3.11 or later (`generate.py` uses `tomllib`). If `python3` is older, run
   `make -C docs/stdcells venv PYTHON3=python3.11`.
 - For `make pdf`: XeLaTeX and `latexmk`, the TeX Gyre and DejaVu fonts, and these LaTeX packages:
-  polyglossia, newunicodechar, wrapfig, capt-of, needspace, tabulary, varwidth, parskip, hypcap.
+  polyglossia, newunicodechar, wrapfig, capt-of, needspace, tabulary, varwidth, parskip, hypcap,
+  cmap, upquote, colortbl, fancyhdr, titlesec, pdflscape, pict2e, ellipse.
   On Debian/Ubuntu, the packages that the CI workflow installs give all of them. A minimal TeX Live
-  (e.g. TinyTeX) needs them installed with `tlmgr install`. If a PDF build fails, run
+  (e.g. TinyTeX) needs them installed with `tlmgr install`. The PDF build is tested with TeX Live
+  2025; TeX Live 2026 fails in `tabulary` (#55). If a PDF build fails, run
   `make -C docs/stdcells clean` before you try again.
 
 ```sh
