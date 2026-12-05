@@ -67,6 +67,17 @@ latex_elements = {
     "papersize": "a4paper",
     "pointsize": "10pt",
     "classoptions": ",openany,oneside",
+    # TeX Live 2026 (array >= 2026/02/24 with colortbl v1.0l) breaks the 'colorrows' table
+    # style of Sphinx < 9.1.1: every table stops with "TeX capacity exceeded" (sphinx-doc/sphinx#14465).
+    # Same work-around as Sphinx 9.1.1: load the previous array release (and the matching older
+    # longtable) before sphinx.sty loads them. TeX Live 2025 and older have no array rollback
+    # file; there this code does nothing and sphinx.sty loads the normal packages.
+    "passoptionstopackages": r"""
+\IfFileExists{array-2024-06-01.sty}{%
+  \RequirePackage{array}[=v2.6]%
+  \IfFileExists{longtable-2020-01-07.sty}{\RequirePackage{longtable}[=v4.13]}{}%
+}{}
+""",
     "fontpkg": r"""
 % Fonts: TeX Live (e.g. MacTeX) ships them as files in its own tree, found by file name.
 % Debian / Ubuntu ship them as system fonts (fonts-texgyre, fonts-dejavu-*), found by name.
