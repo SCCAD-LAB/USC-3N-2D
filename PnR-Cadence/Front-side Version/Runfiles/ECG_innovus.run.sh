@@ -10,6 +10,7 @@
 #   - point_scalar_mult.sdc
 
 set -e
+set -o pipefail
 
 if [ -z "${PDK_ROOT:-}" ]; then
     echo "ERROR: set PDK_ROOT before running (e.g. export PDK_ROOT=/path/to/sccad_fspr)"
@@ -23,4 +24,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 mkdir -p impl log RPT
 
-innovus -files ECG_innovus.tcl 2>&1 | tee innovus.normal2D.log
+# Source the script inside catch so that a Tcl error stops the tool with exit
+# status 1. pipefail returns the innovus status, not the tee status.
+innovus -execute 'if {[catch {source ECG_innovus.tcl} err]} { puts "ERROR: ECG_innovus.tcl stopped on an error: $err"; exit 1 }; exit 0' \
+    2>&1 | tee innovus.normal2D.log

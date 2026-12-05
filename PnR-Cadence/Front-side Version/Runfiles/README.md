@@ -11,7 +11,7 @@ The scripts are end-to-end (synthesis netlist → routed `.def`) and have been s
 | File | Tool | Design | Purpose |
 |---|---|---|---|
 | `ECG_innovus.tcl` | Cadence Innovus | `point_scalar_mult` (ECG) | Self-contained PnR script (normal2D) |
-| `ECG_innovus.run.sh` | bash | — | Launcher: checks `PDK_ROOT`, creates `impl/ log/ RPT/`, calls `innovus -files` |
+| `ECG_innovus.run.sh` | bash | — | Launcher: checks `PDK_ROOT`, creates `impl/ log/ RPT/`, runs `innovus -execute` that sources the script inside `catch`; exits 1 if the script stops on an error |
 | `ECG_icc2.tcl` | Synopsys ICC2 | `point_scalar_mult` (ECG) | Self-contained PnR script (normal2D) |
 | `ECG_icc2.run.sh` | bash | — | Launcher for ICC2 |
 | `OpenPiton_innovus.tcl` | Cadence Innovus | `tile` (OpenPiton) | Self-contained PnR script (normal2D), 28-macro floorplan |
@@ -66,8 +66,8 @@ The repository does not keep the files in this layout. The script `scripts/setup
 
 ```bash
 cd /path/to/USC-3N-2D
-# The .db Liberty file is stored with Git LFS:
-git lfs pull --include="PnR-Synopsys/Front-side Version/LIB_DB/*.db"
+# The .db Liberty file and the SRAM NDMs are stored with Git LFS:
+git lfs pull --include="PnR-Synopsys/Front-side Version/LIB_DB/*.db,openpiton_mem_L3_256k/2d_hard_ndm/**"
 scripts/setup_pdk_root.sh /path/to/sccad_fspr
 export PDK_ROOT=/path/to/sccad_fspr
 ```

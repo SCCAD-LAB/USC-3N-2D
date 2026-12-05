@@ -6,3 +6,34 @@ the sample OpenPiton physical-design flows.
 
 - `2d_hard_lef/`: LEF physical views for the OpenPiton SRAM macros.
 - `2d_hard_lib/`: Liberty timing/power views for the OpenPiton SRAM macros.
+- `2d_hard_ndm/`: IC Compiler II NDM reference libraries, one per SRAM macro
+  (`<macro>.ndm`). `OpenPiton_icc2.tcl` loads all `*.ndm` files in this
+  directory.
+
+The NDM files are stored with Git LFS. Run `git lfs pull` to get them.
+
+Building the NDMs
+-----------------
+
+Each NDM is built from the LEF and the Liberty file of the macro, with the
+FSPR tech file `PnR-Synopsys/Front-side Version/TF/3nm_GAA_FSPR.tf`. The scale
+factor is 20000, the same as the FSPR standard-cell NDM.
+
+To rebuild them, put `lc_shell` (Library Compiler) and `lm_shell` (IC Compiler
+II Library Manager) on your `PATH`, then run:
+
+```bash
+cd openpiton_mem_L3_256k
+bash build_ndm.sh
+```
+
+The script does these steps:
+
+1. `build_db.tcl` (`lc_shell`): compile each `.lib` file to a `.db` file.
+2. `build_ndm.tcl` (`lm_shell`): for each macro, create a workspace with the
+   FSPR tech file, read the LEF and the `.db`, run `check_workspace`, and write
+   `2d_hard_ndm/<macro>.ndm`.
+
+The script uses a temporary work directory `build_ndm_work/` and removes it at
+the end. Set `KEEP_WORK=1` to keep the logs and the `.db` files. The `.db`
+files are not stored in the repository, because the flows do not use them.
