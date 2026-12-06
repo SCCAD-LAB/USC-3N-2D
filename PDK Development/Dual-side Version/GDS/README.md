@@ -2,8 +2,7 @@
 
 `3nm_GAA_BPR_120nm.gds` holds the 57 Dual-side (BPR, 5-track, 120 nm row)
 standard cells. Each cell is one top structure. Structure names match the
-MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`
-(`MUX2x1` stays `MUX2x1`, the LEF FOREIGN name).
+MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`.
 
 ## Source
 

@@ -76765,7 +76765,7 @@ DFFHQNx1 y3_reg_2_ ( .D ( n454 ) , .CK ( ZCTSNET_583 ) , .QN ( y3_2_ ) ) ;
 DFFHQNx1 y3_reg_1_ ( .D ( n453 ) , .CK ( ZCTSNET_569 ) , .QN ( y3_1_ ) ) ;
 DFFHQNx1 y3_reg_0_ ( .D ( n452 ) , .CK ( ZCTSNET_569 ) , .QN ( y3_0_ ) ) ;
 INVx1 RBINV_2 ( .A ( ZBUF_305_254 ) , .Y ( net_aps_2 ) ) ;
-MUX2x1 U2166 ( .A ( x2_1_ ) , .B ( ZBUF_362_212 ) , .S ( ZBUF_817_64 ) , 
+MUXI2x1 U2166 ( .A ( x2_1_ ) , .B ( ZBUF_362_212 ) , .S ( ZBUF_817_64 ) , 
     .Y ( n1772 ) ) ;
 NOR2x2 ctmTdsLR_1_42569 ( .A ( tmp_net24120 ) , .B ( tmp_net24121 ) , 
     .Y ( HFSNET_6652 ) ) ;
@@ -76781,33 +76781,33 @@ BUFx1 ZBUF_682_inst_121486 ( .A ( ZINV_1622_226 ) , .Y ( ZBUF_682_355 ) ) ;
 INVx2 HFSINV_524_18219 ( .A ( ropt_net_64187 ) , .Y ( HFSNET_4318 ) ) ;
 INVx1 RBINV_8 ( .A ( copt_gre_net_63305 ) , .Y ( net_aps_8 ) ) ;
 INVx1 RBINV_9 ( .A ( y6_88_ ) , .Y ( net_aps_9 ) ) ;
-MUX2x1 U2179 ( .A ( y2_0_ ) , .B ( y6_0_ ) , .S ( ZBUF_489_218 ) , 
+MUXI2x1 U2179 ( .A ( y2_0_ ) , .B ( y6_0_ ) , .S ( ZBUF_489_218 ) , 
     .Y ( n1776 ) ) ;
 INVx2 HFSINV_469_18396 ( .A ( n1776 ) , .Y ( HFSNET_4495 ) ) ;
 NOR4x1 ctmTdsLR_1_112166 ( .A ( k_30_ ) , .B ( k_21_ ) , .C ( k_28_ ) , 
     .D ( k_19_ ) , .Y ( tmp_net12856 ) ) ;
 BUFx2 gre_d_BUF_4_inst_123692 ( .A ( ins1_n231_CDR1 ) , 
     .Y ( gre_d_BUF_4_383 ) ) ;
-MUX2x1 U2183 ( .A ( y2_7_ ) , .B ( y6_7_ ) , .S ( ZBUF_978_218 ) , 
+MUXI2x1 U2183 ( .A ( y2_7_ ) , .B ( y6_7_ ) , .S ( ZBUF_978_218 ) , 
     .Y ( n1778 ) ) ;
 INVx3 HFSINV_439_18224 ( .A ( n1778 ) , .Y ( HFSNET_4323 ) ) ;
 INVx1 RBINV_10 ( .A ( y6_87_ ) , .Y ( net_aps_10 ) ) ;
-MUX2x1 U2186 ( .A ( y2_13_ ) , .B ( y6_13_ ) , .S ( ZBUF_1361_218 ) , 
+MUXI2x1 U2186 ( .A ( y2_13_ ) , .B ( y6_13_ ) , .S ( ZBUF_1361_218 ) , 
     .Y ( n1779 ) ) ;
 INVx3 HFSINV_302_18059 ( .A ( n1779 ) , .Y ( HFSNET_4158 ) ) ;
-MUX2x1 U2188 ( .A ( y2_11_ ) , .B ( y6_11_ ) , .S ( HFSNET_5007 ) , 
+MUXI2x1 U2188 ( .A ( y2_11_ ) , .B ( y6_11_ ) , .S ( HFSNET_5007 ) , 
     .Y ( n1780 ) ) ;
 INVx3 HFSINV_347_18227 ( .A ( n1780 ) , .Y ( HFSNET_4326 ) ) ;
-MUX2x1 U2190 ( .A ( ropt_net_65261 ) , .B ( ropt_net_64785 ) , 
+MUXI2x1 U2190 ( .A ( ropt_net_65261 ) , .B ( ropt_net_64785 ) , 
     .S ( HFSNET_5001 ) , .Y ( n1781 ) ) ;
 BUFx2 ZBUF_19_inst_44731 ( .A ( ZINV_285_118 ) , .Y ( ZBUF_19_266 ) ) ;
-MUX2x1 U2192 ( .A ( y2_143_ ) , .B ( y6_143_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2192 ( .A ( y2_143_ ) , .B ( y6_143_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1782 ) ) ;
 INVx1 ctmTdsLR_1_93373 ( .A ( tmp_net18899 ) , .Y ( tmp_net50942 ) ) ;
 INVx1 RBINV_11 ( .A ( ropt_net_64345 ) , .Y ( net_aps_11 ) ) ;
 INVx1 RBINV_12 ( .A ( gre_d_BUF_167_567 ) , .Y ( net_aps_12 ) ) ;
 INVx1 RBINV_13 ( .A ( ZBUF_193_16 ) , .Y ( net_aps_13 ) ) ;
-MUX2x1 U2197 ( .A ( ropt_net_65364 ) , .B ( ropt_net_64496 ) , 
+MUXI2x1 U2197 ( .A ( ropt_net_65364 ) , .B ( ropt_net_64496 ) , 
     .S ( HFSNET_5001 ) , .Y ( n1784 ) ) ;
 INVx2 HFSINV_583_18233 ( .A ( n1784 ) , .Y ( HFSNET_4332 ) ) ;
 INVx1 RBINV_14 ( .A ( y6_83_ ) , .Y ( net_aps_14 ) ) ;
@@ -76816,10 +76816,10 @@ NAND3x1 ctmTdsLR_1_68374 ( .A ( ins1_ins11_ins7_aa_28__aa_n8 ) ,
     .B ( ins1_ins11_ins7_aa_28__aa_n4 ) , .C ( net_aps_10147 ) , 
     .Y ( tmp_net38817 ) ) ;
 INVx3 HFSINV_423_17929 ( .A ( n1785 ) , .Y ( HFSNET_4028 ) ) ;
-MUX2x1 U2203 ( .A ( y2_139_ ) , .B ( ZBUF_409_58 ) , .S ( ZBUF_658_23 ) , 
+MUXI2x1 U2203 ( .A ( y2_139_ ) , .B ( ZBUF_409_58 ) , .S ( ZBUF_658_23 ) , 
     .Y ( n1786 ) ) ;
 BUFx3 ZBUF_278_inst_102546 ( .A ( x6_155_ ) , .Y ( ZBUF_278_141 ) ) ;
-MUX2x1 U2205 ( .A ( y6_87_ ) , .B ( y2_87_ ) , .S ( ZINV_564_23 ) , 
+MUXI2x1 U2205 ( .A ( y6_87_ ) , .B ( y2_87_ ) , .S ( ZINV_564_23 ) , 
     .Y ( n1787 ) ) ;
 INVx2 HFSINV_438_17983 ( .A ( n1787 ) , .Y ( HFSNET_4082 ) ) ;
 NAND2x1 ctmTdsLR_1_114136 ( .A ( copt_net_58037 ) , .B ( copt_net_58038 ) , 
@@ -76827,23 +76827,23 @@ NAND2x1 ctmTdsLR_1_114136 ( .A ( copt_net_58037 ) , .B ( copt_net_58038 ) ,
 XNOR2x1 ctmTdsLR_1_99043 ( .A ( ins1_ins11_ins5_ins1_w123_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w121_0_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a128_n2 ) ) ;
-MUX2x1 U2209 ( .A ( y2_141_ ) , .B ( y6_141_ ) , .S ( ZBUF_573_229 ) , 
+MUXI2x1 U2209 ( .A ( y2_141_ ) , .B ( y6_141_ ) , .S ( ZBUF_573_229 ) , 
     .Y ( n1789 ) ) ;
 INVx3 HFSINV_390_18235 ( .A ( ZBUF_9_53 ) , .Y ( HFSNET_4334 ) ) ;
 AOI22x1 ctmTdsLR_1_107464 ( .A ( HFSNET_4891 ) , .B ( gre_d_BUF_4_389 ) , 
     .C ( ZBUF_773_246 ) , .D ( x3_14_ ) , .Y ( n660 ) ) ;
 INVx4 ZINV_107_inst_45050 ( .A ( ZINV_479_227 ) , .Y ( ZINV_107_289 ) ) ;
-MUX2x1 U2213 ( .A ( y2_83_ ) , .B ( y6_83_ ) , .S ( ZBUF_65_11 ) , 
+MUXI2x1 U2213 ( .A ( y2_83_ ) , .B ( y6_83_ ) , .S ( ZBUF_65_11 ) , 
     .Y ( n1791 ) ) ;
 BUFx3 gre_d_BUF_474_inst_123731 ( .A ( y6_80_ ) , .Y ( gre_d_BUF_474_391 ) ) ;
-MUX2x1 U2215 ( .A ( y2_145_ ) , .B ( y6_145_ ) , .S ( ZINV_1029_287 ) , 
+MUXI2x1 U2215 ( .A ( y2_145_ ) , .B ( y6_145_ ) , .S ( ZINV_1029_287 ) , 
     .Y ( n1792 ) ) ;
 NAND2x2 ctmTdsLR_1_100790 ( .A ( tmp_net14845 ) , .B ( tmp_net14844 ) , 
     .Y ( ins1_ins11_ins4_ins1_a134_n15 ) ) ;
-MUX2x1 U2217 ( .A ( y2_91_ ) , .B ( ropt_net_65150 ) , .S ( HFSNET_5001 ) , 
+MUXI2x1 U2217 ( .A ( y2_91_ ) , .B ( ropt_net_65150 ) , .S ( HFSNET_5001 ) , 
     .Y ( n1793 ) ) ;
 INVx2 HFSINV_599_18238 ( .A ( n1793 ) , .Y ( HFSNET_4337 ) ) ;
-MUX2x1 U2219 ( .A ( y2_137_ ) , .B ( y6_137_ ) , .S ( ZBUF_99_615 ) , 
+MUXI2x1 U2219 ( .A ( y2_137_ ) , .B ( y6_137_ ) , .S ( ZBUF_99_615 ) , 
     .Y ( n1794 ) ) ;
 INVx1 ctmTdsLR_1_93804 ( .A ( ZBUF_1018_2 ) , .Y ( tmp_net51240 ) ) ;
 INVx1 RBINV_16 ( .A ( gre_d_BUF_1030_431 ) , .Y ( net_aps_16 ) ) ;
@@ -76851,7 +76851,7 @@ AOI22x1 ctmTdsLR_1_107714 ( .A ( HFSNET_4881 ) , .B ( y2_158_ ) ,
     .C ( HFSNET_4922 ) , .D ( y3_158_ ) , .Y ( n610 ) ) ;
 BUFx1 copt_h_inst_121487 ( .A ( copt_net_61225 ) , .Y ( copt_net_61223 ) ) ;
 INVx1 RBINV_17 ( .A ( gre_d_BUF_474_391 ) , .Y ( net_aps_17 ) ) ;
-MUX2x1 U2225 ( .A ( y2_121_ ) , .B ( gre_d_BUF_718_537 ) , 
+MUXI2x1 U2225 ( .A ( y2_121_ ) , .B ( gre_d_BUF_718_537 ) , 
     .S ( ZINV_3602_292 ) , .Y ( n1796 ) ) ;
 NOR2x1 ctmTdsLR_2_42570 ( .A ( tmp_net24034 ) , .B ( HFSNET_5705 ) , 
     .Y ( tmp_net24120 ) ) ;
@@ -76859,23 +76859,23 @@ INVx2 ctmTdsLR_1_114800 ( .A ( ins1_use1 ) , .Y ( net_aps_785 ) ) ;
 XOR2x1 ctmTdsLR_1_104152 ( .A ( ins1_ins10_ins2_ins1_a764_n10 ) , 
     .B ( ins1_ins10_ins2_ins1_w761_0_ ) , 
     .Y ( ins1_ins10_ins2_ins1_a766_n8 ) ) ;
-MUX2x1 U2229 ( .A ( y2_135_ ) , .B ( gre_d_BUF_792_410 ) , 
+MUXI2x1 U2229 ( .A ( y2_135_ ) , .B ( gre_d_BUF_792_410 ) , 
     .S ( ZBUF_573_229 ) , .Y ( n1798 ) ) ;
 INVx2 HFSINV_278_18249 ( .A ( gre_d_BUF_123_579 ) , .Y ( HFSNET_4348 ) ) ;
 OR3x1 ctmTdsLR_2_114137 ( .A ( tmp_net51759 ) , .B ( copt_net_58036 ) , 
     .C ( tmp_net16962 ) , .Y ( copt_net_58037 ) ) ;
 INVx2 HFSINV_393_18062 ( .A ( n1799 ) , .Y ( HFSNET_4161 ) ) ;
-MUX2x1 U2233 ( .A ( y2_125_ ) , .B ( y6_125_ ) , .S ( HFSNET_5006 ) , 
+MUXI2x1 U2233 ( .A ( y2_125_ ) , .B ( y6_125_ ) , .S ( HFSNET_5006 ) , 
     .Y ( n1800 ) ) ;
 INVx2 HFSINV_587_18252 ( .A ( n1800 ) , .Y ( HFSNET_4351 ) ) ;
-MUX2x1 U2235 ( .A ( y2_77_ ) , .B ( copt_gre_net_63444 ) , 
+MUXI2x1 U2235 ( .A ( y2_77_ ) , .B ( copt_gre_net_63444 ) , 
     .S ( HFSNET_5001 ) , .Y ( n1801 ) ) ;
 INVx3 HFSINV_367_18255 ( .A ( ZBUF_57_26 ) , .Y ( HFSNET_4354 ) ) ;
-MUX2x1 U2237 ( .A ( y2_75_ ) , .B ( y6_75_ ) , .S ( ZBUF_306_23 ) , 
+MUXI2x1 U2237 ( .A ( y2_75_ ) , .B ( y6_75_ ) , .S ( ZBUF_306_23 ) , 
     .Y ( n1802 ) ) ;
 BUFx1 ZBUF_381_inst_95388 ( .A ( ins1_ins11_ins4_z3_87_ ) , 
     .Y ( ZBUF_381_86 ) ) ;
-MUX2x1 U2239 ( .A ( y2_127_ ) , .B ( ropt_net_65447 ) , .S ( ZINV_4215_292 ) , 
+MUXI2x1 U2239 ( .A ( y2_127_ ) , .B ( ropt_net_65447 ) , .S ( ZINV_4215_292 ) , 
     .Y ( n1803 ) ) ;
 BUFx2 ZBUF_1411_inst_44734 ( .A ( HFSNET_5092 ) , .Y ( ZBUF_1411_266 ) ) ;
 OAI21x1 ctmTdsLR_1_105148 ( .A ( HFSNET_6669 ) , 
@@ -76894,55 +76894,55 @@ OAI21x1 ctmTdsLR_1_102338 ( .A ( tmp_net22355 ) , .B ( tmp_net22354 ) ,
 INVx1 ctmTdsLR_1_74729 ( .A ( HFSNET_6117 ) , .Y ( tmp_net42907 ) ) ;
 INVx3 HFSINV_162_18267 ( .A ( ZBUF_32_262 ) , .Y ( HFSNET_4366 ) ) ;
 INVx1 RBINV_18 ( .A ( y6_79_ ) , .Y ( net_aps_18 ) ) ;
-MUX2x1 U2250 ( .A ( y2_69_ ) , .B ( y6_69_ ) , .S ( ZBUF_306_23 ) , 
+MUXI2x1 U2250 ( .A ( y2_69_ ) , .B ( y6_69_ ) , .S ( ZBUF_306_23 ) , 
     .Y ( n1809 ) ) ;
 INVx2 ZINV_920_inst_44735 ( .A ( HFSNET_5087 ) , .Y ( ZINV_920_266 ) ) ;
-MUX2x1 U2252 ( .A ( y2_67_ ) , .B ( gre_d_BUF_607_544 ) , .S ( ZBUF_57_23 ) , 
+MUXI2x1 U2252 ( .A ( y2_67_ ) , .B ( gre_d_BUF_607_544 ) , .S ( ZBUF_57_23 ) , 
     .Y ( n1810 ) ) ;
 OAI21x1 ctmTdsLR_1_119860 ( .A ( ins1_ins10_ins1_ins2_f_label_144__m_n6 ) , 
     .B ( ZBUF_1356_228 ) , .C ( HFSNET_6532 ) , .Y ( tmp_net60626 ) ) ;
-MUX2x1 U2254 ( .A ( y2_65_ ) , .B ( y6_65_ ) , .S ( ZBUF_306_23 ) , 
+MUXI2x1 U2254 ( .A ( y2_65_ ) , .B ( y6_65_ ) , .S ( ZBUF_306_23 ) , 
     .Y ( n1811 ) ) ;
 INVx1 ctmTdsLR_1_28417 ( .A ( net_aps_8676 ) , .Y ( tmp_net15617 ) ) ;
-MUX2x1 U2256 ( .A ( y2_131_ ) , .B ( ropt_net_64199 ) , .S ( ZINV_1029_287 ) , 
+MUXI2x1 U2256 ( .A ( y2_131_ ) , .B ( ropt_net_64199 ) , .S ( ZINV_1029_287 ) , 
     .Y ( n1812 ) ) ;
 INVx2 HFSINV_207_18275 ( .A ( n1812 ) , .Y ( HFSNET_4374 ) ) ;
-MUX2x1 U2258 ( .A ( y2_63_ ) , .B ( gre_d_BUF_683_386 ) , 
+MUXI2x1 U2258 ( .A ( y2_63_ ) , .B ( gre_d_BUF_683_386 ) , 
     .S ( ZINV_1029_287 ) , .Y ( n1813 ) ) ;
 INVx3 HFSINV_199_18064 ( .A ( n1813 ) , .Y ( HFSNET_4163 ) ) ;
 INVx1 RBINV_19 ( .A ( ZBUF_479_87 ) , .Y ( net_aps_19 ) ) ;
 INVx1 RBINV_20 ( .A ( copt_gre_net_63443 ) , .Y ( net_aps_20 ) ) ;
-MUX2x1 U2262 ( .A ( y2_57_ ) , .B ( ZBUF_271_244 ) , .S ( ZINV_1029_287 ) , 
+MUXI2x1 U2262 ( .A ( y2_57_ ) , .B ( ZBUF_271_244 ) , .S ( ZINV_1029_287 ) , 
     .Y ( n1814 ) ) ;
 BUFx5 ctmTdsLR_1_42391 ( .A ( gre_BUF_78_527 ) , .Y ( ZBUF_32_47 ) ) ;
-MUX2x1 U2264 ( .A ( y2_147_ ) , .B ( ZBUF_407_195 ) , .S ( ZBUF_978_218 ) , 
+MUXI2x1 U2264 ( .A ( y2_147_ ) , .B ( ZBUF_407_195 ) , .S ( ZBUF_978_218 ) , 
     .Y ( n1815 ) ) ;
 INVx3 ZINV_1195_inst_44736 ( .A ( ZINV_1289_266 ) , .Y ( ZINV_1195_266 ) ) ;
-MUX2x1 U2266 ( .A ( y2_157_ ) , .B ( y6_157_ ) , .S ( HFSNET_5012 ) , 
+MUXI2x1 U2266 ( .A ( y2_157_ ) , .B ( y6_157_ ) , .S ( HFSNET_5012 ) , 
     .Y ( n1816 ) ) ;
 INVx3 HFSINV_251_17947 ( .A ( n1816 ) , .Y ( HFSNET_4046 ) ) ;
-MUX2x1 U2268 ( .A ( y2_19_ ) , .B ( y6_19_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2268 ( .A ( y2_19_ ) , .B ( y6_19_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1817 ) ) ;
 AOI221x1 ctmTdsLR_1_106706 ( .A ( ins1_ins11_v1_27_ ) , .B ( HFSNET_6853 ) , 
     .C ( ins1_ins11_ins3_S2_27_ ) , .D ( HFSNET_6237 ) , .E ( tmp_net31269 ) , 
     .Y ( ins1_ins11_ins3_n1303 ) ) ;
-MUX2x1 U2270 ( .A ( y2_149_ ) , .B ( y6_149_ ) , .S ( ZBUF_489_218 ) , 
+MUXI2x1 U2270 ( .A ( y2_149_ ) , .B ( y6_149_ ) , .S ( ZBUF_489_218 ) , 
     .Y ( n1818 ) ) ;
 INVx2 HFSINV_417_17949 ( .A ( n1818 ) , .Y ( HFSNET_4048 ) ) ;
-MUX2x1 U2272 ( .A ( y2_17_ ) , .B ( y6_17_ ) , .S ( ZINV_3602_292 ) , 
+MUXI2x1 U2272 ( .A ( y2_17_ ) , .B ( y6_17_ ) , .S ( ZINV_3602_292 ) , 
     .Y ( n1819 ) ) ;
 BUFx1 ZCTSBUF_65244_96388 ( .A ( ZCTSNET_334 ) , .Y ( ZCTSNET_322 ) ) ;
-MUX2x1 U2274 ( .A ( y2_115_ ) , .B ( ZBUF_484_241 ) , .S ( ZINV_418_23 ) , 
+MUXI2x1 U2274 ( .A ( y2_115_ ) , .B ( ZBUF_484_241 ) , .S ( ZINV_418_23 ) , 
     .Y ( n1820 ) ) ;
 INVx3 HFSINV_198_17951 ( .A ( n1820 ) , .Y ( HFSNET_4050 ) ) ;
 XNOR2x1 ctmTdsLR_1_104671 ( .A ( ins1_ins11_ins4_ins1_w929_0_ ) , 
     .B ( HFSNET_1868 ) , .Y ( ins1_ins11_ins4_ins1_a934_n8 ) ) ;
 INVx3 ZINV_375_inst_44276 ( .A ( ZBUF_595_249 ) , .Y ( ZINV_375_249 ) ) ;
 INVx1 RBINV_21 ( .A ( copt_gre_net_63487 ) , .Y ( net_aps_21 ) ) ;
-MUX2x1 U2279 ( .A ( y2_27_ ) , .B ( y6_27_ ) , .S ( ZBUF_765_68 ) , 
+MUXI2x1 U2279 ( .A ( y2_27_ ) , .B ( y6_27_ ) , .S ( ZBUF_765_68 ) , 
     .Y ( n1822 ) ) ;
 INVx2 HFSINV_555_18286 ( .A ( ropt_net_64185 ) , .Y ( HFSNET_4385 ) ) ;
-MUX2x1 U2281 ( .A ( y2_5_ ) , .B ( y6_5_ ) , .S ( ZBUF_765_68 ) , 
+MUXI2x1 U2281 ( .A ( y2_5_ ) , .B ( y6_5_ ) , .S ( ZBUF_765_68 ) , 
     .Y ( n1823 ) ) ;
 INVx2 ZINV_1289_inst_44738 ( .A ( HFSNET_5087 ) , .Y ( ZINV_1289_266 ) ) ;
 INVx1 RBINV_22 ( .A ( y6_75_ ) , .Y ( net_aps_22 ) ) ;
@@ -76950,7 +76950,7 @@ NAND3x1 ctmTdsLR_1_111425 ( .A ( copt_net_56911 ) , .B ( copt_net_56912 ) ,
     .C ( copt_net_56913 ) , .Y ( tmp_net11796 ) ) ;
 NOR4x1 ctmTdsLR_2_111426 ( .A ( k_42_ ) , .B ( k_39_ ) , .C ( k_33_ ) , 
     .D ( k_15_ ) , .Y ( copt_net_56911 ) ) ;
-MUX2x1 U2286 ( .A ( y2_153_ ) , .B ( ZBUF_155_129 ) , .S ( ZBUF_293_218 ) , 
+MUXI2x1 U2286 ( .A ( y2_153_ ) , .B ( ZBUF_155_129 ) , .S ( ZBUF_293_218 ) , 
     .Y ( n1825 ) ) ;
 AOI221x1 ctmTdsLR_1_91940 ( .A ( HFSNET_6618 ) , 
     .B ( ins1_ins11_ins3_ins1_f_label_192__m_n5 ) , .C ( ZBUF_365_4 ) , 
@@ -76960,67 +76960,67 @@ NOR2x1 ctmTdsLR_1_79980 ( .A ( net_aps_8151 ) , .B ( net_aps_8152 ) ,
 NAND3x1 ctmTdsLR_2_93805 ( .A ( ins1_ins11_ins3_R_192_ ) , 
     .B ( tmp_net51240 ) , .C ( tmp_net50232 ) , 
     .Y ( ins1_ins11_ins3_ins1_f_label_192__m_n5 ) ) ;
-MUX2x1 U2290 ( .A ( y2_61_ ) , .B ( y6_61_ ) , .S ( ZBUF_285_23 ) , 
+MUXI2x1 U2290 ( .A ( y2_61_ ) , .B ( y6_61_ ) , .S ( ZBUF_285_23 ) , 
     .Y ( n1827 ) ) ;
 INVx1 ctmTdsLR_2_28418 ( .A ( net_aps_8382 ) , .Y ( tmp_net15618 ) ) ;
-MUX2x1 U2292 ( .A ( y2_15_ ) , .B ( y6_15_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2292 ( .A ( y2_15_ ) , .B ( y6_15_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1828 ) ) ;
 AOI222x1 ctmTdsLR_1_120383 ( .A ( ZINV_2074_278 ) , .B ( x7_13_ ) , 
     .C ( ZBUF_374_303 ) , .D ( HFSNET_5858 ) , .E ( HFSNET_6427 ) , 
     .F ( x1_13_ ) , .Y ( n1341 ) ) ;
 INVx1 RBINV_23 ( .A ( y6_74_ ) , .Y ( net_aps_23 ) ) ;
-MUX2x1 U2295 ( .A ( y2_39_ ) , .B ( y6_39_ ) , .S ( ZBUF_5_45 ) , 
+MUXI2x1 U2295 ( .A ( y2_39_ ) , .B ( y6_39_ ) , .S ( ZBUF_5_45 ) , 
     .Y ( n1830 ) ) ;
 OAI21x1 ctmTdsLR_3_28419 ( .A ( ins1_ins11_ins5_z1_26_ ) , 
     .B ( tmp_net15617 ) , .C ( tmp_net15618 ) , .Y ( tmp_net12766 ) ) ;
-MUX2x1 U2297 ( .A ( y2_25_ ) , .B ( y6_25_ ) , .S ( HFSNET_5006 ) , 
+MUXI2x1 U2297 ( .A ( y2_25_ ) , .B ( y6_25_ ) , .S ( HFSNET_5006 ) , 
     .Y ( n1831 ) ) ;
 BUFx3 ZBUF_1312_inst_45445 ( .A ( HFSNET_5274 ) , .Y ( ZBUF_1312_323 ) ) ;
-MUX2x1 U2299 ( .A ( y2_41_ ) , .B ( y6_41_ ) , .S ( ZINV_2030_292 ) , 
+MUXI2x1 U2299 ( .A ( y2_41_ ) , .B ( y6_41_ ) , .S ( ZINV_2030_292 ) , 
     .Y ( n1832 ) ) ;
 INVx4 HFSINV_379_18296 ( .A ( gre_d_BUF_106_447 ) , .Y ( HFSNET_4395 ) ) ;
-MUX2x1 U2301 ( .A ( y2_21_ ) , .B ( y6_21_ ) , .S ( HFSNET_5006 ) , 
+MUXI2x1 U2301 ( .A ( y2_21_ ) , .B ( y6_21_ ) , .S ( HFSNET_5006 ) , 
     .Y ( n1833 ) ) ;
 AOI21x1 ctmTdsLR_2_108913 ( .A ( copt_net_55830 ) , 
     .B ( ins1_ins10_ins2_ins1_a884_n9 ) , .C ( copt_net_55831 ) , 
     .Y ( ins1_ins10_ins2_ins1_w883_0_ ) ) ;
-MUX2x1 U2303 ( .A ( y2_59_ ) , .B ( y6_59_ ) , .S ( HFSNET_5006 ) , 
+MUXI2x1 U2303 ( .A ( y2_59_ ) , .B ( y6_59_ ) , .S ( HFSNET_5006 ) , 
     .Y ( n1834 ) ) ;
 BUFx5 ZBUF_1155_inst_45446 ( .A ( HFSNET_5274 ) , .Y ( ZBUF_1155_323 ) ) ;
-MUX2x1 U2305 ( .A ( y2_117_ ) , .B ( y6_117_ ) , .S ( ZBUF_120_68 ) , 
+MUXI2x1 U2305 ( .A ( y2_117_ ) , .B ( y6_117_ ) , .S ( ZBUF_120_68 ) , 
     .Y ( n1835 ) ) ;
 OR2x1 ctmTdsLR_1_45977 ( .A ( tmp_net23121 ) , .B ( tmp_net23122 ) , 
     .Y ( net_aps_7292 ) ) ;
-MUX2x1 U2307 ( .A ( y2_155_ ) , .B ( y6_155_ ) , .S ( ZBUF_573_229 ) , 
+MUXI2x1 U2307 ( .A ( y2_155_ ) , .B ( y6_155_ ) , .S ( ZBUF_573_229 ) , 
     .Y ( n1836 ) ) ;
 INVx2 HFSINV_490_18076 ( .A ( n1836 ) , .Y ( HFSNET_4175 ) ) ;
-MUX2x1 U2309 ( .A ( y2_55_ ) , .B ( y6_55_ ) , .S ( ZBUF_1361_218 ) , 
+MUXI2x1 U2309 ( .A ( y2_55_ ) , .B ( y6_55_ ) , .S ( ZBUF_1361_218 ) , 
     .Y ( n1837 ) ) ;
 INVx2 HFSINV_484_18303 ( .A ( n1837 ) , .Y ( HFSNET_4402 ) ) ;
-MUX2x1 U2311 ( .A ( y2_47_ ) , .B ( gre_d_BUF_505_446 ) , 
+MUXI2x1 U2311 ( .A ( y2_47_ ) , .B ( gre_d_BUF_505_446 ) , 
     .S ( ZINV_1061_292 ) , .Y ( n1838 ) ) ;
 NAND2x1 ctmTdsLR_1_64499 ( .A ( ZBUF_626_213 ) , 
     .B ( ins1_ins10_ins1_R_112_ ) , .Y ( tmp_net36253 ) ) ;
-MUX2x1 U2313 ( .A ( y2_169_ ) , .B ( y6_169_ ) , .S ( ZBUF_306_23 ) , 
+MUXI2x1 U2313 ( .A ( y2_169_ ) , .B ( y6_169_ ) , .S ( ZBUF_306_23 ) , 
     .Y ( n1839 ) ) ;
 OAI22x1 ctmTdsLR_1_45520 ( .A ( net_aps_174 ) , .B ( ZINV_241_264 ) , 
     .C ( ZBUF_509_264 ) , .D ( x6_117_ ) , .Y ( tmp_net24259 ) ) ;
 BUFx3 ctmTdsLR_1_111156 ( .A ( HFSNET_4933 ) , .Y ( HFSNET_4928 ) ) ;
 NOR4x1 ctmTdsLR_3_111427 ( .A ( k_16_ ) , .B ( k_38_ ) , .C ( k_36_ ) , 
     .D ( k_34_ ) , .Y ( copt_net_56912 ) ) ;
-MUX2x1 U2317 ( .A ( y2_167_ ) , .B ( y6_167_ ) , .S ( ZBUF_489_218 ) , 
+MUXI2x1 U2317 ( .A ( y2_167_ ) , .B ( y6_167_ ) , .S ( ZBUF_489_218 ) , 
     .Y ( n1841 ) ) ;
 INVx3 HFSINV_329_17963 ( .A ( ZBUF_39_87 ) , .Y ( HFSNET_4062 ) ) ;
-MUX2x1 U2319 ( .A ( y2_51_ ) , .B ( ZBUF_484_211 ) , .S ( ZBUF_1361_218 ) , 
+MUXI2x1 U2319 ( .A ( y2_51_ ) , .B ( ZBUF_484_211 ) , .S ( ZBUF_1361_218 ) , 
     .Y ( n1842 ) ) ;
 BUFx3 ZBUF_378_inst_45447 ( .A ( HFSNET_5274 ) , .Y ( ZBUF_378_323 ) ) ;
-MUX2x1 U2321 ( .A ( y2_29_ ) , .B ( ropt_net_64307 ) , .S ( ZINV_2030_292 ) , 
+MUXI2x1 U2321 ( .A ( y2_29_ ) , .B ( ropt_net_64307 ) , .S ( ZINV_2030_292 ) , 
     .Y ( n1843 ) ) ;
 BUFx1 copt_h_inst_121488 ( .A ( ins1_ins10_ins7_reg2 ) , 
     .Y ( copt_net_61224 ) ) ;
-MUX2x1 U2323 ( .A ( y2_159_ ) , .B ( y6_159_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2323 ( .A ( y2_159_ ) , .B ( y6_159_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1844 ) ) ;
-MUX2x1 ctmTdsLR_1_79054 ( .A ( ins1_ins10_ins1_S_3_ ) , .B ( HFSNET_814 ) , 
+MUXI2x1 ctmTdsLR_1_79054 ( .A ( ins1_ins10_ins1_S_3_ ) , .B ( HFSNET_814 ) , 
     .S ( ZINV_264_311 ) , .Y ( tmp_net35342 ) ) ;
 INVx1 ctmTdsLR_1_94386 ( .A ( ins1_ins11_ins3_ins1_label_192__s1_m1_n8 ) , 
     .Y ( tmp_net51662 ) ) ;
@@ -77028,50 +77028,50 @@ NAND2x1 ctmTdsLR_2_107467 ( .A ( ZBUF_5_17 ) , .B ( ins1_ins10_ins1_R_3_ ) ,
     .Y ( copt_net_55358 ) ) ;
 INVx1 ctmTdsLR_1_92528 ( .A ( ZBUF_462_28 ) , .Y ( tmp_net50454 ) ) ;
 INVx3 HFSINV_454_18079 ( .A ( ZBUF_32_263 ) , .Y ( HFSNET_4178 ) ) ;
-MUX2x1 U2329 ( .A ( y2_33_ ) , .B ( y6_33_ ) , .S ( ZBUF_285_23 ) , 
+MUXI2x1 U2329 ( .A ( y2_33_ ) , .B ( y6_33_ ) , .S ( ZBUF_285_23 ) , 
     .Y ( n1847 ) ) ;
 INVx3 HFSINV_428_18081 ( .A ( n1847 ) , .Y ( HFSNET_4180 ) ) ;
-MUX2x1 U2331 ( .A ( y6_35_ ) , .B ( y2_35_ ) , .S ( ZBUF_57_50 ) , 
+MUXI2x1 U2331 ( .A ( y6_35_ ) , .B ( y2_35_ ) , .S ( ZBUF_57_50 ) , 
     .Y ( n1848 ) ) ;
 INVx3 HFSINV_361_18318 ( .A ( n1848 ) , .Y ( HFSNET_4417 ) ) ;
-MUX2x1 U2333 ( .A ( y2_23_ ) , .B ( y6_23_ ) , .S ( ZINV_4215_292 ) , 
+MUXI2x1 U2333 ( .A ( y2_23_ ) , .B ( y6_23_ ) , .S ( ZINV_4215_292 ) , 
     .Y ( n1849 ) ) ;
 INVx1 ctmTdsLR_1_79055 ( .A ( HFSNET_2806 ) , .Y ( tmp_net45693 ) ) ;
 OAI22x1 ctmTdsLR_1_99029 ( .A ( tmp_net25449 ) , .B ( HFSNET_2266 ) , 
     .C ( HFSNET_2267 ) , .D ( HFSNET_3254 ) , .Y ( tmp_net11704 ) ) ;
 INVx3 HFSINV_242_17967 ( .A ( n1850 ) , .Y ( HFSNET_4066 ) ) ;
 INVx1 RBINV_24 ( .A ( y6_73_ ) , .Y ( net_aps_24 ) ) ;
-MUX2x1 U2338 ( .A ( y2_111_ ) , .B ( gre_d_BUF_951_427 ) , 
+MUXI2x1 U2338 ( .A ( y2_111_ ) , .B ( gre_d_BUF_951_427 ) , 
     .S ( HFSNET_5006 ) , .Y ( n1852 ) ) ;
 NOR3x1 ctmTdsLR_3_38242 ( .A ( net_aps_4391 ) , .B ( HFSNET_6075 ) , 
     .C ( ZBUF_594_262 ) , .Y ( tmp_net21209 ) ) ;
 NOR2x1 ctmTdsLR_2_102343 ( .A ( tmp_net48786 ) , .B ( tmp_net48787 ) , 
     .Y ( ZINV_11_284 ) ) ;
 BUFx1 ctmTdsLR_2_109561 ( .A ( HFSNET_4932 ) , .Y ( HFSNET_4921 ) ) ;
-MUX2x1 U2342 ( .A ( y2_165_ ) , .B ( y6_165_ ) , .S ( ZBUF_293_218 ) , 
+MUXI2x1 U2342 ( .A ( y2_165_ ) , .B ( y6_165_ ) , .S ( ZBUF_293_218 ) , 
     .Y ( n1854 ) ) ;
 INVx2 HFSINV_205_17971 ( .A ( n1854 ) , .Y ( HFSNET_4070 ) ) ;
 AOI22x1 ctmTdsLR_1_107716 ( .A ( HFSNET_4899 ) , .B ( ZBUF_32_258 ) , 
     .C ( ZINV_665_321 ) , .D ( x3_175_ ) , .Y ( n821 ) ) ;
 INVx1 ctmTdsLR_1_28420 ( .A ( ins1_ins10_v3_159_ ) , .Y ( tmp_net15619 ) ) ;
-MUX2x1 U2346 ( .A ( y2_45_ ) , .B ( y6_45_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2346 ( .A ( y2_45_ ) , .B ( y6_45_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1856 ) ) ;
 OAI31x1 ctmTdsLR_1_119520 ( .A ( net_aps_5564 ) , .B ( ZINV_1069_240 ) , 
     .C ( ZBUF_353_281 ) , .D ( HFSNET_6634 ) , .Y ( tmp_net37275 ) ) ;
-MUX2x1 U2348 ( .A ( y2_113_ ) , .B ( ropt_net_64487 ) , .S ( HFSNET_5001 ) , 
+MUXI2x1 U2348 ( .A ( y2_113_ ) , .B ( ropt_net_64487 ) , .S ( HFSNET_5001 ) , 
     .Y ( n1857 ) ) ;
 BUFx1 ZBUF_57_inst_45052 ( .A ( ZBUF_1249_227 ) , .Y ( ZBUF_57_289 ) ) ;
-MUX2x1 U2350 ( .A ( y2_101_ ) , .B ( y6_101_ ) , .S ( ZINV_418_23 ) , 
+MUXI2x1 U2350 ( .A ( y2_101_ ) , .B ( y6_101_ ) , .S ( ZINV_418_23 ) , 
     .Y ( n1858 ) ) ;
 INVx2 HFSINV_413_18326 ( .A ( n1858 ) , .Y ( HFSNET_4425 ) ) ;
-MUX2x1 U2352 ( .A ( y2_107_ ) , .B ( gre_d_BUF_969_466 ) , 
+MUXI2x1 U2352 ( .A ( y2_107_ ) , .B ( gre_d_BUF_969_466 ) , 
     .S ( ZINV_1061_292 ) , .Y ( n1859 ) ) ;
 XOR2x1 ctmTdsLR_1_79981 ( .A ( ins1_ins10_ins1_V_51_ ) , 
     .B ( ins1_ins10_ins1_V_50_ ) , .Y ( tmp_net45033 ) ) ;
 AOI22x1 ctmTdsLR_1_107235 ( .A ( HFSNET_6191 ) , .B ( ins1_ins10_ins1_R_2_ ) , 
     .C ( ins1_ins10_ins1_S_2_ ) , .D ( ZBUF_5_17 ) , .Y ( tmp_net38699 ) ) ;
 INVx2 HFSINV_484_18330 ( .A ( n1860 ) , .Y ( HFSNET_4429 ) ) ;
-MUX2x1 U2356 ( .A ( y2_103_ ) , .B ( y6_103_ ) , .S ( HFSNET_5001 ) , 
+MUXI2x1 U2356 ( .A ( y2_103_ ) , .B ( y6_103_ ) , .S ( HFSNET_5001 ) , 
     .Y ( n1861 ) ) ;
 INVx3 HFSINV_324_17973 ( .A ( n1861 ) , .Y ( HFSNET_4072 ) ) ;
 INVx1 ctmTdsLR_1_49777 ( .A ( net_aps_8367 ) , .Y ( tmp_net26716 ) ) ;
@@ -77084,31 +77084,31 @@ NAND4x1 ctmTdsLR_1_100784 ( .A ( ins1_ins11_ins4_ins2_aa_40__aa_n8 ) ,
     .Y ( ins1_ins11_ins4_n965 ) ) ;
 NAND3x2 ctmTdsLR_1_115177 ( .A ( tmp_net61133 ) , .B ( copt_net_58539 ) , 
     .C ( copt_net_58540 ) , .Y ( tmp_net14882 ) ) ;
-MUX2x1 U2364 ( .A ( y2_98_ ) , .B ( y6_98_ ) , .S ( ZINV_418_23 ) , 
+MUXI2x1 U2364 ( .A ( y2_98_ ) , .B ( y6_98_ ) , .S ( ZINV_418_23 ) , 
     .Y ( n1865 ) ) ;
 INVx2 HFSINV_346_18421 ( .A ( n1865 ) , .Y ( HFSNET_4520 ) ) ;
-MUX2x1 U2366 ( .A ( x2_98_ ) , .B ( x6_98_ ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2366 ( .A ( x2_98_ ) , .B ( x6_98_ ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1866 ) ) ;
 INVx2 HFSINV_339_17989 ( .A ( n1866 ) , .Y ( HFSNET_4088 ) ) ;
-MUX2x1 U2368 ( .A ( x2_99_ ) , .B ( x6_99_ ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2368 ( .A ( x2_99_ ) , .B ( x6_99_ ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1867 ) ) ;
 INVx1 ctmTdsLR_3_114138 ( .A ( gre_d_BUF_461_393 ) , .Y ( copt_net_58036 ) ) ;
 NAND2x1 ctmTdsLR_1_63471 ( .A ( HFSNET_6331 ) , .B ( ZBUF_412_108 ) , 
     .Y ( tmp_net35591 ) ) ;
 BUFx1 ctmTdsLR_1_27102 ( .A ( ZBUF_66_76 ) , .Y ( HFSNET_5898 ) ) ;
-MUX2x1 U2372 ( .A ( x2_3_ ) , .B ( x6_3_ ) , .S ( ZINV_698_50 ) , 
+MUXI2x1 U2372 ( .A ( x2_3_ ) , .B ( x6_3_ ) , .S ( ZINV_698_50 ) , 
     .Y ( n1869 ) ) ;
 INVx1 HFSINV_308_17793 ( .A ( n1869 ) , .Y ( HFSNET_3892 ) ) ;
-MUX2x1 U2374 ( .A ( y2_2_ ) , .B ( y6_2_ ) , .S ( ZBUF_1238_218 ) , 
+MUXI2x1 U2374 ( .A ( y2_2_ ) , .B ( y6_2_ ) , .S ( ZBUF_1238_218 ) , 
     .Y ( n1870 ) ) ;
 INVx3 HFSINV_617_18451 ( .A ( n1870 ) , .Y ( HFSNET_4550 ) ) ;
-MUX2x1 U2376 ( .A ( y2_12_ ) , .B ( ropt_net_64100 ) , .S ( ZBUF_1238_218 ) , 
+MUXI2x1 U2376 ( .A ( y2_12_ ) , .B ( ropt_net_64100 ) , .S ( ZBUF_1238_218 ) , 
     .Y ( n1871 ) ) ;
 INVx1 ZINV_449_inst_44277 ( .A ( ZBUF_595_249 ) , .Y ( ZINV_449_249 ) ) ;
 OR2x1 ctmTdsLR_1_117240 ( .A ( tmp_net14726 ) , .B ( tmp_net14727 ) , 
     .Y ( tmp_net24129 ) ) ;
 BUFx1 ctmTdsLR_1_27103 ( .A ( ZBUF_124_18 ) , .Y ( HFSNET_6379 ) ) ;
-MUX2x1 U2380 ( .A ( x2_11_ ) , .B ( x6_11_ ) , .S ( HFSNET_5032 ) , 
+MUXI2x1 U2380 ( .A ( x2_11_ ) , .B ( x6_11_ ) , .S ( HFSNET_5032 ) , 
     .Y ( n1873 ) ) ;
 INVx1 HFSINV_174_17795 ( .A ( n1873 ) , .Y ( HFSNET_3894 ) ) ;
 INVx1 ctmTdsLR_1_52429 ( .A ( ZBUF_2082_278 ) , .Y ( tmp_net28378 ) ) ;
@@ -77122,26 +77122,26 @@ OAI31x1 ctmTdsLR_1_83390 ( .A ( net_aps_5803 ) ,
     .B ( ins1_ins11_ins3_R_93_ ) , .C ( ZBUF_1569_259 ) , .D ( HFSNET_6698 ) , 
     .Y ( tmp_net27647 ) ) ;
 INVx1 ctmTdsLR_1_27104 ( .A ( HFSNET_5938 ) , .Y ( tmp_net14736 ) ) ;
-MUX2x1 U2390 ( .A ( ZBUF_374_303 ) , .B ( x2_13_ ) , .S ( ropt_net_65362 ) , 
+MUXI2x1 U2390 ( .A ( ZBUF_374_303 ) , .B ( x2_13_ ) , .S ( ropt_net_65362 ) , 
     .Y ( n1878 ) ) ;
 INVx3 HFSINV_474_17798 ( .A ( n1878 ) , .Y ( HFSNET_3897 ) ) ;
-MUX2x1 U2392 ( .A ( x2_8_ ) , .B ( x6_8_ ) , .S ( HFSNET_5032 ) , 
+MUXI2x1 U2392 ( .A ( x2_8_ ) , .B ( x6_8_ ) , .S ( HFSNET_5032 ) , 
     .Y ( n1879 ) ) ;
 BUFx2 ZBUF_109_inst_43818 ( .A ( ins1_ins11_ins5_y_1_ ) , 
     .Y ( ZBUF_109_227 ) ) ;
-MUX2x1 U2394 ( .A ( x2_9_ ) , .B ( x6_9_ ) , .S ( HFSNET_5032 ) , 
+MUXI2x1 U2394 ( .A ( x2_9_ ) , .B ( x6_9_ ) , .S ( HFSNET_5032 ) , 
     .Y ( n1880 ) ) ;
 INVx2 HFSINV_380_17800 ( .A ( n1880 ) , .Y ( HFSNET_3899 ) ) ;
-MUX2x1 U2396 ( .A ( y2_8_ ) , .B ( y6_8_ ) , .S ( ZBUF_1238_218 ) , 
+MUXI2x1 U2396 ( .A ( y2_8_ ) , .B ( y6_8_ ) , .S ( ZBUF_1238_218 ) , 
     .Y ( n1881 ) ) ;
 INVx2 ZINV_1220_inst_44279 ( .A ( ZINV_1245_249 ) , .Y ( ZINV_1220_249 ) ) ;
 BUFx3 ctmTdsLR_1_46654 ( .A ( ins1_ins11_ins4_y_1_ ) , .Y ( HFSNET_5161 ) ) ;
 NOR2x1 ctmTdsLR_1_79982 ( .A ( net_aps_1783 ) , .B ( net_aps_1782 ) , 
     .Y ( tmp_net35169 ) ) ;
-MUX2x1 U2400 ( .A ( x2_15_ ) , .B ( x6_15_ ) , .S ( ZINV_469_50 ) , 
+MUXI2x1 U2400 ( .A ( x2_15_ ) , .B ( x6_15_ ) , .S ( ZINV_469_50 ) , 
     .Y ( n1883 ) ) ;
 INVx2 HFSINV_587_17802 ( .A ( n1883 ) , .Y ( HFSNET_3901 ) ) ;
-MUX2x1 U2402 ( .A ( x2_6_ ) , .B ( x6_6_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2402 ( .A ( x2_6_ ) , .B ( x6_6_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n1884 ) ) ;
 INVx1 ctmTdsLR_1_23995 ( .A ( ZBUF_1480_255 ) , .Y ( ZBUF_528_6 ) ) ;
 AOI222x1 ctmTdsLR_1_118224 ( .A ( ZBUF_1323_32 ) , 
@@ -77149,13 +77149,13 @@ AOI222x1 ctmTdsLR_1_118224 ( .A ( ZBUF_1323_32 ) ,
     .D ( HFSNET_5143 ) , .E ( ins1_ins11_ins4_ins1_m102_n5 ) , 
     .F ( HFSNET_5275 ) , .Y ( ins1_ins11_ins4_ins1_w101_1_ ) ) ;
 INVx3 HFSINV_214_17804 ( .A ( n1885 ) , .Y ( HFSNET_3903 ) ) ;
-MUX2x1 U2406 ( .A ( y2_78_ ) , .B ( ZBUF_479_87 ) , .S ( ZBUF_38_254 ) , 
+MUXI2x1 U2406 ( .A ( y2_78_ ) , .B ( ZBUF_479_87 ) , .S ( ZBUF_38_254 ) , 
     .Y ( n1886 ) ) ;
 INVx3 HFSINV_476_18457 ( .A ( n1886 ) , .Y ( HFSNET_4556 ) ) ;
 BUFx5 ctmTdsLR_1_106157 ( .A ( ZINV_485_214 ) , .Y ( HFSNET_6190 ) ) ;
 NAND2x1 ctmTdsLR_2_99026 ( .A ( ins1_ins11_ins4_z1_82_ ) , 
     .B ( ins1_ins11_ins4_z_82_ ) , .Y ( copt_net_52380 ) ) ;
-MUX2x1 U2410 ( .A ( y2_82_ ) , .B ( y6_82_ ) , .S ( ZBUF_245_624 ) , 
+MUXI2x1 U2410 ( .A ( y2_82_ ) , .B ( y6_82_ ) , .S ( ZBUF_245_624 ) , 
     .Y ( n1888 ) ) ;
 INVx4 HFSINV_599_18459 ( .A ( ZBUF_69_5 ) , .Y ( HFSNET_4558 ) ) ;
 NAND3x1 ctmTdsLR_1_102344 ( .A ( ins1_ins11_ins4_ins2_aa_12__aa_n3 ) , 
@@ -77178,7 +77178,7 @@ INVx2 HFSINV_304_18469 ( .A ( ZBUF_41_88 ) , .Y ( HFSNET_4568 ) ) ;
 OAI21x1 ctmTdsLR_1_83391 ( .A ( ins1_ins11_ins3_ins1_f_label_70__m_n6 ) , 
     .B ( ZINV_1068_290 ) , .C ( ZBUF_113_42 ) , .Y ( tmp_net32381 ) ) ;
 INVx1 HFSINV_148_18472 ( .A ( ZBUF_55_229 ) , .Y ( HFSNET_4571 ) ) ;
-MUX2x1 U2424 ( .A ( y2_158_ ) , .B ( y6_158_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2424 ( .A ( y2_158_ ) , .B ( y6_158_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1895 ) ) ;
 INVx2 HFSINV_571_18475 ( .A ( ZBUF_9_80 ) , .Y ( HFSNET_4574 ) ) ;
 AOI22x1 ctmTdsLR_1_103207 ( .A ( copt_net_54196 ) , .B ( ZINV_1195_266 ) , 
@@ -77186,7 +77186,7 @@ AOI22x1 ctmTdsLR_1_103207 ( .A ( copt_net_54196 ) , .B ( ZINV_1195_266 ) ,
     .Y ( ins1_ins11_ins5_ins1_w407_0_ ) ) ;
 BUFx3 gre_d_BUF_72_inst_123732 ( .A ( ins1_ins11_ins5_z1_104_ ) , 
     .Y ( gre_d_BUF_72_391 ) ) ;
-MUX2x1 U2428 ( .A ( ZBUF_644_200 ) , .B ( y2_132_ ) , .S ( ZBUF_343_50 ) , 
+MUXI2x1 U2428 ( .A ( ZBUF_644_200 ) , .B ( y2_132_ ) , .S ( ZBUF_343_50 ) , 
     .Y ( n1897 ) ) ;
 BUFx3 ZBUF_465_inst_95816 ( .A ( ins1_ins11_ins4_z3_189_ ) , 
     .Y ( ZBUF_465_180 ) ) ;
@@ -77201,11 +77201,11 @@ AOI22x1 ctmTdsLR_1_107468 ( .A ( HFSNET_4897 ) , .B ( x2_171_ ) ,
     .C ( ZINV_1451_321 ) , .D ( x3_171_ ) , .Y ( n817 ) ) ;
 AOI21x1 ctmTdsLR_2_27105 ( .A ( ins1_ins11_ins4_z1_78_ ) , 
     .B ( tmp_net12282 ) , .C ( tmp_net14736 ) , .Y ( tmp_net14737 ) ) ;
-MUX2x1 U2436 ( .A ( ropt_net_64626 ) , .B ( ropt_net_64298 ) , 
+MUXI2x1 U2436 ( .A ( ropt_net_64626 ) , .B ( ropt_net_64298 ) , 
     .S ( HFSNET_5001 ) , .Y ( n1901 ) ) ;
 AOI22x1 ctmTdsLR_1_108038 ( .A ( HFSNET_4881 ) , .B ( y2_179_ ) , 
     .C ( HFSNET_4922 ) , .D ( y3_179_ ) , .Y ( n631 ) ) ;
-MUX2x1 U2438 ( .A ( y2_74_ ) , .B ( y6_74_ ) , .S ( ZBUF_306_23 ) , 
+MUXI2x1 U2438 ( .A ( y2_74_ ) , .B ( y6_74_ ) , .S ( ZBUF_306_23 ) , 
     .Y ( n1902 ) ) ;
 NOR2x1 ctmTdsLR_1_79983 ( .A ( net_aps_1805 ) , .B ( net_aps_1806 ) , 
     .Y ( tmp_net36119 ) ) ;
@@ -77221,22 +77221,22 @@ INVx2 HFSINV_448_18487 ( .A ( ZINV_82_133 ) , .Y ( HFSNET_4586 ) ) ;
 NOR2x1 ctmTdsLR_4_111428 ( .A ( k_40_ ) , .B ( k_41_ ) , 
     .Y ( copt_net_56913 ) ) ;
 INVx3 ctmTdsLR_1_23996 ( .A ( HFSNET_4756 ) , .Y ( ZINV_389_7 ) ) ;
-MUX2x1 U2448 ( .A ( y2_160_ ) , .B ( ZBUF_592_219 ) , .S ( ZBUF_40_64 ) , 
+MUXI2x1 U2448 ( .A ( y2_160_ ) , .B ( ZBUF_592_219 ) , .S ( ZBUF_40_64 ) , 
     .Y ( n1907 ) ) ;
 INVx2 HFSINV_849_18489 ( .A ( ZBUF_83_38 ) , .Y ( HFSNET_4588 ) ) ;
-MUX2x1 U2450 ( .A ( y2_154_ ) , .B ( y6_154_ ) , .S ( ZBUF_573_229 ) , 
+MUXI2x1 U2450 ( .A ( y2_154_ ) , .B ( y6_154_ ) , .S ( ZBUF_573_229 ) , 
     .Y ( n1908 ) ) ;
 INVx2 HFSINV_629_18491 ( .A ( ZBUF_35_51 ) , .Y ( HFSNET_4590 ) ) ;
 AOI22x1 ctmTdsLR_1_106453 ( .A ( HFSNET_4891 ) , .B ( x2_18_ ) , 
     .C ( ZBUF_773_246 ) , .D ( x3_18_ ) , .Y ( n664 ) ) ;
 INVx2 HFSINV_715_18493 ( .A ( n1909 ) , .Y ( HFSNET_4592 ) ) ;
-MUX2x1 U2454 ( .A ( y2_22_ ) , .B ( y6_22_ ) , .S ( ZINV_4215_292 ) , 
+MUXI2x1 U2454 ( .A ( y2_22_ ) , .B ( y6_22_ ) , .S ( ZINV_4215_292 ) , 
     .Y ( n1910 ) ) ;
 INVx2 HFSINV_726_18495 ( .A ( gre_d_BUF_102_410 ) , .Y ( HFSNET_4594 ) ) ;
-MUX2x1 U2456 ( .A ( y2_92_ ) , .B ( y6_92_ ) , .S ( ZBUF_362_23 ) , 
+MUXI2x1 U2456 ( .A ( y2_92_ ) , .B ( y6_92_ ) , .S ( ZBUF_362_23 ) , 
     .Y ( n1911 ) ) ;
 INVx3 HFSINV_658_18497 ( .A ( n1911 ) , .Y ( HFSNET_4596 ) ) ;
-MUX2x1 U2458 ( .A ( y2_70_ ) , .B ( y6_70_ ) , .S ( ZBUF_65_11 ) , 
+MUXI2x1 U2458 ( .A ( y2_70_ ) , .B ( y6_70_ ) , .S ( ZBUF_65_11 ) , 
     .Y ( n1913 ) ) ;
 INVx3 HFSINV_266_18358 ( .A ( n1913 ) , .Y ( HFSNET_4457 ) ) ;
 AOI22x1 ctmTdsLR_1_112167 ( .A ( copt_net_57212 ) , .B ( y2_114_ ) , 
@@ -77260,26 +77260,26 @@ OAI22x1 ctmTdsLR_1_79426 ( .A ( tmp_net14616 ) , .B ( net_aps_9266 ) ,
     .C ( HFSNET_3507 ) , .D ( ins1_ins11_ins5_ins1_w653_1_ ) , 
     .Y ( tmp_net26648 ) ) ;
 INVx1 ZCTSINV_63081_96389 ( .A ( ccd_setup_7 ) , .Y ( ZCTSNET_323 ) ) ;
-MUX2x1 U2472 ( .A ( y2_152_ ) , .B ( ZBUF_742_50 ) , .S ( ZBUF_995_229 ) , 
+MUXI2x1 U2472 ( .A ( y2_152_ ) , .B ( ZBUF_742_50 ) , .S ( ZBUF_995_229 ) , 
     .Y ( n1921 ) ) ;
 OR3x1 ctmTdsLR_1_119199 ( .A ( net_aps_1836 ) , .B ( HFSNET_6535 ) , 
     .C ( ZBUF_331_38 ) , .Y ( ins1_ins10_ins1_ins2_f_label_192__m_n5 ) ) ;
-MUX2x1 U2474 ( .A ( gre_d_BUF_643_407 ) , .B ( y2_150_ ) , .S ( ZBUF_16_50 ) , 
+MUXI2x1 U2474 ( .A ( gre_d_BUF_643_407 ) , .B ( y2_150_ ) , .S ( ZBUF_16_50 ) , 
     .Y ( n1922 ) ) ;
 NOR2x1 ctmTdsLR_1_94652 ( .A ( ins1_ins11_ins4_ins1_w429_0_ ) , 
     .B ( ins1_ins11_ins4_ins1_w427_1_ ) , .Y ( tmp_net51867 ) ) ;
 INVx1 HFSINV_412_17714 ( .A ( ropt_net_64169 ) , .Y ( HFSNET_3813 ) ) ;
 INVx1 RBINV_26 ( .A ( ZBUF_283_227 ) , .Y ( net_aps_26 ) ) ;
-MUX2x1 U2478 ( .A ( x2_110_ ) , .B ( x6_110_ ) , .S ( HFSNET_5034 ) , 
+MUXI2x1 U2478 ( .A ( x2_110_ ) , .B ( x6_110_ ) , .S ( HFSNET_5034 ) , 
     .Y ( n1923 ) ) ;
 INVx2 HFSINV_606_17997 ( .A ( ZBUF_39_54 ) , .Y ( HFSNET_4096 ) ) ;
-MUX2x1 U2480 ( .A ( x2_111_ ) , .B ( x6_111_ ) , .S ( ZBUF_218_24 ) , 
+MUXI2x1 U2480 ( .A ( x2_111_ ) , .B ( x6_111_ ) , .S ( ZBUF_218_24 ) , 
     .Y ( n1924 ) ) ;
 INVx2 HFSINV_320_17806 ( .A ( n1924 ) , .Y ( HFSNET_3905 ) ) ;
 OAI21x1 ctmTdsLR_3_38893 ( .A ( tmp_net21603 ) , .B ( HFSNET_1369 ) , 
     .C ( tmp_net16432 ) , .Y ( tmp_net21605 ) ) ;
 INVx2 ctmTdsLR_1_111430 ( .A ( HFSNET_4885 ) , .Y ( HFSNET_4883 ) ) ;
-MUX2x1 U2484 ( .A ( y2_142_ ) , .B ( y6_142_ ) , .S ( ZBUF_682_218 ) , 
+MUXI2x1 U2484 ( .A ( y2_142_ ) , .B ( y6_142_ ) , .S ( ZBUF_682_218 ) , 
     .Y ( n1926 ) ) ;
 AOI222x1 ctmTdsLR_1_115831 ( .A ( copt_net_58814 ) , .B ( c_102_ ) , 
     .C ( k_103_ ) , .D ( HFSNET_5822 ) , .E ( gre_INV_1114_532 ) , 
@@ -77292,7 +77292,7 @@ INVx1 ctmTdsLR_3_102346 ( .A ( ins1_ins11_ins4_z_24_ ) ,
 OR2x1 ctmTdsLR_1_85947 ( .A ( tmp_net49067 ) , 
     .B ( ins1_ins11_ins4_ins1_a130_n5 ) , .Y ( tmp_net11808 ) ) ;
 INVx3 HFSINV_570_17999 ( .A ( ZBUF_17_230 ) , .Y ( HFSNET_4098 ) ) ;
-MUX2x1 U2490 ( .A ( x2_113_ ) , .B ( x6_113_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2490 ( .A ( x2_113_ ) , .B ( x6_113_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n1929 ) ) ;
 AOI21x1 ctmTdsLR_2_106981 ( .A ( HFSNET_4818 ) , .B ( ins1_y3c_37_ ) , 
     .C ( tmp_net42200 ) , .Y ( copt_net_55261 ) ) ;
@@ -77303,7 +77303,7 @@ AND2x1 ctmTdsLR_4_115180 ( .A ( n2191_CDR1 ) , .B ( copt_net_55871 ) ,
 NAND3x2 ctmTdsLR_1_100828 ( .A ( ins1_ins11_ins5_ins1_a130_n8 ) , 
     .B ( tmp_net12915 ) , .C ( tmp_net15613 ) , .Y ( ZINV_91_253 ) ) ;
 INVx1 ctmTdsLR_3_100786 ( .A ( net_aps_6640 ) , .Y ( copt_net_53240 ) ) ;
-MUX2x1 U2496 ( .A ( y2_146_ ) , .B ( ZBUF_745_118 ) , .S ( ZBUF_978_218 ) , 
+MUXI2x1 U2496 ( .A ( y2_146_ ) , .B ( ZBUF_745_118 ) , .S ( ZBUF_978_218 ) , 
     .Y ( n1932 ) ) ;
 OAI31x1 ctmTdsLR_1_80959 ( .A ( HFSNET_5078 ) , .B ( ropt_net_65176 ) , 
     .C ( gre_BUF_301_355 ) , .D ( HFSNET_5052 ) , .Y ( tmp_net25091 ) ) ;
@@ -77319,7 +77319,7 @@ AOI222x1 ctmTdsLR_1_117681 ( .A ( ZBUF_2_32 ) ,
 NOR3x1 ctmTdsLR_2_79056 ( .A ( ins1_ins10_ins2_ins1_w333_0_ ) , 
     .B ( tmp_net45693 ) , .C ( ins1_ins10_ins2_ins1_w333_1_ ) , 
     .Y ( tmp_net18071 ) ) ;
-MUX2x1 U2504 ( .A ( y2_32_ ) , .B ( y6_32_ ) , .S ( ZBUF_285_23 ) , 
+MUXI2x1 U2504 ( .A ( y2_32_ ) , .B ( y6_32_ ) , .S ( ZBUF_285_23 ) , 
     .Y ( n1936 ) ) ;
 BUFx3 gre_BUF_747_inst_125096 ( .A ( HFSNET_5554 ) , .Y ( gre_BUF_747_534 ) ) ;
 AOI31x1 ctmTdsLR_1_59961 ( .A ( HFSNET_6747 ) , .B ( tmp_net33279 ) , 
@@ -77331,13 +77331,13 @@ INVx4 HFSINV_395_18410 ( .A ( ZBUF_2_302 ) , .Y ( HFSNET_4509 ) ) ;
 OR2x1 ctmTdsLR_1_106455 ( .A ( n2241 ) , .B ( tmp_net12620 ) , 
     .Y ( tmp_net40828 ) ) ;
 INVx2 HFSINV_559_18376 ( .A ( n1939 ) , .Y ( HFSNET_4475 ) ) ;
-MUX2x1 U2512 ( .A ( y2_38_ ) , .B ( y6_38_ ) , .S ( ZBUF_285_23 ) , 
+MUXI2x1 U2512 ( .A ( y2_38_ ) , .B ( y6_38_ ) , .S ( ZBUF_285_23 ) , 
     .Y ( n1940 ) ) ;
 INVx2 HFSINV_645_18412 ( .A ( n1940 ) , .Y ( HFSNET_4511 ) ) ;
-MUX2x1 U2514 ( .A ( y2_40_ ) , .B ( y6_40_ ) , .S ( ZINV_2030_292 ) , 
+MUXI2x1 U2514 ( .A ( y2_40_ ) , .B ( y6_40_ ) , .S ( ZINV_2030_292 ) , 
     .Y ( n1941 ) ) ;
 INVx5 HFSINV_304_18524 ( .A ( gre_BUF_164_521 ) , .Y ( HFSNET_4623 ) ) ;
-MUX2x1 U2516 ( .A ( y6_42_ ) , .B ( y2_42_ ) , .S ( ZBUF_482_1 ) , 
+MUXI2x1 U2516 ( .A ( y6_42_ ) , .B ( y2_42_ ) , .S ( ZBUF_482_1 ) , 
     .Y ( n1942 ) ) ;
 INVx2 HFSINV_598_18436 ( .A ( n1942 ) , .Y ( HFSNET_4535 ) ) ;
 OAI31x1 ctmTdsLR_1_117682 ( .A ( HFSNET_5432 ) , .B ( net_aps_2838 ) , 
@@ -77350,7 +77350,7 @@ OR2x1 ctmTdsLR_1_117241 ( .A ( ins1_ins11_ins4_ins1_m602_n6 ) ,
     .B ( ZINV_2190_260 ) , .Y ( copt_net_52114 ) ) ;
 NOR3x1 ctmTdsLR_2_82808 ( .A ( tmp_net47424 ) , .B ( HFSNET_1175 ) , 
     .C ( gre_d_BUF_36_392 ) , .Y ( tmp_net30648 ) ) ;
-MUX2x1 U2524 ( .A ( ZBUF_389_332 ) , .B ( y2_48_ ) , .S ( ZBUF_53_606 ) , 
+MUXI2x1 U2524 ( .A ( ZBUF_389_332 ) , .B ( y2_48_ ) , .S ( ZBUF_53_606 ) , 
     .Y ( n1947 ) ) ;
 INVx3 HFSINV_422_18381 ( .A ( n1947 ) , .Y ( HFSNET_4480 ) ) ;
 BUFx5 ctmTdsLR_2_111431 ( .A ( HFSNET_4885 ) , .Y ( HFSNET_4876 ) ) ;
@@ -77367,7 +77367,7 @@ INVx3 HFSINV_387_18441 ( .A ( n1951 ) , .Y ( HFSNET_4540 ) ) ;
 AOI22x1 ctmTdsLR_1_107718 ( .A ( HFSNET_4886 ) , .B ( ZBUF_32_208 ) , 
     .C ( ZBUF_323_257 ) , .D ( y3_113_ ) , .Y ( n565 ) ) ;
 BUFx3 ctmTdsLR_1_106456 ( .A ( HFSNET_4932 ) , .Y ( HFSNET_4927 ) ) ;
-MUX2x1 U2536 ( .A ( x2_97_ ) , .B ( x6_97_ ) , .S ( ZINV_1361_280 ) , 
+MUXI2x1 U2536 ( .A ( x2_97_ ) , .B ( x6_97_ ) , .S ( ZINV_1361_280 ) , 
     .Y ( n1953 ) ) ;
 AND2x1 ctmTdsLR_1_120148_roptpi_121282 ( .A ( tmp_net15286 ) , 
     .B ( tmp_net60773 ) , .Y ( tmp_net15287 ) ) ;
@@ -77376,10 +77376,10 @@ AOI221x1 ctmTdsLR_1_111432 ( .A ( ZINV_36_90 ) , .B ( ropt_net_64166 ) ,
     .C ( HFSNET_6801 ) , .D ( ins1_ins11_ins3_V1_0_ ) , 
     .E ( copt_net_56915 ) , .Y ( ins1_ins11_ins3_n1176 ) ) ;
 INVx2 HFSINV_391_18094 ( .A ( n1954 ) , .Y ( HFSNET_4193 ) ) ;
-MUX2x1 U2541 ( .A ( x2_95_ ) , .B ( ZBUF_178_203 ) , .S ( ZBUF_978_280 ) , 
+MUXI2x1 U2541 ( .A ( x2_95_ ) , .B ( ZBUF_178_203 ) , .S ( ZBUF_978_280 ) , 
     .Y ( n1955 ) ) ;
 INVx2 HFSINV_153_17731 ( .A ( n1955 ) , .Y ( HFSNET_3830 ) ) ;
-MUX2x1 U2543 ( .A ( x2_92_ ) , .B ( x6_92_ ) , .S ( ZBUF_1350_624 ) , 
+MUXI2x1 U2543 ( .A ( x2_92_ ) , .B ( x6_92_ ) , .S ( ZBUF_1350_624 ) , 
     .Y ( n1956 ) ) ;
 INVx2 HFSINV_300_18096 ( .A ( n1956 ) , .Y ( HFSNET_4195 ) ) ;
 BUFx1 copt_gre_mt_inst_123436 ( .A ( copt_gre_net_63173 ) , 
@@ -77394,7 +77394,7 @@ AND2x1 ctmTdsLR_1_119200 ( .A ( copt_net_55561 ) , .B ( copt_net_55562 ) ,
     .Y ( ins1_ins11_ins5_ins1_w197_0_ ) ) ;
 OR3x1 ctmTdsLR_4_38894 ( .A ( tmp_net21604 ) , .B ( tmp_net21605 ) , 
     .C ( tmp_net15347 ) , .Y ( ins1_ins11_ins5_n1011 ) ) ;
-MUX2x1 U2551 ( .A ( y2_58_ ) , .B ( ZBUF_757_0 ) , .S ( HFSNET_5006 ) , 
+MUXI2x1 U2551 ( .A ( y2_58_ ) , .B ( ZBUF_757_0 ) , .S ( HFSNET_5006 ) , 
     .Y ( n1961 ) ) ;
 INVx1 HFSINV_232_18536 ( .A ( n1961 ) , .Y ( HFSNET_4635 ) ) ;
 OR2x1 ctmTdsLR_1_120492 ( .A ( ins1_ins10_ins2_ins1_m388_n6 ) , 
@@ -77407,7 +77407,7 @@ BUFx1 copt_h_inst_121489 ( .A ( copt_net_61224 ) , .Y ( copt_net_61225 ) ) ;
 BUFx5 ctmTdsLR_1_107237 ( .A ( HFSNET_4821 ) , .Y ( HFSNET_4820 ) ) ;
 NOR2x2 ctmTdsLR_1_120086 ( .A ( tmp_net51140 ) , .B ( tmp_net60743 ) , 
     .Y ( ins1_ins11_ins4_z1_151_ ) ) ;
-MUX2x1 U2559 ( .A ( x2_91_ ) , .B ( x6_91_ ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2559 ( .A ( x2_91_ ) , .B ( x6_91_ ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1966 ) ) ;
 OAI21x1 ctmTdsLR_4_100787 ( .A ( ins1_ins11_ins4_z1_80_ ) , 
     .B ( copt_net_53242 ) , .C ( copt_net_53240 ) , .Y ( copt_net_53243 ) ) ;
@@ -77416,14 +77416,14 @@ NOR2x2 ctmTdsLR_1_99059 ( .A ( tmp_net20253 ) , .B ( tmp_net20252 ) ,
 INVx3 HFSINV_727_18100 ( .A ( ZBUF_59_57 ) , .Y ( HFSNET_4199 ) ) ;
 INVx1 ctmTdsLR_5_100788 ( .A ( net_aps_7281 ) , .Y ( copt_net_53242 ) ) ;
 INVx2 HFSINV_211_17814 ( .A ( n1968 ) , .Y ( HFSNET_3913 ) ) ;
-MUX2x1 U2565 ( .A ( x2_86_ ) , .B ( x6_86_ ) , .S ( ZINV_347_229 ) , 
+MUXI2x1 U2565 ( .A ( x2_86_ ) , .B ( x6_86_ ) , .S ( ZINV_347_229 ) , 
     .Y ( n1969 ) ) ;
 INVx2 HFSINV_648_18102 ( .A ( n1969 ) , .Y ( HFSNET_4201 ) ) ;
 OAI21x1 ctmTdsLR_2_99954 ( .A ( ZINV_1195_266 ) , 
     .B ( ins1_ins11_ins5_ins1_m430_n6 ) , .C ( ZINV_3863_289 ) , 
     .Y ( copt_net_52819 ) ) ;
 INVx1 ctmTdsLR_1_102348 ( .A ( copt_net_54079 ) , .Y ( net_aps_8661 ) ) ;
-MUX2x1 U2569 ( .A ( x2_84_ ) , .B ( ZBUF_1174_96 ) , .S ( ZINV_1361_280 ) , 
+MUXI2x1 U2569 ( .A ( x2_84_ ) , .B ( ZBUF_1174_96 ) , .S ( ZINV_1361_280 ) , 
     .Y ( n1971 ) ) ;
 NAND2x1 ctmTdsLR_2_115558 ( .A ( tmp_net24039 ) , .B ( copt_net_56429 ) , 
     .Y ( copt_net_58704 ) ) ;
@@ -77442,20 +77442,20 @@ INVx2 HFSINV_356_17735 ( .A ( n1976 ) , .Y ( HFSNET_3834 ) ) ;
 OAI31x1 ctmTdsLR_3_99955 ( .A ( net_aps_8458 ) , .B ( ZBUF_242_234 ) , 
     .C ( ZBUF_9_20 ) , .D ( HFSNET_5044 ) , .Y ( copt_net_52820 ) ) ;
 INVx2 HFSINV_378_18104 ( .A ( n1977 ) , .Y ( HFSNET_4203 ) ) ;
-MUX2x1 U2580 ( .A ( x2_81_ ) , .B ( x6_81_ ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2580 ( .A ( x2_81_ ) , .B ( x6_81_ ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1978 ) ) ;
 INVx2 HFSINV_312_17818 ( .A ( n1978 ) , .Y ( HFSNET_3917 ) ) ;
-MUX2x1 U2582 ( .A ( x2_78_ ) , .B ( ZBUF_431_166 ) , .S ( ropt_net_65227 ) , 
+MUXI2x1 U2582 ( .A ( x2_78_ ) , .B ( ZBUF_431_166 ) , .S ( ropt_net_65227 ) , 
     .Y ( n1979 ) ) ;
 NOR3x1 ctmTdsLR_2_121091 ( .A ( ZBUF_3997_259 ) , 
     .B ( ins1_ins11_ins3_R_71_ ) , .C ( net_aps_5792 ) , .Y ( tmp_net61136 ) ) ;
-MUX2x1 U2584 ( .A ( x2_79_ ) , .B ( ropt_net_64257 ) , .S ( ZBUF_1759_280 ) , 
+MUXI2x1 U2584 ( .A ( x2_79_ ) , .B ( ropt_net_64257 ) , .S ( ZBUF_1759_280 ) , 
     .Y ( n1980 ) ) ;
 INVx2 HFSINV_145_17820 ( .A ( n1980 ) , .Y ( HFSNET_3919 ) ) ;
-MUX2x1 U2586 ( .A ( x2_76_ ) , .B ( ZBUF_294_144 ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2586 ( .A ( x2_76_ ) , .B ( ZBUF_294_144 ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1981 ) ) ;
 INVx2 HFSINV_315_18109 ( .A ( n1981 ) , .Y ( HFSNET_4208 ) ) ;
-MUX2x1 U2588 ( .A ( x2_77_ ) , .B ( x6_77_ ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2588 ( .A ( x2_77_ ) , .B ( x6_77_ ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1982 ) ) ;
 AND2x1 ctmTdsLR_1_70137 ( .A ( ZINV_1171_599 ) , .B ( tmp_net21282 ) , 
     .Y ( tmp_net39931 ) ) ;
@@ -77464,13 +77464,13 @@ AOI222x1 ctmTdsLR_1_118746 ( .A ( HFSNET_5616 ) ,
     .D ( ZBUF_941_227 ) , .E ( ins1_ins11_ins5_ins1_m308_n2 ) , 
     .F ( HFSNET_5618 ) , .Y ( ins1_ins11_ins5_ins1_w307_0_ ) ) ;
 BUFx1 ZBUF_86_inst_95396 ( .A ( ins1_ins10_v1_5_ ) , .Y ( ZBUF_86_87 ) ) ;
-MUX2x1 U2592 ( .A ( x2_75_ ) , .B ( x6_75_ ) , .S ( ZINV_347_229 ) , 
+MUXI2x1 U2592 ( .A ( x2_75_ ) , .B ( x6_75_ ) , .S ( ZINV_347_229 ) , 
     .Y ( n1984 ) ) ;
 INVx2 HFSINV_337_17824 ( .A ( n1984 ) , .Y ( HFSNET_3923 ) ) ;
 OAI31x1 ctmTdsLR_1_84031 ( .A ( net_aps_5781 ) , .B ( ZBUF_409_24 ) , 
     .C ( ins1_ins11_ins3_R_49_ ) , .D ( HFSNET_6706 ) , .Y ( tmp_net48007 ) ) ;
 INVx4 HFSINV_400_18114 ( .A ( ZBUF_44_232 ) , .Y ( HFSNET_4213 ) ) ;
-MUX2x1 U2596 ( .A ( x2_73_ ) , .B ( x6_73_ ) , .S ( ZBUF_836_624 ) , 
+MUXI2x1 U2596 ( .A ( x2_73_ ) , .B ( x6_73_ ) , .S ( ZBUF_836_624 ) , 
     .Y ( n1987 ) ) ;
 INVx4 HFSINV_178_17826 ( .A ( gre_BUF_310_369 ) , .Y ( HFSNET_3925 ) ) ;
 INVx1 RBINV_29 ( .A ( y6_68_ ) , .Y ( net_aps_29 ) ) ;
@@ -77482,25 +77482,25 @@ INVx2 HFSINV_328_18117 ( .A ( n1988 ) , .Y ( HFSNET_4216 ) ) ;
 NAND2x1 ctmTdsLR_2_68786 ( .A ( HFSNET_4977 ) , .B ( HFSNET_4041 ) , 
     .Y ( tmp_net39085 ) ) ;
 INVx3 HFSINV_358_17828 ( .A ( n1989 ) , .Y ( HFSNET_3927 ) ) ;
-MUX2x1 U2603 ( .A ( x2_68_ ) , .B ( ZBUF_717_37 ) , .S ( ZBUF_1759_280 ) , 
+MUXI2x1 U2603 ( .A ( x2_68_ ) , .B ( ZBUF_717_37 ) , .S ( ZBUF_1759_280 ) , 
     .Y ( n1990 ) ) ;
 NAND3x2 ctmTdsLR_1_94032 ( .A ( tmp_net50357 ) , 
     .B ( ins1_ins11_ins4_ins1_a436_n4 ) , .C ( tmp_net26980 ) , 
     .Y ( net_aps_7303 ) ) ;
-MUX2x1 U2605 ( .A ( x2_69_ ) , .B ( ropt_net_64342 ) , .S ( ZBUF_1759_280 ) , 
+MUXI2x1 U2605 ( .A ( x2_69_ ) , .B ( ropt_net_64342 ) , .S ( ZBUF_1759_280 ) , 
     .Y ( n1991 ) ) ;
 INVx2 HFSINV_300_17830 ( .A ( n1991 ) , .Y ( HFSNET_3929 ) ) ;
 AOI22x1 ctmTdsLR_1_106712 ( .A ( tmp_net18027 ) , .B ( ZBUF_437_221 ) , 
     .C ( ins1_ins10_ins1_ins2_f_label_126__m_n2 ) , .D ( ZBUF_991_601 ) , 
     .Y ( ins1_ins10_ins1_ins2_t_126_ ) ) ;
 INVx2 HFSINV_431_18121 ( .A ( n1992 ) , .Y ( HFSNET_4220 ) ) ;
-MUX2x1 U2609 ( .A ( x2_67_ ) , .B ( x6_67_ ) , .S ( ZINV_1394_229 ) , 
+MUXI2x1 U2609 ( .A ( x2_67_ ) , .B ( x6_67_ ) , .S ( ZINV_1394_229 ) , 
     .Y ( n1993 ) ) ;
 INVx2 HFSINV_217_17832 ( .A ( n1993 ) , .Y ( HFSNET_3931 ) ) ;
-MUX2x1 U2611 ( .A ( x6_64_ ) , .B ( x2_64_ ) , .S ( ZBUF_96_13 ) , 
+MUXI2x1 U2611 ( .A ( x6_64_ ) , .B ( x2_64_ ) , .S ( ZBUF_96_13 ) , 
     .Y ( n1994 ) ) ;
 INVx2 HFSINV_366_18123 ( .A ( n1994 ) , .Y ( HFSNET_4222 ) ) ;
-MUX2x1 U2613 ( .A ( x6_65_ ) , .B ( x2_65_ ) , .S ( ZBUF_96_13 ) , 
+MUXI2x1 U2613 ( .A ( x6_65_ ) , .B ( x2_65_ ) , .S ( ZBUF_96_13 ) , 
     .Y ( n1995 ) ) ;
 INVx2 HFSINV_449_17834 ( .A ( n1995 ) , .Y ( HFSNET_3933 ) ) ;
 OAI31x1 ctmTdsLR_1_118227 ( .A ( HFSNET_5754 ) , .B ( net_aps_1688 ) , 
@@ -77521,14 +77521,14 @@ INVx2 HFSINV_344_17836 ( .A ( n1999 ) , .Y ( HFSNET_3935 ) ) ;
 INVx1 ctmTdsLR_1_102353 ( .A ( ins1_ins11_ins5_z_25_ ) , .Y ( net_aps_8383 ) ) ;
 OR2x1 ctmTdsLR_1_120610 ( .A ( tmp_net24012 ) , .B ( ZBUF_535_17 ) , 
     .Y ( ZINV_4_261 ) ) ;
-MUX2x1 U2625 ( .A ( x2_59_ ) , .B ( x6_59_ ) , .S ( ZBUF_583_229 ) , 
+MUXI2x1 U2625 ( .A ( x2_59_ ) , .B ( x6_59_ ) , .S ( ZBUF_583_229 ) , 
     .Y ( n2001 ) ) ;
 OAI31x1 ctmTdsLR_1_81556 ( .A ( HFSNET_5409 ) , .B ( net_aps_2810 ) , 
     .C ( ins1_ins10_ins2_z3_61_ ) , .D ( ZBUF_512_28 ) , .Y ( tmp_net46803 ) ) ;
-MUX2x1 U2627 ( .A ( x2_56_ ) , .B ( copt_gre_net_63667 ) , 
+MUXI2x1 U2627 ( .A ( x2_56_ ) , .B ( copt_gre_net_63667 ) , 
     .S ( ZINV_1361_280 ) , .Y ( n2002 ) ) ;
 INVx2 ctmTdsLR_1_24007 ( .A ( gre_d_BUF_132_456 ) , .Y ( ZBUF_596_7 ) ) ;
-MUX2x1 U2629 ( .A ( x2_57_ ) , .B ( x6_57_ ) , .S ( ZINV_1361_280 ) , 
+MUXI2x1 U2629 ( .A ( x2_57_ ) , .B ( x6_57_ ) , .S ( ZINV_1361_280 ) , 
     .Y ( n2003 ) ) ;
 INVx6 ctmTdsLR_1_109564 ( .A ( ZINV_170_25 ) , .Y ( ZINV_95_191 ) ) ;
 AOI222x1 ctmTdsLR_1_120384 ( .A ( ZINV_2074_278 ) , .B ( x7_10_ ) , 
@@ -77539,7 +77539,7 @@ INVx1 ctmTdsLR_1_56835 ( .A ( HFSNET_4851 ) , .Y ( tmp_net31249 ) ) ;
 OAI21x1 ctmTdsLR_2_84032 ( .A ( ZBUF_578_4 ) , 
     .B ( ins1_ins11_ins3_ins1_f_label_48__m_n6 ) , .C ( ZBUF_1823_240 ) , 
     .Y ( tmp_net48008 ) ) ;
-MUX2x1 U2635 ( .A ( x2_52_ ) , .B ( gre_d_BUF_617_410 ) , .S ( ZBUF_201_25 ) , 
+MUXI2x1 U2635 ( .A ( x2_52_ ) , .B ( gre_d_BUF_617_410 ) , .S ( ZBUF_201_25 ) , 
     .Y ( n2006 ) ) ;
 AND2x1 ctmTdsLR_3_84033 ( .A ( tmp_net48007 ) , .B ( tmp_net48008 ) , 
     .Y ( ins1_ins11_ins3_ins1_t_48_ ) ) ;
@@ -77548,45 +77548,45 @@ AOI22x1 ctmTdsLR_1_106713 ( .A ( HFSNET_4891 ) , .B ( x2_9_ ) ,
 INVx3 HFSINV_477_17741 ( .A ( n2007 ) , .Y ( HFSNET_3840 ) ) ;
 INVx2 ctmTdsLR_1_115181 ( .A ( n2240 ) , .Y ( HFSNET_4877 ) ) ;
 INVx2 HFSINV_467_18137 ( .A ( n2008 ) , .Y ( HFSNET_4236 ) ) ;
-MUX2x1 U2641 ( .A ( x2_51_ ) , .B ( gre_BUF_545_376 ) , .S ( ZBUF_978_280 ) , 
+MUXI2x1 U2641 ( .A ( x2_51_ ) , .B ( gre_BUF_545_376 ) , .S ( ZBUF_978_280 ) , 
     .Y ( n2009 ) ) ;
 INVx2 HFSINV_511_17743 ( .A ( n2009 ) , .Y ( HFSNET_3842 ) ) ;
-MUX2x1 U2643 ( .A ( x6_48_ ) , .B ( x2_48_ ) , .S ( ZBUF_96_13 ) , 
+MUXI2x1 U2643 ( .A ( x6_48_ ) , .B ( x2_48_ ) , .S ( ZBUF_96_13 ) , 
     .Y ( n2010 ) ) ;
 INVx3 HFSINV_367_18009 ( .A ( n2010 ) , .Y ( HFSNET_4108 ) ) ;
-MUX2x1 U2645 ( .A ( x2_49_ ) , .B ( x6_49_ ) , .S ( ZBUF_1067_64 ) , 
+MUXI2x1 U2645 ( .A ( x2_49_ ) , .B ( x6_49_ ) , .S ( ZBUF_1067_64 ) , 
     .Y ( n2011 ) ) ;
 INVx2 HFSINV_308_17842 ( .A ( n2011 ) , .Y ( HFSNET_3941 ) ) ;
-MUX2x1 U2647 ( .A ( x6_46_ ) , .B ( x2_46_ ) , .S ( HFSNET_5037 ) , 
+MUXI2x1 U2647 ( .A ( x6_46_ ) , .B ( x2_46_ ) , .S ( HFSNET_5037 ) , 
     .Y ( n2013 ) ) ;
 INVx3 HFSINV_657_18011 ( .A ( n2013 ) , .Y ( HFSNET_4110 ) ) ;
-MUX2x1 U2649 ( .A ( x2_47_ ) , .B ( gre_d_BUF_497_538 ) , .S ( ZBUF_817_64 ) , 
+MUXI2x1 U2649 ( .A ( x2_47_ ) , .B ( gre_d_BUF_497_538 ) , .S ( ZBUF_817_64 ) , 
     .Y ( n2014 ) ) ;
 INVx2 HFSINV_476_17745 ( .A ( n2014 ) , .Y ( HFSNET_3844 ) ) ;
-MUX2x1 U2651 ( .A ( x2_44_ ) , .B ( x6_44_ ) , .S ( ZBUF_817_64 ) , 
+MUXI2x1 U2651 ( .A ( x2_44_ ) , .B ( x6_44_ ) , .S ( ZBUF_817_64 ) , 
     .Y ( n2015 ) ) ;
 INVx3 HFSINV_395_18139 ( .A ( n2015 ) , .Y ( HFSNET_4238 ) ) ;
-MUX2x1 U2653 ( .A ( x2_45_ ) , .B ( x6_45_ ) , .S ( ZBUF_817_64 ) , 
+MUXI2x1 U2653 ( .A ( x2_45_ ) , .B ( x6_45_ ) , .S ( ZBUF_817_64 ) , 
     .Y ( n2016 ) ) ;
 INVx2 HFSINV_304_17844 ( .A ( n2016 ) , .Y ( HFSNET_3943 ) ) ;
-MUX2x1 U2655 ( .A ( x2_42_ ) , .B ( ZBUF_639_94 ) , .S ( ZBUF_201_25 ) , 
+MUXI2x1 U2655 ( .A ( x2_42_ ) , .B ( ZBUF_639_94 ) , .S ( ZBUF_201_25 ) , 
     .Y ( n2017 ) ) ;
 OAI21x1 ctmTdsLR_2_81557 ( .A ( ins1_ins10_ins2_ins1_m288_n6 ) , 
     .B ( HFSNET_5410 ) , .C ( ZBUF_991_1 ) , .Y ( tmp_net46804 ) ) ;
-MUX2x1 U2657 ( .A ( x2_43_ ) , .B ( x6_43_ ) , .S ( ZBUF_201_25 ) , 
+MUXI2x1 U2657 ( .A ( x2_43_ ) , .B ( x6_43_ ) , .S ( ZBUF_201_25 ) , 
     .Y ( n2018 ) ) ;
 BUFx1 copt_h_inst_121490 ( .A ( ropt_net_64411 ) , .Y ( copt_net_61226 ) ) ;
-MUX2x1 U2659 ( .A ( x2_40_ ) , .B ( x6_40_ ) , .S ( ZINV_1394_229 ) , 
+MUXI2x1 U2659 ( .A ( x2_40_ ) , .B ( x6_40_ ) , .S ( ZINV_1394_229 ) , 
     .Y ( n2019 ) ) ;
 INVx2 HFSINV_582_18141 ( .A ( n2019 ) , .Y ( HFSNET_4240 ) ) ;
-MUX2x1 U2661 ( .A ( x2_41_ ) , .B ( x6_41_ ) , .S ( ZINV_1394_229 ) , 
+MUXI2x1 U2661 ( .A ( x2_41_ ) , .B ( x6_41_ ) , .S ( ZINV_1394_229 ) , 
     .Y ( n2020 ) ) ;
 OAI21x1 ctmTdsLR_2_106461 ( .A ( ins1_ins11_ins3_ins2_f_label_6__m_n6 ) , 
     .B ( ZINV_1755_290 ) , .C ( HFSNET_6626 ) , .Y ( copt_net_55150 ) ) ;
 NAND2x1 ctmTdsLR_1_106462 ( .A ( copt_net_55152 ) , .B ( copt_net_55151 ) , 
     .Y ( copt_net_53790 ) ) ;
 INVx2 HFSINV_783_18143 ( .A ( n2021 ) , .Y ( HFSNET_4242 ) ) ;
-MUX2x1 U2665 ( .A ( x2_39_ ) , .B ( x6_39_ ) , .S ( ZINV_2379_280 ) , 
+MUXI2x1 U2665 ( .A ( x2_39_ ) , .B ( x6_39_ ) , .S ( ZINV_2379_280 ) , 
     .Y ( n2022 ) ) ;
 INVx2 HFSINV_543_17850 ( .A ( n2022 ) , .Y ( HFSNET_3949 ) ) ;
 NOR3x1 ctmTdsLR_3_102355 ( .A ( ins1_ins11_ins5_z_25_ ) , 
@@ -77596,81 +77596,81 @@ BUFx3 ctmTdsLR_1_109565 ( .A ( HFSNET_6238 ) , .Y ( ZBUF_751_28 ) ) ;
 NOR2x2 ctmTdsLR_1_103652 ( .A ( copt_net_54338 ) , .B ( copt_net_54341 ) , 
     .Y ( ins1_ins10_ins2_ins1_w767_0_ ) ) ;
 BUFx1 copt_h_inst_121491 ( .A ( ropt_net_64412 ) , .Y ( copt_net_61227 ) ) ;
-MUX2x1 U2671 ( .A ( x2_34_ ) , .B ( ZBUF_524_166 ) , .S ( ZINV_2379_280 ) , 
+MUXI2x1 U2671 ( .A ( x2_34_ ) , .B ( ZBUF_524_166 ) , .S ( ZINV_2379_280 ) , 
     .Y ( n2025 ) ) ;
 BUFx1 copt_gre_h_inst_125312 ( .A ( copt_gre_net_63178 ) , 
     .Y ( copt_gre_net_63176 ) ) ;
-MUX2x1 U2673 ( .A ( x2_35_ ) , .B ( gre_d_BUF_587_541 ) , 
+MUXI2x1 U2673 ( .A ( x2_35_ ) , .B ( gre_d_BUF_587_541 ) , 
     .S ( ZBUF_1780_280 ) , .Y ( n2026 ) ) ;
 BUFx2 ctmTdsLR_1_34429 ( .A ( ZINV_353_168 ) , .Y ( ZBUF_351_6 ) ) ;
-MUX2x1 U2675 ( .A ( ropt_net_64216 ) , .B ( x2_32_ ) , .S ( ZINV_6326_229 ) , 
+MUXI2x1 U2675 ( .A ( ropt_net_64216 ) , .B ( x2_32_ ) , .S ( ZINV_6326_229 ) , 
     .Y ( n2027 ) ) ;
 INVx2 HFSINV_317_18019 ( .A ( n2027 ) , .Y ( HFSNET_4118 ) ) ;
-MUX2x1 U2677 ( .A ( x2_33_ ) , .B ( x6_33_ ) , .S ( ZINV_1361_280 ) , 
+MUXI2x1 U2677 ( .A ( x2_33_ ) , .B ( x6_33_ ) , .S ( ZINV_1361_280 ) , 
     .Y ( n2028 ) ) ;
 INVx2 HFSINV_456_17852 ( .A ( n2028 ) , .Y ( HFSNET_3951 ) ) ;
-MUX2x1 U2679 ( .A ( x2_30_ ) , .B ( x6_30_ ) , .S ( ZBUF_2_254 ) , 
+MUXI2x1 U2679 ( .A ( x2_30_ ) , .B ( x6_30_ ) , .S ( ZBUF_2_254 ) , 
     .Y ( n2029 ) ) ;
 INVx3 ctmTdsLR_1_24012 ( .A ( HFSNET_5925 ) , .Y ( ZBUF_473_8 ) ) ;
-MUX2x1 U2681 ( .A ( x2_31_ ) , .B ( x6_31_ ) , .S ( ZBUF_201_25 ) , 
+MUXI2x1 U2681 ( .A ( x2_31_ ) , .B ( x6_31_ ) , .S ( ZBUF_201_25 ) , 
     .Y ( n2030 ) ) ;
 INVx1 HFSINV_408_17854 ( .A ( n2030 ) , .Y ( HFSNET_3953 ) ) ;
-MUX2x1 U2683 ( .A ( x2_28_ ) , .B ( x6_28_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2683 ( .A ( x2_28_ ) , .B ( x6_28_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2031 ) ) ;
 INVx2 HFSINV_527_18022 ( .A ( n2031 ) , .Y ( HFSNET_4121 ) ) ;
-MUX2x1 U2685 ( .A ( x2_29_ ) , .B ( x6_29_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2685 ( .A ( x2_29_ ) , .B ( x6_29_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2032 ) ) ;
 INVx2 HFSINV_290_17856 ( .A ( n2032 ) , .Y ( HFSNET_3955 ) ) ;
-MUX2x1 U2687 ( .A ( x2_26_ ) , .B ( x6_26_ ) , .S ( ZBUF_18_601 ) , 
+MUXI2x1 U2687 ( .A ( x2_26_ ) , .B ( x6_26_ ) , .S ( ZBUF_18_601 ) , 
     .Y ( n2033 ) ) ;
 INVx2 HFSINV_728_18147 ( .A ( n2033 ) , .Y ( HFSNET_4246 ) ) ;
-MUX2x1 U2689 ( .A ( x2_27_ ) , .B ( x6_27_ ) , .S ( ZBUF_218_24 ) , 
+MUXI2x1 U2689 ( .A ( x2_27_ ) , .B ( x6_27_ ) , .S ( ZBUF_218_24 ) , 
     .Y ( n2034 ) ) ;
 INVx2 HFSINV_338_17858 ( .A ( n2034 ) , .Y ( HFSNET_3957 ) ) ;
 NAND2x1 ctmTdsLR_2_106463 ( .A ( HFSNET_4814 ) , .B ( ins1_y3c_30_ ) , 
     .Y ( copt_net_55151 ) ) ;
 INVx2 HFSINV_673_18149 ( .A ( n2035 ) , .Y ( HFSNET_4248 ) ) ;
-MUX2x1 U2693 ( .A ( x2_115_ ) , .B ( x6_115_ ) , .S ( HFSNET_5034 ) , 
+MUXI2x1 U2693 ( .A ( x2_115_ ) , .B ( x6_115_ ) , .S ( HFSNET_5034 ) , 
     .Y ( n2036 ) ) ;
 INVx2 HFSINV_514_17751 ( .A ( n2036 ) , .Y ( HFSNET_3850 ) ) ;
 BUFx2 ZBUF_271_inst_102419 ( .A ( ZBUF_769_87 ) , .Y ( ZBUF_271_87 ) ) ;
 BUFx1 copt_gre_h_inst_125313 ( .A ( copt_gre_net_63176 ) , 
     .Y ( copt_gre_net_63177 ) ) ;
-MUX2x1 U2697 ( .A ( x2_22_ ) , .B ( ZBUF_581_228 ) , .S ( HFSNET_5034 ) , 
+MUXI2x1 U2697 ( .A ( x2_22_ ) , .B ( ZBUF_581_228 ) , .S ( HFSNET_5034 ) , 
     .Y ( n2038 ) ) ;
 INVx2 ctmTdsLR_1_27108 ( .A ( HFSNET_5964 ) , .Y ( HFSNET_5952 ) ) ;
-MUX2x1 U2699 ( .A ( x2_23_ ) , .B ( x6_23_ ) , .S ( HFSNET_5034 ) , 
+MUXI2x1 U2699 ( .A ( x2_23_ ) , .B ( x6_23_ ) , .S ( HFSNET_5034 ) , 
     .Y ( n2039 ) ) ;
 INVx1 HFSINV_659_17860 ( .A ( n2039 ) , .Y ( HFSNET_3959 ) ) ;
 BUFx3 ctmTdsLR_1_102357 ( .A ( ZBUF_569_207 ) , .Y ( ZBUF_261_207 ) ) ;
-MUX2x1 U2702 ( .A ( x2_128_ ) , .B ( x6_128_ ) , .S ( ZBUF_398_287 ) , 
+MUXI2x1 U2702 ( .A ( x2_128_ ) , .B ( x6_128_ ) , .S ( ZBUF_398_287 ) , 
     .Y ( n2040 ) ) ;
 INVx3 HFSINV_468_18024 ( .A ( n2040 ) , .Y ( HFSNET_4123 ) ) ;
-MUX2x1 U2704 ( .A ( x2_129_ ) , .B ( x6_129_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2704 ( .A ( x2_129_ ) , .B ( x6_129_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2041 ) ) ;
 INVx2 HFSINV_495_17753 ( .A ( n2041 ) , .Y ( HFSNET_3852 ) ) ;
 NOR2x1 ctmTdsLR_2_56836 ( .A ( tmp_net31249 ) , .B ( tmp_net28279 ) , 
     .Y ( tmp_net31251 ) ) ;
 INVx2 ctmTdsLR_1_24013 ( .A ( HFSNET_5925 ) , .Y ( ZBUF_613_8 ) ) ;
-MUX2x1 U2708 ( .A ( x2_21_ ) , .B ( x6_21_ ) , .S ( HFSNET_5032 ) , 
+MUXI2x1 U2708 ( .A ( x2_21_ ) , .B ( x6_21_ ) , .S ( HFSNET_5032 ) , 
     .Y ( n2043 ) ) ;
 INVx2 HFSINV_217_17755 ( .A ( n2043 ) , .Y ( HFSNET_3854 ) ) ;
 INVx1 ctmTdsLR_1_54861 ( .A ( ins1_ins10_ins2_z_161_ ) , .Y ( tmp_net29954 ) ) ;
 INVx2 ctmTdsLR_1_24014 ( .A ( ZBUF_198_229 ) , .Y ( ZBUF_1008_8 ) ) ;
-MUX2x1 U2712 ( .A ( x2_19_ ) , .B ( x6_19_ ) , .S ( HFSNET_5032 ) , 
+MUXI2x1 U2712 ( .A ( x2_19_ ) , .B ( x6_19_ ) , .S ( HFSNET_5032 ) , 
     .Y ( n2045 ) ) ;
 INVx4 ZINV_1241_inst_45053 ( .A ( ZINV_1458_206 ) , .Y ( ZINV_1241_289 ) ) ;
-MUX2x1 U2714 ( .A ( x2_16_ ) , .B ( gre_d_BUF_652_451 ) , .S ( ZINV_469_50 ) , 
+MUXI2x1 U2714 ( .A ( x2_16_ ) , .B ( gre_d_BUF_652_451 ) , .S ( ZINV_469_50 ) , 
     .Y ( n2046 ) ) ;
 INVx2 HFSINV_563_18157 ( .A ( n2046 ) , .Y ( HFSNET_4256 ) ) ;
-MUX2x1 U2716 ( .A ( x2_17_ ) , .B ( ZBUF_216_235 ) , .S ( ZINV_469_50 ) , 
+MUXI2x1 U2716 ( .A ( x2_17_ ) , .B ( ZBUF_216_235 ) , .S ( ZINV_469_50 ) , 
     .Y ( n2047 ) ) ;
 INVx2 HFSINV_443_17864 ( .A ( n2047 ) , .Y ( HFSNET_3963 ) ) ;
-MUX2x1 U2718 ( .A ( x2_4_ ) , .B ( x6_4_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2718 ( .A ( x2_4_ ) , .B ( x6_4_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2048 ) ) ;
 OAI22x1 ctmTdsLR_1_27109 ( .A ( HFSNET_4280 ) , .B ( net_aps_131 ) , 
     .C ( HFSNET_4281 ) , .D ( ZBUF_389_213 ) , .Y ( tmp_net14739 ) ) ;
-MUX2x1 U2720 ( .A ( x2_5_ ) , .B ( x6_5_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2720 ( .A ( x2_5_ ) , .B ( x6_5_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2049 ) ) ;
 BUFx3 gre_d_BUF_4_inst_123695 ( .A ( ins1_n486_CDR1 ) , 
     .Y ( gre_d_BUF_4_384 ) ) ;
@@ -77687,22 +77687,22 @@ AOI21x1 ctmTdsLR_3_109567 ( .A ( ins1_ins11_ins3_S2_9_ ) ,
     .B ( HFSNET_6238 ) , .C ( copt_net_56129 ) , 
     .Y ( ins1_ins11_ins3_n1285 ) ) ;
 INVx4 HFSINV_477_18159 ( .A ( gre_BUF_36_357 ) , .Y ( HFSNET_4258 ) ) ;
-MUX2x1 U2728 ( .A ( x2_165_ ) , .B ( x6_165_ ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2728 ( .A ( x2_165_ ) , .B ( x6_165_ ) , .S ( HFSNET_4997 ) , 
     .Y ( n2055 ) ) ;
 INVx2 HFSINV_381_17759 ( .A ( n2055 ) , .Y ( HFSNET_3858 ) ) ;
 AND2x1 ctmTdsLR_2_46463 ( .A ( HFSNET_3949 ) , .B ( net_aps_253 ) , 
     .Y ( tmp_net24843 ) ) ;
 INVx3 HFSINV_338_18545 ( .A ( ZINV_146_265 ) , .Y ( HFSNET_4644 ) ) ;
-MUX2x1 U2732 ( .A ( x2_116_ ) , .B ( ropt_net_64330 ) , .S ( ZBUF_2_254 ) , 
+MUXI2x1 U2732 ( .A ( x2_116_ ) , .B ( ropt_net_64330 ) , .S ( ZBUF_2_254 ) , 
     .Y ( n2057 ) ) ;
 INVx2 ZINV_43_inst_43494 ( .A ( ZBUF_115_241 ) , .Y ( ZINV_43_217 ) ) ;
-MUX2x1 U2734 ( .A ( x2_117_ ) , .B ( x6_117_ ) , .S ( ZBUF_2_254 ) , 
+MUXI2x1 U2734 ( .A ( x2_117_ ) , .B ( x6_117_ ) , .S ( ZBUF_2_254 ) , 
     .Y ( n2058 ) ) ;
 INVx1 ctmTdsLR_1_82809 ( .A ( HFSNET_1175 ) , .Y ( tmp_net47426 ) ) ;
 NAND3x1 ctmTdsLR_1_105648 ( .A ( ins1_ins10_ins1_R_141_ ) , 
     .B ( copt_net_54918 ) , .C ( net_aps_1861 ) , .Y ( tmp_net31831 ) ) ;
 INVx3 HFSINV_661_18161 ( .A ( ZBUF_24_234 ) , .Y ( HFSNET_4260 ) ) ;
-MUX2x1 U2738 ( .A ( x2_119_ ) , .B ( ropt_net_64310 ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2738 ( .A ( x2_119_ ) , .B ( ropt_net_64310 ) , .S ( HFSNET_5031 ) , 
     .Y ( n2060 ) ) ;
 INVx3 HFSINV_417_17761 ( .A ( n2060 ) , .Y ( HFSNET_3860 ) ) ;
 INVx1 ctmTdsLR_3_121092 ( .A ( HFSNET_6697 ) , .Y ( tmp_net61137 ) ) ;
@@ -77711,14 +77711,14 @@ AOI22x1 ctmTdsLR_1_105156 ( .A ( HFSNET_4877 ) , .B ( y2_100_ ) ,
 NAND2x1 ctmTdsLR_1_49779 ( .A ( HFSNET_5602 ) , .B ( ZINV_1997_249 ) , 
     .Y ( tmp_net26717 ) ) ;
 INVx1 ZINV_4_inst_43495 ( .A ( ZBUF_115_241 ) , .Y ( ZINV_4_218 ) ) ;
-MUX2x1 U2744 ( .A ( x2_121_ ) , .B ( copt_net_62409 ) , 
+MUXI2x1 U2744 ( .A ( x2_121_ ) , .B ( copt_net_62409 ) , 
     .S ( gre_BUF_241_369 ) , .Y ( n2064 ) ) ;
 NAND2x1 ctmTdsLR_2_28421 ( .A ( ins1_ins10_ins5_aa_79__aa_n8 ) , 
     .B ( tmp_net15619 ) , .Y ( tmp_net15620 ) ) ;
 INVx1 RBINV_31 ( .A ( gre_d_BUF_339_568 ) , .Y ( net_aps_31 ) ) ;
 BUFx3 ZBUF_626_inst_97742 ( .A ( HFSNET_4971 ) , .Y ( ZBUF_626_403 ) ) ;
 INVx3 HFSINV_449_18030 ( .A ( gre_INV_63_362 ) , .Y ( HFSNET_4129 ) ) ;
-MUX2x1 U2749 ( .A ( x2_133_ ) , .B ( x6_133_ ) , .S ( ZINV_1014_287 ) , 
+MUXI2x1 U2749 ( .A ( x2_133_ ) , .B ( x6_133_ ) , .S ( ZINV_1014_287 ) , 
     .Y ( n2067 ) ) ;
 BUFx3 gre_d_BUF_1053_inst_123733 ( .A ( HFSNET_5521 ) , 
     .Y ( gre_d_BUF_1053_391 ) ) ;
@@ -77726,39 +77726,39 @@ NOR2x2 ctmTdsLR_1_49494 ( .A ( HFSNET_3207 ) , .B ( tmp_net26532 ) ,
     .Y ( tmp_net11687 ) ) ;
 INVx1 ctmTdsLR_3_108914 ( .A ( ins1_ins10_ins2_ins1_w879_1_ ) , 
     .Y ( copt_net_55830 ) ) ;
-MUX2x1 U2753 ( .A ( x2_123_ ) , .B ( x6_123_ ) , .S ( ZBUF_398_287 ) , 
+MUXI2x1 U2753 ( .A ( x2_123_ ) , .B ( x6_123_ ) , .S ( ZBUF_398_287 ) , 
     .Y ( n2069 ) ) ;
 INVx2 HFSINV_454_17871 ( .A ( n2069 ) , .Y ( HFSNET_3970 ) ) ;
 INVx1 ctmTdsLR_1_67232 ( .A ( tmp_net19598 ) , .Y ( tmp_net38056 ) ) ;
 INVx3 HFSINV_477_18167 ( .A ( ZBUF_69_234 ) , .Y ( HFSNET_4266 ) ) ;
-MUX2x1 U2757 ( .A ( x2_151_ ) , .B ( x6_151_ ) , .S ( copt_net_63114 ) , 
+MUXI2x1 U2757 ( .A ( x2_151_ ) , .B ( x6_151_ ) , .S ( copt_net_63114 ) , 
     .Y ( n2071 ) ) ;
 INVx2 HFSINV_276_17873 ( .A ( n2071 ) , .Y ( HFSNET_3972 ) ) ;
 XNOR2x1 ctmTdsLR_2_49495 ( .A ( tmp_net24884 ) , .B ( HFSNET_1758 ) , 
     .Y ( tmp_net26532 ) ) ;
 AND2x1 ctmTdsLR_2_103653 ( .A ( ZBUF_2836_257 ) , 
     .B ( ins1_ins10_ins2_ins1_m768_n2 ) , .Y ( copt_net_54338 ) ) ;
-MUX2x1 U2761 ( .A ( x2_125_ ) , .B ( x6_125_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2761 ( .A ( x2_125_ ) , .B ( x6_125_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2073 ) ) ;
 INVx2 HFSINV_321_17875 ( .A ( n2073 ) , .Y ( HFSNET_3974 ) ) ;
 OAI22x1 ctmTdsLR_4_108915 ( .A ( tmp_net16420 ) , .B ( HFSNET_2204 ) , 
     .C ( ins1_ins10_ins2_ins1_w877_1_ ) , .D ( HFSNET_2929 ) , 
     .Y ( copt_net_55831 ) ) ;
 INVx3 HFSINV_642_18169 ( .A ( n2074 ) , .Y ( HFSNET_4268 ) ) ;
-MUX2x1 U2765 ( .A ( x2_137_ ) , .B ( x6_137_ ) , .S ( ZBUF_85_23 ) , 
+MUXI2x1 U2765 ( .A ( x2_137_ ) , .B ( x6_137_ ) , .S ( ZBUF_85_23 ) , 
     .Y ( n2075 ) ) ;
 INVx2 HFSINV_430_17877 ( .A ( n2075 ) , .Y ( HFSNET_3976 ) ) ;
-MUX2x1 U2767 ( .A ( x2_126_ ) , .B ( x6_126_ ) , .S ( HFSNET_5032 ) , 
+MUXI2x1 U2767 ( .A ( x2_126_ ) , .B ( x6_126_ ) , .S ( HFSNET_5032 ) , 
     .Y ( n2076 ) ) ;
 INVx2 HFSINV_713_18171 ( .A ( n2076 ) , .Y ( HFSNET_4270 ) ) ;
-MUX2x1 U2769 ( .A ( x6_127_ ) , .B ( x2_127_ ) , .S ( ZBUF_17_13 ) , 
+MUXI2x1 U2769 ( .A ( x6_127_ ) , .B ( x2_127_ ) , .S ( ZBUF_17_13 ) , 
     .Y ( n2077 ) ) ;
 INVx2 HFSINV_486_17765 ( .A ( n2077 ) , .Y ( HFSNET_3864 ) ) ;
 AOI311x1 ctmTdsLR_1_100806 ( .A ( ins1_ins11_ins4_z_80_ ) , 
     .B ( ins1_ins11_ins4_z1_80_ ) , .C ( tmp_net11212 ) , 
     .D ( copt_net_53247 ) , .E ( copt_net_53250 ) , .Y ( copt_net_52383 ) ) ;
 INVx1 ctmTdsLR_2_82810 ( .A ( HFSNET_2489 ) , .Y ( tmp_net47425 ) ) ;
-MUX2x1 U2773 ( .A ( x2_144_ ) , .B ( copt_net_61985 ) , .S ( ZBUF_349_23 ) , 
+MUXI2x1 U2773 ( .A ( x2_144_ ) , .B ( copt_net_61985 ) , .S ( ZBUF_349_23 ) , 
     .Y ( n2079 ) ) ;
 INVx3 HFSINV_510_18173 ( .A ( n2079 ) , .Y ( HFSNET_4272 ) ) ;
 NOR2x1 ctmTdsLR_2_100807 ( .A ( net_aps_6640 ) , 
@@ -77767,23 +77767,23 @@ INVx2 HFSINV_423_17767 ( .A ( n2080 ) , .Y ( HFSNET_3866 ) ) ;
 AND2x1 ctmTdsLR_1_117243 ( .A ( tmp_net59378 ) , .B ( tmp_net59379 ) , 
     .Y ( ins1_ins10_ins2_ins1_w227_1_ ) ) ;
 INVx3 HFSINV_412_18034 ( .A ( ZBUF_54_234 ) , .Y ( HFSNET_4133 ) ) ;
-MUX2x1 U2779 ( .A ( x2_139_ ) , .B ( x6_139_ ) , .S ( ZBUF_1580_287 ) , 
+MUXI2x1 U2779 ( .A ( x2_139_ ) , .B ( x6_139_ ) , .S ( ZBUF_1580_287 ) , 
     .Y ( n2082 ) ) ;
 AOI21x1 ctmTdsLR_1_52758 ( .A ( ins1_ins11_ins5_ins1_w773_0_ ) , 
     .B ( tmp_net25514 ) , .C ( tmp_net25515 ) , .Y ( tmp_net13452 ) ) ;
-MUX2x1 U2781 ( .A ( x2_142_ ) , .B ( x6_142_ ) , .S ( ZBUF_161_208 ) , 
+MUXI2x1 U2781 ( .A ( x2_142_ ) , .B ( x6_142_ ) , .S ( ZBUF_161_208 ) , 
     .Y ( n2083 ) ) ;
 XOR2x1 ctmTdsLR_1_79428 ( .A ( ins1_ins10_ins1_ins2_t_23_ ) , 
     .B ( ins1_ins10_ins1_V_22_ ) , .Y ( tmp_net28462 ) ) ;
-MUX2x1 U2783 ( .A ( x2_143_ ) , .B ( copt_net_61774 ) , .S ( ZBUF_161_208 ) , 
+MUXI2x1 U2783 ( .A ( x2_143_ ) , .B ( copt_net_61774 ) , .S ( ZBUF_161_208 ) , 
     .Y ( n2084 ) ) ;
 INVx2 HFSINV_265_17879 ( .A ( n2084 ) , .Y ( HFSNET_3978 ) ) ;
-MUX2x1 U2785 ( .A ( y2_130_ ) , .B ( gre_d_BUF_1274_565 ) , 
+MUXI2x1 U2785 ( .A ( y2_130_ ) , .B ( gre_d_BUF_1274_565 ) , 
     .S ( ZINV_1029_287 ) , .Y ( n2085 ) ) ;
 AOI222x1 ctmTdsLR_1_116167 ( .A ( copt_net_58926 ) , .B ( y1_95_ ) , 
     .C ( y7_95_ ) , .D ( HFSNET_5822 ) , .E ( ZBUF_1200_8 ) , .F ( y6_95_ ) , 
     .Y ( n1231 ) ) ;
-MUX2x1 U2787 ( .A ( x2_154_ ) , .B ( ZBUF_723_98 ) , .S ( ZBUF_262_615 ) , 
+MUXI2x1 U2787 ( .A ( x2_154_ ) , .B ( ZBUF_723_98 ) , .S ( ZBUF_262_615 ) , 
     .Y ( n2086 ) ) ;
 BUFx1 copt_h_inst_121492 ( .A ( copt_net_61226 ) , .Y ( copt_net_61228 ) ) ;
 AOI21x1 ctmTdsLR_4_99959 ( .A ( gre_BUF_405_511 ) , .B ( copt_net_52821 ) , 
@@ -77794,16 +77794,16 @@ XNOR2x1 ctmTdsLR_1_119201 ( .A ( ins1_ins10_ins2_ins1_w637_0_ ) ,
 OR2x1 ctmTdsLR_1_116927 ( .A ( ins1_ins10_ins2_ins1_m858_n6 ) , 
     .B ( HFSNET_5349 ) , .Y ( copt_net_52065 ) ) ;
 INVx3 HFSINV_558_18177 ( .A ( n2088 ) , .Y ( HFSNET_4276 ) ) ;
-MUX2x1 U2793 ( .A ( x2_131_ ) , .B ( x6_131_ ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2793 ( .A ( x2_131_ ) , .B ( x6_131_ ) , .S ( HFSNET_4997 ) , 
     .Y ( n2090 ) ) ;
 INVx2 HFSINV_304_17883 ( .A ( n2090 ) , .Y ( HFSNET_3982 ) ) ;
 AOI22x1 ctmTdsLR_1_105157 ( .A ( ZINV_162_7 ) , .B ( y2_176_ ) , 
     .C ( ZBUF_426_323 ) , .D ( y3_176_ ) , .Y ( n628 ) ) ;
 INVx2 HFSINV_614_18179 ( .A ( n2091 ) , .Y ( HFSNET_4278 ) ) ;
-MUX2x1 U2797 ( .A ( x2_169_ ) , .B ( x6_169_ ) , .S ( ZBUF_398_287 ) , 
+MUXI2x1 U2797 ( .A ( x2_169_ ) , .B ( x6_169_ ) , .S ( ZBUF_398_287 ) , 
     .Y ( n2092 ) ) ;
 INVx2 HFSINV_357_17885 ( .A ( ropt_net_64211 ) , .Y ( HFSNET_3984 ) ) ;
-MUX2x1 U2799 ( .A ( x2_160_ ) , .B ( ropt_net_64350 ) , .S ( ZINV_1784_287 ) , 
+MUXI2x1 U2799 ( .A ( x2_160_ ) , .B ( ropt_net_64350 ) , .S ( ZINV_1784_287 ) , 
     .Y ( n2093 ) ) ;
 INVx3 HFSINV_656_18181 ( .A ( n2093 ) , .Y ( HFSNET_4280 ) ) ;
 NAND2x1 ctmTdsLR_1_116584 ( .A ( ins1_ins11_ins3_U_1_ ) , 
@@ -77813,7 +77813,7 @@ NAND2x1 ctmTdsLR_1_100797 ( .A ( tmp_net51208 ) , .B ( copt_net_53245 ) ,
     .Y ( tmp_net51210 ) ) ;
 OAI21x1 ctmTdsLR_2_102358 ( .A ( copt_net_54083 ) , .B ( gre_BUF_1419_534 ) , 
     .C ( ZBUF_569_207 ) , .Y ( tmp_net15748 ) ) ;
-MUX2x1 U2805 ( .A ( x2_167_ ) , .B ( ZBUF_361_333 ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2805 ( .A ( x2_167_ ) , .B ( ZBUF_361_333 ) , .S ( HFSNET_4997 ) , 
     .Y ( n2096 ) ) ;
 INVx2 HFSINV_412_17773 ( .A ( n2096 ) , .Y ( HFSNET_3872 ) ) ;
 AOI222x1 ctmTdsLR_1_119202 ( .A ( HFSNET_5727 ) , 
@@ -77825,7 +77825,7 @@ OAI31x1 ctmTdsLR_2_117244 ( .A ( net_aps_2815 ) , .B ( HFSNET_5341 ) ,
     .C ( ropt_net_64314 ) , .D ( ZBUF_303_21 ) , .Y ( tmp_net59378 ) ) ;
 OR3x1 ctmTdsLR_5_99960 ( .A ( ZBUF_2836_257 ) , .B ( net_aps_2762 ) , 
     .C ( ins1_ins10_ins2_z3_157_ ) , .Y ( copt_net_52821 ) ) ;
-MUX2x1 U2811 ( .A ( x2_162_ ) , .B ( ZBUF_491_87 ) , .S ( ZBUF_202_219 ) , 
+MUXI2x1 U2811 ( .A ( x2_162_ ) , .B ( ZBUF_491_87 ) , .S ( ZBUF_202_219 ) , 
     .Y ( n2099 ) ) ;
 INVx3 HFSINV_729_18187 ( .A ( n2099 ) , .Y ( HFSNET_4286 ) ) ;
 INVx3 ctmTdsLR_1_115182 ( .A ( HFSNET_4933 ) , .Y ( HFSNET_4932 ) ) ;
@@ -77834,13 +77834,13 @@ NAND3x1 ctmTdsLR_4_109568 ( .A ( copt_net_52801 ) , .B ( copt_net_56128 ) ,
     .C ( copt_net_52802 ) , .Y ( copt_net_56129 ) ) ;
 NAND2x1 ctmTdsLR_3_102359 ( .A ( ins1_ins11_ins4_z3_87_ ) , 
     .B ( net_aps_6743 ) , .Y ( copt_net_54083 ) ) ;
-MUX2x1 U2817 ( .A ( x2_141_ ) , .B ( ropt_net_64164 ) , .S ( ZBUF_202_219 ) , 
+MUXI2x1 U2817 ( .A ( x2_141_ ) , .B ( ropt_net_64164 ) , .S ( ZBUF_202_219 ) , 
     .Y ( n2102 ) ) ;
 INVx2 HFSINV_406_17775 ( .A ( n2102 ) , .Y ( HFSNET_3874 ) ) ;
 NOR3x1 ctmTdsLR_2_82198 ( .A ( tmp_net47110 ) , .B ( ins1_ins11_v5_99_ ) , 
     .C ( HFSNET_3659 ) , .Y ( tmp_net43903 ) ) ;
 INVx3 HFSINV_657_18191 ( .A ( ZINV_74_54 ) , .Y ( HFSNET_4290 ) ) ;
-MUX2x1 U2821 ( .A ( x2_159_ ) , .B ( x6_159_ ) , .S ( ZBUF_398_287 ) , 
+MUXI2x1 U2821 ( .A ( x2_159_ ) , .B ( x6_159_ ) , .S ( ZBUF_398_287 ) , 
     .Y ( n2104 ) ) ;
 BUFx1 gre_d_BUF_13_inst_123697 ( .A ( ins1_ins10_ins2_z3_18_ ) , 
     .Y ( gre_d_BUF_13_384 ) ) ;
@@ -77848,7 +77848,7 @@ AND3x1 ctmTdsLR_1_107239 ( .A ( ins1_ins11_ins3_ins1_label_106__s1_m1_n4 ) ,
     .B ( net_aps_6018 ) , .C ( ins1_ins11_ins3_ins1_label_106__s1_m1_n8 ) , 
     .Y ( ins1_ins11_ins3_S2_109_ ) ) ;
 INVx1 HFSINV_630_18193 ( .A ( n2105 ) , .Y ( HFSNET_4292 ) ) ;
-MUX2x1 U2825 ( .A ( x2_147_ ) , .B ( x6_147_ ) , .S ( ZBUF_161_208 ) , 
+MUXI2x1 U2825 ( .A ( x2_147_ ) , .B ( x6_147_ ) , .S ( ZBUF_161_208 ) , 
     .Y ( n2106 ) ) ;
 INVx2 HFSINV_424_17777 ( .A ( n2106 ) , .Y ( HFSNET_3876 ) ) ;
 AND2x1 ctmTdsLR_3_81558 ( .A ( tmp_net46803 ) , .B ( tmp_net46804 ) , 
@@ -77859,16 +77859,16 @@ OAI21x1 ctmTdsLR_2_100798 ( .A ( net_aps_6771 ) ,
     .Y ( copt_net_53245 ) ) ;
 NAND2x1 ctmTdsLR_3_106464 ( .A ( HFSNET_4799 ) , .B ( ins1_y3b_30_ ) , 
     .Y ( copt_net_55152 ) ) ;
-MUX2x1 U2831 ( .A ( x2_152_ ) , .B ( ZINV_415_271 ) , .S ( ZINV_1784_287 ) , 
+MUXI2x1 U2831 ( .A ( x2_152_ ) , .B ( ZINV_415_271 ) , .S ( ZINV_1784_287 ) , 
     .Y ( n2110 ) ) ;
 INVx2 HFSINV_691_18195 ( .A ( n2110 ) , .Y ( HFSNET_4294 ) ) ;
-MUX2x1 U2833 ( .A ( x2_153_ ) , .B ( x6_153_ ) , .S ( ZINV_1014_287 ) , 
+MUXI2x1 U2833 ( .A ( x2_153_ ) , .B ( x6_153_ ) , .S ( ZINV_1014_287 ) , 
     .Y ( n2111 ) ) ;
 INVx2 HFSINV_166_17895 ( .A ( n2111 ) , .Y ( HFSNET_3994 ) ) ;
-MUX2x1 U2835 ( .A ( x2_148_ ) , .B ( x6_148_ ) , .S ( ZBUF_161_208 ) , 
+MUXI2x1 U2835 ( .A ( x2_148_ ) , .B ( x6_148_ ) , .S ( ZBUF_161_208 ) , 
     .Y ( n2112 ) ) ;
 INVx1 ZINV_195_inst_44293 ( .A ( ZBUF_140_0 ) , .Y ( ZINV_195_249 ) ) ;
-MUX2x1 U2837 ( .A ( x2_149_ ) , .B ( x6_149_ ) , .S ( ZBUF_161_208 ) , 
+MUXI2x1 U2837 ( .A ( x2_149_ ) , .B ( x6_149_ ) , .S ( ZBUF_161_208 ) , 
     .Y ( n2113 ) ) ;
 INVx2 HFSINV_346_17779 ( .A ( n2113 ) , .Y ( HFSNET_3878 ) ) ;
 NAND2x1 ctmTdsLR_1_68093 ( .A ( ZINV_1302_603 ) , .B ( x6_23_ ) , 
@@ -77881,45 +77881,45 @@ AND2x1 ctmTdsLR_1_53506_roptpi_121484 ( .A ( HFSNET_4972 ) ,
     .B ( HFSNET_4348 ) , .Y ( tmp_net29071 ) ) ;
 AOI21x1 ctmTdsLR_1_24019 ( .A ( ins1_ins10_ins1_V1_34_ ) , 
     .B ( HFSNET_6737 ) , .C ( tmp_net12604 ) , .Y ( ins1_ins10_ins1_n1108 ) ) ;
-MUX2x1 U2845 ( .A ( x2_103_ ) , .B ( x6_103_ ) , .S ( ZBUF_1759_280 ) , 
+MUXI2x1 U2845 ( .A ( x2_103_ ) , .B ( x6_103_ ) , .S ( ZBUF_1759_280 ) , 
     .Y ( n2117 ) ) ;
 OAI21x1 ctmTdsLR_3_100808 ( .A ( ins1_ins11_ins4_z1_80_ ) , 
     .B ( copt_net_53249 ) , .C ( HFSNET_5938 ) , .Y ( copt_net_53250 ) ) ;
-MUX2x1 U2847 ( .A ( x2_106_ ) , .B ( x6_106_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2847 ( .A ( x2_106_ ) , .B ( x6_106_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2118 ) ) ;
 NAND2x1 ctmTdsLR_1_45978 ( .A ( HFSNET_5186 ) , 
     .B ( ins1_ins11_ins4_ins1_m520_n2 ) , .Y ( tmp_net24537 ) ) ;
-MUX2x1 U2849 ( .A ( x2_107_ ) , .B ( x6_107_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2849 ( .A ( x2_107_ ) , .B ( x6_107_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2119 ) ) ;
 INVx2 HFSINV_362_17899 ( .A ( n2119 ) , .Y ( HFSNET_3998 ) ) ;
-MUX2x1 U2851 ( .A ( x2_108_ ) , .B ( x6_108_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2851 ( .A ( x2_108_ ) , .B ( x6_108_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2120 ) ) ;
 INVx2 HFSINV_667_18199 ( .A ( n2120 ) , .Y ( HFSNET_4298 ) ) ;
-MUX2x1 U2853 ( .A ( x2_109_ ) , .B ( x6_109_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2853 ( .A ( x2_109_ ) , .B ( x6_109_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2122 ) ) ;
 INVx3 ctmTdsLR_1_105158 ( .A ( gre_d_BUF_144_436 ) , .Y ( HFSNET_5825 ) ) ;
 NAND2x1 ctmTdsLR_4_100809 ( .A ( tmp_net11212 ) , .B ( copt_net_53248 ) , 
     .Y ( copt_net_53249 ) ) ;
 INVx1 ctmTdsLR_5_100810 ( .A ( ins1_ins11_ins4_z_80_ ) , 
     .Y ( copt_net_53248 ) ) ;
-MUX2x1 U2857 ( .A ( x6_104_ ) , .B ( x2_104_ ) , .S ( gre_BUF_54_373 ) , 
+MUXI2x1 U2857 ( .A ( x6_104_ ) , .B ( x2_104_ ) , .S ( gre_BUF_54_373 ) , 
     .Y ( n2124 ) ) ;
 INVx2 HFSINV_584_18044 ( .A ( n2124 ) , .Y ( HFSNET_4143 ) ) ;
 NAND4x1 ctmTdsLR_5_109569 ( .A ( ins1_ins11_ins1_aa_4__aa_m1_n8 ) , 
     .B ( ins1_ins11_ins1_aa_4__aa_m1_n4 ) , .C ( HFSNET_6853 ) , 
     .D ( net_aps_4840 ) , .Y ( copt_net_56128 ) ) ;
 INVx3 HFSINV_653_17901 ( .A ( ZBUF_218_36 ) , .Y ( HFSNET_4000 ) ) ;
-MUX2x1 U2861 ( .A ( y2_104_ ) , .B ( y6_104_ ) , .S ( ZBUF_38_254 ) , 
+MUXI2x1 U2861 ( .A ( y2_104_ ) , .B ( y6_104_ ) , .S ( ZBUF_38_254 ) , 
     .Y ( n2126 ) ) ;
 INVx2 HFSINV_707_18445 ( .A ( n2126 ) , .Y ( HFSNET_4544 ) ) ;
 XOR2x1 ctmTdsLR_2_23631 ( .A ( tmp_net12356 ) , .B ( ins1_ins11_ins3_V_4_ ) , 
     .Y ( ins1_ins11_ins3_ins2_label_4__s1_m1_n8 ) ) ;
 NAND2x1 ctmTdsLR_1_34431 ( .A ( HFSNET_4622 ) , .B ( ZINV_183_277 ) , 
     .Y ( tmp_net18724 ) ) ;
-MUX2x1 U2865 ( .A ( x2_100_ ) , .B ( ropt_net_64218 ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2865 ( .A ( x2_100_ ) , .B ( ropt_net_64218 ) , .S ( HFSNET_5031 ) , 
     .Y ( n2129 ) ) ;
 INVx3 HFSINV_328_18201 ( .A ( n2129 ) , .Y ( HFSNET_4300 ) ) ;
-MUX2x1 U2867 ( .A ( x2_101_ ) , .B ( x6_101_ ) , .S ( HFSNET_5031 ) , 
+MUXI2x1 U2867 ( .A ( x2_101_ ) , .B ( x6_101_ ) , .S ( HFSNET_5031 ) , 
     .Y ( n2131 ) ) ;
 INVx2 HFSINV_162_17903 ( .A ( n2131 ) , .Y ( HFSNET_4002 ) ) ;
 XNOR2x1 ctmTdsLR_1_102360 ( .A ( ins1_ins11_ins4_ins1_w131_0_ ) , 
@@ -77927,13 +77927,13 @@ XNOR2x1 ctmTdsLR_1_102360 ( .A ( ins1_ins11_ins4_ins1_w131_0_ ) ,
 AOI221x1 ctmTdsLR_2_27110 ( .A ( gre_BUF_370_532 ) , .B ( x6_186_ ) , 
     .C ( net_aps_105 ) , .D ( HFSNET_4310 ) , .E ( tmp_net14739 ) , 
     .Y ( tmp_net14740 ) ) ;
-MUX2x1 U2871 ( .A ( x2_25_ ) , .B ( ZBUF_243_233 ) , .S ( ZBUF_218_24 ) , 
+MUXI2x1 U2871 ( .A ( x2_25_ ) , .B ( ZBUF_243_233 ) , .S ( ZBUF_218_24 ) , 
     .Y ( n2133 ) ) ;
 INVx1 ctmTdsLR_2_68094 ( .A ( tmp_net38628 ) , .Y ( tmp_net38629 ) ) ;
 INVx3 ctmTdsLR_1_106465 ( .A ( copt_net_55153 ) , .Y ( HFSNET_6218 ) ) ;
 INVx1 ctmTdsLR_2_116585 ( .A ( ropt_net_64166 ) , .Y ( tmp_net59097 ) ) ;
 INVx1 RBINV_32 ( .A ( y6_65_ ) , .Y ( net_aps_32 ) ) ;
-MUX2x1 U2876 ( .A ( y2_177_ ) , .B ( y6_177_ ) , .S ( ZBUF_293_218 ) , 
+MUXI2x1 U2876 ( .A ( y2_177_ ) , .B ( y6_177_ ) , .S ( ZBUF_293_218 ) , 
     .Y ( n2137 ) ) ;
 OAI21x1 ctmTdsLR_2_45979 ( .A ( ins1_ins11_ins4_ins1_m520_n6 ) , 
     .B ( HFSNET_5551 ) , .C ( HFSNET_5189 ) , .Y ( tmp_net24538 ) ) ;
@@ -77943,7 +77943,7 @@ AOI222x1 ctmTdsLR_1_118228 ( .A ( HFSNET_5691 ) ,
     .F ( HFSNET_5687 ) , .Y ( ins1_ins10_ins1_U2_135_ ) ) ;
 NAND2x1 ctmTdsLR_3_45980 ( .A ( tmp_net24537 ) , .B ( tmp_net24538 ) , 
     .Y ( tmp_net24539 ) ) ;
-MUX2x1 U2880 ( .A ( y2_181_ ) , .B ( y6_181_ ) , .S ( ZBUF_573_229 ) , 
+MUXI2x1 U2880 ( .A ( y2_181_ ) , .B ( y6_181_ ) , .S ( ZBUF_573_229 ) , 
     .Y ( n2139 ) ) ;
 INVx2 HFSINV_399_18334 ( .A ( n2139 ) , .Y ( HFSNET_4433 ) ) ;
 NAND2x1 ctmTdsLR_1_69499 ( .A ( HFSNET_3985 ) , .B ( net_aps_122 ) , 
@@ -77954,10 +77954,10 @@ AND2x1 ctmTdsLR_1_54123_roptpi_121485 ( .A ( HFSNET_4972 ) ,
     .B ( HFSNET_4158 ) , .Y ( tmp_net29478 ) ) ;
 BUFx1 copt_gre_h_inst_125314 ( .A ( HFSNET_4784 ) , 
     .Y ( copt_gre_net_63178 ) ) ;
-MUX2x1 U2886 ( .A ( y2_185_ ) , .B ( y6_185_ ) , .S ( ZBUF_573_229 ) , 
+MUXI2x1 U2886 ( .A ( y2_185_ ) , .B ( y6_185_ ) , .S ( ZBUF_573_229 ) , 
     .Y ( n2142 ) ) ;
 INVx2 HFSINV_449_18338 ( .A ( n2142 ) , .Y ( HFSNET_4437 ) ) ;
-MUX2x1 U2888 ( .A ( y2_187_ ) , .B ( ropt_net_64203 ) , .S ( ZBUF_362_23 ) , 
+MUXI2x1 U2888 ( .A ( y2_187_ ) , .B ( ropt_net_64203 ) , .S ( ZBUF_362_23 ) , 
     .Y ( n2143 ) ) ;
 BUFx1 gre_d_BUF_36_inst_123734 ( .A ( ins1_ins11_ins5_ins1_w887_1_ ) , 
     .Y ( gre_d_BUF_36_392 ) ) ;
@@ -77975,7 +77975,7 @@ INVx2 HFSINV_513_18349 ( .A ( n2147 ) , .Y ( HFSNET_4448 ) ) ;
 NAND2x1 ctmTdsLR_2_69500 ( .A ( tmp_net39536 ) , .B ( tmp_net27173 ) , 
     .Y ( net_aps_10315 ) ) ;
 INVx2 HFSINV_184_18046 ( .A ( n2148 ) , .Y ( HFSNET_4145 ) ) ;
-MUX2x1 U2900 ( .A ( y2_176_ ) , .B ( y6_176_ ) , .S ( ZBUF_995_229 ) , 
+MUXI2x1 U2900 ( .A ( y2_176_ ) , .B ( y6_176_ ) , .S ( ZBUF_995_229 ) , 
     .Y ( n2149 ) ) ;
 INVx2 HFSINV_536_18559 ( .A ( n2149 ) , .Y ( HFSNET_4658 ) ) ;
 AND2x1 ctmTdsLR_2_106466 ( .A ( tmp_net15787 ) , .B ( tmp_net40947 ) , 
@@ -77990,10 +77990,10 @@ INVx3 HFSINV_426_18418 ( .A ( ZBUF_49_2 ) , .Y ( HFSNET_4517 ) ) ;
 AND2x1 ctmTdsLR_3_27111 ( .A ( HFSNET_335 ) , .B ( tmp_net14740 ) , 
     .Y ( ins1_n1218_CDR1 ) ) ;
 INVx3 HFSINV_321_18563 ( .A ( ZINV_93_90 ) , .Y ( HFSNET_4662 ) ) ;
-MUX2x1 U2910 ( .A ( y2_192_ ) , .B ( ZBUF_461_121 ) , .S ( ZINV_4215_292 ) , 
+MUXI2x1 U2910 ( .A ( y2_192_ ) , .B ( ZBUF_461_121 ) , .S ( ZINV_4215_292 ) , 
     .Y ( n2154 ) ) ;
 INVx2 HFSINV_301_18447 ( .A ( gre_BUF_200_375 ) , .Y ( HFSNET_4546 ) ) ;
-MUX2x1 U2912 ( .A ( y2_170_ ) , .B ( ZBUF_153_108 ) , .S ( ZBUF_293_218 ) , 
+MUXI2x1 U2912 ( .A ( y2_170_ ) , .B ( ZBUF_153_108 ) , .S ( ZBUF_293_218 ) , 
     .Y ( n2156 ) ) ;
 NAND4x1 ctmTdsLR_2_38896 ( .A ( ins1_ins11_ins5_ins2_aa_71__aa_n9 ) , 
     .B ( ins1_ins11_ins5_ins2_aa_71__aa_n4 ) , .C ( tmp_net21606 ) , 
@@ -78005,28 +78005,28 @@ NAND2x1 ctmTdsLR_1_75719 ( .A ( ZBUF_1356_228 ) ,
     .B ( ins1_ins10_ins1_ins2_f_label_142__m_n6 ) , .Y ( tmp_net14256 ) ) ;
 INVx2 HFSINV_234_18569 ( .A ( n2158 ) , .Y ( HFSNET_4668 ) ) ;
 INVx1 RBINV_33 ( .A ( y6_64_ ) , .Y ( net_aps_33 ) ) ;
-MUX2x1 U2919 ( .A ( x2_190_ ) , .B ( ZBUF_59_254 ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2919 ( .A ( x2_190_ ) , .B ( ZBUF_59_254 ) , .S ( HFSNET_4997 ) , 
     .Y ( n2160 ) ) ;
 INVx3 HFSINV_620_18207 ( .A ( ZBUF_76_53 ) , .Y ( HFSNET_4306 ) ) ;
-MUX2x1 U2921 ( .A ( x2_191_ ) , .B ( ZBUF_316_118 ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2921 ( .A ( x2_191_ ) , .B ( ZBUF_316_118 ) , .S ( HFSNET_4997 ) , 
     .Y ( n2161 ) ) ;
 INVx2 HFSINV_329_17909 ( .A ( n2161 ) , .Y ( HFSNET_4008 ) ) ;
 NOR2x1 ctmTdsLR_5_103656 ( .A ( ins1_ins10_ins2_ins1_m768_n6 ) , 
     .B ( HFSNET_5357 ) , .Y ( copt_net_54340 ) ) ;
 INVx2 HFSINV_654_18209 ( .A ( n2162 ) , .Y ( HFSNET_4308 ) ) ;
-MUX2x1 U2925 ( .A ( x2_183_ ) , .B ( x6_183_ ) , .S ( ZBUF_89_624 ) , 
+MUXI2x1 U2925 ( .A ( x2_183_ ) , .B ( x6_183_ ) , .S ( ZBUF_89_624 ) , 
     .Y ( n2163 ) ) ;
 INVx2 HFSINV_322_17911 ( .A ( n2163 ) , .Y ( HFSNET_4010 ) ) ;
-MUX2x1 U2927 ( .A ( x2_186_ ) , .B ( x6_186_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2927 ( .A ( x2_186_ ) , .B ( x6_186_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2164 ) ) ;
 INVx2 HFSINV_303_18211 ( .A ( n2164 ) , .Y ( HFSNET_4310 ) ) ;
-MUX2x1 U2929 ( .A ( x2_187_ ) , .B ( x6_187_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2929 ( .A ( x2_187_ ) , .B ( x6_187_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2165 ) ) ;
 INVx2 HFSINV_366_17913 ( .A ( n2165 ) , .Y ( HFSNET_4012 ) ) ;
 NAND2x1 ctmTdsLR_4_106983 ( .A ( HFSNET_4809 ) , .B ( ins1_y3b_37_ ) , 
     .Y ( copt_net_55262 ) ) ;
 BUFx2 ctmTdsLR_1_115833 ( .A ( HFSNET_4840 ) , .Y ( ZBUF_262_85 ) ) ;
-MUX2x1 U2933 ( .A ( y2_188_ ) , .B ( y6_188_ ) , .S ( ZBUF_293_218 ) , 
+MUXI2x1 U2933 ( .A ( y2_188_ ) , .B ( y6_188_ ) , .S ( ZBUF_293_218 ) , 
     .Y ( n2168 ) ) ;
 INVx2 HFSINV_486_18449 ( .A ( n2168 ) , .Y ( HFSNET_4548 ) ) ;
 NOR2x1 ctmTdsLR_1_105159 ( .A ( copt_net_54773 ) , .B ( tmp_net29497 ) , 
@@ -78034,32 +78034,32 @@ NOR2x1 ctmTdsLR_1_105159 ( .A ( copt_net_54773 ) , .B ( tmp_net29497 ) ,
 AOI31x1 ctmTdsLR_1_112424 ( .A ( copt_net_57317 ) , .B ( copt_net_57318 ) , 
     .C ( gre_INV_1869_370 ) , .D ( copt_net_57319 ) , 
     .Y ( ins1_ins10_ins1_n1572 ) ) ;
-MUX2x1 U2937 ( .A ( x2_189_ ) , .B ( x6_189_ ) , .S ( HFSNET_5033 ) , 
+MUXI2x1 U2937 ( .A ( x2_189_ ) , .B ( x6_189_ ) , .S ( HFSNET_5033 ) , 
     .Y ( n2170 ) ) ;
 INVx2 HFSINV_501_17783 ( .A ( n2170 ) , .Y ( HFSNET_3882 ) ) ;
-MUX2x1 U2939 ( .A ( y2_178_ ) , .B ( ZBUF_593_9 ) , .S ( ZBUF_362_23 ) , 
+MUXI2x1 U2939 ( .A ( y2_178_ ) , .B ( ZBUF_593_9 ) , .S ( ZBUF_362_23 ) , 
     .Y ( n2171 ) ) ;
 INVx1 HFSINV_810_18573 ( .A ( n2171 ) , .Y ( HFSNET_4672 ) ) ;
-MUX2x1 U2941 ( .A ( y2_184_ ) , .B ( y6_184_ ) , .S ( ZBUF_573_229 ) , 
+MUXI2x1 U2941 ( .A ( y2_184_ ) , .B ( y6_184_ ) , .S ( ZBUF_573_229 ) , 
     .Y ( n2172 ) ) ;
 INVx2 HFSINV_599_18391 ( .A ( n2172 ) , .Y ( HFSNET_4490 ) ) ;
-MUX2x1 U2943 ( .A ( x2_184_ ) , .B ( x6_184_ ) , .S ( ZBUF_398_287 ) , 
+MUXI2x1 U2943 ( .A ( x2_184_ ) , .B ( x6_184_ ) , .S ( ZBUF_398_287 ) , 
     .Y ( n2173 ) ) ;
 INVx2 HFSINV_608_18051 ( .A ( n2173 ) , .Y ( HFSNET_4150 ) ) ;
-MUX2x1 U2945 ( .A ( x2_185_ ) , .B ( x6_185_ ) , .S ( ZBUF_398_287 ) , 
+MUXI2x1 U2945 ( .A ( x2_185_ ) , .B ( x6_185_ ) , .S ( ZBUF_398_287 ) , 
     .Y ( n2174 ) ) ;
 INVx2 HFSINV_252_17915 ( .A ( n2174 ) , .Y ( HFSNET_4014 ) ) ;
 OR3x1 ctmTdsLR_1_99084 ( .A ( tmp_net21144 ) , .B ( tmp_net21143 ) , 
     .C ( ZBUF_9_267 ) , .Y ( net_aps_7265 ) ) ;
 NOR2x2 ctmTdsLR_2_102361 ( .A ( copt_net_54086 ) , .B ( copt_net_54087 ) , 
     .Y ( ins1_ins11_ins4_z1_25_ ) ) ;
-MUX2x1 U2949 ( .A ( x2_181_ ) , .B ( x6_181_ ) , .S ( ZBUF_1235_287 ) , 
+MUXI2x1 U2949 ( .A ( x2_181_ ) , .B ( x6_181_ ) , .S ( ZBUF_1235_287 ) , 
     .Y ( n2177 ) ) ;
 INVx2 HFSINV_343_17917 ( .A ( n2177 ) , .Y ( HFSNET_4016 ) ) ;
 NAND2x1 ctmTdsLR_3_102362 ( .A ( copt_net_54084 ) , .B ( copt_net_54085 ) , 
     .Y ( copt_net_54086 ) ) ;
 INVx3 HFSINV_701_18213 ( .A ( gre_BUF_83_368 ) , .Y ( HFSNET_4312 ) ) ;
-MUX2x1 U2953 ( .A ( x2_175_ ) , .B ( x6_175_ ) , .S ( ZINV_1784_287 ) , 
+MUXI2x1 U2953 ( .A ( x2_175_ ) , .B ( x6_175_ ) , .S ( ZINV_1784_287 ) , 
     .Y ( n2179 ) ) ;
 INVx3 HFSINV_199_17919 ( .A ( ropt_net_64237 ) , .Y ( HFSNET_4018 ) ) ;
 INVx1 ctmTdsLR_1_94574 ( .A ( HFSNET_2581 ) , .Y ( tmp_net51804 ) ) ;
@@ -78070,16 +78070,16 @@ AOI222x1 ctmTdsLR_1_106173 ( .A ( HFSNET_6477 ) , .B ( y1_103_ ) ,
     .C ( y7_103_ ) , .D ( HFSNET_5822 ) , .E ( gre_INV_1114_532 ) , 
     .F ( y6_103_ ) , .Y ( n1239 ) ) ;
 INVx2 HFSINV_428_17921 ( .A ( n2181 ) , .Y ( HFSNET_4020 ) ) ;
-MUX2x1 U2959 ( .A ( x2_176_ ) , .B ( x6_176_ ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2959 ( .A ( x2_176_ ) , .B ( x6_176_ ) , .S ( HFSNET_4997 ) , 
     .Y ( n2182 ) ) ;
 INVx3 HFSINV_655_18217 ( .A ( n2182 ) , .Y ( HFSNET_4316 ) ) ;
-MUX2x1 U2961 ( .A ( x2_177_ ) , .B ( x6_177_ ) , .S ( HFSNET_4997 ) , 
+MUXI2x1 U2961 ( .A ( x2_177_ ) , .B ( x6_177_ ) , .S ( HFSNET_4997 ) , 
     .Y ( n2183 ) ) ;
 BUFx3 ctmTdsLR_1_104677 ( .A ( ZBUF_217_10 ) , .Y ( HFSNET_5352 ) ) ;
 AND2x1 ctmTdsLR_1_117683 ( .A ( tmp_net59580 ) , .B ( tmp_net59581 ) , 
     .Y ( ins1_ins11_ins4_ins1_w609_0_ ) ) ;
 INVx2 HFSINV_439_18055 ( .A ( n2184 ) , .Y ( HFSNET_4154 ) ) ;
-MUX2x1 U2965 ( .A ( x2_193_ ) , .B ( x6_193_ ) , .S ( ZINV_1014_287 ) , 
+MUXI2x1 U2965 ( .A ( x2_193_ ) , .B ( x6_193_ ) , .S ( ZINV_1014_287 ) , 
     .Y ( n2186 ) ) ;
 INVx2 HFSINV_430_17785 ( .A ( ropt_net_64336 ) , .Y ( HFSNET_3884 ) ) ;
 NOR2x1 ctmTdsLR_1_116586 ( .A ( net_aps_7504 ) , .B ( HFSNET_3299 ) , 
@@ -78088,10 +78088,10 @@ AOI222x1 ctmTdsLR_1_118229 ( .A ( HFSNET_5678 ) ,
     .B ( ins1_ins10_ins1_ins7_label_64__m_n6 ) , .C ( HFSNET_5678 ) , 
     .D ( ZINV_2250_257 ) , .E ( ins1_ins10_ins1_ins7_label_64__m_n5 ) , 
     .F ( HFSNET_5676 ) , .Y ( ins1_ins10_ins1_U2_65_ ) ) ;
-MUX2x1 U2969 ( .A ( x2_172_ ) , .B ( x6_172_ ) , .S ( ZBUF_85_23 ) , 
+MUXI2x1 U2969 ( .A ( x2_172_ ) , .B ( x6_172_ ) , .S ( ZBUF_85_23 ) , 
     .Y ( n2189 ) ) ;
 INVx3 HFSINV_396_18057 ( .A ( n2189 ) , .Y ( HFSNET_4156 ) ) ;
-MUX2x1 U2971 ( .A ( x2_173_ ) , .B ( ropt_net_64112 ) , .S ( ZBUF_85_23 ) , 
+MUXI2x1 U2971 ( .A ( x2_173_ ) , .B ( ropt_net_64112 ) , .S ( ZBUF_85_23 ) , 
     .Y ( n2190 ) ) ;
 INVx2 HFSINV_423_17925 ( .A ( n2190 ) , .Y ( HFSNET_4024 ) ) ;
 INVx2 ctmTdsLR_2_109571 ( .A ( ins1_n1298 ) , .Y ( HFSNET_4802 ) ) ;
@@ -78207,7 +78207,7 @@ AND2x1 ctmTdsLR_2_75781_roptpi_121288 ( .A ( HFSNET_4786 ) ,
     .B ( ins1_x3b_40_ ) , .Y ( tmp_net43605 ) ) ;
 INVx1 RBINV_390 ( .A ( zero2 ) , .Y ( net_aps_390 ) ) ;
 INVx2 RBINV_290 ( .A ( zero4 ) , .Y ( net_aps_290 ) ) ;
-MUX2x1 U3035 ( .A ( net_aps_390 ) , .B ( net_aps_290 ) , .S ( ZBUF_245_624 ) , 
+MUXI2x1 U3035 ( .A ( net_aps_390 ) , .B ( net_aps_290 ) , .S ( ZBUF_245_624 ) , 
     .Y ( zero5 ) ) ;
 OAI21x1 U3036 ( .A ( k_0_ ) , .B ( HFSNET_5002 ) , .C ( net_aps_290 ) , 
     .Y ( zero6 ) ) ;
@@ -78242,7 +78242,7 @@ AOI222x1 U3050 ( .A ( HFSNET_6421 ) , .B ( c_146_ ) , .C ( k_146_ ) ,
     .Y ( n1765 ) ) ;
 XOR2x1 ctmTdsLR_1_106985 ( .A ( ins1_ins10_ins1_ins2_t_125_ ) , 
     .B ( ZBUF_27_181 ) , .Y ( HFSNET_867 ) ) ;
-MUX2x1 ctmTdsLR_1_65922 ( .A ( HFSNET_4052 ) , .B ( ZBUF_194_241 ) , 
+MUXI2x1 ctmTdsLR_1_65922 ( .A ( HFSNET_4052 ) , .B ( ZBUF_194_241 ) , 
     .S ( ins1_ins11_ins8_aa_57__aa_n8 ) , .Y ( tmp_net37180 ) ) ;
 OAI31x1 ctmTdsLR_1_118230 ( .A ( gre_BUF_1209_355 ) , .B ( ZBUF_294_276 ) , 
     .C ( net_aps_8457 ) , .D ( HFSNET_5619 ) , .Y ( tmp_net48632 ) ) ;
@@ -78421,7 +78421,7 @@ AOI22x1 ctmTdsLR_1_112664 ( .A ( HFSNET_4877 ) , .B ( y2_115_ ) ,
     .C ( ZBUF_400_60 ) , .D ( y3_115_ ) , .Y ( n567 ) ) ;
 AOI222x1 U3134 ( .A ( HFSNET_6422 ) , .B ( c_67_ ) , .C ( k_67_ ) , 
     .D ( HFSNET_5845 ) , .E ( HFSNET_5824 ) , .F ( k_68_ ) , .Y ( n1686 ) ) ;
-MUX2x1 ctmTdsLR_1_93720 ( .A ( net_aps_6638 ) , .B ( tmp_net49251 ) , 
+MUXI2x1 ctmTdsLR_1_93720 ( .A ( net_aps_6638 ) , .B ( tmp_net49251 ) , 
     .S ( tmp_net24727 ) , .Y ( tmp_net51183 ) ) ;
 AOI222x1 U3136 ( .A ( HFSNET_6424 ) , .B ( c_65_ ) , .C ( k_65_ ) , 
     .D ( ZBUF_2775_245 ) , .E ( ZINV_2815_257 ) , .F ( k_66_ ) , 
@@ -78726,7 +78726,7 @@ NAND3x1 ctmTdsLR_1_94109 ( .A ( net_aps_6763 ) , .B ( ropt_net_64130 ) ,
     .C ( tmp_net51452 ) , .Y ( tmp_net24363 ) ) ;
 AOI222x1 U3273 ( .A ( HFSNET_6471 ) , .B ( y1_41_ ) , .C ( HFSNET_5815 ) , 
     .D ( y7_41_ ) , .E ( HFSNET_5875 ) , .F ( y6_41_ ) , .Y ( n1564 ) ) ;
-MUX2x1 ctmTdsLR_3_102371 ( .A ( HFSNET_3256 ) , .B ( copt_net_54090 ) , 
+MUXI2x1 ctmTdsLR_3_102371 ( .A ( HFSNET_3256 ) , .B ( copt_net_54090 ) , 
     .S ( ins1_ins11_ins4_ins1_w423_1_ ) , .Y ( tmp_net11375 ) ) ;
 AOI222x1 U3275 ( .A ( HFSNET_6409 ) , .B ( y1_40_ ) , .C ( HFSNET_5814 ) , 
     .D ( y7_40_ ) , .E ( HFSNET_5876 ) , .F ( y6_40_ ) , .Y ( n1563 ) ) ;
@@ -81190,7 +81190,7 @@ AOI22x1 U4434 ( .A ( ZBUF_551_33 ) , .B ( y2_62_ ) , .C ( HFSNET_4920 ) ,
     .D ( y3_62_ ) , .Y ( n514 ) ) ;
 AOI22x1 U4435 ( .A ( ZBUF_551_33 ) , .B ( y2_61_ ) , .C ( HFSNET_4920 ) , 
     .D ( y3_61_ ) , .Y ( n513 ) ) ;
-MUX2x1 ctmTdsLR_1_105166 ( .A ( x2_170_ ) , .B ( gre_BUF_828_377 ) , 
+MUXI2x1 ctmTdsLR_1_105166 ( .A ( x2_170_ ) , .B ( gre_BUF_828_377 ) , 
     .S ( HFSNET_4997 ) , .Y ( n2150 ) ) ;
 NAND2x1 ctmTdsLR_2_112796 ( .A ( tmp_net32391 ) , .B ( tmp_net32392 ) , 
     .Y ( copt_net_57439 ) ) ;
@@ -81968,7 +81968,7 @@ AOI22x1 ctmTdsLR_3_54111 ( .A ( ZBUF_370_56 ) , .B ( copt_gre_net_64076 ) ,
     .C ( copt_gre_net_64079 ) , .D ( HFSNET_4829 ) , .Y ( tmp_net29468 ) ) ;
 AOI22x1 ctmTdsLR_2_111740 ( .A ( HFSNET_4795 ) , .B ( ins1_x3b_135_ ) , 
     .C ( ins1_x3c_135_ ) , .D ( HFSNET_4839 ) , .Y ( copt_net_57055 ) ) ;
-MUX2x1 ctmTdsLR_1_72750 ( .A ( net_aps_52 ) , .B ( HFSNET_4629 ) , 
+MUXI2x1 ctmTdsLR_1_72750 ( .A ( net_aps_52 ) , .B ( HFSNET_4629 ) , 
     .S ( ins1_ins11_ins2_aa_22__aa_m1_n8 ) , .Y ( tmp_net41553 ) ) ;
 BUFx1 ZBUF_9_inst_95900 ( .A ( x2_47_ ) , .Y ( ZBUF_9_199 ) ) ;
 AOI222x1 ins1_U1398 ( .A ( ZBUF_817_56 ) , .B ( ins1_x3b_53_ ) , 
@@ -82362,7 +82362,7 @@ OAI31x1 ctmTdsLR_1_81572 ( .A ( HFSNET_5409 ) , .B ( net_aps_2808 ) ,
     .C ( ropt_net_64157 ) , .D ( ZBUF_251_28 ) , .Y ( tmp_net46811 ) ) ;
 INVx2 ctmTdsLR_1_110753 ( .A ( copt_net_56637 ) , 
     .Y ( ins1_ins10_ins1_ins2_t_125_ ) ) ;
-MUX2x1 ctmTdsLR_1_79065 ( .A ( ins1_ins11_ins3_V_159_ ) , .B ( HFSNET_1079 ) , 
+MUXI2x1 ctmTdsLR_1_79065 ( .A ( ins1_ins11_ins3_V_159_ ) , .B ( HFSNET_1079 ) , 
     .S ( ZINV_156_318 ) , .Y ( tmp_net22307 ) ) ;
 XOR2x1 ins1_U1200 ( .A ( HFSNET_4123 ) , .B ( x6_128_ ) , .Y ( ins1_n1179 ) ) ;
 INVx1 RBINV_224 ( .A ( ZBUF_717_37 ) , .Y ( net_aps_224 ) ) ;
@@ -82414,7 +82414,7 @@ AOI22x1 ctmTdsLR_2_34443 ( .A ( HFSNET_4261 ) , .B ( gre_BUF_580_519 ) ,
     .C ( HFSNET_4260 ) , .D ( net_aps_173 ) , .Y ( tmp_net18731 ) ) ;
 XOR2x1 ins1_U1169 ( .A ( HFSNET_4154 ) , .B ( x6_192_ ) , .Y ( ins1_n1148 ) ) ;
 INVx1 RBINV_135 ( .A ( ZBUF_413_179 ) , .Y ( net_aps_135 ) ) ;
-MUX2x1 ctmTdsLR_1_120872 ( .A ( HFSNET_2767 ) , .B ( tmp_net13587 ) , 
+MUXI2x1 ctmTdsLR_1_120872 ( .A ( HFSNET_2767 ) , .B ( tmp_net13587 ) , 
     .S ( ins1_ins10_ins2_ins1_w177_1_ ) , .Y ( tmp_net13720 ) ) ;
 INVx1 ctmTdsLR_1_50693 ( .A ( HFSNET_5583 ) , .Y ( ZBUF_412_1 ) ) ;
 INVx1 RBINV_228 ( .A ( ZBUF_462_348 ) , .Y ( net_aps_228 ) ) ;
@@ -82473,7 +82473,7 @@ OAI21x1 ctmTdsLR_2_79442 ( .A ( ins1_ins10_ins2_ins1_w253_0_ ) ,
 INVx1 RBINV_253 ( .A ( gre_BUF_198_521 ) , .Y ( net_aps_253 ) ) ;
 NAND2x1 ctmTdsLR_1_56304 ( .A ( HFSNET_4839 ) , .B ( ropt_net_64831 ) , 
     .Y ( tmp_net30906 ) ) ;
-MUX2x1 ctmTdsLR_1_93310 ( .A ( HFSNET_3257 ) , .B ( tmp_net12665 ) , 
+MUXI2x1 ctmTdsLR_1_93310 ( .A ( HFSNET_3257 ) , .B ( tmp_net12665 ) , 
     .S ( ins1_ins11_ins4_ins1_w433_1_ ) , .Y ( tmp_net11378 ) ) ;
 OAI31x1 ctmTdsLR_1_50057 ( .A ( tmp_net11686 ) , .B ( tmp_net11687 ) , 
     .C ( tmp_net26891 ) , .D ( tmp_net26892 ) , 
@@ -82920,7 +82920,7 @@ INVx1 RBINV_106 ( .A ( x6_185_ ) , .Y ( net_aps_106 ) ) ;
 INVx1 ctmTdsLR_3_115741 ( .A ( ZINV_1266_225 ) , .Y ( copt_net_58775 ) ) ;
 NOR2x1 ctmTdsLR_2_93101 ( .A ( HFSNET_2250 ) , .B ( tmp_net18693 ) , 
     .Y ( tmp_net50773 ) ) ;
-MUX2x1 ctmTdsLR_2_116939 ( .A ( net_aps_1273 ) , .B ( ZBUF_151_287 ) , 
+MUXI2x1 ctmTdsLR_2_116939 ( .A ( net_aps_1273 ) , .B ( ZBUF_151_287 ) , 
     .S ( ins1_ins10_ins3_a65_n8 ) , .Y ( tmp_net59247 ) ) ;
 INVx1 RBINV_197 ( .A ( gre_d_BUF_339_499 ) , .Y ( net_aps_197 ) ) ;
 INVx1 ctmTdsLR_3_94655 ( .A ( ins1_ins11_ins4_z_160_ ) , .Y ( tmp_net51868 ) ) ;
@@ -83507,7 +83507,7 @@ AOI221x1 ins1_U572 ( .A ( HFSNET_4502 ) , .B ( gre_d_BUF_819_539 ) ,
     .Y ( ins1_n385_CDR1 ) ) ;
 INVx1 RBINV_349 ( .A ( gre_d_BUF_792_410 ) , .Y ( net_aps_349 ) ) ;
 INVx1 RBINV_303 ( .A ( y6_181_ ) , .Y ( net_aps_303 ) ) ;
-MUX2x1 ctmTdsLR_1_42380 ( .A ( tmp_net24022 ) , .B ( tmp_net24023 ) , 
+MUXI2x1 ctmTdsLR_1_42380 ( .A ( tmp_net24022 ) , .B ( tmp_net24023 ) , 
     .S ( ZINV_2129_292 ) , .Y ( ins1_n71 ) ) ;
 XNOR2x1 ins1_U568 ( .A ( gre_d_BUF_920_446 ) , .B ( ZBUF_365_211 ) , 
     .Y ( ins1_n380 ) ) ;
@@ -85403,7 +85403,7 @@ INVx1 RBINV_1327 ( .A ( ins1_ins10_v1_23_ ) , .Y ( net_aps_1327 ) ) ;
 NAND2x1 ctmTdsLR_2_74740 ( .A ( ins1_ins11_v7_90_ ) , 
     .B ( ins1_ins11_v5_91_ ) , .Y ( tmp_net42915 ) ) ;
 INVx1 RBINV_1328 ( .A ( ropt_net_64191 ) , .Y ( net_aps_1328 ) ) ;
-MUX2x1 ctmTdsLR_1_79453 ( .A ( ins1_ins10_ins1_V_119_ ) , .B ( HFSNET_864 ) , 
+MUXI2x1 ctmTdsLR_1_79453 ( .A ( ins1_ins10_ins1_V_119_ ) , .B ( HFSNET_864 ) , 
     .S ( ZINV_298_317 ) , .Y ( tmp_net33987 ) ) ;
 INVx1 RBINV_1329 ( .A ( ins1_ins10_v1_21_ ) , .Y ( net_aps_1329 ) ) ;
 AOI21x1 ctmTdsLR_2_84071 ( .A ( HFSNET_2853 ) , 
@@ -86438,7 +86438,7 @@ NOR2x1 ctmTdsLR_1_79995 ( .A ( ZBUF_286_85 ) , .B ( net_aps_6761 ) ,
 INVx1 RBINV_1682 ( .A ( ins1_ins10_ins1_U_100_ ) , .Y ( net_aps_1682 ) ) ;
 INVx1 RBINV_1683 ( .A ( ins1_ins10_ins1_V_99_ ) , .Y ( net_aps_1683 ) ) ;
 INVx1 RBINV_1684 ( .A ( ins1_ins10_ins1_V_98_ ) , .Y ( net_aps_1684 ) ) ;
-MUX2x1 ctmTdsLR_1_76886 ( .A ( tmp_net44313 ) , .B ( tmp_net44314 ) , 
+MUXI2x1 ctmTdsLR_1_76886 ( .A ( tmp_net44313 ) , .B ( tmp_net44314 ) , 
     .S ( ZBUF_201_25 ) , .Y ( ins1_ins11_ins1_aa_15__aa_m1_n8 ) ) ;
 INVx2 RBINV_1685 ( .A ( ins1_ins10_ins1_U_98_ ) , .Y ( net_aps_1685 ) ) ;
 AND2x1 ctmTdsLR_1_101574 ( .A ( copt_net_53646 ) , .B ( copt_net_53647 ) , 
@@ -86963,7 +86963,7 @@ INVx1 ctmTdsLR_2_117269 ( .A ( ins1_ins10_ins1_U_11_ ) , .Y ( tmp_net59392 ) ) ;
 OAI221x1 ins1_ins10_U507 ( .A ( HFSNET_6042 ) , .B ( ins1_x3b_150_ ) , 
     .C ( HFSNET_6044 ) , .D ( ins1_ins10_v4_150_ ) , .E ( HFSNET_6827 ) , 
     .Y ( ins1_ins10_n158 ) ) ;
-MUX2x1 ctmTdsLR_3_69011 ( .A ( ins1_ins11_v6_172_ ) , 
+MUXI2x1 ctmTdsLR_3_69011 ( .A ( ins1_ins11_v6_172_ ) , 
     .B ( ins1_ins11_v6_173_ ) , .S ( ins1_ins11_v8_173_ ) , 
     .Y ( tmp_net39232 ) ) ;
 OAI221x1 ins1_ins10_U505 ( .A ( HFSNET_6042 ) , .B ( ins1_x3b_152_ ) , 
@@ -87406,7 +87406,7 @@ OAI221x1 ins1_ins10_U314 ( .A ( ropt_net_64227 ) , .B ( ins1_y3b_105_ ) ,
 OAI221x1 ins1_ins10_U313 ( .A ( HFSNET_6092 ) , .B ( ins1_y3b_106_ ) , 
     .C ( HFSNET_6088 ) , .D ( ins1_ins10_v6_106_ ) , .E ( HFSNET_6886 ) , 
     .Y ( ins1_ins10_n309 ) ) ;
-MUX2x1 ctmTdsLR_2_117272 ( .A ( net_aps_1335 ) , .B ( ZBUF_216_139 ) , 
+MUXI2x1 ctmTdsLR_2_117272 ( .A ( net_aps_1335 ) , .B ( ZBUF_216_139 ) , 
     .S ( ins1_ins10_ins3_a33_n8 ) , .Y ( tmp_net59393 ) ) ;
 INVx1 RBINV_1798 ( .A ( ins1_ins10_ins1_V_23_ ) , .Y ( net_aps_1798 ) ) ;
 OAI221x1 ins1_ins10_U310 ( .A ( HFSNET_6094 ) , .B ( ins1_y3b_108_ ) , 
@@ -88455,80 +88455,80 @@ DFFHQNx1 ins1_ins10_K_reg_2_ ( .D ( ins1_ins10_n7 ) , .CK ( ZCTSNET_614 ) ,
     .QN ( ins1_ins10_K_2_ ) ) ;
 DFFHQNx1 ins1_ins10_K_reg_0_ ( .D ( ins1_ins10_n397 ) , .CK ( ZCTSNET_659 ) , 
     .QN ( ins1_ins10_K_0_ ) ) ;
-MUX2x1 ins1_ins10_ins1_U2570 ( .A ( ins1_ins10_v1_193_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2570 ( .A ( ins1_ins10_v1_193_ ) , 
     .B ( ins1_ins10_ins1_U2_193_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n404 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2569 ( .A ( ins1_ins10_v1_192_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2569 ( .A ( ins1_ins10_v1_192_ ) , 
     .B ( ins1_ins10_ins1_U2_192_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n405 ) ) ;
 INVx1 RBINV_1824 ( .A ( ins1_ins10_ins1_V_6_ ) , .Y ( net_aps_1824 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2567 ( .A ( ZBUF_39_33 ) , 
+MUXI2x1 ins1_ins10_ins1_U2567 ( .A ( ZBUF_39_33 ) , 
     .B ( ins1_ins10_ins1_U2_191_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n406 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2566 ( .A ( ZBUF_297_506 ) , 
+MUXI2x1 ins1_ins10_ins1_U2566 ( .A ( ZBUF_297_506 ) , 
     .B ( ins1_ins10_ins1_U2_190_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n407 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2565 ( .A ( ins1_ins10_ins1_U2_189_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2565 ( .A ( ins1_ins10_ins1_U2_189_ ) , 
     .B ( ZBUF_138_128 ) , .S ( gre_d_BUF_129_471 ) , 
     .Y ( ins1_ins10_ins1_n408 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2564 ( .A ( ins1_ins10_v1_188_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2564 ( .A ( ins1_ins10_v1_188_ ) , 
     .B ( ins1_ins10_ins1_U2_188_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n409 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2563 ( .A ( ZBUF_318_94 ) , 
+MUXI2x1 ins1_ins10_ins1_U2563 ( .A ( ZBUF_318_94 ) , 
     .B ( ins1_ins10_ins1_U2_187_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n410 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2562 ( .A ( ZBUF_421_561 ) , 
+MUXI2x1 ins1_ins10_ins1_U2562 ( .A ( ZBUF_421_561 ) , 
     .B ( ins1_ins10_ins1_U2_186_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n411 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2561 ( .A ( ZBUF_267_548 ) , 
+MUXI2x1 ins1_ins10_ins1_U2561 ( .A ( ZBUF_267_548 ) , 
     .B ( ins1_ins10_ins1_U2_185_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n412 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2560 ( .A ( ZBUF_216_139 ) , 
+MUXI2x1 ins1_ins10_ins1_U2560 ( .A ( ZBUF_216_139 ) , 
     .B ( ins1_ins10_ins1_U2_184_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n413 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2559 ( .A ( ZBUF_441_137 ) , 
+MUXI2x1 ins1_ins10_ins1_U2559 ( .A ( ZBUF_441_137 ) , 
     .B ( ins1_ins10_ins1_U2_183_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n414 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2558 ( .A ( ZBUF_239_162 ) , 
+MUXI2x1 ins1_ins10_ins1_U2558 ( .A ( ZBUF_239_162 ) , 
     .B ( ins1_ins10_ins1_U2_182_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n415 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2557 ( .A ( ZBUF_409_174 ) , 
+MUXI2x1 ins1_ins10_ins1_U2557 ( .A ( ZBUF_409_174 ) , 
     .B ( ins1_ins10_ins1_U2_181_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n416 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2556 ( .A ( ZBUF_316_105 ) , 
+MUXI2x1 ins1_ins10_ins1_U2556 ( .A ( ZBUF_316_105 ) , 
     .B ( ins1_ins10_ins1_U2_180_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n417 ) ) ;
 INVx2 RBINV_1825 ( .A ( ins1_ins10_ins1_U_6_ ) , .Y ( net_aps_1825 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2554 ( .A ( ins1_ins10_v1_179_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2554 ( .A ( ins1_ins10_v1_179_ ) , 
     .B ( ins1_ins10_ins1_U2_179_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n418 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2553 ( .A ( ZBUF_273_201 ) , 
+MUXI2x1 ins1_ins10_ins1_U2553 ( .A ( ZBUF_273_201 ) , 
     .B ( ins1_ins10_ins1_U2_178_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n419 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2552 ( .A ( ins1_ins10_v1_177_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2552 ( .A ( ins1_ins10_v1_177_ ) , 
     .B ( ins1_ins10_ins1_U2_177_ ) , .S ( ZBUF_363_246 ) , 
     .Y ( ins1_ins10_ins1_n420 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2551 ( .A ( ZBUF_331_220 ) , 
+MUXI2x1 ins1_ins10_ins1_U2551 ( .A ( ZBUF_331_220 ) , 
     .B ( ins1_ins10_ins1_U2_176_ ) , .S ( ZINV_347_403 ) , 
     .Y ( ins1_ins10_ins1_n421 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2550 ( .A ( ins1_ins10_v1_175_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2550 ( .A ( ins1_ins10_v1_175_ ) , 
     .B ( ins1_ins10_ins1_U2_175_ ) , .S ( ZINV_347_403 ) , 
     .Y ( ins1_ins10_ins1_n422 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2549 ( .A ( ZBUF_477_41 ) , 
+MUXI2x1 ins1_ins10_ins1_U2549 ( .A ( ZBUF_477_41 ) , 
     .B ( ins1_ins10_ins1_U2_174_ ) , .S ( ZINV_347_403 ) , 
     .Y ( ins1_ins10_ins1_n423 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2548 ( .A ( ins1_ins10_v1_173_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2548 ( .A ( ins1_ins10_v1_173_ ) , 
     .B ( ins1_ins10_ins1_U2_173_ ) , .S ( ZINV_347_403 ) , 
     .Y ( ins1_ins10_ins1_n424 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2547 ( .A ( ins1_ins10_v1_172_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2547 ( .A ( ins1_ins10_v1_172_ ) , 
     .B ( ins1_ins10_ins1_U2_172_ ) , .S ( ZINV_347_403 ) , 
     .Y ( ins1_ins10_ins1_n425 ) ) ;
 AND2x1 ctmTdsLR_1_119262 ( .A ( HFSNET_6642 ) , 
     .B ( ins1_ins11_ins3_ins2_f_label_100__m_n6 ) , .Y ( tmp_net19256 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2545 ( .A ( ZBUF_307_174 ) , 
+MUXI2x1 ins1_ins10_ins1_U2545 ( .A ( ZBUF_307_174 ) , 
     .B ( ins1_ins10_ins1_U2_170_ ) , .S ( ZINV_347_403 ) , 
     .Y ( ins1_ins10_ins1_n427 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2544 ( .A ( ZBUF_360_212 ) , .B ( tmp_net36647 ) , 
+MUXI2x1 ins1_ins10_ins1_U2544 ( .A ( ZBUF_360_212 ) , .B ( tmp_net36647 ) , 
     .S ( ZINV_3171_246 ) , .Y ( ins1_ins10_ins1_n428 ) ) ;
 INVx1 ctmTdsLR_3_93648 ( .A ( HFSNET_5968 ) , .Y ( tmp_net51132 ) ) ;
 INVx1 RBINV_1826 ( .A ( ins1_ins10_ins1_V_5_ ) , .Y ( net_aps_1826 ) ) ;
@@ -88537,25 +88537,25 @@ AOI21x1 ctmTdsLR_3_92657 ( .A ( tmp_net37720 ) ,
     .B ( ins1_ins11_ins4_z1_8_ ) , .C ( tmp_net50526 ) , .Y ( tmp_net50528 ) ) ;
 OAI21x1 ctmTdsLR_4_92077 ( .A ( ins1_ins11_ins4_ins1_m418_n6 ) , 
     .B ( HFSNET_5159 ) , .C ( HFSNET_5252 ) , .Y ( tmp_net50167 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2538 ( .A ( ZBUF_315_324 ) , 
+MUXI2x1 ins1_ins10_ins1_U2538 ( .A ( ZBUF_315_324 ) , 
     .B ( ins1_ins10_ins1_U2_165_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n432 ) ) ;
 NAND3x1 ctmTdsLR_1_92078 ( .A ( ins1_ins11_ins4_ins1_a110_n8 ) , 
     .B ( tmp_net23117 ) , .C ( ins1_ins11_ins4_ins1_a110_n4 ) , 
     .Y ( tmp_net50169 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2536 ( .A ( ZBUF_232_166 ) , 
+MUXI2x1 ins1_ins10_ins1_U2536 ( .A ( ZBUF_232_166 ) , 
     .B ( ins1_ins10_ins1_U2_163_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n434 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2535 ( .A ( ZBUF_436_2 ) , 
+MUXI2x1 ins1_ins10_ins1_U2535 ( .A ( ZBUF_436_2 ) , 
     .B ( ins1_ins10_ins1_U2_162_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n435 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2534 ( .A ( ins1_ins10_v1_161_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2534 ( .A ( ins1_ins10_v1_161_ ) , 
     .B ( ins1_ins10_ins1_U2_161_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n436 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2533 ( .A ( ropt_net_64110 ) , 
+MUXI2x1 ins1_ins10_ins1_U2533 ( .A ( ropt_net_64110 ) , 
     .B ( ins1_ins10_ins1_U2_160_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n437 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2532 ( .A ( ZBUF_741_267 ) , 
+MUXI2x1 ins1_ins10_ins1_U2532 ( .A ( ZBUF_741_267 ) , 
     .B ( ins1_ins10_ins1_U2_159_ ) , .S ( ZINV_1404_246 ) , 
     .Y ( ins1_ins10_ins1_n438 ) ) ;
 AOI222x1 ctmTdsLR_1_112680 ( .A ( HFSNET_6189 ) , 
@@ -88564,7 +88564,7 @@ AOI222x1 ctmTdsLR_1_112680 ( .A ( HFSNET_6189 ) ,
     .Y ( ins1_ins10_ins1_n806 ) ) ;
 NAND2x1 ctmTdsLR_2_121001 ( .A ( ZBUF_71_600 ) , .B ( tmp_net61096 ) , 
     .Y ( tmp_net61097 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2529 ( .A ( ins1_ins10_v1_156_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2529 ( .A ( ins1_ins10_v1_156_ ) , 
     .B ( ins1_ins10_ins1_U2_156_ ) , .S ( ZINV_1404_246 ) , 
     .Y ( ins1_ins10_ins1_n441 ) ) ;
 INVx1 RBINV_1828 ( .A ( ins1_ins10_ins1_U_4_ ) , .Y ( net_aps_1828 ) ) ;
@@ -88573,171 +88573,171 @@ OAI21x1 ctmTdsLR_1_116594 ( .A ( tmp_net30444 ) , .B ( ZINV_469_50 ) ,
 AOI222x1 ctmTdsLR_1_116386 ( .A ( HFSNET_6418 ) , .B ( x1_51_ ) , 
     .C ( x7_51_ ) , .D ( ZBUF_2225_257 ) , .E ( HFSNET_5853 ) , 
     .F ( gre_BUF_545_376 ) , .Y ( n1379 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2525 ( .A ( ins1_ins10_v1_153_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2525 ( .A ( ins1_ins10_v1_153_ ) , 
     .B ( ins1_ins10_ins1_U2_153_ ) , .S ( ZINV_1404_246 ) , 
     .Y ( ins1_ins10_ins1_n444 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2524 ( .A ( ZBUF_489_2 ) , .B ( tmp_net36725 ) , 
+MUXI2x1 ins1_ins10_ins1_U2524 ( .A ( ZBUF_489_2 ) , .B ( tmp_net36725 ) , 
     .S ( ZINV_1404_246 ) , .Y ( ins1_ins10_ins1_n445 ) ) ;
 AOI21x1 ctmTdsLR_2_94255 ( .A ( ZBUF_1102_250 ) , .B ( tmp_net40664 ) , 
     .C ( ZINV_4_111 ) , .Y ( HFSNET_1846 ) ) ;
 INVx1 ctmTdsLR_1_93923 ( .A ( ins1_ins11_ins4_z_78_ ) , .Y ( tmp_net51322 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2521 ( .A ( ins1_ins10_v1_149_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2521 ( .A ( ins1_ins10_v1_149_ ) , 
     .B ( ins1_ins10_ins1_U2_149_ ) , .S ( ZINV_1404_246 ) , 
     .Y ( ins1_ins10_ins1_n448 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2520 ( .A ( ZBUF_747_2 ) , 
+MUXI2x1 ins1_ins10_ins1_U2520 ( .A ( ZBUF_747_2 ) , 
     .B ( ins1_ins10_ins1_U2_148_ ) , .S ( ZINV_1404_246 ) , 
     .Y ( ins1_ins10_ins1_n449 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2519 ( .A ( gre_d_BUF_451_539 ) , 
+MUXI2x1 ins1_ins10_ins1_U2519 ( .A ( gre_d_BUF_451_539 ) , 
     .B ( ins1_ins10_ins1_U2_147_ ) , .S ( ZINV_1404_246 ) , 
     .Y ( ins1_ins10_ins1_n450 ) ) ;
 OAI21x1 ctmTdsLR_2_115745 ( .A ( copt_net_58778 ) , .B ( tmp_net36986 ) , 
     .C ( HFSNET_4854 ) , .Y ( copt_net_58780 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2517 ( .A ( ins1_ins10_v1_145_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2517 ( .A ( ins1_ins10_v1_145_ ) , 
     .B ( ins1_ins10_ins1_U2_145_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n452 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2516 ( .A ( gre_d_BUF_708_400 ) , 
+MUXI2x1 ins1_ins10_ins1_U2516 ( .A ( gre_d_BUF_708_400 ) , 
     .B ( ins1_ins10_ins1_U2_144_ ) , .S ( ZINV_1822_246 ) , 
     .Y ( ins1_ins10_ins1_n453 ) ) ;
 INVx1 RBINV_1829 ( .A ( ins1_ins10_ins1_V_3_ ) , .Y ( net_aps_1829 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2514 ( .A ( ZBUF_259_278 ) , 
+MUXI2x1 ins1_ins10_ins1_U2514 ( .A ( ZBUF_259_278 ) , 
     .B ( ins1_ins10_ins1_U2_143_ ) , .S ( ZINV_3171_246 ) , 
     .Y ( ins1_ins10_ins1_n454 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2513 ( .A ( ZBUF_564_167 ) , 
+MUXI2x1 ins1_ins10_ins1_U2513 ( .A ( ZBUF_564_167 ) , 
     .B ( ins1_ins10_ins1_U2_142_ ) , .S ( ZINV_3171_246 ) , 
     .Y ( ins1_ins10_ins1_n455 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2512 ( .A ( ZBUF_17_79 ) , .B ( tmp_net36447 ) , 
+MUXI2x1 ins1_ins10_ins1_U2512 ( .A ( ZBUF_17_79 ) , .B ( tmp_net36447 ) , 
     .S ( ZINV_2572_246 ) , .Y ( ins1_ins10_ins1_n456 ) ) ;
 AND2x1 ctmTdsLR_2_112681 ( .A ( ZBUF_596_30 ) , 
     .B ( ins1_ins10_ins1_ins2_label_184__s1_m1_n4 ) , .Y ( copt_net_57403 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2510 ( .A ( ins1_ins10_v1_139_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2510 ( .A ( ins1_ins10_v1_139_ ) , 
     .B ( ins1_ins10_ins1_U2_139_ ) , .S ( ZINV_3171_246 ) , 
     .Y ( ins1_ins10_ins1_n458 ) ) ;
 AOI221x1 ctmTdsLR_1_106203 ( .A ( HFSNET_6221 ) , 
     .B ( ins1_ins11_ins3_U_55_ ) , .C ( ZINV_3256_226 ) , 
     .D ( ins1_ins11_ins3_V1_55_ ) , .E ( copt_net_55075 ) , 
     .Y ( ins1_ins11_ins3_n1066 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2508 ( .A ( ZBUF_170_506 ) , 
+MUXI2x1 ins1_ins10_ins1_U2508 ( .A ( ZBUF_170_506 ) , 
     .B ( ins1_ins10_ins1_U2_137_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n460 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2507 ( .A ( ZBUF_491_208 ) , 
+MUXI2x1 ins1_ins10_ins1_U2507 ( .A ( ZBUF_491_208 ) , 
     .B ( ins1_ins10_ins1_U2_136_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n461 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2506 ( .A ( ins1_ins10_v1_135_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2506 ( .A ( ins1_ins10_v1_135_ ) , 
     .B ( ins1_ins10_ins1_U2_135_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n462 ) ) ;
 NOR2x1 ctmTdsLR_1_120632 ( .A ( tmp_net60936 ) , .B ( tmp_net60937 ) , 
     .Y ( tmp_net41629 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2504 ( .A ( ins1_ins10_v1_133_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2504 ( .A ( ins1_ins10_v1_133_ ) , 
     .B ( ins1_ins10_ins1_U2_133_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n464 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2503 ( .A ( ZBUF_605_5 ) , 
+MUXI2x1 ins1_ins10_ins1_U2503 ( .A ( ZBUF_605_5 ) , 
     .B ( ins1_ins10_ins1_U2_132_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n465 ) ) ;
 INVx1 RBINV_1830 ( .A ( ins1_ins10_ins1_V_2_ ) , .Y ( net_aps_1830 ) ) ;
 INVx2 RBINV_1831 ( .A ( ins1_ins10_ins1_U_2_ ) , .Y ( net_aps_1831 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2500 ( .A ( ins1_ins10_v1_131_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2500 ( .A ( ins1_ins10_v1_131_ ) , 
     .B ( ins1_ins10_ins1_U2_131_ ) , .S ( ZINV_100_403 ) , 
     .Y ( ins1_ins10_ins1_n466 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2499 ( .A ( ZBUF_621_5 ) , 
+MUXI2x1 ins1_ins10_ins1_U2499 ( .A ( ZBUF_621_5 ) , 
     .B ( ins1_ins10_ins1_U2_130_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n467 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2498 ( .A ( ZBUF_492_242 ) , 
+MUXI2x1 ins1_ins10_ins1_U2498 ( .A ( ZBUF_492_242 ) , 
     .B ( ins1_ins10_ins1_U2_129_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n468 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2497 ( .A ( ins1_ins10_v1_128_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2497 ( .A ( ins1_ins10_v1_128_ ) , 
     .B ( ins1_ins10_ins1_U2_128_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n469 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2496 ( .A ( ZBUF_454_284 ) , 
+MUXI2x1 ins1_ins10_ins1_U2496 ( .A ( ZBUF_454_284 ) , 
     .B ( ins1_ins10_ins1_U2_127_ ) , .S ( ZINV_100_403 ) , 
     .Y ( ins1_ins10_ins1_n470 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2495 ( .A ( ZBUF_629_273 ) , 
+MUXI2x1 ins1_ins10_ins1_U2495 ( .A ( ZBUF_629_273 ) , 
     .B ( ins1_ins10_ins1_U2_126_ ) , .S ( ZINV_100_403 ) , 
     .Y ( ins1_ins10_ins1_n471 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2494 ( .A ( ZBUF_367_171 ) , 
+MUXI2x1 ins1_ins10_ins1_U2494 ( .A ( ZBUF_367_171 ) , 
     .B ( ins1_ins10_ins1_U2_125_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n472 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2493 ( .A ( ZBUF_426_144 ) , 
+MUXI2x1 ins1_ins10_ins1_U2493 ( .A ( ZBUF_426_144 ) , 
     .B ( ins1_ins10_ins1_U2_124_ ) , .S ( ZINV_100_403 ) , 
     .Y ( ins1_ins10_ins1_n473 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2492 ( .A ( ZBUF_461_215 ) , 
+MUXI2x1 ins1_ins10_ins1_U2492 ( .A ( ZBUF_461_215 ) , 
     .B ( ins1_ins10_ins1_U2_123_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n474 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2491 ( .A ( ZBUF_355_333 ) , 
+MUXI2x1 ins1_ins10_ins1_U2491 ( .A ( ZBUF_355_333 ) , 
     .B ( ins1_ins10_ins1_U2_122_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n475 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2490 ( .A ( ZBUF_327_98 ) , 
+MUXI2x1 ins1_ins10_ins1_U2490 ( .A ( ZBUF_327_98 ) , 
     .B ( ins1_ins10_ins1_U2_121_ ) , .S ( HFSNET_4680 ) , 
     .Y ( ins1_ins10_ins1_n476 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2489 ( .A ( ins1_ins10_v1_120_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2489 ( .A ( ins1_ins10_v1_120_ ) , 
     .B ( ins1_ins10_ins1_U2_120_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n477 ) ) ;
 INVx1 RBINV_1832 ( .A ( ins1_ins10_ins1_V_1_ ) , .Y ( net_aps_1832 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2487 ( .A ( ZBUF_306_21 ) , .B ( copt_net_62115 ) , 
+MUXI2x1 ins1_ins10_ins1_U2487 ( .A ( ZBUF_306_21 ) , .B ( copt_net_62115 ) , 
     .S ( HFSNET_4680 ) , .Y ( ins1_ins10_ins1_n478 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2486 ( .A ( ZBUF_343_168 ) , 
+MUXI2x1 ins1_ins10_ins1_U2486 ( .A ( ZBUF_343_168 ) , 
     .B ( ins1_ins10_ins1_U2_118_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n479 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2485 ( .A ( ZBUF_307_103 ) , .B ( ropt_net_65560 ) , 
+MUXI2x1 ins1_ins10_ins1_U2485 ( .A ( ZBUF_307_103 ) , .B ( ropt_net_65560 ) , 
     .S ( HFSNET_4680 ) , .Y ( ins1_ins10_ins1_n480 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2484 ( .A ( ins1_ins10_ins1_U2_116_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2484 ( .A ( ins1_ins10_ins1_U2_116_ ) , 
     .B ( gre_d_BUF_787_544 ) , .S ( gre_d_BUF_129_471 ) , 
     .Y ( ins1_ins10_ins1_n481 ) ) ;
 AND2x1 ctmTdsLR_3_112682 ( .A ( ins1_ins10_ins1_ins2_label_184__s1_m1_n8 ) , 
     .B ( tmp_net22244 ) , .Y ( copt_net_57404 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2482 ( .A ( ZBUF_282_380 ) , 
+MUXI2x1 ins1_ins10_ins1_U2482 ( .A ( ZBUF_282_380 ) , 
     .B ( ins1_ins10_ins1_U2_114_ ) , .S ( HFSNET_4680 ) , 
     .Y ( ins1_ins10_ins1_n483 ) ) ;
 NAND2x1 ctmTdsLR_1_92897 ( .A ( HFSNET_6440 ) , .B ( x1_155_ ) , 
     .Y ( tmp_net50661 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2480 ( .A ( ZINV_19_568 ) , 
+MUXI2x1 ins1_ins10_ins1_U2480 ( .A ( ZINV_19_568 ) , 
     .B ( ins1_ins10_ins1_U2_112_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n485 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2479 ( .A ( gre_d_BUF_522_437 ) , 
+MUXI2x1 ins1_ins10_ins1_U2479 ( .A ( gre_d_BUF_522_437 ) , 
     .B ( ins1_ins10_ins1_U2_111_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n486 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2478 ( .A ( ZBUF_341_106 ) , 
+MUXI2x1 ins1_ins10_ins1_U2478 ( .A ( ZBUF_341_106 ) , 
     .B ( ins1_ins10_ins1_U2_110_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n487 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2477 ( .A ( ZBUF_237_348 ) , 
+MUXI2x1 ins1_ins10_ins1_U2477 ( .A ( ZBUF_237_348 ) , 
     .B ( ins1_ins10_ins1_U2_109_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n488 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2476 ( .A ( gre_d_BUF_458_420 ) , 
+MUXI2x1 ins1_ins10_ins1_U2476 ( .A ( gre_d_BUF_458_420 ) , 
     .B ( ins1_ins10_ins1_U2_108_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n489 ) ) ;
 INVx1 RBINV_1833 ( .A ( ins1_ins10_ins1_U_1_ ) , .Y ( net_aps_1833 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2474 ( .A ( ZBUF_151_287 ) , 
+MUXI2x1 ins1_ins10_ins1_U2474 ( .A ( ZBUF_151_287 ) , 
     .B ( ins1_ins10_ins1_U2_107_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n490 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2473 ( .A ( ins1_ins10_v1_106_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2473 ( .A ( ins1_ins10_v1_106_ ) , 
     .B ( ins1_ins10_ins1_U2_106_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n491 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2472 ( .A ( ins1_ins10_ins1_U2_105_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2472 ( .A ( ins1_ins10_ins1_U2_105_ ) , 
     .B ( ZBUF_374_281 ) , .S ( gre_d_BUF_100_453 ) , 
     .Y ( ins1_ins10_ins1_n492 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2471 ( .A ( copt_net_61962 ) , 
+MUXI2x1 ins1_ins10_ins1_U2471 ( .A ( copt_net_61962 ) , 
     .B ( ins1_ins10_ins1_U2_104_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n493 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2470 ( .A ( ZBUF_305_333 ) , 
+MUXI2x1 ins1_ins10_ins1_U2470 ( .A ( ZBUF_305_333 ) , 
     .B ( ins1_ins10_ins1_U2_103_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n494 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2469 ( .A ( ZBUF_296_246 ) , 
+MUXI2x1 ins1_ins10_ins1_U2469 ( .A ( ZBUF_296_246 ) , 
     .B ( ins1_ins10_ins1_U2_102_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n495 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2468 ( .A ( ins1_ins10_v1_101_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2468 ( .A ( ins1_ins10_v1_101_ ) , 
     .B ( ins1_ins10_ins1_U2_101_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n496 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2467 ( .A ( ropt_net_64171 ) , 
+MUXI2x1 ins1_ins10_ins1_U2467 ( .A ( ropt_net_64171 ) , 
     .B ( ins1_ins10_ins1_U2_100_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n497 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2466 ( .A ( ropt_net_64347 ) , 
+MUXI2x1 ins1_ins10_ins1_U2466 ( .A ( ropt_net_64347 ) , 
     .B ( ins1_ins10_ins1_U2_99_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n498 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2465 ( .A ( ins1_ins10_v1_98_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2465 ( .A ( ins1_ins10_v1_98_ ) , 
     .B ( ins1_ins10_ins1_U2_98_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n499 ) ) ;
 NAND2x1 ctmTdsLR_3_121002 ( .A ( tmp_net43826 ) , .B ( tmp_net43825 ) , 
     .Y ( tmp_net61096 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2463 ( .A ( ins1_ins10_v1_96_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2463 ( .A ( ins1_ins10_v1_96_ ) , 
     .B ( ins1_ins10_ins1_U2_96_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n501 ) ) ;
 INVx1 RBINV_1834 ( .A ( ins1_ins10_ins1_V_0_ ) , .Y ( net_aps_1834 ) ) ;
@@ -88748,28 +88748,28 @@ AOI221x1 ctmTdsLR_1_107648 ( .A ( HFSNET_6204 ) ,
     .B ( ins1_ins10_ins1_R_54_ ) , .C ( HFSNET_6752 ) , 
     .D ( ins1_ins10_ins1_S2_54_ ) , .E ( copt_net_55394 ) , 
     .Y ( ins1_ins10_ins1_n648 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2458 ( .A ( ins1_ins10_v1_93_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2458 ( .A ( ins1_ins10_v1_93_ ) , 
     .B ( ins1_ins10_ins1_U2_93_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n504 ) ) ;
 OAI21x1 ctmTdsLR_2_107004 ( .A ( HFSNET_6683 ) , 
     .B ( ins1_ins11_ins3_ins2_f_label_162__m_n6 ) , .C ( HFSNET_6622 ) , 
     .Y ( copt_net_55266 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2456 ( .A ( ZBUF_377_283 ) , 
+MUXI2x1 ins1_ins10_ins1_U2456 ( .A ( ZBUF_377_283 ) , 
     .B ( ins1_ins10_ins1_U2_91_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n506 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2455 ( .A ( ZBUF_469_332 ) , 
+MUXI2x1 ins1_ins10_ins1_U2455 ( .A ( ZBUF_469_332 ) , 
     .B ( ins1_ins10_ins1_U2_90_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n507 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2454 ( .A ( ZBUF_351_102 ) , 
+MUXI2x1 ins1_ins10_ins1_U2454 ( .A ( ZBUF_351_102 ) , 
     .B ( ins1_ins10_ins1_U2_89_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n508 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2453 ( .A ( ZBUF_436_90 ) , 
+MUXI2x1 ins1_ins10_ins1_U2453 ( .A ( ZBUF_436_90 ) , 
     .B ( ins1_ins10_ins1_U2_88_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n509 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2452 ( .A ( ZBUF_468_294 ) , 
+MUXI2x1 ins1_ins10_ins1_U2452 ( .A ( ZBUF_468_294 ) , 
     .B ( ins1_ins10_ins1_U2_87_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n510 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2451 ( .A ( ZBUF_356_167 ) , 
+MUXI2x1 ins1_ins10_ins1_U2451 ( .A ( ZBUF_356_167 ) , 
     .B ( ins1_ins10_ins1_U2_86_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n511 ) ) ;
 AOI21x1 ctmTdsLR_1_120102 ( .A ( tmp_net48326 ) , 
@@ -88778,248 +88778,248 @@ AOI21x1 ctmTdsLR_1_120102 ( .A ( tmp_net48326 ) ,
 NAND2x1 ctmTdsLR_3_107262 ( .A ( HFSNET_6743 ) , 
     .B ( ins1_ins10_ins1_R_84_ ) , .Y ( copt_net_55309 ) ) ;
 INVx2 RBINV_1836 ( .A ( ins1_ins10_ins1_U_192_ ) , .Y ( net_aps_1836 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2447 ( .A ( ZBUF_326_243 ) , 
+MUXI2x1 ins1_ins10_ins1_U2447 ( .A ( ZBUF_326_243 ) , 
     .B ( ins1_ins10_ins1_U2_83_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n514 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2446 ( .A ( ZBUF_607_144 ) , 
+MUXI2x1 ins1_ins10_ins1_U2446 ( .A ( ZBUF_607_144 ) , 
     .B ( ins1_ins10_ins1_U2_82_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n515 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2445 ( .A ( ZBUF_540_280 ) , 
+MUXI2x1 ins1_ins10_ins1_U2445 ( .A ( ZBUF_540_280 ) , 
     .B ( ins1_ins10_ins1_U2_81_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n516 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2444 ( .A ( gre_d_BUF_86_543 ) , 
+MUXI2x1 ins1_ins10_ins1_U2444 ( .A ( gre_d_BUF_86_543 ) , 
     .B ( ins1_ins10_ins1_U2_80_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n517 ) ) ;
 BUFx2 ZBUF_318_inst_102453 ( .A ( ins1_ins10_v1_187_ ) , .Y ( ZBUF_318_94 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2442 ( .A ( gre_BUF_542_532 ) , 
+MUXI2x1 ins1_ins10_ins1_U2442 ( .A ( gre_BUF_542_532 ) , 
     .B ( ins1_ins10_ins1_U2_78_ ) , .S ( ZBUF_246_6 ) , 
     .Y ( ins1_ins10_ins1_n519 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2441 ( .A ( ZBUF_2_55 ) , 
+MUXI2x1 ins1_ins10_ins1_U2441 ( .A ( ZBUF_2_55 ) , 
     .B ( ins1_ins10_ins1_U2_77_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n520 ) ) ;
 NOR2x1 ctmTdsLR_1_115662 ( .A ( copt_net_58745 ) , .B ( copt_net_58746 ) , 
     .Y ( ins1_n1410 ) ) ;
 INVx1 ctmTdsLR_1_92658 ( .A ( ins1_ins11_ins4_z_2_ ) , .Y ( tmp_net50529 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2438 ( .A ( ins1_ins10_ins1_U2_74_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2438 ( .A ( ins1_ins10_ins1_U2_74_ ) , 
     .B ( gre_d_BUF_407_415 ) , .S ( tmp_net36514 ) , 
     .Y ( ins1_ins10_ins1_n523 ) ) ;
 AND2x1 ctmTdsLR_2_107649 ( .A ( HFSNET_6269 ) , .B ( ins1_ins10_ins1_S_54_ ) , 
     .Y ( copt_net_55394 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2436 ( .A ( gre_d_BUF_400_422 ) , 
+MUXI2x1 ins1_ins10_ins1_U2436 ( .A ( gre_d_BUF_400_422 ) , 
     .B ( ins1_ins10_ins1_U2_72_ ) , .S ( ZBUF_246_6 ) , 
     .Y ( ins1_ins10_ins1_n525 ) ) ;
 INVx1 RBINV_1837 ( .A ( ZBUF_331_38 ) , .Y ( net_aps_1837 ) ) ;
 NAND3x1 ctmTdsLR_1_118795 ( .A ( tmp_net29357 ) , .B ( HFSNET_2919 ) , 
     .C ( tmp_net60110 ) , .Y ( ins1_ins10_ins2_ins1_a844_n4 ) ) ;
-MUX2x1 ctmTdsLR_1_107864 ( .A ( ZBUF_461_215 ) , 
+MUXI2x1 ctmTdsLR_1_107864 ( .A ( ZBUF_461_215 ) , 
     .B ( ins1_ins10_ins2_z3_123_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n455 ) ) ;
 AOI221x1 ctmTdsLR_2_92731 ( .A ( HFSNET_6440 ) , .B ( x1_134_ ) , 
     .C ( HFSNET_5839 ) , .D ( x7_134_ ) , .E ( tmp_net50572 ) , .Y ( n1463 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2431 ( .A ( gre_d_BUF_317_460 ) , 
+MUXI2x1 ins1_ins10_ins1_U2431 ( .A ( gre_d_BUF_317_460 ) , 
     .B ( ins1_ins10_ins1_U2_68_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n529 ) ) ;
 OAI31x1 ctmTdsLR_3_118267 ( .A ( net_aps_2798 ) , .B ( HFSNET_5125 ) , 
     .C ( ins1_ins10_ins2_z3_85_ ) , .D ( HFSNET_5436 ) , .Y ( tmp_net59855 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2429 ( .A ( gre_d_BUF_775_547 ) , 
+MUXI2x1 ins1_ins10_ins1_U2429 ( .A ( gre_d_BUF_775_547 ) , 
     .B ( ins1_ins10_ins1_U2_66_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n531 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2428 ( .A ( ins1_ins10_v3_193_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2428 ( .A ( ins1_ins10_v3_193_ ) , 
     .B ( ins1_ins10_ins1_U2_65_ ) , .S ( copt_gre_net_63736 ) , 
     .Y ( ins1_ins10_ins1_n532 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2427 ( .A ( ins1_ins10_v3_192_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2427 ( .A ( ins1_ins10_v3_192_ ) , 
     .B ( ins1_ins10_ins1_U2_64_ ) , .S ( copt_gre_net_63735 ) , 
     .Y ( ins1_ins10_ins1_n533 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2426 ( .A ( ropt_net_64365 ) , 
+MUXI2x1 ins1_ins10_ins1_U2426 ( .A ( ropt_net_64365 ) , 
     .B ( ins1_ins10_ins1_U2_63_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n534 ) ) ;
 AND2x1 ctmTdsLR_1_121004 ( .A ( tmp_net24335 ) , .B ( tmp_net11481 ) , 
     .Y ( tmp_net24339 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2424 ( .A ( ZBUF_90_10 ) , 
+MUXI2x1 ins1_ins10_ins1_U2424 ( .A ( ZBUF_90_10 ) , 
     .B ( ins1_ins10_ins1_U2_61_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n536 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2423 ( .A ( ZBUF_68_283 ) , 
+MUXI2x1 ins1_ins10_ins1_U2423 ( .A ( ZBUF_68_283 ) , 
     .B ( ins1_ins10_ins1_U2_60_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n537 ) ) ;
 BUFx3 ZBUF_3294_inst_43500 ( .A ( ZINV_3557_218 ) , .Y ( ZBUF_3294_218 ) ) ;
 INVx1 RBINV_1839 ( .A ( ins1_ins10_ins1_S_1_ ) , .Y ( net_aps_1839 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2420 ( .A ( ins1_ins10_v3_175_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2420 ( .A ( ins1_ins10_v3_175_ ) , 
     .B ( ins1_ins10_ins1_U2_59_ ) , .S ( gre_d_BUF_239_511 ) , 
     .Y ( ins1_ins10_ins1_n538 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2419 ( .A ( ins1_ins10_v3_174_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2419 ( .A ( ins1_ins10_v3_174_ ) , 
     .B ( ins1_ins10_ins1_U2_58_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n539 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2418 ( .A ( ins1_ins10_v3_169_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2418 ( .A ( ins1_ins10_v3_169_ ) , 
     .B ( ins1_ins10_ins1_U2_57_ ) , .S ( gre_d_BUF_537_511 ) , 
     .Y ( ins1_ins10_ins1_n540 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2417 ( .A ( ins1_ins10_v3_168_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2417 ( .A ( ins1_ins10_v3_168_ ) , 
     .B ( ins1_ins10_ins1_U2_56_ ) , .S ( gre_d_BUF_537_511 ) , 
     .Y ( ins1_ins10_ins1_n541 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2416 ( .A ( ins1_ins10_v3_163_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2416 ( .A ( ins1_ins10_v3_163_ ) , 
     .B ( copt_gre_net_63829 ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n542 ) ) ;
 AOI222x1 ctmTdsLR_1_107865 ( .A ( HFSNET_5818 ) , .B ( k_12_ ) , 
     .C ( HFSNET_6420 ) , .D ( c_11_ ) , .E ( HFSNET_5844 ) , .F ( k_11_ ) , 
     .Y ( n1630 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2414 ( .A ( ins1_ins10_v3_157_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2414 ( .A ( ins1_ins10_v3_157_ ) , 
     .B ( ins1_ins10_ins1_U2_53_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n544 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2413 ( .A ( ins1_ins10_v3_156_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2413 ( .A ( ins1_ins10_v3_156_ ) , 
     .B ( ins1_ins10_ins1_U2_52_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n545 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2412 ( .A ( ins1_ins10_v3_151_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2412 ( .A ( ins1_ins10_v3_151_ ) , 
     .B ( ins1_ins10_ins1_U2_51_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n546 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2411 ( .A ( ZBUF_147_252 ) , 
+MUXI2x1 ins1_ins10_ins1_U2411 ( .A ( ZBUF_147_252 ) , 
     .B ( ins1_ins10_ins1_U2_50_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n547 ) ) ;
 AOI222x1 ctmTdsLR_1_107799 ( .A ( HFSNET_6422 ) , .B ( c_77_ ) , 
     .C ( k_77_ ) , .D ( HFSNET_5845 ) , .E ( HFSNET_5824 ) , .F ( k_78_ ) , 
     .Y ( n1696 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2409 ( .A ( ropt_net_64231 ) , 
+MUXI2x1 ins1_ins10_ins1_U2409 ( .A ( ropt_net_64231 ) , 
     .B ( ins1_ins10_ins1_U2_48_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n549 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2408 ( .A ( ins1_ins10_v3_139_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2408 ( .A ( ins1_ins10_v3_139_ ) , 
     .B ( ins1_ins10_ins1_U2_47_ ) , .S ( gre_d_BUF_239_511 ) , 
     .Y ( ins1_ins10_ins1_n550 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2407 ( .A ( ins1_ins10_v3_138_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2407 ( .A ( ins1_ins10_v3_138_ ) , 
     .B ( ins1_ins10_ins1_U2_46_ ) , .S ( gre_d_BUF_239_511 ) , 
     .Y ( ins1_ins10_ins1_n551 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2406 ( .A ( ins1_ins10_v3_133_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2406 ( .A ( ins1_ins10_v3_133_ ) , 
     .B ( ins1_ins10_ins1_U2_45_ ) , .S ( gre_d_BUF_239_511 ) , 
     .Y ( ins1_ins10_ins1_n552 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2405 ( .A ( ins1_ins10_v3_132_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2405 ( .A ( ins1_ins10_v3_132_ ) , 
     .B ( ins1_ins10_ins1_U2_44_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n553 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2404 ( .A ( ins1_ins10_v3_127_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2404 ( .A ( ins1_ins10_v3_127_ ) , 
     .B ( ins1_ins10_ins1_U2_43_ ) , .S ( gre_d_BUF_537_511 ) , 
     .Y ( ins1_ins10_ins1_n554 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2403 ( .A ( ins1_ins10_v3_126_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2403 ( .A ( ins1_ins10_v3_126_ ) , 
     .B ( ins1_ins10_ins1_U2_42_ ) , .S ( gre_d_BUF_239_511 ) , 
     .Y ( ins1_ins10_ins1_n555 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2402 ( .A ( ins1_ins10_v3_121_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2402 ( .A ( ins1_ins10_v3_121_ ) , 
     .B ( ins1_ins10_ins1_U2_41_ ) , .S ( gre_d_BUF_537_511 ) , 
     .Y ( ins1_ins10_ins1_n556 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2401 ( .A ( ins1_ins10_v3_120_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2401 ( .A ( ins1_ins10_v3_120_ ) , 
     .B ( ins1_ins10_ins1_U2_40_ ) , .S ( gre_d_BUF_239_511 ) , 
     .Y ( ins1_ins10_ins1_n557 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2400 ( .A ( ins1_ins10_v3_115_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2400 ( .A ( ins1_ins10_v3_115_ ) , 
     .B ( ins1_ins10_ins1_U2_39_ ) , .S ( copt_net_62252 ) , 
     .Y ( ins1_ins10_ins1_n558 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2399 ( .A ( ZBUF_94_228 ) , 
+MUXI2x1 ins1_ins10_ins1_U2399 ( .A ( ZBUF_94_228 ) , 
     .B ( ins1_ins10_ins1_U2_38_ ) , .S ( copt_net_62252 ) , 
     .Y ( ins1_ins10_ins1_n559 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2398 ( .A ( ins1_ins10_v3_109_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2398 ( .A ( ins1_ins10_v3_109_ ) , 
     .B ( ins1_ins10_ins1_U2_37_ ) , .S ( gre_d_BUF_537_511 ) , 
     .Y ( ins1_ins10_ins1_n560 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2397 ( .A ( ins1_ins10_v3_108_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2397 ( .A ( ins1_ins10_v3_108_ ) , 
     .B ( ins1_ins10_ins1_U2_36_ ) , .S ( gre_d_BUF_537_511 ) , 
     .Y ( ins1_ins10_ins1_n561 ) ) ;
 INVx1 RBINV_1840 ( .A ( ins1_ins10_ins1_R_98_ ) , .Y ( net_aps_1840 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2395 ( .A ( ins1_ins10_v3_103_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2395 ( .A ( ins1_ins10_v3_103_ ) , 
     .B ( ins1_ins10_ins1_U2_35_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n562 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2394 ( .A ( ins1_ins10_v3_102_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2394 ( .A ( ins1_ins10_v3_102_ ) , 
     .B ( ins1_ins10_ins1_U2_34_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n563 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2393 ( .A ( ins1_ins10_v3_97_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2393 ( .A ( ins1_ins10_v3_97_ ) , 
     .B ( ins1_ins10_ins1_U2_33_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n564 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2392 ( .A ( ins1_ins10_ins1_U2_32_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2392 ( .A ( ins1_ins10_ins1_U2_32_ ) , 
     .B ( ins1_ins10_v3_96_ ) , .S ( gre_d_BUF_100_453 ) , 
     .Y ( ins1_ins10_ins1_n565 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2391 ( .A ( ins1_ins10_v3_91_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2391 ( .A ( ins1_ins10_v3_91_ ) , 
     .B ( ins1_ins10_ins1_U2_31_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n566 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2390 ( .A ( ins1_ins10_v3_90_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2390 ( .A ( ins1_ins10_v3_90_ ) , 
     .B ( ins1_ins10_ins1_U2_30_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n567 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2389 ( .A ( ins1_ins10_v3_85_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2389 ( .A ( ins1_ins10_v3_85_ ) , 
     .B ( ins1_ins10_ins1_U2_29_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n568 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2388 ( .A ( ins1_ins10_v3_84_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2388 ( .A ( ins1_ins10_v3_84_ ) , 
     .B ( ins1_ins10_ins1_U2_28_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n569 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2387 ( .A ( ins1_ins10_v3_79_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2387 ( .A ( ins1_ins10_v3_79_ ) , 
     .B ( ins1_ins10_ins1_U2_27_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n570 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2386 ( .A ( ins1_ins10_v3_78_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2386 ( .A ( ins1_ins10_v3_78_ ) , 
     .B ( ins1_ins10_ins1_U2_26_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n571 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2385 ( .A ( ins1_ins10_v3_73_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2385 ( .A ( ins1_ins10_v3_73_ ) , 
     .B ( ins1_ins10_ins1_U2_25_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n572 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2384 ( .A ( ins1_ins10_v3_72_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2384 ( .A ( ins1_ins10_v3_72_ ) , 
     .B ( ins1_ins10_ins1_U2_24_ ) , .S ( HFSNET_4681 ) , 
     .Y ( ins1_ins10_ins1_n573 ) ) ;
 INVx1 RBINV_1841 ( .A ( ins1_ins10_ins1_R_100_ ) , .Y ( net_aps_1841 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2382 ( .A ( ins1_ins10_v1_23_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2382 ( .A ( ins1_ins10_v1_23_ ) , 
     .B ( ins1_ins10_ins1_U2_23_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n574 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2381 ( .A ( gre_d_BUF_36_415 ) , 
+MUXI2x1 ins1_ins10_ins1_U2381 ( .A ( gre_d_BUF_36_415 ) , 
     .B ( ins1_ins10_ins1_U2_22_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n575 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2380 ( .A ( ins1_ins10_v1_21_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2380 ( .A ( ins1_ins10_v1_21_ ) , 
     .B ( ins1_ins10_ins1_U2_21_ ) , .S ( gre_d_BUF_308_466 ) , 
     .Y ( ins1_ins10_ins1_n576 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2379 ( .A ( ZBUF_258_96 ) , 
+MUXI2x1 ins1_ins10_ins1_U2379 ( .A ( ZBUF_258_96 ) , 
     .B ( ins1_ins10_ins1_U2_20_ ) , .S ( HFSNET_4682 ) , 
     .Y ( ins1_ins10_ins1_n577 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2378 ( .A ( ins1_ins10_v1_19_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2378 ( .A ( ins1_ins10_v1_19_ ) , 
     .B ( ins1_ins10_ins1_U2_19_ ) , .S ( gre_d_BUF_308_466 ) , 
     .Y ( ins1_ins10_ins1_n578 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2377 ( .A ( gre_d_BUF_410_498 ) , 
+MUXI2x1 ins1_ins10_ins1_U2377 ( .A ( gre_d_BUF_410_498 ) , 
     .B ( ins1_ins10_ins1_U2_18_ ) , .S ( gre_d_BUF_308_466 ) , 
     .Y ( ins1_ins10_ins1_n579 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2376 ( .A ( ins1_ins10_v1_17_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2376 ( .A ( ins1_ins10_v1_17_ ) , 
     .B ( ins1_ins10_ins1_U2_17_ ) , .S ( ZINV_495_600 ) , 
     .Y ( ins1_ins10_ins1_n580 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2375 ( .A ( ZBUF_316_309 ) , 
+MUXI2x1 ins1_ins10_ins1_U2375 ( .A ( ZBUF_316_309 ) , 
     .B ( ins1_ins10_ins1_U2_16_ ) , .S ( gre_d_BUF_308_466 ) , 
     .Y ( ins1_ins10_ins1_n581 ) ) ;
 INVx1 ctmTdsLR_1_115399 ( .A ( n2240 ) , .Y ( ZINV_75_11 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2373 ( .A ( ins1_ins10_v1_14_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2373 ( .A ( ins1_ins10_v1_14_ ) , 
     .B ( ins1_ins10_ins1_U2_14_ ) , .S ( ZINV_495_600 ) , 
     .Y ( ins1_ins10_ins1_n583 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2372 ( .A ( ins1_ins10_v1_13_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2372 ( .A ( ins1_ins10_v1_13_ ) , 
     .B ( ins1_ins10_ins1_U2_13_ ) , .S ( ZINV_495_600 ) , 
     .Y ( ins1_ins10_ins1_n584 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2371 ( .A ( ins1_ins10_v1_12_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2371 ( .A ( ins1_ins10_v1_12_ ) , 
     .B ( ins1_ins10_ins1_U2_12_ ) , .S ( ZINV_495_600 ) , 
     .Y ( ins1_ins10_ins1_n585 ) ) ;
 INVx1 RBINV_1842 ( .A ( ins1_ins10_ins1_R_102_ ) , .Y ( net_aps_1842 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2369 ( .A ( ins1_ins10_v1_11_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2369 ( .A ( ins1_ins10_v1_11_ ) , 
     .B ( ins1_ins10_ins1_U2_11_ ) , .S ( ZINV_34_600 ) , 
     .Y ( ins1_ins10_ins1_n586 ) ) ;
 NAND2x1 ctmTdsLR_1_75364 ( .A ( tmp_net22299 ) , .B ( tmp_net22300 ) , 
     .Y ( tmp_net43332 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2367 ( .A ( ins1_ins10_ins1_U2_9_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2367 ( .A ( ins1_ins10_ins1_U2_9_ ) , 
     .B ( ins1_ins10_v1_9_ ) , .S ( tmp_net36317 ) , 
     .Y ( ins1_ins10_ins1_n588 ) ) ;
 NAND2x1 ctmTdsLR_2_75365 ( .A ( ZBUF_1399_30 ) , .B ( tmp_net43332 ) , 
     .Y ( tmp_net43333 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2365 ( .A ( ins1_ins10_v1_7_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2365 ( .A ( ins1_ins10_v1_7_ ) , 
     .B ( ins1_ins10_ins1_U2_7_ ) , .S ( ZINV_495_600 ) , 
     .Y ( ins1_ins10_ins1_n590 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2364 ( .A ( ins1_ins10_v1_6_ ) , 
+MUXI2x1 ins1_ins10_ins1_U2364 ( .A ( ins1_ins10_v1_6_ ) , 
     .B ( ins1_ins10_ins1_U2_6_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n591 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2363 ( .A ( ZBUF_86_87 ) , 
+MUXI2x1 ins1_ins10_ins1_U2363 ( .A ( ZBUF_86_87 ) , 
     .B ( ins1_ins10_ins1_U2_5_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n592 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2362 ( .A ( ZBUF_102_171 ) , 
+MUXI2x1 ins1_ins10_ins1_U2362 ( .A ( ZBUF_102_171 ) , 
     .B ( ins1_ins10_ins1_U2_4_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n593 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2361 ( .A ( ZBUF_110_203 ) , 
+MUXI2x1 ins1_ins10_ins1_U2361 ( .A ( ZBUF_110_203 ) , 
     .B ( ins1_ins10_ins1_U2_3_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n594 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2360 ( .A ( ZBUF_137_80 ) , 
+MUXI2x1 ins1_ins10_ins1_U2360 ( .A ( ZBUF_137_80 ) , 
     .B ( ins1_ins10_ins1_U2_2_ ) , .S ( gre_d_BUF_247_561 ) , 
     .Y ( ins1_ins10_ins1_n595 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2359 ( .A ( ZBUF_62_232 ) , 
+MUXI2x1 ins1_ins10_ins1_U2359 ( .A ( ZBUF_62_232 ) , 
     .B ( ins1_ins10_ins1_U2_1_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n596 ) ) ;
-MUX2x1 ins1_ins10_ins1_U2358 ( .A ( ZBUF_125_181 ) , 
+MUXI2x1 ins1_ins10_ins1_U2358 ( .A ( ZBUF_125_181 ) , 
     .B ( ins1_ins10_ins1_U2_0_ ) , .S ( HFSNET_4679 ) , 
     .Y ( ins1_ins10_ins1_n597 ) ) ;
 INVx1 RBINV_1843 ( .A ( ins1_ins10_ins1_R_104_ ) , .Y ( net_aps_1843 ) ) ;
@@ -89176,7 +89176,7 @@ AOI222x1 ins1_ins10_ins1_U2301 ( .A ( ZBUF_1215_603 ) ,
     .F ( ins1_ins10_ins1_S_51_ ) , .Y ( ins1_ins10_ins1_n645 ) ) ;
 INVx2 RBINV_1851 ( .A ( ins1_ins10_ins1_R_120_ ) , .Y ( net_aps_1851 ) ) ;
 INVx1 RBINV_1852 ( .A ( ins1_ins10_ins1_R_122_ ) , .Y ( net_aps_1852 ) ) ;
-MUX2x1 ctmTdsLR_1_69642 ( .A ( net_aps_10337 ) , 
+MUXI2x1 ctmTdsLR_1_69642 ( .A ( net_aps_10337 ) , 
     .B ( ins1_ins11_ins9_aa_92__aa_m1_n8 ) , .S ( ins1_ins11_v5_185_ ) , 
     .Y ( tmp_net19116 ) ) ;
 AOI222x1 ins1_ins10_ins1_U2297 ( .A ( ZBUF_1215_603 ) , 
@@ -90128,7 +90128,7 @@ AOI222x1 ins1_ins10_ins1_U1885 ( .A ( ZINV_710_30 ) ,
 NAND2x1 ctmTdsLR_5_63581 ( .A ( ZINV_1643_29 ) , .B ( ropt_net_64682 ) , 
     .Y ( tmp_net35662 ) ) ;
 INVx1 RBINV_1932 ( .A ( ins1_ins10_ins1_R_90_ ) , .Y ( net_aps_1932 ) ) ;
-MUX2x1 ctmTdsLR_2_110291 ( .A ( copt_net_56438 ) , 
+MUXI2x1 ctmTdsLR_2_110291 ( .A ( copt_net_56438 ) , 
     .B ( ins1_ins10_ins1_S_5_ ) , .S ( copt_net_56439 ) , 
     .Y ( tmp_net35563 ) ) ;
 AOI222x1 ins1_ins10_ins1_U1881 ( .A ( ZBUF_1213_74 ) , 
@@ -90261,7 +90261,7 @@ NAND2x1 ctmTdsLR_1_84091 ( .A ( tmp_net11836 ) , .B ( tmp_net11837 ) ,
     .Y ( HFSNET_1797 ) ) ;
 NAND2x1 ctmTdsLR_3_55348 ( .A ( HFSNET_4818 ) , .B ( ins1_y3c_142_ ) , 
     .Y ( tmp_net30273 ) ) ;
-MUX2x1 ctmTdsLR_1_57582 ( .A ( net_aps_2696 ) , .B ( tmp_net32569 ) , 
+MUXI2x1 ctmTdsLR_1_57582 ( .A ( net_aps_2696 ) , .B ( tmp_net32569 ) , 
     .S ( ins1_ins10_ins2_z1_77_ ) , .Y ( tmp_net15194 ) ) ;
 OAI21x1 ctmTdsLR_4_53512 ( .A ( net_aps_10755 ) , .B ( HFSNET_6114 ) , 
     .C ( tmp_net29075 ) , .Y ( ins1_ins11_n27 ) ) ;
@@ -90657,7 +90657,7 @@ INVx1 ctmTdsLR_1_69511 ( .A ( ZBUF_413_263 ) , .Y ( tmp_net39542 ) ) ;
 AND2x1 ctmTdsLR_3_114843 ( .A ( HFSNET_4946 ) , .B ( y6_79_ ) , 
     .Y ( copt_net_58383 ) ) ;
 INVx1 ctmTdsLR_2_116722 ( .A ( net_aps_6469 ) , .Y ( tmp_net59160 ) ) ;
-MUX2x1 ctmTdsLR_1_69019 ( .A ( ins1_ins11_ins3_V_191_ ) , .B ( HFSNET_1097 ) , 
+MUXI2x1 ctmTdsLR_1_69019 ( .A ( ins1_ins11_ins3_V_191_ ) , .B ( HFSNET_1097 ) , 
     .S ( ZINV_204_523 ) , .Y ( tmp_net19033 ) ) ;
 AND2x1 ctmTdsLR_2_108006 ( .A ( HFSNET_5844 ) , .B ( k_12_ ) , 
     .Y ( copt_net_55446 ) ) ;
@@ -91042,7 +91042,7 @@ XNOR2x1 ctmTdsLR_1_104700 ( .A ( ins1_ins10_ins2_ins1_w653_0_ ) ,
     .Y ( ins1_ins10_ins2_ins1_a656_n9 ) ) ;
 XOR2x1 ctmTdsLR_1_104181 ( .A ( ins1_ins10_ins2_ins1_w749_0_ ) , 
     .B ( tmp_net50230 ) , .Y ( ins1_ins10_ins2_ins1_a754_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_110299 ( .A ( x2_60_ ) , .B ( ZBUF_442_137 ) , 
+MUXI2x1 ctmTdsLR_1_110299 ( .A ( x2_60_ ) , .B ( ZBUF_442_137 ) , 
     .S ( ZBUF_978_280 ) , .Y ( n1998 ) ) ;
 AND2x1 ctmTdsLR_1_71793 ( .A ( HFSNET_6310 ) , .B ( ins1_ins11_ins3_S_163_ ) , 
     .Y ( tmp_net40899 ) ) ;
@@ -91425,7 +91425,7 @@ AOI22x1 ins1_ins10_ins1_U1324 ( .A ( HFSNET_6912 ) , .B ( HFSNET_4550 ) ,
 NAND3x1 ctmTdsLR_1_105681 ( .A ( ins1_ins11_ins7_aa_70__aa_n8 ) , 
     .B ( ins1_ins11_ins7_aa_70__aa_n4 ) , .C ( net_aps_10273 ) , 
     .Y ( tmp_net23872 ) ) ;
-MUX2x1 ctmTdsLR_1_108036 ( .A ( ins1_ins10_v2_43_ ) , 
+MUXI2x1 ctmTdsLR_1_108036 ( .A ( ins1_ins10_v2_43_ ) , 
     .B ( ins1_ins10_ins2_z_43_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n153 ) ) ;
 AOI22x1 ins1_ins10_ins1_U1321 ( .A ( ZINV_313_82 ) , .B ( HFSNET_4183 ) , 
@@ -91997,7 +91997,7 @@ OR2x1 ctmTdsLR_1_116959 ( .A ( ZINV_2824_206 ) , .B ( ZBUF_700_249 ) ,
     .Y ( ZINV_4_73 ) ) ;
 INVx1 ctmTdsLR_6_113049 ( .A ( ins1_ins11_ins4_ins1_w401_0_ ) , 
     .Y ( copt_net_57484 ) ) ;
-MUX2x1 ctmTdsLR_1_107660 ( .A ( ins1_ins10_v1_9_ ) , 
+MUXI2x1 ctmTdsLR_1_107660 ( .A ( ins1_ins10_v1_9_ ) , 
     .B ( ins1_ins10_ins2_z4_9_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n206 ) ) ;
 NOR2x1 ctmTdsLR_1_58481 ( .A ( tmp_net32331 ) , .B ( tmp_net32334 ) , 
@@ -94624,7 +94624,7 @@ DFFHQNx1 ins1_ins10_ins1_U_reg_17_ ( .D ( ins1_ins10_ins1_n1143 ) ,
     .CK ( ZCTSNET_501 ) , .QN ( ins1_ins10_ins1_U_17_ ) ) ;
 DFFHQNx1 ins1_ins10_ins1_V_reg_16_ ( .D ( ins1_ins10_ins1_n1144 ) , 
     .CK ( ZCTSNET_501 ) , .QN ( ins1_ins10_ins1_V_16_ ) ) ;
-MUX2x1 ctmTdsLR_1_119872 ( .A ( tmp_net60633 ) , .B ( gre_INV_59_520 ) , 
+MUXI2x1 ctmTdsLR_1_119872 ( .A ( tmp_net60633 ) , .B ( gre_INV_59_520 ) , 
     .S ( ins1_ins11_ins4_ins1_w53_0_ ) , .Y ( tmp_net50638 ) ) ;
 DFFHQNx1 ins1_ins10_ins1_V_reg_15_ ( .D ( ZINV_4_43 ) , .CK ( ZCTSNET_395 ) , 
     .QN ( ins1_ins10_ins1_V_15_ ) ) ;
@@ -95959,7 +95959,7 @@ NAND2x1 ctmTdsLR_1_61930 ( .A ( ropt_net_64288 ) , .B ( HFSNET_6303 ) ,
 NAND2x1 ctmTdsLR_2_62438 ( .A ( tmp_net34919 ) , .B ( ins1_ins10_ins1_n203 ) , 
     .Y ( tmp_net34920 ) ) ;
 INVx1 ctmTdsLR_1_29404 ( .A ( ins1_ins11_ins4_z_99_ ) , .Y ( tmp_net16268 ) ) ;
-MUX2x1 ctmTdsLR_2_85391 ( .A ( tmp_net48685 ) , .B ( tmp_net48686 ) , 
+MUXI2x1 ctmTdsLR_2_85391 ( .A ( tmp_net48685 ) , .B ( tmp_net48686 ) , 
     .S ( ZINV_1101_233 ) , .Y ( tmp_net48687 ) ) ;
 AOI221x1 ctmTdsLR_1_115221 ( .A ( HFSNET_4804 ) , .B ( ins1_y3b_93_ ) , 
     .C ( HFSNET_4822 ) , .D ( ins1_y3c_93_ ) , .E ( copt_net_58562 ) , 
@@ -96046,7 +96046,7 @@ AOI22x1 ctmTdsLR_1_118818 ( .A ( ZBUF_1175_11 ) ,
 OAI22x1 ctmTdsLR_2_41662 ( .A ( ins1_ins10_ins1_ins1_t_20_ ) , 
     .B ( HFSNET_809 ) , .C ( HFSNET_2582 ) , .D ( ins1_ins10_ins1_S_21_ ) , 
     .Y ( tmp_net23549 ) ) ;
-MUX2x1 ctmTdsLR_1_105686 ( .A ( ropt_net_64296 ) , .B ( y2_62_ ) , 
+MUXI2x1 ctmTdsLR_1_105686 ( .A ( ropt_net_64296 ) , .B ( y2_62_ ) , 
     .S ( copt_net_54929 ) , .Y ( n1899 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins1_f_label_10__m_U6 ( .A ( ins1_ins10_ins1_R_11_ ) , 
     .B ( net_aps_1892 ) , .Y ( ins1_ins10_ins1_ins1_f_label_10__m_n6 ) ) ;
@@ -97184,7 +97184,7 @@ BUFx1 gre_d_BUF_4_inst_124068 ( .A ( ZINV_1621_266 ) ,
 OAI31x1 ctmTdsLR_2_40327 ( .A ( tmp_net20073 ) , .B ( tmp_net20074 ) , 
     .C ( tmp_net22626 ) , .D ( tmp_net22627 ) , .Y ( tmp_net22628 ) ) ;
 INVx1 ctmTdsLR_3_40328 ( .A ( HFSNET_6220 ) , .Y ( tmp_net22626 ) ) ;
-MUX2x1 ctmTdsLR_1_58626 ( .A ( net_aps_8308 ) , .B ( tmp_net27454 ) , 
+MUXI2x1 ctmTdsLR_1_58626 ( .A ( net_aps_8308 ) , .B ( tmp_net27454 ) , 
     .S ( ins1_ins11_ins5_z1_175_ ) , .Y ( tmp_net15372 ) ) ;
 NAND2x1 ctmTdsLR_3_69296 ( .A ( tmp_net39411 ) , .B ( tmp_net39410 ) , 
     .Y ( tmp_net39412 ) ) ;
@@ -97525,7 +97525,7 @@ OR4x1 ctmTdsLR_3_119885 ( .A ( net_aps_5671 ) , .B ( ZBUF_1134_13 ) ,
     .C ( ZBUF_410_1 ) , .D ( ZBUF_1018_2 ) , .Y ( tmp_net60636 ) ) ;
 AOI21x1 ctmTdsLR_3_82843 ( .A ( ins1_ins10_ins3_a18_n8 ) , 
     .B ( tmp_net47441 ) , .C ( tmp_net47442 ) , .Y ( ZINV_4_113 ) ) ;
-MUX2x1 ctmTdsLR_3_49657 ( .A ( tmp_net26641 ) , .B ( tmp_net12929 ) , 
+MUXI2x1 ctmTdsLR_3_49657 ( .A ( tmp_net26641 ) , .B ( tmp_net12929 ) , 
     .S ( ins1_ins11_ins5_ins1_w237_1_ ) , .Y ( tmp_net11763 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins1_f_label_168__m_U5 ( 
     .A ( ins1_ins10_ins1_R_169_ ) , .B ( net_aps_1875 ) , 
@@ -97810,7 +97810,7 @@ OAI21x1 ctmTdsLR_3_36711 ( .A ( ins1_ins11_ins5_z1_36_ ) ,
 XNOR2x1 ins1_ins10_ins1_ins1_label_2__s1_m1_U7 ( 
     .A ( ins1_ins10_ins1_ins1_t_3_ ) , .B ( ins1_ins10_ins1_S_2_ ) , 
     .Y ( ins1_ins10_ins1_ins1_label_2__s1_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_77165 ( .A ( tmp_net44508 ) , .B ( tmp_net44509 ) , 
+MUXI2x1 ctmTdsLR_1_77165 ( .A ( tmp_net44508 ) , .B ( tmp_net44509 ) , 
     .S ( ZBUF_218_24 ) , .Y ( ins1_ins11_ins1_aa_13__aa_m1_n8 ) ) ;
 OAI21x1 ctmTdsLR_2_63035 ( .A ( tmp_net19995 ) , .B ( tmp_net35306 ) , 
     .C ( tmp_net35307 ) , .Y ( tmp_net35308 ) ) ;
@@ -97975,7 +97975,7 @@ BUFx2 ZBUF_309_inst_95525 ( .A ( ins1_ins11_ins4_z3_39_ ) ,
 AOI221x1 ctmTdsLR_1_104191 ( .A ( ZBUF_1183_278 ) , .B ( copt_net_54506 ) , 
     .C ( gre_INV_1869_370 ) , .D ( ins1_ins10_ins1_S2_192_ ) , 
     .E ( tmp_net32714 ) , .Y ( ins1_ins10_ins1_n1276 ) ) ;
-MUX2x1 ctmTdsLR_1_117289 ( .A ( net_aps_1301 ) , .B ( gre_BUF_645_376 ) , 
+MUXI2x1 ctmTdsLR_1_117289 ( .A ( net_aps_1301 ) , .B ( gre_BUF_645_376 ) , 
     .S ( ins1_ins10_ins3_a32_n8 ) , .Y ( tmp_net59401 ) ) ;
 NAND2x1 ctmTdsLR_3_61932 ( .A ( tmp_net34583 ) , .B ( tmp_net34584 ) , 
     .Y ( tmp_net34585 ) ) ;
@@ -99403,7 +99403,7 @@ NOR2x1 ins1_ins10_ins1_ins1_label_142__s1_m1_U1 (
     .Y ( ins1_ins10_ins1_ins1_label_142__s1_m1_n3 ) ) ;
 NOR2x1 ctmTdsLR_2_80992 ( .A ( tmp_net46567 ) , .B ( gre_d_BUF_601_452 ) , 
     .Y ( tmp_net31913 ) ) ;
-MUX2x1 ctmTdsLR_3_114190 ( .A ( ins1_ins10_ins1_S_7_ ) , 
+MUXI2x1 ctmTdsLR_3_114190 ( .A ( ins1_ins10_ins1_S_7_ ) , 
     .B ( copt_net_58062 ) , .S ( HFSNET_2622 ) , .Y ( tmp_net35012 ) ) ;
 NAND2x1 ctmTdsLR_4_83451 ( .A ( tmp_net47733 ) , .B ( tmp_net47732 ) , 
     .Y ( net_aps_3467 ) ) ;
@@ -99411,7 +99411,7 @@ NAND2x1 ctmTdsLR_2_121193 ( .A ( ins1_ins10_ins2_ins1_w703_1_ ) ,
     .B ( tmp_net61184 ) , .Y ( tmp_net61185 ) ) ;
 INVx2 HFSINV_276_17585 ( .A ( ins1_ins10_ins2_ins1_w3_0_ ) , 
     .Y ( HFSNET_3684 ) ) ;
-MUX2x1 ctmTdsLR_1_113050 ( .A ( HFSNET_2909 ) , .B ( copt_net_52394 ) , 
+MUXI2x1 ctmTdsLR_1_113050 ( .A ( HFSNET_2909 ) , .B ( copt_net_52394 ) , 
     .S ( ins1_ins10_ins2_ins1_w793_1_ ) , .Y ( tmp_net11288 ) ) ;
 INVx1 HFSINV_332_17621 ( .A ( ins1_ins10_ins2_ins1_w5_1_ ) , 
     .Y ( HFSNET_3720 ) ) ;
@@ -99691,7 +99691,7 @@ NAND4x1 ctmTdsLR_1_35707 ( .A ( ins1_ins10_ins2_ins2_aa_32__aa_n9 ) ,
     .B ( ins1_ins10_ins2_ins2_aa_32__aa_n4 ) , .C ( HFSNET_5927 ) , 
     .D ( ZINV_4_412 ) , .Y ( ins1_ins10_ins2_n715 ) ) ;
 INVx1 ctmTdsLR_1_80016 ( .A ( HFSNET_3493 ) , .Y ( tmp_net46171 ) ) ;
-MUX2x1 ctmTdsLR_2_42633 ( .A ( tmp_net24149 ) , 
+MUXI2x1 ctmTdsLR_2_42633 ( .A ( tmp_net24149 ) , 
     .B ( ins1_ins11_ins5_ins1_w125_0_ ) , 
     .S ( ins1_ins11_ins5_ins1_w127_0_ ) , .Y ( tmp_net24151 ) ) ;
 OAI21x1 ctmTdsLR_3_32718 ( .A ( ins1_ins11_ins5_z1_62_ ) , 
@@ -99976,7 +99976,7 @@ OAI21x1 ctmTdsLR_1_79488 ( .A ( ins1_x3b_90_ ) , .B ( HFSNET_6048 ) ,
 INVx1 ctmTdsLR_2_41775 ( .A ( ins1_ins10_ins1_ins1_label_120__s1_m1_n8 ) , 
     .Y ( tmp_net23630 ) ) ;
 BUFx1 copt_h_inst_121593 ( .A ( copt_net_61332 ) , .Y ( copt_net_61329 ) ) ;
-MUX2x1 ctmTdsLR_2_99118 ( .A ( copt_net_52403 ) , .B ( HFSNET_2917 ) , 
+MUXI2x1 ctmTdsLR_2_99118 ( .A ( copt_net_52403 ) , .B ( HFSNET_2917 ) , 
     .S ( ZINV_138_288 ) , .Y ( copt_net_52404 ) ) ;
 INVx1 HFSINV_156_16844 ( .A ( ins1_ins10_ins2_ins1_w93_1_ ) , 
     .Y ( HFSNET_2943 ) ) ;
@@ -100011,7 +100011,7 @@ NAND4x1 ctmTdsLR_1_28434 ( .A ( tmp_net15202 ) ,
 NOR2x1 ins1_ins10_ins1_ins1_label_188__s1_m1_U1 ( 
     .A ( ins1_ins10_ins1_S_188_ ) , .B ( ins1_ins10_ins1_S_189_ ) , 
     .Y ( ins1_ins10_ins1_ins1_label_188__s1_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_101598 ( .A ( HFSNET_3408 ) , .B ( copt_net_53658 ) , 
+MUXI2x1 ctmTdsLR_3_101598 ( .A ( HFSNET_3408 ) , .B ( copt_net_53658 ) , 
     .S ( ins1_ins11_ins5_ins1_w263_1_ ) , .Y ( copt_net_53659 ) ) ;
 INVx1 ctmTdsLR_1_63272 ( .A ( ins1_ins11_ins3_ins2_t_136_ ) , 
     .Y ( tmp_net35455 ) ) ;
@@ -100057,7 +100057,7 @@ INVx2 HFSINV_191_16653 ( .A ( ins1_ins10_ins2_ins1_w105_1_ ) ,
 INVx1 RBINV_2968 ( .A ( ins1_ins10_ins2_ins1_w107_1_ ) , .Y ( net_aps_2968 ) ) ;
 AND2x1 ctmTdsLR_1_120116 ( .A ( HFSNET_6301 ) , .B ( ins1_ins11_ins3_V_28_ ) , 
     .Y ( tmp_net31482 ) ) ;
-MUX2x1 ctmTdsLR_5_94657 ( .A ( tmp_net51871 ) , .B ( tmp_net27571 ) , 
+MUXI2x1 ctmTdsLR_5_94657 ( .A ( tmp_net51871 ) , .B ( tmp_net27571 ) , 
     .S ( ins1_ins11_ins4_z1_161_ ) , .Y ( tmp_net51872 ) ) ;
 NOR3x1 ctmTdsLR_2_80017 ( .A ( tmp_net46171 ) , 
     .B ( ins1_ins11_ins5_ins1_w603_0_ ) , 
@@ -100315,7 +100315,7 @@ OAI21x1 ctmTdsLR_1_119568 ( .A ( ins1_ins11_ins4_ins1_w101_0_ ) ,
 NOR3x1 ctmTdsLR_1_116973 ( .A ( tmp_net59260 ) , .B ( ZBUF_351_348 ) , 
     .C ( ZBUF_166_90 ) , .Y ( copt_net_52231 ) ) ;
 INVx1 ctmTdsLR_2_112350 ( .A ( HFSNET_6843 ) , .Y ( copt_net_57288 ) ) ;
-MUX2x1 ctmTdsLR_1_75838 ( .A ( ins1_ins10_ins1_V_121_ ) , .B ( HFSNET_865 ) , 
+MUXI2x1 ctmTdsLR_1_75838 ( .A ( ins1_ins10_ins1_V_121_ ) , .B ( HFSNET_865 ) , 
     .S ( HFSNET_2658 ) , .Y ( tmp_net35653 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins2_f_label_24__m_U6 ( .A ( ZBUF_552_278 ) , 
     .B ( net_aps_1797 ) , .Y ( ins1_ins10_ins1_ins2_f_label_24__m_n6 ) ) ;
@@ -100466,7 +100466,7 @@ NOR2x1 ctmTdsLR_2_41792 ( .A ( net_aps_1507 ) ,
 OR3x1 ins1_ins10_ins1_ins2_f_label_40__m_U9 ( .A ( net_aps_1772 ) , 
     .B ( HFSNET_6493 ) , .C ( ins1_ins10_ins1_U_41_ ) , 
     .Y ( ins1_ins10_ins1_ins2_f_label_40__m_n5 ) ) ;
-MUX2x1 ctmTdsLR_1_68412 ( .A ( tmp_net38841 ) , .B ( tmp_net38842 ) , 
+MUXI2x1 ctmTdsLR_1_68412 ( .A ( tmp_net38841 ) , .B ( tmp_net38842 ) , 
     .S ( ZINV_469_50 ) , .Y ( ins1_ins10_ins4_aa_6__aa_n8 ) ) ;
 OR2x1 ctmTdsLR_1_75134 ( .A ( net_aps_1637 ) , .B ( ins1_ins10_ins1_U_131_ ) , 
     .Y ( tmp_net43183 ) ) ;
@@ -100749,7 +100749,7 @@ INVx1 RBINV_3145 ( .A ( ins1_ins10_ins2_z1_49_ ) , .Y ( net_aps_3145 ) ) ;
 AND3x1 ctmTdsLR_2_79490 ( .A ( ins1_ins11_ins4_ins1_a444_n3 ) , 
     .B ( tmp_net45909 ) , .C ( ins1_ins11_ins4_ins1_a444_n10 ) , 
     .Y ( ins1_ins11_ins4_ins1_w443_1_ ) ) ;
-MUX2x1 ctmTdsLR_2_38289 ( .A ( ins1_ins10_ins2_z_124_ ) , 
+MUXI2x1 ctmTdsLR_2_38289 ( .A ( ins1_ins10_ins2_z_124_ ) , 
     .B ( ins1_ins10_ins2_z_125_ ) , .S ( net_aps_3587 ) , 
     .Y ( tmp_net21232 ) ) ;
 AND2x1 ctmTdsLR_1_64256_roptpi_121325 ( .A ( HFSNET_6314 ) , 
@@ -101028,7 +101028,7 @@ INVx2 ZINV_3571_inst_45207 ( .A ( ZBUF_35_36 ) , .Y ( ZINV_3571_302 ) ) ;
 AOI221x1 ctmTdsLR_1_107880 ( .A ( ins1_ins11_v1_121_ ) , 
     .B ( ropt_net_64394 ) , .C ( ins1_ins11_ins3_S2_121_ ) , 
     .D ( HFSNET_6231 ) , .E ( tmp_net32760 ) , .Y ( ins1_ins11_ins3_n1205 ) ) ;
-MUX2x1 ctmTdsLR_1_117299 ( .A ( net_aps_6459 ) , .B ( tmp_net59408 ) , 
+MUXI2x1 ctmTdsLR_1_117299 ( .A ( net_aps_6459 ) , .B ( tmp_net59408 ) , 
     .S ( ZBUF_436_106 ) , .Y ( tmp_net51759 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins2_f_label_104__m_U4 ( 
     .A ( ins1_ins10_ins1_U_105_ ) , .B ( net_aps_1676 ) , 
@@ -101139,7 +101139,7 @@ NAND2x1 ins1_ins10_ins1_ins2_f_label_116__m_U4 ( .A ( ZBUF_271_317 ) ,
     .B ( net_aps_1658 ) , .Y ( ins1_ins10_ins1_ins2_f_label_116__m_n6 ) ) ;
 INVx1 HFSINV_109_15987 ( .A ( ins1_ins10_ins2_ins1_w317_1_ ) , 
     .Y ( HFSNET_2086 ) ) ;
-MUX2x1 ctmTdsLR_1_84146 ( .A ( tmp_net21141 ) , .B ( HFSNET_2262 ) , 
+MUXI2x1 ctmTdsLR_1_84146 ( .A ( tmp_net21141 ) , .B ( HFSNET_2262 ) , 
     .S ( ins1_ins11_ins4_ins1_w379_0_ ) , .Y ( tmp_net21142 ) ) ;
 INVx1 HFSINV_166_16704 ( .A ( ins1_ins10_ins2_ins1_w319_1_ ) , 
     .Y ( HFSNET_2803 ) ) ;
@@ -101294,7 +101294,7 @@ AOI221x1 ctmTdsLR_2_61652 ( .A ( ZINV_1144_226 ) ,
     .B ( ins1_ins10_ins1_U_158_ ) , .C ( HFSNET_6728 ) , 
     .D ( ins1_ins10_ins1_V1_158_ ) , .E ( tmp_net34400 ) , 
     .Y ( ins1_ins10_ins1_n860 ) ) ;
-MUX2x1 ctmTdsLR_1_70085 ( .A ( ins1_ins10_ins1_S_57_ ) , .B ( HFSNET_829 ) , 
+MUXI2x1 ctmTdsLR_1_70085 ( .A ( ins1_ins10_ins1_S_57_ ) , .B ( HFSNET_829 ) , 
     .S ( ZINV_314_312 ) , .Y ( tmp_net32579 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins2_f_label_132__m_U6 ( .A ( net_aps_1634 ) , 
     .B ( ZBUF_433_129 ) , .Y ( ins1_ins10_ins1_ins2_f_label_132__m_n6 ) ) ;
@@ -102703,7 +102703,7 @@ INVx1 RBINV_3563 ( .A ( ins1_ins10_ins2_ins1_a614_n2 ) , .Y ( net_aps_3563 ) ) ;
 NOR2x1 ins1_ins10_ins1_ins2_label_62__s1_m1_U1 ( 
     .A ( ins1_ins10_ins1_V_62_ ) , .B ( ins1_ins10_ins1_V_63_ ) , 
     .Y ( ins1_ins10_ins1_ins2_label_62__s1_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_119580 ( .A ( HFSNET_2206 ) , .B ( tmp_net60476 ) , 
+MUXI2x1 ctmTdsLR_2_119580 ( .A ( HFSNET_2206 ) , .B ( tmp_net60476 ) , 
     .S ( HFSNET_2931 ) , .Y ( tmp_net60477 ) ) ;
 XNOR2x1 ctmTdsLR_2_110807 ( .A ( ins1_ins10_ins1_ins1_t_145_ ) , 
     .B ( ins1_ins10_ins1_S_144_ ) , 
@@ -102849,7 +102849,7 @@ XNOR2x1 ins1_ins10_ins1_ins2_label_74__s1_m1_U7 (
 INVx1 HFSINV_81_16053 ( .A ( ins1_ins10_ins2_ins1_w637_1_ ) , 
     .Y ( HFSNET_2152 ) ) ;
 INVx1 ctmTdsLR_1_79087 ( .A ( HFSNET_2953 ) , .Y ( tmp_net45708 ) ) ;
-MUX2x1 ctmTdsLR_4_110809 ( .A ( HFSNET_2543 ) , 
+MUXI2x1 ctmTdsLR_4_110809 ( .A ( HFSNET_2543 ) , 
     .B ( ins1_ins10_ins1_ins1_label_144__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_S_145_ ) , .Y ( tmp_net36341 ) ) ;
 INVx1 HFSINV_179_16772 ( .A ( ins1_ins10_ins2_ins1_w639_1_ ) , 
@@ -103281,7 +103281,7 @@ NAND2x1 ins1_ins10_ins1_ins2_label_106__s1_m1_U9 (
     .Y ( ins1_ins10_ins1_ins2_label_106__s1_m1_n4 ) ) ;
 NOR2x2 ctmTdsLR_2_114880 ( .A ( copt_net_58402 ) , .B ( copt_net_58403 ) , 
     .Y ( ins1_ins10_v3_191_ ) ) ;
-MUX2x1 ctmTdsLR_1_99995 ( .A ( x6_135_ ) , .B ( x2_135_ ) , 
+MUXI2x1 ctmTdsLR_1_99995 ( .A ( x6_135_ ) , .B ( x2_135_ ) , 
     .S ( copt_net_52839 ) , .Y ( n2109 ) ) ;
 INVx1 HFSINV_169_16788 ( .A ( ins1_ins10_ins2_ins1_w711_1_ ) , 
     .Y ( HFSNET_2887 ) ) ;
@@ -103306,7 +103306,7 @@ NAND2x1 ins1_ins10_ins1_ins2_label_108__s1_m1_U9 ( .A ( ZINV_280_223 ) ,
     .B ( ins1_ins10_ins1_ins2_label_108__s1_m1_n3 ) , 
     .Y ( ins1_ins10_ins1_ins2_label_108__s1_m1_n4 ) ) ;
 INVx1 RBINV_3678 ( .A ( ins1_ins10_ins2_ins1_a714_n2 ) , .Y ( net_aps_3678 ) ) ;
-MUX2x1 ctmTdsLR_4_110813 ( .A ( ZINV_126_271 ) , 
+MUXI2x1 ctmTdsLR_4_110813 ( .A ( ZINV_126_271 ) , 
     .B ( ins1_ins10_ins1_ins2_label_82__s1_m1_n9 ) , 
     .S ( ins1_ins10_ins1_V_83_ ) , .Y ( tmp_net22158 ) ) ;
 OR2x1 ctmTdsLR_3_103685 ( .A ( HFSNET_2419 ) , .B ( HFSNET_3473 ) , 
@@ -103618,7 +103618,7 @@ OR2x1 ctmTdsLR_1_120645 ( .A ( ins1_x3b_36_ ) , .B ( HFSNET_6063 ) ,
 OAI31x1 ctmTdsLR_1_83468 ( .A ( net_aps_5483 ) , .B ( HFSNET_6637 ) , 
     .C ( ins1_ins11_ins3_U_147_ ) , .D ( ZBUF_1356_252 ) , 
     .Y ( tmp_net47744 ) ) ;
-MUX2x1 ctmTdsLR_1_119584 ( .A ( HFSNET_2292 ) , .B ( tmp_net51481 ) , 
+MUXI2x1 ctmTdsLR_1_119584 ( .A ( HFSNET_2292 ) , .B ( tmp_net51481 ) , 
     .S ( HFSNET_3285 ) , .Y ( tmp_net51483 ) ) ;
 OAI31x1 ctmTdsLR_1_119328 ( .A ( gre_INV_286_524 ) , .B ( ZBUF_416_290 ) , 
     .C ( ins1_ins11_ins3_R_7_ ) , .D ( HFSNET_6605 ) , .Y ( tmp_net28240 ) ) ;
@@ -103724,7 +103724,7 @@ AOI31x1 ctmTdsLR_1_78388 ( .A ( ins1_ins11_ins3_ins1_label_134__s1_m1_n4 ) ,
     .B ( tmp_net45306 ) , .C ( ZBUF_39_317 ) , .D ( tmp_net45309 ) , 
     .Y ( ins1_ins11_ins3_n732 ) ) ;
 INVx1 ctmTdsLR_2_112355 ( .A ( tmp_net33433 ) , .Y ( copt_net_57289 ) ) ;
-MUX2x1 ctmTdsLR_1_41879 ( .A ( net_aps_215 ) , .B ( HFSNET_4208 ) , 
+MUXI2x1 ctmTdsLR_1_41879 ( .A ( net_aps_215 ) , .B ( HFSNET_4208 ) , 
     .S ( ins1_ins11_ins1_aa_38__aa_m1_n8 ) , .Y ( tmp_net23706 ) ) ;
 INVx1 RBINV_3760 ( .A ( ins1_ins10_ins2_ins1_w783_1_ ) , .Y ( net_aps_3760 ) ) ;
 INVx2 ctmTdsLR_1_22964 ( .A ( ZBUF_140_94 ) , .Y ( ZBUF_1366_3 ) ) ;
@@ -103818,7 +103818,7 @@ NAND2x1 ins1_ins10_ins1_ins2_label_148__s1_m1_U9 ( .A ( HFSNET_2673 ) ,
     .B ( ins1_ins10_ins1_ins2_label_148__s1_m1_n3 ) , 
     .Y ( ins1_ins10_ins1_ins2_label_148__s1_m1_n4 ) ) ;
 INVx1 ctmTdsLR_2_32732 ( .A ( HFSNET_3667 ) , .Y ( tmp_net17646 ) ) ;
-MUX2x1 ctmTdsLR_4_68674 ( .A ( ins1_ins11_ins3_V_135_ ) , .B ( HFSNET_1066 ) , 
+MUXI2x1 ctmTdsLR_4_68674 ( .A ( ins1_ins11_ins3_V_135_ ) , .B ( HFSNET_1066 ) , 
     .S ( HFSNET_3087 ) , .Y ( tmp_net20037 ) ) ;
 INVx1 HFSINV_199_16087 ( .A ( ins1_ins10_ins2_ins1_w797_1_ ) , 
     .Y ( HFSNET_2186 ) ) ;
@@ -104277,7 +104277,7 @@ INVx1 ctmTdsLR_3_120157 ( .A ( ZBUF_40_25 ) , .Y ( tmp_net60776 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins2_label_186__s1_m1_U9 ( 
     .A ( ins1_ins10_ins1_ins2_label_186__s1_m1_n3 ) , .B ( HFSNET_2698 ) , 
     .Y ( ins1_ins10_ins1_ins2_label_186__s1_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_2_116980 ( .A ( HFSNET_3714 ) , .B ( ZBUF_29_324 ) , 
+MUXI2x1 ctmTdsLR_2_116980 ( .A ( HFSNET_3714 ) , .B ( ZBUF_29_324 ) , 
     .S ( ins1_ins11_ins6_a42_n8 ) , .Y ( tmp_net59261 ) ) ;
 XNOR2x1 ins1_ins10_ins1_ins2_label_186__s1_m1_U7 ( 
     .A ( ins1_ins10_ins1_ins2_t_187_ ) , .B ( ZBUF_27_9 ) , 
@@ -104824,7 +104824,7 @@ NAND2x1 ins1_ins10_ins1_ins7_label_30__m_U6 ( .A ( ins1_ins10_ins1_U_31_ ) ,
 OAI22x1 ctmTdsLR_1_82860 ( .A ( tmp_net44072 ) , .B ( HFSNET_2473 ) , 
     .C ( HFSNET_3556 ) , .D ( ins1_ins11_ins5_ins1_w807_1_ ) , 
     .Y ( tmp_net21025 ) ) ;
-MUX2x1 ctmTdsLR_1_69303 ( .A ( HFSNET_2564 ) , 
+MUXI2x1 ctmTdsLR_1_69303 ( .A ( HFSNET_2564 ) , 
     .B ( ins1_ins10_ins1_ins1_label_170__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_S_171_ ) , .Y ( tmp_net23661 ) ) ;
 NOR2x1 ctmTdsLR_3_24032 ( .A ( tmp_net12608 ) , .B ( tmp_net12609 ) , 
@@ -105697,7 +105697,7 @@ AOI21x1 ctmTdsLR_4_67994 ( .A ( HFSNET_6198 ) ,
     .B ( ins1_ins10_ins1_V1_54_ ) , .C ( tmp_net38566 ) , 
     .Y ( ins1_ins10_ins1_n1065 ) ) ;
 BUFx1 ZBUF_1151_inst_43852 ( .A ( ZINV_2080_227 ) , .Y ( ZBUF_1151_227 ) ) ;
-MUX2x1 ctmTdsLR_3_100936 ( .A ( HFSNET_2936 ) , .B ( copt_net_53310 ) , 
+MUXI2x1 ctmTdsLR_3_100936 ( .A ( HFSNET_2936 ) , .B ( copt_net_53310 ) , 
     .S ( ins1_ins10_ins2_ins1_w913_1_ ) , .Y ( tmp_net13273 ) ) ;
 INVx1 ctmTdsLR_1_84178 ( .A ( HFSNET_3641 ) , .Y ( tmp_net48078 ) ) ;
 AOI222x1 ins1_ins10_ins1_ins7_label_106__m_U9 ( .A ( ZBUF_1088_224 ) , 
@@ -106088,7 +106088,7 @@ OR2x1 ctmTdsLR_1_120522 ( .A ( ins1_ins10_ins2_ins1_m450_n6 ) ,
 OAI221x1 ctmTdsLR_3_23503 ( .A ( ins1_ins10_ins5_aa_70__aa_n8 ) , 
     .B ( HFSNET_4335 ) , .C ( net_aps_4385 ) , .D ( HFSNET_4334 ) , 
     .E ( tmp_net12294 ) , .Y ( ins1_ins10_ins5_aa_70__aa_n10 ) ) ;
-MUX2x1 ctmTdsLR_4_32743 ( .A ( ins1_ins11_ins4_z1_43_ ) , 
+MUXI2x1 ctmTdsLR_4_32743 ( .A ( ins1_ins11_ins4_z1_43_ ) , 
     .B ( tmp_net12959 ) , .S ( ins1_ins11_ins4_ins2_aa_21__aa_n8 ) , 
     .Y ( tmp_net17654 ) ) ;
 INVx1 ctmTdsLR_1_93812 ( .A ( HFSNET_5975 ) , .Y ( tmp_net51246 ) ) ;
@@ -106113,7 +106113,7 @@ NAND2x1 ctmTdsLR_5_64814 ( .A ( ZINV_1165_604 ) ,
 OR3x1 ins1_ins10_ins1_ins7_label_140__m_U7 ( .A ( net_aps_1622 ) , 
     .B ( HFSNET_5748 ) , .C ( ins1_ins10_ins1_U_141_ ) , 
     .Y ( ins1_ins10_ins1_ins7_label_140__m_n5 ) ) ;
-MUX2x1 ctmTdsLR_4_70215 ( .A ( ins1_ins10_ins1_S_149_ ) , .B ( HFSNET_783 ) , 
+MUXI2x1 ctmTdsLR_4_70215 ( .A ( ins1_ins10_ins1_S_149_ ) , .B ( HFSNET_783 ) , 
     .S ( HFSNET_2546 ) , .Y ( tmp_net35846 ) ) ;
 AOI22x1 ctmTdsLR_1_70216 ( .A ( ZINV_103_82 ) , .B ( HFSNET_4145 ) , 
     .C ( ins1_ins10_ins1_R_183_ ) , .D ( HFSNET_6727 ) , .Y ( tmp_net39976 ) ) ;
@@ -106360,13 +106360,13 @@ AND3x1 ctmTdsLR_1_118855 ( .A ( tmp_net59910 ) , .B ( tmp_net60134 ) ,
 INVx1 ctmTdsLR_4_64969 ( .A ( HFSNET_6184 ) , .Y ( tmp_net36554 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins7_label_166__m_U4 ( .A ( ins1_ins10_ins1_U_167_ ) , 
     .B ( net_aps_1583 ) , .Y ( ins1_ins10_ins1_ins7_label_166__m_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_107884 ( .A ( ins1_ins10_v2_177_ ) , 
+MUXI2x1 ctmTdsLR_1_107884 ( .A ( ins1_ins10_v2_177_ ) , 
     .B ( ins1_ins10_ins2_z_177_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n19 ) ) ;
 AOI21x1 ctmTdsLR_2_83473 ( .A ( HFSNET_2803 ) , 
     .B ( ins1_ins10_ins2_ins1_a324_n3 ) , .C ( tmp_net47746 ) , 
     .Y ( ins1_ins10_ins2_ins1_w323_1_ ) ) ;
-MUX2x1 ctmTdsLR_2_110345 ( .A ( ins1_ins10_ins1_V_75_ ) , 
+MUXI2x1 ctmTdsLR_2_110345 ( .A ( ins1_ins10_ins1_V_75_ ) , 
     .B ( copt_net_56462 ) , .S ( HFSNET_2737 ) , .Y ( tmp_net28376 ) ) ;
 OAI21x1 ctmTdsLR_2_118318 ( .A ( ins1_ins11_ins5_ins1_m200_n6 ) , 
     .B ( ZINV_1428_302 ) , .C ( HFSNET_5059 ) , .Y ( tmp_net59881 ) ) ;
@@ -106425,7 +106425,7 @@ OR3x1 ins1_ins10_ins1_ins7_label_172__m_U6 ( .A ( HFSNET_5699 ) ,
 NAND2x1 ins1_ins10_ins1_ins7_label_172__m_U5 ( .A ( ins1_ins10_ins1_U_173_ ) , 
     .B ( net_aps_1574 ) , .Y ( ins1_ins10_ins1_ins7_label_172__m_n6 ) ) ;
 INVx1 RBINV_4253 ( .A ( ins1_ins10_v3_29_ ) , .Y ( net_aps_4253 ) ) ;
-MUX2x1 ctmTdsLR_3_114888 ( .A ( copt_net_58407 ) , 
+MUXI2x1 ctmTdsLR_3_114888 ( .A ( copt_net_58407 ) , 
     .B ( ins1_ins11_ins3_V_29_ ) , .S ( copt_net_58406 ) , 
     .Y ( tmp_net19980 ) ) ;
 OAI31x1 ctmTdsLR_3_118319 ( .A ( HFSNET_5090 ) , .B ( net_aps_8481 ) , 
@@ -106562,7 +106562,7 @@ OR3x1 ins1_ins10_ins1_ins7_label_184__m_U5 ( .A ( net_aps_1556 ) ,
     .Y ( ins1_ins10_ins1_ins7_label_184__m_n2 ) ) ;
 NAND2x1 ins1_ins10_ins1_ins7_label_184__m_U4 ( .A ( ins1_ins10_ins1_U_185_ ) , 
     .B ( net_aps_1556 ) , .Y ( ins1_ins10_ins1_ins7_label_184__m_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_117750 ( .A ( net_aps_6570 ) , .B ( ZBUF_221_144 ) , 
+MUXI2x1 ctmTdsLR_1_117750 ( .A ( net_aps_6570 ) , .B ( ZBUF_221_144 ) , 
     .S ( ins1_ins11_ins6_a30_n8 ) , .Y ( tmp_net59601 ) ) ;
 INVx1 RBINV_4277 ( .A ( ins1_ins10_v3_45_ ) , .Y ( net_aps_4277 ) ) ;
 AND2x1 ctmTdsLR_2_109646 ( .A ( ins1_ins10_ins1_ins1_label_56__s1_m1_n4 ) , 
@@ -106667,178 +106667,178 @@ NOR2x1 ins1_ins10_ins1_ins8_a11_U1 ( .A ( ZBUF_208_225 ) ,
 INVx1 ctmTdsLR_2_116733 ( .A ( net_aps_6422 ) , .Y ( tmp_net59162 ) ) ;
 AND2x1 ctmTdsLR_2_106236 ( .A ( HFSNET_6331 ) , 
     .B ( ins1_ins11_ins3_V_160_ ) , .Y ( copt_net_55087 ) ) ;
-MUX2x1 ins1_ins10_ins2_U858 ( .A ( ins1_ins10_v2_191_ ) , 
+MUXI2x1 ins1_ins10_ins2_U858 ( .A ( ins1_ins10_v2_191_ ) , 
     .B ( ins1_ins10_ins2_z_191_ ) , .S ( ZINV_1422_257 ) , 
     .Y ( ins1_ins10_ins2_n5 ) ) ;
 INVx2 ctmTdsLR_2_108964 ( .A ( copt_gre_net_63645 ) , .Y ( ZINV_1211_321 ) ) ;
-MUX2x1 ins1_ins10_ins2_U856 ( .A ( ins1_ins10_v2_189_ ) , 
+MUXI2x1 ins1_ins10_ins2_U856 ( .A ( ins1_ins10_v2_189_ ) , 
     .B ( ins1_ins10_ins2_z_189_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n7 ) ) ;
-MUX2x1 ins1_ins10_ins2_U855 ( .A ( ins1_ins10_v2_188_ ) , 
+MUXI2x1 ins1_ins10_ins2_U855 ( .A ( ins1_ins10_v2_188_ ) , 
     .B ( ins1_ins10_ins2_z_188_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n8 ) ) ;
-MUX2x1 ins1_ins10_ins2_U854 ( .A ( ins1_ins10_v2_187_ ) , 
+MUXI2x1 ins1_ins10_ins2_U854 ( .A ( ins1_ins10_v2_187_ ) , 
     .B ( ins1_ins10_ins2_z_187_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n9 ) ) ;
-MUX2x1 ins1_ins10_ins2_U853 ( .A ( ropt_net_64219 ) , 
+MUXI2x1 ins1_ins10_ins2_U853 ( .A ( ropt_net_64219 ) , 
     .B ( ins1_ins10_ins2_z_186_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n10 ) ) ;
-MUX2x1 ins1_ins10_ins2_U852 ( .A ( ins1_ins10_v2_185_ ) , 
+MUXI2x1 ins1_ins10_ins2_U852 ( .A ( ins1_ins10_v2_185_ ) , 
     .B ( ins1_ins10_ins2_z_185_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n11 ) ) ;
 AOI22x1 ctmTdsLR_3_112109 ( .A ( HFSNET_6803 ) , 
     .B ( ins1_ins11_ins3_d1_7_ ) , .C ( ins1_ins11_ins3_d1_5_ ) , 
     .D ( ZINV_658_215 ) , .Y ( ins1_ins11_ins3_n1563 ) ) ;
-MUX2x1 ins1_ins10_ins2_U850 ( .A ( ins1_ins10_v2_183_ ) , 
+MUXI2x1 ins1_ins10_ins2_U850 ( .A ( ins1_ins10_v2_183_ ) , 
     .B ( ins1_ins10_ins2_z_183_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n13 ) ) ;
-MUX2x1 ins1_ins10_ins2_U849 ( .A ( ins1_ins10_v2_182_ ) , 
+MUXI2x1 ins1_ins10_ins2_U849 ( .A ( ins1_ins10_v2_182_ ) , 
     .B ( ins1_ins10_ins2_z_182_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n14 ) ) ;
 OAI21x1 ctmTdsLR_3_79523 ( .A ( ins1_ins11_ins5_ins1_w833_0_ ) , 
     .B ( tmp_net45926 ) , .C ( tmp_net45927 ) , .Y ( net_aps_9483 ) ) ;
-MUX2x1 ins1_ins10_ins2_U847 ( .A ( ins1_ins10_v2_181_ ) , 
+MUXI2x1 ins1_ins10_ins2_U847 ( .A ( ins1_ins10_v2_181_ ) , 
     .B ( ins1_ins10_ins2_z_181_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n15 ) ) ;
-MUX2x1 ins1_ins10_ins2_U846 ( .A ( ins1_ins10_v2_180_ ) , 
+MUXI2x1 ins1_ins10_ins2_U846 ( .A ( ins1_ins10_v2_180_ ) , 
     .B ( ins1_ins10_ins2_z_180_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n16 ) ) ;
-MUX2x1 ins1_ins10_ins2_U845 ( .A ( ins1_ins10_v2_179_ ) , 
+MUXI2x1 ins1_ins10_ins2_U845 ( .A ( ins1_ins10_v2_179_ ) , 
     .B ( ins1_ins10_ins2_z_179_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n17 ) ) ;
 NAND2x1 ctmTdsLR_4_112357 ( .A ( copt_net_57291 ) , .B ( copt_net_57292 ) , 
     .Y ( copt_net_57293 ) ) ;
 BUFx3 ctmTdsLR_1_107931 ( .A ( ZBUF_1089_82 ) , .Y ( ZBUF_818_82 ) ) ;
-MUX2x1 ins1_ins10_ins2_U842 ( .A ( ins1_ins10_v2_176_ ) , 
+MUXI2x1 ins1_ins10_ins2_U842 ( .A ( ins1_ins10_v2_176_ ) , 
     .B ( ins1_ins10_ins2_z_176_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n20 ) ) ;
-MUX2x1 ins1_ins10_ins2_U841 ( .A ( ins1_ins10_v2_175_ ) , 
+MUXI2x1 ins1_ins10_ins2_U841 ( .A ( ins1_ins10_v2_175_ ) , 
     .B ( ins1_ins10_ins2_z_175_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n21 ) ) ;
-MUX2x1 ins1_ins10_ins2_U840 ( .A ( ins1_ins10_v2_174_ ) , 
+MUXI2x1 ins1_ins10_ins2_U840 ( .A ( ins1_ins10_v2_174_ ) , 
     .B ( ins1_ins10_ins2_z_174_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n22 ) ) ;
-MUX2x1 ins1_ins10_ins2_U839 ( .A ( ins1_ins10_v2_173_ ) , 
+MUXI2x1 ins1_ins10_ins2_U839 ( .A ( ins1_ins10_v2_173_ ) , 
     .B ( ins1_ins10_ins2_z_173_ ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n23 ) ) ;
-MUX2x1 ins1_ins10_ins2_U838 ( .A ( ins1_ins10_v2_172_ ) , 
+MUXI2x1 ins1_ins10_ins2_U838 ( .A ( ins1_ins10_v2_172_ ) , 
     .B ( copt_gre_net_63761 ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n24 ) ) ;
-MUX2x1 ins1_ins10_ins2_U837 ( .A ( ins1_ins10_v2_171_ ) , 
+MUXI2x1 ins1_ins10_ins2_U837 ( .A ( ins1_ins10_v2_171_ ) , 
     .B ( copt_gre_net_63288 ) , .S ( gre_d_BUF_265_547 ) , 
     .Y ( ins1_ins10_ins2_n25 ) ) ;
-MUX2x1 ins1_ins10_ins2_U836 ( .A ( ins1_ins10_v2_170_ ) , 
+MUXI2x1 ins1_ins10_ins2_U836 ( .A ( ins1_ins10_v2_170_ ) , 
     .B ( copt_gre_net_63294 ) , .S ( gre_d_BUF_265_547 ) , 
     .Y ( ins1_ins10_ins2_n26 ) ) ;
-MUX2x1 ins1_ins10_ins2_U835 ( .A ( ins1_ins10_v2_169_ ) , 
+MUXI2x1 ins1_ins10_ins2_U835 ( .A ( ins1_ins10_v2_169_ ) , 
     .B ( ins1_ins10_ins2_z_169_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n27 ) ) ;
-MUX2x1 ins1_ins10_ins2_U834 ( .A ( ins1_ins10_v2_168_ ) , 
+MUXI2x1 ins1_ins10_ins2_U834 ( .A ( ins1_ins10_v2_168_ ) , 
     .B ( ins1_ins10_ins2_z_168_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n28 ) ) ;
-MUX2x1 ins1_ins10_ins2_U833 ( .A ( ins1_ins10_v2_167_ ) , 
+MUXI2x1 ins1_ins10_ins2_U833 ( .A ( ins1_ins10_v2_167_ ) , 
     .B ( copt_gre_net_63309 ) , .S ( gre_d_BUF_265_547 ) , 
     .Y ( ins1_ins10_ins2_n29 ) ) ;
-MUX2x1 ins1_ins10_ins2_U832 ( .A ( ins1_ins10_v2_166_ ) , 
+MUXI2x1 ins1_ins10_ins2_U832 ( .A ( ins1_ins10_v2_166_ ) , 
     .B ( copt_gre_net_63269 ) , .S ( gre_d_BUF_265_547 ) , 
     .Y ( ins1_ins10_ins2_n30 ) ) ;
-MUX2x1 ins1_ins10_ins2_U831 ( .A ( ins1_ins10_v2_165_ ) , 
+MUXI2x1 ins1_ins10_ins2_U831 ( .A ( ins1_ins10_v2_165_ ) , 
     .B ( copt_gre_net_63295 ) , .S ( ropt_net_64289 ) , 
     .Y ( ins1_ins10_ins2_n31 ) ) ;
-MUX2x1 ins1_ins10_ins2_U830 ( .A ( ins1_ins10_v2_164_ ) , 
+MUXI2x1 ins1_ins10_ins2_U830 ( .A ( ins1_ins10_v2_164_ ) , 
     .B ( ropt_net_65379 ) , .S ( ropt_net_64289 ) , 
     .Y ( ins1_ins10_ins2_n32 ) ) ;
-MUX2x1 ins1_ins10_ins2_U829 ( .A ( ins1_ins10_v2_163_ ) , 
+MUXI2x1 ins1_ins10_ins2_U829 ( .A ( ins1_ins10_v2_163_ ) , 
     .B ( ins1_ins10_ins2_z_163_ ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n33 ) ) ;
-MUX2x1 ins1_ins10_ins2_U828 ( .A ( ins1_ins10_v2_162_ ) , 
+MUXI2x1 ins1_ins10_ins2_U828 ( .A ( ins1_ins10_v2_162_ ) , 
     .B ( copt_gre_net_63872 ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n34 ) ) ;
-MUX2x1 ins1_ins10_ins2_U827 ( .A ( ins1_ins10_v2_161_ ) , 
+MUXI2x1 ins1_ins10_ins2_U827 ( .A ( ins1_ins10_v2_161_ ) , 
     .B ( ins1_ins10_ins2_z_161_ ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n35 ) ) ;
-MUX2x1 ins1_ins10_ins2_U826 ( .A ( ins1_ins10_v2_160_ ) , 
+MUXI2x1 ins1_ins10_ins2_U826 ( .A ( ins1_ins10_v2_160_ ) , 
     .B ( ins1_ins10_ins2_z_160_ ) , .S ( ZINV_996_257 ) , 
     .Y ( ins1_ins10_ins2_n36 ) ) ;
-MUX2x1 ins1_ins10_ins2_U825 ( .A ( ins1_ins10_v2_159_ ) , 
+MUXI2x1 ins1_ins10_ins2_U825 ( .A ( ins1_ins10_v2_159_ ) , 
     .B ( ins1_ins10_ins2_z_159_ ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n37 ) ) ;
-MUX2x1 ins1_ins10_ins2_U824 ( .A ( ins1_ins10_v2_158_ ) , 
+MUXI2x1 ins1_ins10_ins2_U824 ( .A ( ins1_ins10_v2_158_ ) , 
     .B ( ins1_ins10_ins2_z_158_ ) , .S ( ZINV_602_257 ) , 
     .Y ( ins1_ins10_ins2_n38 ) ) ;
 NOR2x1 ctmTdsLR_4_100010 ( .A ( net_aps_6477 ) , .B ( ZBUF_351_348 ) , 
     .Y ( copt_net_52846 ) ) ;
-MUX2x1 ins1_ins10_ins2_U822 ( .A ( ins1_ins10_v2_157_ ) , 
+MUXI2x1 ins1_ins10_ins2_U822 ( .A ( ins1_ins10_v2_157_ ) , 
     .B ( copt_gre_net_63637 ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n39 ) ) ;
-MUX2x1 ins1_ins10_ins2_U821 ( .A ( ins1_ins10_v2_156_ ) , 
+MUXI2x1 ins1_ins10_ins2_U821 ( .A ( ins1_ins10_v2_156_ ) , 
     .B ( ropt_net_64695 ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n40 ) ) ;
-MUX2x1 ins1_ins10_ins2_U820 ( .A ( ins1_ins10_v2_155_ ) , 
+MUXI2x1 ins1_ins10_ins2_U820 ( .A ( ins1_ins10_v2_155_ ) , 
     .B ( ins1_ins10_ins2_z_155_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n41 ) ) ;
-MUX2x1 ins1_ins10_ins2_U819 ( .A ( ins1_ins10_v2_154_ ) , 
+MUXI2x1 ins1_ins10_ins2_U819 ( .A ( ins1_ins10_v2_154_ ) , 
     .B ( ins1_ins10_ins2_z_154_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n42 ) ) ;
-MUX2x1 ins1_ins10_ins2_U818 ( .A ( ins1_ins10_v2_153_ ) , 
+MUXI2x1 ins1_ins10_ins2_U818 ( .A ( ins1_ins10_v2_153_ ) , 
     .B ( ins1_ins10_ins2_z_153_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n43 ) ) ;
-MUX2x1 ins1_ins10_ins2_U817 ( .A ( ins1_ins10_v2_152_ ) , 
+MUXI2x1 ins1_ins10_ins2_U817 ( .A ( ins1_ins10_v2_152_ ) , 
     .B ( ins1_ins10_ins2_z_152_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n44 ) ) ;
-MUX2x1 ins1_ins10_ins2_U816 ( .A ( ins1_ins10_v2_151_ ) , 
+MUXI2x1 ins1_ins10_ins2_U816 ( .A ( ins1_ins10_v2_151_ ) , 
     .B ( ins1_ins10_ins2_z_151_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n45 ) ) ;
-MUX2x1 ins1_ins10_ins2_U815 ( .A ( ins1_ins10_v2_150_ ) , 
+MUXI2x1 ins1_ins10_ins2_U815 ( .A ( ins1_ins10_v2_150_ ) , 
     .B ( ins1_ins10_ins2_z_150_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n46 ) ) ;
-MUX2x1 ins1_ins10_ins2_U814 ( .A ( ins1_ins10_v2_149_ ) , 
+MUXI2x1 ins1_ins10_ins2_U814 ( .A ( ins1_ins10_v2_149_ ) , 
     .B ( ins1_ins10_ins2_z_149_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n47 ) ) ;
-MUX2x1 ins1_ins10_ins2_U813 ( .A ( ins1_ins10_v2_148_ ) , 
+MUXI2x1 ins1_ins10_ins2_U813 ( .A ( ins1_ins10_v2_148_ ) , 
     .B ( ins1_ins10_ins2_z_148_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n48 ) ) ;
-MUX2x1 ins1_ins10_ins2_U812 ( .A ( ins1_ins10_v2_147_ ) , 
+MUXI2x1 ins1_ins10_ins2_U812 ( .A ( ins1_ins10_v2_147_ ) , 
     .B ( ins1_ins10_ins2_z_147_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n49 ) ) ;
-MUX2x1 ins1_ins10_ins2_U811 ( .A ( ins1_ins10_v2_146_ ) , 
+MUXI2x1 ins1_ins10_ins2_U811 ( .A ( ins1_ins10_v2_146_ ) , 
     .B ( ins1_ins10_ins2_z_146_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n50 ) ) ;
 INVx2 RBINV_4301 ( .A ( ZBUF_17_56 ) , .Y ( net_aps_4301 ) ) ;
-MUX2x1 ins1_ins10_ins2_U809 ( .A ( ins1_ins10_v2_145_ ) , 
+MUXI2x1 ins1_ins10_ins2_U809 ( .A ( ins1_ins10_v2_145_ ) , 
     .B ( ins1_ins10_ins2_z_145_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n51 ) ) ;
-MUX2x1 ins1_ins10_ins2_U808 ( .A ( ins1_ins10_v2_144_ ) , 
+MUXI2x1 ins1_ins10_ins2_U808 ( .A ( ins1_ins10_v2_144_ ) , 
     .B ( ins1_ins10_ins2_z_144_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n52 ) ) ;
-MUX2x1 ins1_ins10_ins2_U807 ( .A ( ins1_ins10_v2_143_ ) , 
+MUXI2x1 ins1_ins10_ins2_U807 ( .A ( ins1_ins10_v2_143_ ) , 
     .B ( ins1_ins10_ins2_z_143_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n53 ) ) ;
-MUX2x1 ins1_ins10_ins2_U806 ( .A ( ins1_ins10_v2_142_ ) , 
+MUXI2x1 ins1_ins10_ins2_U806 ( .A ( ins1_ins10_v2_142_ ) , 
     .B ( ins1_ins10_ins2_z_142_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n54 ) ) ;
-MUX2x1 ins1_ins10_ins2_U805 ( .A ( ins1_ins10_v2_141_ ) , 
+MUXI2x1 ins1_ins10_ins2_U805 ( .A ( ins1_ins10_v2_141_ ) , 
     .B ( ins1_ins10_ins2_z_141_ ) , .S ( ropt_net_64265 ) , 
     .Y ( ins1_ins10_ins2_n55 ) ) ;
-MUX2x1 ins1_ins10_ins2_U804 ( .A ( ins1_ins10_v2_140_ ) , 
+MUXI2x1 ins1_ins10_ins2_U804 ( .A ( ins1_ins10_v2_140_ ) , 
     .B ( ins1_ins10_ins2_z_140_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n56 ) ) ;
 AND2x1 ctmTdsLR_1_106767 ( .A ( tmp_net18309 ) , .B ( tmp_net18310 ) , 
     .Y ( ins1_ins10_ins1_ins1_t_81_ ) ) ;
-MUX2x1 ins1_ins10_ins2_U802 ( .A ( ins1_ins10_v2_138_ ) , 
+MUXI2x1 ins1_ins10_ins2_U802 ( .A ( ins1_ins10_v2_138_ ) , 
     .B ( ins1_ins10_ins2_z_138_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n58 ) ) ;
 INVx3 ctmTdsLR_1_107292 ( .A ( gre_BUF_235_364 ) , .Y ( HFSNET_6513 ) ) ;
-MUX2x1 ins1_ins10_ins2_U800 ( .A ( ins1_ins10_v2_136_ ) , 
+MUXI2x1 ins1_ins10_ins2_U800 ( .A ( ins1_ins10_v2_136_ ) , 
     .B ( ins1_ins10_ins2_z_136_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n60 ) ) ;
-MUX2x1 ins1_ins10_ins2_U799 ( .A ( ins1_ins10_v2_135_ ) , 
+MUXI2x1 ins1_ins10_ins2_U799 ( .A ( ins1_ins10_v2_135_ ) , 
     .B ( ins1_ins10_ins2_z_135_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n61 ) ) ;
-MUX2x1 ins1_ins10_ins2_U798 ( .A ( ins1_ins10_v2_134_ ) , 
+MUXI2x1 ins1_ins10_ins2_U798 ( .A ( ins1_ins10_v2_134_ ) , 
     .B ( ins1_ins10_ins2_z_134_ ) , .S ( ZBUF_2851_257 ) , 
     .Y ( ins1_ins10_ins2_n62 ) ) ;
-MUX2x1 ins1_ins10_ins2_U797 ( .A ( ins1_ins10_v2_133_ ) , 
+MUXI2x1 ins1_ins10_ins2_U797 ( .A ( ins1_ins10_v2_133_ ) , 
     .B ( ins1_ins10_ins2_z_133_ ) , .S ( gre_d_BUF_265_547 ) , 
     .Y ( ins1_ins10_ins2_n63 ) ) ;
 AOI21x1 ctmTdsLR_2_107036 ( .A ( ins1_ins10_ins1_ins1_t_88_ ) , 
@@ -106848,896 +106848,896 @@ INVx1 ctmTdsLR_6_101640 ( .A ( ins1_ins11_ins5_ins1_w55_0_ ) ,
 AOI22x1 ctmTdsLR_5_112358 ( .A ( HFSNET_6747 ) , 
     .B ( ins1_ins10_ins1_R_124_ ) , .C ( ins1_ins10_ins1_R_122_ ) , 
     .D ( ZBUF_646_29 ) , .Y ( copt_net_57291 ) ) ;
-MUX2x1 ins1_ins10_ins2_U793 ( .A ( ins1_ins10_v2_129_ ) , 
+MUXI2x1 ins1_ins10_ins2_U793 ( .A ( ins1_ins10_v2_129_ ) , 
     .B ( ins1_ins10_ins2_z_129_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n67 ) ) ;
-MUX2x1 ins1_ins10_ins2_U792 ( .A ( ins1_ins10_v2_128_ ) , 
+MUXI2x1 ins1_ins10_ins2_U792 ( .A ( ins1_ins10_v2_128_ ) , 
     .B ( ins1_ins10_ins2_z_128_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n68 ) ) ;
-MUX2x1 ins1_ins10_ins2_U791 ( .A ( ins1_ins10_v2_127_ ) , 
+MUXI2x1 ins1_ins10_ins2_U791 ( .A ( ins1_ins10_v2_127_ ) , 
     .B ( ins1_ins10_ins2_z_127_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n69 ) ) ;
-MUX2x1 ins1_ins10_ins2_U790 ( .A ( ins1_ins10_v2_126_ ) , 
+MUXI2x1 ins1_ins10_ins2_U790 ( .A ( ins1_ins10_v2_126_ ) , 
     .B ( ins1_ins10_ins2_z_126_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n70 ) ) ;
-MUX2x1 ins1_ins10_ins2_U789 ( .A ( ins1_ins10_v2_125_ ) , 
+MUXI2x1 ins1_ins10_ins2_U789 ( .A ( ins1_ins10_v2_125_ ) , 
     .B ( ins1_ins10_ins2_z_125_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n71 ) ) ;
-MUX2x1 ins1_ins10_ins2_U788 ( .A ( ins1_ins10_v2_124_ ) , 
+MUXI2x1 ins1_ins10_ins2_U788 ( .A ( ins1_ins10_v2_124_ ) , 
     .B ( ins1_ins10_ins2_z_124_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n72 ) ) ;
-MUX2x1 ins1_ins10_ins2_U787 ( .A ( ins1_ins10_v2_123_ ) , 
+MUXI2x1 ins1_ins10_ins2_U787 ( .A ( ins1_ins10_v2_123_ ) , 
     .B ( ins1_ins10_ins2_z_123_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n73 ) ) ;
-MUX2x1 ins1_ins10_ins2_U786 ( .A ( ins1_ins10_v2_122_ ) , 
+MUXI2x1 ins1_ins10_ins2_U786 ( .A ( ins1_ins10_v2_122_ ) , 
     .B ( copt_gre_net_63679 ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n74 ) ) ;
-MUX2x1 ins1_ins10_ins2_U785 ( .A ( ins1_ins10_v2_121_ ) , 
+MUXI2x1 ins1_ins10_ins2_U785 ( .A ( ins1_ins10_v2_121_ ) , 
     .B ( ins1_ins10_ins2_z_121_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n75 ) ) ;
-MUX2x1 ins1_ins10_ins2_U784 ( .A ( ins1_ins10_v2_120_ ) , 
+MUXI2x1 ins1_ins10_ins2_U784 ( .A ( ins1_ins10_v2_120_ ) , 
     .B ( ins1_ins10_ins2_z_120_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n76 ) ) ;
-MUX2x1 ins1_ins10_ins2_U783 ( .A ( ins1_ins10_v2_119_ ) , 
+MUXI2x1 ins1_ins10_ins2_U783 ( .A ( ins1_ins10_v2_119_ ) , 
     .B ( ins1_ins10_ins2_z_119_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n77 ) ) ;
-MUX2x1 ins1_ins10_ins2_U782 ( .A ( ins1_ins10_v2_118_ ) , 
+MUXI2x1 ins1_ins10_ins2_U782 ( .A ( ins1_ins10_v2_118_ ) , 
     .B ( ins1_ins10_ins2_z_118_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n78 ) ) ;
-MUX2x1 ins1_ins10_ins2_U781 ( .A ( ins1_ins10_v2_117_ ) , 
+MUXI2x1 ins1_ins10_ins2_U781 ( .A ( ins1_ins10_v2_117_ ) , 
     .B ( ins1_ins10_ins2_z_117_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n79 ) ) ;
-MUX2x1 ins1_ins10_ins2_U780 ( .A ( ins1_ins10_v2_116_ ) , 
+MUXI2x1 ins1_ins10_ins2_U780 ( .A ( ins1_ins10_v2_116_ ) , 
     .B ( ins1_ins10_ins2_z_116_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n80 ) ) ;
-MUX2x1 ins1_ins10_ins2_U779 ( .A ( ins1_ins10_v2_115_ ) , 
+MUXI2x1 ins1_ins10_ins2_U779 ( .A ( ins1_ins10_v2_115_ ) , 
     .B ( ins1_ins10_ins2_z_115_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n81 ) ) ;
-MUX2x1 ins1_ins10_ins2_U778 ( .A ( ins1_ins10_v2_114_ ) , 
+MUXI2x1 ins1_ins10_ins2_U778 ( .A ( ins1_ins10_v2_114_ ) , 
     .B ( ins1_ins10_ins2_z_114_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n82 ) ) ;
-MUX2x1 ins1_ins10_ins2_U777 ( .A ( ins1_ins10_v2_113_ ) , 
+MUXI2x1 ins1_ins10_ins2_U777 ( .A ( ins1_ins10_v2_113_ ) , 
     .B ( ins1_ins10_ins2_z_113_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n83 ) ) ;
-MUX2x1 ins1_ins10_ins2_U776 ( .A ( ins1_ins10_v2_112_ ) , 
+MUXI2x1 ins1_ins10_ins2_U776 ( .A ( ins1_ins10_v2_112_ ) , 
     .B ( ins1_ins10_ins2_z_112_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n84 ) ) ;
-MUX2x1 ins1_ins10_ins2_U775 ( .A ( ins1_ins10_v2_111_ ) , 
+MUXI2x1 ins1_ins10_ins2_U775 ( .A ( ins1_ins10_v2_111_ ) , 
     .B ( ins1_ins10_ins2_z_111_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n85 ) ) ;
-MUX2x1 ins1_ins10_ins2_U774 ( .A ( ins1_ins10_v2_110_ ) , 
+MUXI2x1 ins1_ins10_ins2_U774 ( .A ( ins1_ins10_v2_110_ ) , 
     .B ( ins1_ins10_ins2_z_110_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n86 ) ) ;
 INVx1 RBINV_4302 ( .A ( ins1_ins10_ins3_a42_n8 ) , .Y ( net_aps_4302 ) ) ;
-MUX2x1 ins1_ins10_ins2_U772 ( .A ( ins1_ins10_v2_109_ ) , 
+MUXI2x1 ins1_ins10_ins2_U772 ( .A ( ins1_ins10_v2_109_ ) , 
     .B ( ins1_ins10_ins2_z_109_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n87 ) ) ;
-MUX2x1 ins1_ins10_ins2_U771 ( .A ( ins1_ins10_v2_108_ ) , 
+MUXI2x1 ins1_ins10_ins2_U771 ( .A ( ins1_ins10_v2_108_ ) , 
     .B ( ins1_ins10_ins2_z_108_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n88 ) ) ;
-MUX2x1 ins1_ins10_ins2_U770 ( .A ( ins1_ins10_v2_107_ ) , 
+MUXI2x1 ins1_ins10_ins2_U770 ( .A ( ins1_ins10_v2_107_ ) , 
     .B ( ins1_ins10_ins2_z_107_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n89 ) ) ;
-MUX2x1 ins1_ins10_ins2_U769 ( .A ( ins1_ins10_v2_106_ ) , 
+MUXI2x1 ins1_ins10_ins2_U769 ( .A ( ins1_ins10_v2_106_ ) , 
     .B ( ins1_ins10_ins2_z_106_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n90 ) ) ;
-MUX2x1 ins1_ins10_ins2_U768 ( .A ( ins1_ins10_v2_105_ ) , 
+MUXI2x1 ins1_ins10_ins2_U768 ( .A ( ins1_ins10_v2_105_ ) , 
     .B ( ins1_ins10_ins2_z_105_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n91 ) ) ;
-MUX2x1 ins1_ins10_ins2_U767 ( .A ( ins1_ins10_v2_104_ ) , 
+MUXI2x1 ins1_ins10_ins2_U767 ( .A ( ins1_ins10_v2_104_ ) , 
     .B ( ins1_ins10_ins2_z_104_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n92 ) ) ;
-MUX2x1 ins1_ins10_ins2_U766 ( .A ( ins1_ins10_v2_103_ ) , 
+MUXI2x1 ins1_ins10_ins2_U766 ( .A ( ins1_ins10_v2_103_ ) , 
     .B ( ins1_ins10_ins2_z_103_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n93 ) ) ;
-MUX2x1 ins1_ins10_ins2_U765 ( .A ( ins1_ins10_v2_102_ ) , 
+MUXI2x1 ins1_ins10_ins2_U765 ( .A ( ins1_ins10_v2_102_ ) , 
     .B ( ins1_ins10_ins2_z_102_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n94 ) ) ;
 AOI222x1 ctmTdsLR_1_112712 ( .A ( HFSNET_6422 ) , .B ( c_59_ ) , 
     .C ( k_60_ ) , .D ( HFSNET_5824 ) , .E ( HFSNET_5845 ) , .F ( k_59_ ) , 
     .Y ( n1678 ) ) ;
-MUX2x1 ins1_ins10_ins2_U763 ( .A ( ins1_ins10_v2_100_ ) , 
+MUXI2x1 ins1_ins10_ins2_U763 ( .A ( ins1_ins10_v2_100_ ) , 
     .B ( ins1_ins10_ins2_z_100_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n96 ) ) ;
-MUX2x1 ins1_ins10_ins2_U762 ( .A ( ins1_ins10_v2_99_ ) , 
+MUXI2x1 ins1_ins10_ins2_U762 ( .A ( ins1_ins10_v2_99_ ) , 
     .B ( copt_net_62467 ) , .S ( HFSNET_4722 ) , .Y ( ins1_ins10_ins2_n97 ) ) ;
-MUX2x1 ins1_ins10_ins2_U761 ( .A ( ins1_ins10_v2_98_ ) , 
+MUXI2x1 ins1_ins10_ins2_U761 ( .A ( ins1_ins10_v2_98_ ) , 
     .B ( ins1_ins10_ins2_z_98_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n98 ) ) ;
-MUX2x1 ins1_ins10_ins2_U760 ( .A ( ins1_ins10_v2_97_ ) , 
+MUXI2x1 ins1_ins10_ins2_U760 ( .A ( ins1_ins10_v2_97_ ) , 
     .B ( ins1_ins10_ins2_z_97_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n99 ) ) ;
-MUX2x1 ins1_ins10_ins2_U759 ( .A ( ins1_ins10_v2_96_ ) , 
+MUXI2x1 ins1_ins10_ins2_U759 ( .A ( ins1_ins10_v2_96_ ) , 
     .B ( ins1_ins10_ins2_z_96_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n100 ) ) ;
-MUX2x1 ins1_ins10_ins2_U758 ( .A ( ins1_ins10_v2_95_ ) , 
+MUXI2x1 ins1_ins10_ins2_U758 ( .A ( ins1_ins10_v2_95_ ) , 
     .B ( ins1_ins10_ins2_z_95_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n101 ) ) ;
-MUX2x1 ins1_ins10_ins2_U757 ( .A ( ins1_ins10_v2_94_ ) , 
+MUXI2x1 ins1_ins10_ins2_U757 ( .A ( ins1_ins10_v2_94_ ) , 
     .B ( ins1_ins10_ins2_z_94_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n102 ) ) ;
-MUX2x1 ins1_ins10_ins2_U756 ( .A ( ins1_ins10_v2_93_ ) , 
+MUXI2x1 ins1_ins10_ins2_U756 ( .A ( ins1_ins10_v2_93_ ) , 
     .B ( ins1_ins10_ins2_z_93_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n103 ) ) ;
-MUX2x1 ins1_ins10_ins2_U755 ( .A ( ins1_ins10_v2_92_ ) , 
+MUXI2x1 ins1_ins10_ins2_U755 ( .A ( ins1_ins10_v2_92_ ) , 
     .B ( ins1_ins10_ins2_z_92_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n104 ) ) ;
-MUX2x1 ins1_ins10_ins2_U754 ( .A ( ins1_ins10_v2_91_ ) , 
+MUXI2x1 ins1_ins10_ins2_U754 ( .A ( ins1_ins10_v2_91_ ) , 
     .B ( copt_net_62463 ) , .S ( HFSNET_4721 ) , .Y ( ins1_ins10_ins2_n105 ) ) ;
-MUX2x1 ins1_ins10_ins2_U753 ( .A ( ins1_ins10_v2_90_ ) , 
+MUXI2x1 ins1_ins10_ins2_U753 ( .A ( ins1_ins10_v2_90_ ) , 
     .B ( ins1_ins10_ins2_z_90_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n106 ) ) ;
-MUX2x1 ins1_ins10_ins2_U752 ( .A ( ins1_ins10_v2_89_ ) , 
+MUXI2x1 ins1_ins10_ins2_U752 ( .A ( ins1_ins10_v2_89_ ) , 
     .B ( ins1_ins10_ins2_z_89_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n107 ) ) ;
-MUX2x1 ins1_ins10_ins2_U751 ( .A ( ins1_ins10_v2_88_ ) , 
+MUXI2x1 ins1_ins10_ins2_U751 ( .A ( ins1_ins10_v2_88_ ) , 
     .B ( ins1_ins10_ins2_z_88_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n108 ) ) ;
-MUX2x1 ins1_ins10_ins2_U750 ( .A ( ins1_ins10_v2_87_ ) , 
+MUXI2x1 ins1_ins10_ins2_U750 ( .A ( ins1_ins10_v2_87_ ) , 
     .B ( ins1_ins10_ins2_z_87_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n109 ) ) ;
-MUX2x1 ins1_ins10_ins2_U749 ( .A ( ins1_ins10_v2_86_ ) , 
+MUXI2x1 ins1_ins10_ins2_U749 ( .A ( ins1_ins10_v2_86_ ) , 
     .B ( ins1_ins10_ins2_z_86_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n110 ) ) ;
-MUX2x1 ins1_ins10_ins2_U748 ( .A ( ins1_ins10_v2_85_ ) , 
+MUXI2x1 ins1_ins10_ins2_U748 ( .A ( ins1_ins10_v2_85_ ) , 
     .B ( ins1_ins10_ins2_z_85_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n111 ) ) ;
-MUX2x1 ins1_ins10_ins2_U747 ( .A ( ins1_ins10_v2_84_ ) , 
+MUXI2x1 ins1_ins10_ins2_U747 ( .A ( ins1_ins10_v2_84_ ) , 
     .B ( ins1_ins10_ins2_z_84_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n112 ) ) ;
-MUX2x1 ins1_ins10_ins2_U746 ( .A ( ins1_ins10_v2_83_ ) , 
+MUXI2x1 ins1_ins10_ins2_U746 ( .A ( ins1_ins10_v2_83_ ) , 
     .B ( ins1_ins10_ins2_z_83_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n113 ) ) ;
-MUX2x1 ins1_ins10_ins2_U745 ( .A ( ins1_ins10_v2_82_ ) , 
+MUXI2x1 ins1_ins10_ins2_U745 ( .A ( ins1_ins10_v2_82_ ) , 
     .B ( ins1_ins10_ins2_z_82_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n114 ) ) ;
-MUX2x1 ins1_ins10_ins2_U744 ( .A ( ins1_ins10_v2_81_ ) , 
+MUXI2x1 ins1_ins10_ins2_U744 ( .A ( ins1_ins10_v2_81_ ) , 
     .B ( ins1_ins10_ins2_z_81_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n115 ) ) ;
-MUX2x1 ins1_ins10_ins2_U743 ( .A ( ins1_ins10_v2_80_ ) , 
+MUXI2x1 ins1_ins10_ins2_U743 ( .A ( ins1_ins10_v2_80_ ) , 
     .B ( ins1_ins10_ins2_z_80_ ) , .S ( HFSNET_4720 ) , 
     .Y ( ins1_ins10_ins2_n116 ) ) ;
-MUX2x1 ins1_ins10_ins2_U742 ( .A ( ins1_ins10_v2_79_ ) , 
+MUXI2x1 ins1_ins10_ins2_U742 ( .A ( ins1_ins10_v2_79_ ) , 
     .B ( ins1_ins10_ins2_z_79_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n117 ) ) ;
 AOI22x1 ctmTdsLR_1_115940 ( .A ( ZBUF_9_62 ) , .B ( ZBUF_54_152 ) , 
     .C ( gre_d_BUF_36_419 ) , .D ( x3_97_ ) , .Y ( n743 ) ) ;
-MUX2x1 ins1_ins10_ins2_U740 ( .A ( ins1_ins10_v2_77_ ) , 
+MUXI2x1 ins1_ins10_ins2_U740 ( .A ( ins1_ins10_v2_77_ ) , 
     .B ( ins1_ins10_ins2_z_77_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n119 ) ) ;
-MUX2x1 ins1_ins10_ins2_U739 ( .A ( ins1_ins10_v2_76_ ) , 
+MUXI2x1 ins1_ins10_ins2_U739 ( .A ( ins1_ins10_v2_76_ ) , 
     .B ( ins1_ins10_ins2_z_76_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n120 ) ) ;
-MUX2x1 ins1_ins10_ins2_U738 ( .A ( ins1_ins10_v2_75_ ) , 
+MUXI2x1 ins1_ins10_ins2_U738 ( .A ( ins1_ins10_v2_75_ ) , 
     .B ( ins1_ins10_ins2_z_75_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n121 ) ) ;
-MUX2x1 ins1_ins10_ins2_U737 ( .A ( ins1_ins10_v2_74_ ) , 
+MUXI2x1 ins1_ins10_ins2_U737 ( .A ( ins1_ins10_v2_74_ ) , 
     .B ( ins1_ins10_ins2_z_74_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n122 ) ) ;
 OAI21x1 ctmTdsLR_1_120652 ( .A ( ZINV_4215_292 ) , .B ( copt_net_56574 ) , 
     .C ( tmp_net60942 ) , .Y ( tmp_net33143 ) ) ;
-MUX2x1 ins1_ins10_ins2_U735 ( .A ( ins1_ins10_v2_73_ ) , 
+MUXI2x1 ins1_ins10_ins2_U735 ( .A ( ins1_ins10_v2_73_ ) , 
     .B ( copt_net_62482 ) , .S ( HFSNET_4722 ) , .Y ( ins1_ins10_ins2_n123 ) ) ;
-MUX2x1 ins1_ins10_ins2_U734 ( .A ( ins1_ins10_v2_72_ ) , 
+MUXI2x1 ins1_ins10_ins2_U734 ( .A ( ins1_ins10_v2_72_ ) , 
     .B ( ins1_ins10_ins2_z_72_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n124 ) ) ;
-MUX2x1 ins1_ins10_ins2_U733 ( .A ( ins1_ins10_v2_71_ ) , 
+MUXI2x1 ins1_ins10_ins2_U733 ( .A ( ins1_ins10_v2_71_ ) , 
     .B ( ins1_ins10_ins2_z_71_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n125 ) ) ;
-MUX2x1 ins1_ins10_ins2_U732 ( .A ( ins1_ins10_v2_70_ ) , 
+MUXI2x1 ins1_ins10_ins2_U732 ( .A ( ins1_ins10_v2_70_ ) , 
     .B ( ins1_ins10_ins2_z_70_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n126 ) ) ;
-MUX2x1 ins1_ins10_ins2_U731 ( .A ( ins1_ins10_v2_69_ ) , 
+MUXI2x1 ins1_ins10_ins2_U731 ( .A ( ins1_ins10_v2_69_ ) , 
     .B ( ins1_ins10_ins2_z_69_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n127 ) ) ;
-MUX2x1 ins1_ins10_ins2_U730 ( .A ( ins1_ins10_v2_68_ ) , 
+MUXI2x1 ins1_ins10_ins2_U730 ( .A ( ins1_ins10_v2_68_ ) , 
     .B ( ins1_ins10_ins2_z_68_ ) , .S ( HFSNET_4722 ) , 
     .Y ( ins1_ins10_ins2_n128 ) ) ;
-MUX2x1 ins1_ins10_ins2_U729 ( .A ( ins1_ins10_v2_67_ ) , 
+MUXI2x1 ins1_ins10_ins2_U729 ( .A ( ins1_ins10_v2_67_ ) , 
     .B ( ins1_ins10_ins2_z_67_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n129 ) ) ;
-MUX2x1 ins1_ins10_ins2_U728 ( .A ( ins1_ins10_v2_66_ ) , 
+MUXI2x1 ins1_ins10_ins2_U728 ( .A ( ins1_ins10_v2_66_ ) , 
     .B ( ins1_ins10_ins2_z_66_ ) , .S ( HFSNET_4721 ) , 
     .Y ( ins1_ins10_ins2_n130 ) ) ;
-MUX2x1 ins1_ins10_ins2_U727 ( .A ( ins1_ins10_v2_65_ ) , 
+MUXI2x1 ins1_ins10_ins2_U727 ( .A ( ins1_ins10_v2_65_ ) , 
     .B ( ins1_ins10_ins2_z_65_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n131 ) ) ;
-MUX2x1 ins1_ins10_ins2_U726 ( .A ( ins1_ins10_v2_64_ ) , 
+MUXI2x1 ins1_ins10_ins2_U726 ( .A ( ins1_ins10_v2_64_ ) , 
     .B ( ins1_ins10_ins2_z_64_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n132 ) ) ;
-MUX2x1 ins1_ins10_ins2_U725 ( .A ( ins1_ins10_v2_63_ ) , 
+MUXI2x1 ins1_ins10_ins2_U725 ( .A ( ins1_ins10_v2_63_ ) , 
     .B ( ins1_ins10_ins2_z_63_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n133 ) ) ;
 AND3x1 ctmTdsLR_1_106521 ( .A ( ins1_ins11_ins1_aa_8__aa_m1_n8 ) , 
     .B ( ins1_ins11_ins1_aa_8__aa_m1_n4 ) , .C ( net_aps_4848 ) , 
     .Y ( ins1_ins11_v1_17_ ) ) ;
-MUX2x1 ins1_ins10_ins2_U723 ( .A ( ins1_ins10_v2_61_ ) , 
+MUXI2x1 ins1_ins10_ins2_U723 ( .A ( ins1_ins10_v2_61_ ) , 
     .B ( ins1_ins10_ins2_z_61_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n135 ) ) ;
-MUX2x1 ins1_ins10_ins2_U722 ( .A ( ins1_ins10_v2_60_ ) , 
+MUXI2x1 ins1_ins10_ins2_U722 ( .A ( ins1_ins10_v2_60_ ) , 
     .B ( ins1_ins10_ins2_z_60_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n136 ) ) ;
-MUX2x1 ins1_ins10_ins2_U721 ( .A ( ins1_ins10_v2_59_ ) , 
+MUXI2x1 ins1_ins10_ins2_U721 ( .A ( ins1_ins10_v2_59_ ) , 
     .B ( ins1_ins10_ins2_z_59_ ) , .S ( ZBUF_31_216 ) , 
     .Y ( ins1_ins10_ins2_n137 ) ) ;
-MUX2x1 ins1_ins10_ins2_U720 ( .A ( ins1_ins10_v2_58_ ) , 
+MUXI2x1 ins1_ins10_ins2_U720 ( .A ( ins1_ins10_v2_58_ ) , 
     .B ( ins1_ins10_ins2_z_58_ ) , .S ( ZBUF_31_216 ) , 
     .Y ( ins1_ins10_ins2_n138 ) ) ;
-MUX2x1 ins1_ins10_ins2_U719 ( .A ( ins1_ins10_v2_57_ ) , 
+MUXI2x1 ins1_ins10_ins2_U719 ( .A ( ins1_ins10_v2_57_ ) , 
     .B ( ins1_ins10_ins2_z_57_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n139 ) ) ;
-MUX2x1 ins1_ins10_ins2_U718 ( .A ( ins1_ins10_v2_56_ ) , 
+MUXI2x1 ins1_ins10_ins2_U718 ( .A ( ins1_ins10_v2_56_ ) , 
     .B ( ins1_ins10_ins2_z_56_ ) , .S ( ZBUF_31_216 ) , 
     .Y ( ins1_ins10_ins2_n140 ) ) ;
-MUX2x1 ins1_ins10_ins2_U717 ( .A ( ins1_ins10_v2_55_ ) , 
+MUXI2x1 ins1_ins10_ins2_U717 ( .A ( ins1_ins10_v2_55_ ) , 
     .B ( ins1_ins10_ins2_z_55_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n141 ) ) ;
-MUX2x1 ins1_ins10_ins2_U716 ( .A ( ins1_ins10_v2_54_ ) , 
+MUXI2x1 ins1_ins10_ins2_U716 ( .A ( ins1_ins10_v2_54_ ) , 
     .B ( ins1_ins10_ins2_z_54_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n142 ) ) ;
-MUX2x1 ins1_ins10_ins2_U715 ( .A ( ins1_ins10_v2_53_ ) , 
+MUXI2x1 ins1_ins10_ins2_U715 ( .A ( ins1_ins10_v2_53_ ) , 
     .B ( ins1_ins10_ins2_z_53_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n143 ) ) ;
-MUX2x1 ins1_ins10_ins2_U714 ( .A ( ins1_ins10_v2_52_ ) , 
+MUXI2x1 ins1_ins10_ins2_U714 ( .A ( ins1_ins10_v2_52_ ) , 
     .B ( ins1_ins10_ins2_z_52_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n144 ) ) ;
-MUX2x1 ins1_ins10_ins2_U713 ( .A ( ins1_ins10_v2_51_ ) , 
+MUXI2x1 ins1_ins10_ins2_U713 ( .A ( ins1_ins10_v2_51_ ) , 
     .B ( ins1_ins10_ins2_z_51_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n145 ) ) ;
-MUX2x1 ins1_ins10_ins2_U712 ( .A ( ins1_ins10_v2_50_ ) , 
+MUXI2x1 ins1_ins10_ins2_U712 ( .A ( ins1_ins10_v2_50_ ) , 
     .B ( ins1_ins10_ins2_z_50_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n146 ) ) ;
 INVx2 RBINV_4304 ( .A ( ins1_ins10_v3_63_ ) , .Y ( net_aps_4304 ) ) ;
-MUX2x1 ins1_ins10_ins2_U710 ( .A ( ins1_ins10_v2_49_ ) , 
+MUXI2x1 ins1_ins10_ins2_U710 ( .A ( ins1_ins10_v2_49_ ) , 
     .B ( ins1_ins10_ins2_z_49_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n147 ) ) ;
-MUX2x1 ins1_ins10_ins2_U709 ( .A ( ins1_ins10_v2_48_ ) , 
+MUXI2x1 ins1_ins10_ins2_U709 ( .A ( ins1_ins10_v2_48_ ) , 
     .B ( ins1_ins10_ins2_z_48_ ) , .S ( HFSNET_4728 ) , 
     .Y ( ins1_ins10_ins2_n148 ) ) ;
 NAND2x2 ctmTdsLR_1_119930 ( .A ( copt_net_57037 ) , .B ( copt_net_57038 ) , 
     .Y ( ZINV_151_295 ) ) ;
-MUX2x1 ins1_ins10_ins2_U707 ( .A ( ins1_ins10_v2_46_ ) , 
+MUXI2x1 ins1_ins10_ins2_U707 ( .A ( ins1_ins10_v2_46_ ) , 
     .B ( ins1_ins10_ins2_z_46_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n150 ) ) ;
-MUX2x1 ins1_ins10_ins2_U706 ( .A ( ins1_ins10_v2_45_ ) , 
+MUXI2x1 ins1_ins10_ins2_U706 ( .A ( ins1_ins10_v2_45_ ) , 
     .B ( ins1_ins10_ins2_z_45_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n151 ) ) ;
-MUX2x1 ins1_ins10_ins2_U705 ( .A ( ins1_ins10_v2_44_ ) , 
+MUXI2x1 ins1_ins10_ins2_U705 ( .A ( ins1_ins10_v2_44_ ) , 
     .B ( ins1_ins10_ins2_z_44_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n152 ) ) ;
 NAND3x1 ctmTdsLR_3_108965 ( .A ( ins1_ins10_ins2_ins2_aa_52__aa_n9 ) , 
     .B ( copt_net_55858 ) , .C ( copt_net_55859 ) , 
     .Y ( ins1_ins10_ins2_n675 ) ) ;
-MUX2x1 ins1_ins10_ins2_U703 ( .A ( ins1_ins10_v2_42_ ) , 
+MUXI2x1 ins1_ins10_ins2_U703 ( .A ( ins1_ins10_v2_42_ ) , 
     .B ( ins1_ins10_ins2_z_42_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n154 ) ) ;
-MUX2x1 ins1_ins10_ins2_U702 ( .A ( ins1_ins10_v2_41_ ) , 
+MUXI2x1 ins1_ins10_ins2_U702 ( .A ( ins1_ins10_v2_41_ ) , 
     .B ( ins1_ins10_ins2_z_41_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n155 ) ) ;
 NAND2x1 ctmTdsLR_4_114208 ( .A ( HFSNET_6264 ) , 
     .B ( ins1_ins10_ins1_R_174_ ) , .Y ( copt_net_58070 ) ) ;
-MUX2x1 ins1_ins10_ins2_U700 ( .A ( ins1_ins10_v2_39_ ) , 
+MUXI2x1 ins1_ins10_ins2_U700 ( .A ( ins1_ins10_v2_39_ ) , 
     .B ( ins1_ins10_ins2_z_39_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n157 ) ) ;
-MUX2x1 ins1_ins10_ins2_U699 ( .A ( ins1_ins10_v2_38_ ) , 
+MUXI2x1 ins1_ins10_ins2_U699 ( .A ( ins1_ins10_v2_38_ ) , 
     .B ( ins1_ins10_ins2_z_38_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n158 ) ) ;
 INVx1 RBINV_4305 ( .A ( ins1_ins10_ins3_a43_n8 ) , .Y ( net_aps_4305 ) ) ;
-MUX2x1 ins1_ins10_ins2_U697 ( .A ( ins1_ins10_v2_37_ ) , 
+MUXI2x1 ins1_ins10_ins2_U697 ( .A ( ins1_ins10_v2_37_ ) , 
     .B ( ins1_ins10_ins2_z_37_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n159 ) ) ;
-MUX2x1 ins1_ins10_ins2_U696 ( .A ( ins1_ins10_v2_36_ ) , 
+MUXI2x1 ins1_ins10_ins2_U696 ( .A ( ins1_ins10_v2_36_ ) , 
     .B ( ins1_ins10_ins2_z_36_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n160 ) ) ;
-MUX2x1 ins1_ins10_ins2_U695 ( .A ( ins1_ins10_v2_35_ ) , 
+MUXI2x1 ins1_ins10_ins2_U695 ( .A ( ins1_ins10_v2_35_ ) , 
     .B ( ropt_net_65143 ) , .S ( HFSNET_4731 ) , .Y ( ins1_ins10_ins2_n161 ) ) ;
-MUX2x1 ins1_ins10_ins2_U694 ( .A ( ins1_ins10_v2_34_ ) , 
+MUXI2x1 ins1_ins10_ins2_U694 ( .A ( ins1_ins10_v2_34_ ) , 
     .B ( copt_net_61955 ) , .S ( HFSNET_4731 ) , .Y ( ins1_ins10_ins2_n162 ) ) ;
-MUX2x1 ins1_ins10_ins2_U693 ( .A ( ins1_ins10_v2_33_ ) , 
+MUXI2x1 ins1_ins10_ins2_U693 ( .A ( ins1_ins10_v2_33_ ) , 
     .B ( ins1_ins10_ins2_z_33_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n163 ) ) ;
-MUX2x1 ins1_ins10_ins2_U692 ( .A ( ins1_ins10_v2_32_ ) , 
+MUXI2x1 ins1_ins10_ins2_U692 ( .A ( ins1_ins10_v2_32_ ) , 
     .B ( ins1_ins10_ins2_z_32_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n164 ) ) ;
-MUX2x1 ins1_ins10_ins2_U691 ( .A ( ins1_ins10_v2_31_ ) , 
+MUXI2x1 ins1_ins10_ins2_U691 ( .A ( ins1_ins10_v2_31_ ) , 
     .B ( ins1_ins10_ins2_z_31_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n165 ) ) ;
-MUX2x1 ins1_ins10_ins2_U690 ( .A ( ins1_ins10_v2_30_ ) , 
+MUXI2x1 ins1_ins10_ins2_U690 ( .A ( ins1_ins10_v2_30_ ) , 
     .B ( ins1_ins10_ins2_z_30_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n166 ) ) ;
 AOI21x1 ctmTdsLR_4_108966 ( .A ( net_aps_2682 ) , 
     .B ( ins1_ins10_ins2_ins2_aa_52__aa_n3 ) , .C ( copt_gre_net_63645 ) , 
     .Y ( copt_net_55858 ) ) ;
-MUX2x1 ins1_ins10_ins2_U688 ( .A ( ins1_ins10_v2_28_ ) , 
+MUXI2x1 ins1_ins10_ins2_U688 ( .A ( ins1_ins10_v2_28_ ) , 
     .B ( ins1_ins10_ins2_z_28_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n168 ) ) ;
-MUX2x1 ins1_ins10_ins2_U687 ( .A ( ins1_ins10_v2_27_ ) , 
+MUXI2x1 ins1_ins10_ins2_U687 ( .A ( ins1_ins10_v2_27_ ) , 
     .B ( ins1_ins10_ins2_z_27_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n169 ) ) ;
-MUX2x1 ins1_ins10_ins2_U686 ( .A ( ins1_ins10_v2_26_ ) , 
+MUXI2x1 ins1_ins10_ins2_U686 ( .A ( ins1_ins10_v2_26_ ) , 
     .B ( ins1_ins10_ins2_z_26_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n170 ) ) ;
-MUX2x1 ins1_ins10_ins2_U685 ( .A ( ins1_ins10_v2_25_ ) , 
+MUXI2x1 ins1_ins10_ins2_U685 ( .A ( ins1_ins10_v2_25_ ) , 
     .B ( ins1_ins10_ins2_z_25_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n171 ) ) ;
-MUX2x1 ins1_ins10_ins2_U684 ( .A ( ins1_ins10_v2_24_ ) , 
+MUXI2x1 ins1_ins10_ins2_U684 ( .A ( ins1_ins10_v2_24_ ) , 
     .B ( ins1_ins10_ins2_z_24_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n172 ) ) ;
 OAI21x1 ctmTdsLR_1_106768 ( .A ( ins1_ins11_ins3_ins2_f_label_8__m_n6 ) , 
     .B ( ZINV_1755_290 ) , .C ( HFSNET_6626 ) , .Y ( tmp_net14363 ) ) ;
 AOI21x1 ctmTdsLR_1_107037 ( .A ( ins1_ins11_v1_49_ ) , .B ( HFSNET_6829 ) , 
     .C ( copt_net_55272 ) , .Y ( ins1_ins11_ins3_n1325 ) ) ;
-MUX2x1 ins1_ins10_ins2_U681 ( .A ( ins1_ins10_v2_21_ ) , 
+MUXI2x1 ins1_ins10_ins2_U681 ( .A ( ins1_ins10_v2_21_ ) , 
     .B ( ins1_ins10_ins2_z_21_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n175 ) ) ;
-MUX2x1 ins1_ins10_ins2_U680 ( .A ( ins1_ins10_v2_20_ ) , 
+MUXI2x1 ins1_ins10_ins2_U680 ( .A ( ins1_ins10_v2_20_ ) , 
     .B ( ins1_ins10_ins2_z_20_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n176 ) ) ;
-MUX2x1 ins1_ins10_ins2_U679 ( .A ( ins1_ins10_v2_19_ ) , 
+MUXI2x1 ins1_ins10_ins2_U679 ( .A ( ins1_ins10_v2_19_ ) , 
     .B ( ins1_ins10_ins2_z_19_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n177 ) ) ;
-MUX2x1 ins1_ins10_ins2_U678 ( .A ( ins1_ins10_v2_18_ ) , 
+MUXI2x1 ins1_ins10_ins2_U678 ( .A ( ins1_ins10_v2_18_ ) , 
     .B ( ins1_ins10_ins2_z_18_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n178 ) ) ;
-MUX2x1 ins1_ins10_ins2_U677 ( .A ( ins1_ins10_v2_17_ ) , 
+MUXI2x1 ins1_ins10_ins2_U677 ( .A ( ins1_ins10_v2_17_ ) , 
     .B ( ins1_ins10_ins2_z_17_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n179 ) ) ;
-MUX2x1 ins1_ins10_ins2_U676 ( .A ( ins1_ins10_v2_16_ ) , 
+MUXI2x1 ins1_ins10_ins2_U676 ( .A ( ins1_ins10_v2_16_ ) , 
     .B ( ins1_ins10_ins2_z_16_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n180 ) ) ;
-MUX2x1 ins1_ins10_ins2_U675 ( .A ( ins1_ins10_v2_15_ ) , 
+MUXI2x1 ins1_ins10_ins2_U675 ( .A ( ins1_ins10_v2_15_ ) , 
     .B ( ins1_ins10_ins2_z_15_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n181 ) ) ;
-MUX2x1 ins1_ins10_ins2_U674 ( .A ( ins1_ins10_v2_14_ ) , 
+MUXI2x1 ins1_ins10_ins2_U674 ( .A ( ins1_ins10_v2_14_ ) , 
     .B ( ins1_ins10_ins2_z_14_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n182 ) ) ;
 NAND2x1 ctmTdsLR_1_84180 ( .A ( ins1_ins11_ins5_ins1_a564_n3 ) , 
     .B ( HFSNET_3486 ) , .Y ( tmp_net48079 ) ) ;
 AND2x1 ctmTdsLR_1_119931 ( .A ( tmp_net60657 ) , .B ( tmp_net60658 ) , 
     .Y ( ins1_ins10_ins1_ins1_t_25_ ) ) ;
-MUX2x1 ins1_ins10_ins2_U671 ( .A ( ins1_ins10_v2_13_ ) , 
+MUXI2x1 ins1_ins10_ins2_U671 ( .A ( ins1_ins10_v2_13_ ) , 
     .B ( ins1_ins10_ins2_z_13_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n183 ) ) ;
-MUX2x1 ins1_ins10_ins2_U670 ( .A ( ins1_ins10_v2_12_ ) , 
+MUXI2x1 ins1_ins10_ins2_U670 ( .A ( ins1_ins10_v2_12_ ) , 
     .B ( ropt_net_64953 ) , .S ( HFSNET_4729 ) , .Y ( ins1_ins10_ins2_n184 ) ) ;
-MUX2x1 ins1_ins10_ins2_U669 ( .A ( ins1_ins10_v2_11_ ) , 
+MUXI2x1 ins1_ins10_ins2_U669 ( .A ( ins1_ins10_v2_11_ ) , 
     .B ( ins1_ins10_ins2_z_11_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n185 ) ) ;
-MUX2x1 ins1_ins10_ins2_U668 ( .A ( ins1_ins10_v2_10_ ) , 
+MUXI2x1 ins1_ins10_ins2_U668 ( .A ( ins1_ins10_v2_10_ ) , 
     .B ( ins1_ins10_ins2_z_10_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n186 ) ) ;
-MUX2x1 ins1_ins10_ins2_U667 ( .A ( ins1_ins10_v2_9_ ) , 
+MUXI2x1 ins1_ins10_ins2_U667 ( .A ( ins1_ins10_v2_9_ ) , 
     .B ( ins1_ins10_ins2_z_9_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n187 ) ) ;
-MUX2x1 ins1_ins10_ins2_U666 ( .A ( ins1_ins10_v2_8_ ) , 
+MUXI2x1 ins1_ins10_ins2_U666 ( .A ( ins1_ins10_v2_8_ ) , 
     .B ( ins1_ins10_ins2_z_8_ ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n188 ) ) ;
-MUX2x1 ins1_ins10_ins2_U665 ( .A ( ins1_ins10_v2_7_ ) , 
+MUXI2x1 ins1_ins10_ins2_U665 ( .A ( ins1_ins10_v2_7_ ) , 
     .B ( ins1_ins10_ins2_z_7_ ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n189 ) ) ;
-MUX2x1 ins1_ins10_ins2_U664 ( .A ( ins1_ins10_v2_6_ ) , 
+MUXI2x1 ins1_ins10_ins2_U664 ( .A ( ins1_ins10_v2_6_ ) , 
     .B ( copt_gre_net_63261 ) , .S ( ZINV_342_226 ) , 
     .Y ( ins1_ins10_ins2_n190 ) ) ;
-MUX2x1 ins1_ins10_ins2_U663 ( .A ( ins1_ins10_v2_5_ ) , 
+MUXI2x1 ins1_ins10_ins2_U663 ( .A ( ins1_ins10_v2_5_ ) , 
     .B ( ins1_ins10_ins2_z_5_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n191 ) ) ;
-MUX2x1 ins1_ins10_ins2_U662 ( .A ( ins1_ins10_v2_4_ ) , 
+MUXI2x1 ins1_ins10_ins2_U662 ( .A ( ins1_ins10_v2_4_ ) , 
     .B ( ins1_ins10_ins2_z_4_ ) , .S ( HFSNET_4719 ) , 
     .Y ( ins1_ins10_ins2_n192 ) ) ;
-MUX2x1 ins1_ins10_ins2_U661 ( .A ( ins1_ins10_v2_3_ ) , 
+MUXI2x1 ins1_ins10_ins2_U661 ( .A ( ins1_ins10_v2_3_ ) , 
     .B ( copt_net_62002 ) , .S ( HFSNET_4729 ) , .Y ( ins1_ins10_ins2_n193 ) ) ;
-MUX2x1 ins1_ins10_ins2_U660 ( .A ( ins1_ins10_v2_2_ ) , 
+MUXI2x1 ins1_ins10_ins2_U660 ( .A ( ins1_ins10_v2_2_ ) , 
     .B ( copt_gre_net_63752 ) , .S ( HFSNET_4729 ) , 
     .Y ( ins1_ins10_ins2_n194 ) ) ;
-MUX2x1 ins1_ins10_ins2_U659 ( .A ( ins1_ins10_v2_1_ ) , 
+MUXI2x1 ins1_ins10_ins2_U659 ( .A ( ins1_ins10_v2_1_ ) , 
     .B ( ins1_ins10_ins2_z_1_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n195 ) ) ;
-MUX2x1 ins1_ins10_ins2_U658 ( .A ( ins1_ins10_v2_0_ ) , 
+MUXI2x1 ins1_ins10_ins2_U658 ( .A ( ins1_ins10_v2_0_ ) , 
     .B ( ins1_ins10_ins2_z_0_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n196 ) ) ;
-MUX2x1 ins1_ins10_ins2_U657 ( .A ( ins1_ins10_v1_0_ ) , 
+MUXI2x1 ins1_ins10_ins2_U657 ( .A ( ins1_ins10_v1_0_ ) , 
     .B ( ins1_ins10_ins2_z4_0_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n197 ) ) ;
-MUX2x1 ins1_ins10_ins2_U656 ( .A ( ins1_ins10_ins2_z4_1_ ) , 
+MUXI2x1 ins1_ins10_ins2_U656 ( .A ( ins1_ins10_ins2_z4_1_ ) , 
     .B ( ins1_ins10_v1_1_ ) , .S ( ZINV_110_321 ) , 
     .Y ( ins1_ins10_ins2_n198 ) ) ;
-MUX2x1 ins1_ins10_ins2_U655 ( .A ( ins1_ins10_v1_2_ ) , 
+MUXI2x1 ins1_ins10_ins2_U655 ( .A ( ins1_ins10_v1_2_ ) , 
     .B ( ins1_ins10_ins2_z4_2_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n199 ) ) ;
-MUX2x1 ins1_ins10_ins2_U654 ( .A ( ins1_ins10_v1_3_ ) , 
+MUXI2x1 ins1_ins10_ins2_U654 ( .A ( ins1_ins10_v1_3_ ) , 
     .B ( ins1_ins10_ins2_z4_3_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n200 ) ) ;
-MUX2x1 ins1_ins10_ins2_U653 ( .A ( ins1_ins10_v1_4_ ) , 
+MUXI2x1 ins1_ins10_ins2_U653 ( .A ( ins1_ins10_v1_4_ ) , 
     .B ( ins1_ins10_ins2_z4_4_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n201 ) ) ;
 NAND2x1 ctmTdsLR_2_107038 ( .A ( ins1_ins11_ins3_n176 ) , 
     .B ( copt_net_55271 ) , .Y ( copt_net_55272 ) ) ;
-MUX2x1 ins1_ins10_ins2_U651 ( .A ( ins1_ins10_v1_6_ ) , 
+MUXI2x1 ins1_ins10_ins2_U651 ( .A ( ins1_ins10_v1_6_ ) , 
     .B ( copt_net_62334 ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n203 ) ) ;
-MUX2x1 ins1_ins10_ins2_U650 ( .A ( ins1_ins10_v1_7_ ) , 
+MUXI2x1 ins1_ins10_ins2_U650 ( .A ( ins1_ins10_v1_7_ ) , 
     .B ( ins1_ins10_ins2_z4_7_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n204 ) ) ;
-MUX2x1 ins1_ins10_ins2_U649 ( .A ( ins1_ins10_v1_8_ ) , 
+MUXI2x1 ins1_ins10_ins2_U649 ( .A ( ins1_ins10_v1_8_ ) , 
     .B ( ins1_ins10_ins2_z4_8_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n205 ) ) ;
 AOI22x1 ctmTdsLR_1_107823 ( .A ( gre_d_BUF_1201_434 ) , 
     .B ( ins1_ins11_ins3_d1_184_ ) , .C ( gre_d_BUF_735_473 ) , 
     .D ( ins1_ins11_ins3_d1_182_ ) , .Y ( ins1_ins11_ins3_n1386 ) ) ;
-MUX2x1 ins1_ins10_ins2_U647 ( .A ( ins1_ins10_v1_10_ ) , 
+MUXI2x1 ins1_ins10_ins2_U647 ( .A ( ins1_ins10_v1_10_ ) , 
     .B ( copt_net_62340 ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n207 ) ) ;
-MUX2x1 ins1_ins10_ins2_U646 ( .A ( ins1_ins10_v1_11_ ) , 
+MUXI2x1 ins1_ins10_ins2_U646 ( .A ( ins1_ins10_v1_11_ ) , 
     .B ( copt_gre_net_63630 ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n208 ) ) ;
-MUX2x1 ins1_ins10_ins2_U645 ( .A ( copt_net_62851 ) , 
+MUXI2x1 ins1_ins10_ins2_U645 ( .A ( copt_net_62851 ) , 
     .B ( ins1_ins10_ins2_z4_12_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n209 ) ) ;
-MUX2x1 ins1_ins10_ins2_U644 ( .A ( ins1_ins10_v1_13_ ) , 
+MUXI2x1 ins1_ins10_ins2_U644 ( .A ( ins1_ins10_v1_13_ ) , 
     .B ( ins1_ins10_ins2_z4_13_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n210 ) ) ;
-MUX2x1 ins1_ins10_ins2_U643 ( .A ( ins1_ins10_v1_14_ ) , 
+MUXI2x1 ins1_ins10_ins2_U643 ( .A ( ins1_ins10_v1_14_ ) , 
     .B ( ins1_ins10_ins2_z4_14_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n211 ) ) ;
-MUX2x1 ins1_ins10_ins2_U642 ( .A ( copt_gre_net_63390 ) , 
+MUXI2x1 ins1_ins10_ins2_U642 ( .A ( copt_gre_net_63390 ) , 
     .B ( ins1_ins10_ins2_z4_15_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n212 ) ) ;
-MUX2x1 ins1_ins10_ins2_U641 ( .A ( ZBUF_316_309 ) , 
+MUXI2x1 ins1_ins10_ins2_U641 ( .A ( ZBUF_316_309 ) , 
     .B ( ins1_ins10_ins2_z4_16_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n213 ) ) ;
-MUX2x1 ins1_ins10_ins2_U640 ( .A ( ins1_ins10_v1_17_ ) , 
+MUXI2x1 ins1_ins10_ins2_U640 ( .A ( ins1_ins10_v1_17_ ) , 
     .B ( ins1_ins10_ins2_z4_17_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n214 ) ) ;
-MUX2x1 ins1_ins10_ins2_U639 ( .A ( gre_d_BUF_410_498 ) , 
+MUXI2x1 ins1_ins10_ins2_U639 ( .A ( gre_d_BUF_410_498 ) , 
     .B ( ins1_ins10_ins2_z4_18_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n215 ) ) ;
-MUX2x1 ins1_ins10_ins2_U638 ( .A ( ins1_ins10_v1_19_ ) , 
+MUXI2x1 ins1_ins10_ins2_U638 ( .A ( ins1_ins10_v1_19_ ) , 
     .B ( ins1_ins10_ins2_z4_19_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n216 ) ) ;
-MUX2x1 ins1_ins10_ins2_U637 ( .A ( ZBUF_258_96 ) , 
+MUXI2x1 ins1_ins10_ins2_U637 ( .A ( ZBUF_258_96 ) , 
     .B ( ins1_ins10_ins2_z4_20_ ) , .S ( ZINV_81_8 ) , 
     .Y ( ins1_ins10_ins2_n217 ) ) ;
-MUX2x1 ctmTdsLR_1_105705 ( .A ( gre_BUF_853_516 ) , .B ( y2_4_ ) , 
+MUXI2x1 ctmTdsLR_1_105705 ( .A ( gre_BUF_853_516 ) , .B ( y2_4_ ) , 
     .S ( copt_net_54931 ) , .Y ( n1887 ) ) ;
-MUX2x1 ins1_ins10_ins2_U635 ( .A ( gre_d_BUF_36_415 ) , 
+MUXI2x1 ins1_ins10_ins2_U635 ( .A ( gre_d_BUF_36_415 ) , 
     .B ( ins1_ins10_ins2_z4_22_ ) , .S ( ZINV_81_8 ) , 
     .Y ( ins1_ins10_ins2_n219 ) ) ;
-MUX2x1 ins1_ins10_ins2_U634 ( .A ( ins1_ins10_v1_23_ ) , 
+MUXI2x1 ins1_ins10_ins2_U634 ( .A ( ins1_ins10_v1_23_ ) , 
     .B ( ins1_ins10_ins2_z4_23_ ) , .S ( ZINV_81_8 ) , 
     .Y ( ins1_ins10_ins2_n220 ) ) ;
-MUX2x1 ins1_ins10_ins2_U633 ( .A ( ins1_ins10_v3_72_ ) , 
+MUXI2x1 ins1_ins10_ins2_U633 ( .A ( ins1_ins10_v3_72_ ) , 
     .B ( ins1_ins10_ins2_z4_24_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n221 ) ) ;
-MUX2x1 ins1_ins10_ins2_U632 ( .A ( ins1_ins10_v3_73_ ) , 
+MUXI2x1 ins1_ins10_ins2_U632 ( .A ( ins1_ins10_v3_73_ ) , 
     .B ( ins1_ins10_ins2_z4_25_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n222 ) ) ;
 NAND2x1 ctmTdsLR_3_107039 ( .A ( ins1_ins11_ins3_S2_49_ ) , 
     .B ( HFSNET_6231 ) , .Y ( copt_net_55271 ) ) ;
-MUX2x1 ins1_ins10_ins2_U630 ( .A ( ins1_ins10_v3_79_ ) , 
+MUXI2x1 ins1_ins10_ins2_U630 ( .A ( ins1_ins10_v3_79_ ) , 
     .B ( ins1_ins10_ins2_z4_27_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n224 ) ) ;
-MUX2x1 ins1_ins10_ins2_U629 ( .A ( ins1_ins10_v3_84_ ) , 
+MUXI2x1 ins1_ins10_ins2_U629 ( .A ( ins1_ins10_v3_84_ ) , 
     .B ( ins1_ins10_ins2_z4_28_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n225 ) ) ;
-MUX2x1 ins1_ins10_ins2_U628 ( .A ( ins1_ins10_v3_85_ ) , 
+MUXI2x1 ins1_ins10_ins2_U628 ( .A ( ins1_ins10_v3_85_ ) , 
     .B ( ins1_ins10_ins2_z4_29_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n226 ) ) ;
-MUX2x1 ins1_ins10_ins2_U627 ( .A ( ins1_ins10_v3_90_ ) , 
+MUXI2x1 ins1_ins10_ins2_U627 ( .A ( ins1_ins10_v3_90_ ) , 
     .B ( ins1_ins10_ins2_z4_30_ ) , .S ( HFSNET_5923 ) , 
     .Y ( ins1_ins10_ins2_n227 ) ) ;
-MUX2x1 ins1_ins10_ins2_U626 ( .A ( ins1_ins10_v3_91_ ) , 
+MUXI2x1 ins1_ins10_ins2_U626 ( .A ( ins1_ins10_v3_91_ ) , 
     .B ( ropt_net_64615 ) , .S ( HFSNET_5923 ) , .Y ( ins1_ins10_ins2_n228 ) ) ;
-MUX2x1 ins1_ins10_ins2_U625 ( .A ( ins1_ins10_v3_96_ ) , 
+MUXI2x1 ins1_ins10_ins2_U625 ( .A ( ins1_ins10_v3_96_ ) , 
     .B ( ins1_ins10_ins2_z4_32_ ) , .S ( HFSNET_5923 ) , 
     .Y ( ins1_ins10_ins2_n229 ) ) ;
-MUX2x1 ins1_ins10_ins2_U624 ( .A ( ins1_ins10_v3_97_ ) , 
+MUXI2x1 ins1_ins10_ins2_U624 ( .A ( ins1_ins10_v3_97_ ) , 
     .B ( ins1_ins10_ins2_z4_33_ ) , .S ( HFSNET_5923 ) , 
     .Y ( ins1_ins10_ins2_n230 ) ) ;
-MUX2x1 ins1_ins10_ins2_U623 ( .A ( ins1_ins10_v3_102_ ) , 
+MUXI2x1 ins1_ins10_ins2_U623 ( .A ( ins1_ins10_v3_102_ ) , 
     .B ( ropt_net_64760 ) , .S ( HFSNET_5923 ) , .Y ( ins1_ins10_ins2_n231 ) ) ;
-MUX2x1 ins1_ins10_ins2_U622 ( .A ( ins1_ins10_v3_103_ ) , 
+MUXI2x1 ins1_ins10_ins2_U622 ( .A ( ins1_ins10_v3_103_ ) , 
     .B ( ropt_net_64584 ) , .S ( HFSNET_5923 ) , .Y ( ins1_ins10_ins2_n232 ) ) ;
-MUX2x1 ins1_ins10_ins2_U621 ( .A ( ins1_ins10_v3_108_ ) , 
+MUXI2x1 ins1_ins10_ins2_U621 ( .A ( ins1_ins10_v3_108_ ) , 
     .B ( ropt_net_64897 ) , .S ( HFSNET_5923 ) , .Y ( ins1_ins10_ins2_n233 ) ) ;
-MUX2x1 ins1_ins10_ins2_U620 ( .A ( ins1_ins10_v3_109_ ) , 
+MUXI2x1 ins1_ins10_ins2_U620 ( .A ( ins1_ins10_v3_109_ ) , 
     .B ( ins1_ins10_ins2_z4_37_ ) , .S ( HFSNET_5924 ) , 
     .Y ( ins1_ins10_ins2_n234 ) ) ;
-MUX2x1 ins1_ins10_ins2_U619 ( .A ( ins1_ins10_v3_114_ ) , 
+MUXI2x1 ins1_ins10_ins2_U619 ( .A ( ins1_ins10_v3_114_ ) , 
     .B ( ropt_net_64543 ) , .S ( HFSNET_5923 ) , .Y ( ins1_ins10_ins2_n235 ) ) ;
-MUX2x1 ins1_ins10_ins2_U618 ( .A ( ins1_ins10_v3_115_ ) , 
+MUXI2x1 ins1_ins10_ins2_U618 ( .A ( ins1_ins10_v3_115_ ) , 
     .B ( ropt_net_64611 ) , .S ( HFSNET_5923 ) , .Y ( ins1_ins10_ins2_n236 ) ) ;
 INVx1 ctmTdsLR_1_85701 ( .A ( ins1_ins11_ins4_ins1_m252_n6 ) , 
     .Y ( tmp_net48898 ) ) ;
-MUX2x1 ins1_ins10_ins2_U616 ( .A ( ins1_ins10_v3_120_ ) , 
+MUXI2x1 ins1_ins10_ins2_U616 ( .A ( ins1_ins10_v3_120_ ) , 
     .B ( ins1_ins10_ins2_z4_40_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n237 ) ) ;
-MUX2x1 ins1_ins10_ins2_U615 ( .A ( ins1_ins10_v3_121_ ) , 
+MUXI2x1 ins1_ins10_ins2_U615 ( .A ( ins1_ins10_v3_121_ ) , 
     .B ( ins1_ins10_ins2_z4_41_ ) , .S ( HFSNET_5924 ) , 
     .Y ( ins1_ins10_ins2_n238 ) ) ;
-MUX2x1 ins1_ins10_ins2_U614 ( .A ( ins1_ins10_v3_126_ ) , 
+MUXI2x1 ins1_ins10_ins2_U614 ( .A ( ins1_ins10_v3_126_ ) , 
     .B ( ins1_ins10_ins2_z4_42_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n239 ) ) ;
-MUX2x1 ins1_ins10_ins2_U613 ( .A ( ins1_ins10_v3_127_ ) , 
+MUXI2x1 ins1_ins10_ins2_U613 ( .A ( ins1_ins10_v3_127_ ) , 
     .B ( ins1_ins10_ins2_z4_43_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n240 ) ) ;
-MUX2x1 ins1_ins10_ins2_U612 ( .A ( ins1_ins10_v3_132_ ) , 
+MUXI2x1 ins1_ins10_ins2_U612 ( .A ( ins1_ins10_v3_132_ ) , 
     .B ( ins1_ins10_ins2_z4_44_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n241 ) ) ;
-MUX2x1 ins1_ins10_ins2_U611 ( .A ( ins1_ins10_v3_133_ ) , 
+MUXI2x1 ins1_ins10_ins2_U611 ( .A ( ins1_ins10_v3_133_ ) , 
     .B ( ins1_ins10_ins2_z4_45_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n242 ) ) ;
-MUX2x1 ins1_ins10_ins2_U610 ( .A ( ins1_ins10_v3_138_ ) , 
+MUXI2x1 ins1_ins10_ins2_U610 ( .A ( ins1_ins10_v3_138_ ) , 
     .B ( ins1_ins10_ins2_z4_46_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n243 ) ) ;
-MUX2x1 ins1_ins10_ins2_U609 ( .A ( ins1_ins10_v3_139_ ) , 
+MUXI2x1 ins1_ins10_ins2_U609 ( .A ( ins1_ins10_v3_139_ ) , 
     .B ( ins1_ins10_ins2_z4_47_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n244 ) ) ;
-MUX2x1 ins1_ins10_ins2_U608 ( .A ( ropt_net_64231 ) , 
+MUXI2x1 ins1_ins10_ins2_U608 ( .A ( ropt_net_64231 ) , 
     .B ( ins1_ins10_ins2_z4_48_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n245 ) ) ;
-MUX2x1 ins1_ins10_ins2_U607 ( .A ( ins1_ins10_v3_145_ ) , 
+MUXI2x1 ins1_ins10_ins2_U607 ( .A ( ins1_ins10_v3_145_ ) , 
     .B ( ins1_ins10_ins2_z4_49_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n246 ) ) ;
-MUX2x1 ins1_ins10_ins2_U606 ( .A ( ZBUF_147_252 ) , 
+MUXI2x1 ins1_ins10_ins2_U606 ( .A ( ZBUF_147_252 ) , 
     .B ( ins1_ins10_ins2_z4_50_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n247 ) ) ;
-MUX2x1 ins1_ins10_ins2_U605 ( .A ( ins1_ins10_v3_151_ ) , 
+MUXI2x1 ins1_ins10_ins2_U605 ( .A ( ins1_ins10_v3_151_ ) , 
     .B ( ins1_ins10_ins2_z4_51_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n248 ) ) ;
 NAND2x1 ctmTdsLR_1_81636 ( .A ( tmp_net14925 ) , .B ( tmp_net14926 ) , 
     .Y ( HFSNET_1739 ) ) ;
-MUX2x1 ins1_ins10_ins2_U603 ( .A ( ins1_ins10_v3_156_ ) , 
+MUXI2x1 ins1_ins10_ins2_U603 ( .A ( ins1_ins10_v3_156_ ) , 
     .B ( ins1_ins10_ins2_z4_52_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n249 ) ) ;
-MUX2x1 ins1_ins10_ins2_U602 ( .A ( ins1_ins10_v3_157_ ) , 
+MUXI2x1 ins1_ins10_ins2_U602 ( .A ( ins1_ins10_v3_157_ ) , 
     .B ( ins1_ins10_ins2_z4_53_ ) , .S ( ZBUF_152_8 ) , 
     .Y ( ins1_ins10_ins2_n250 ) ) ;
-MUX2x1 ins1_ins10_ins2_U601 ( .A ( ropt_net_64674 ) , .B ( ZBUF_173_284 ) , 
+MUXI2x1 ins1_ins10_ins2_U601 ( .A ( ropt_net_64674 ) , .B ( ZBUF_173_284 ) , 
     .S ( HFSNET_5925 ) , .Y ( ins1_ins10_ins2_n251 ) ) ;
-MUX2x1 ins1_ins10_ins2_U600 ( .A ( ropt_net_64684 ) , 
+MUXI2x1 ins1_ins10_ins2_U600 ( .A ( ropt_net_64684 ) , 
     .B ( ins1_ins10_v3_163_ ) , .S ( HFSNET_5925 ) , 
     .Y ( ins1_ins10_ins2_n252 ) ) ;
-MUX2x1 ins1_ins10_ins2_U599 ( .A ( ins1_ins10_v3_168_ ) , 
+MUXI2x1 ins1_ins10_ins2_U599 ( .A ( ins1_ins10_v3_168_ ) , 
     .B ( ins1_ins10_ins2_z4_56_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n253 ) ) ;
-MUX2x1 ins1_ins10_ins2_U598 ( .A ( ins1_ins10_v3_169_ ) , 
+MUXI2x1 ins1_ins10_ins2_U598 ( .A ( ins1_ins10_v3_169_ ) , 
     .B ( ins1_ins10_ins2_z4_57_ ) , .S ( ZBUF_613_8 ) , 
     .Y ( ins1_ins10_ins2_n254 ) ) ;
-MUX2x1 ins1_ins10_ins2_U597 ( .A ( ins1_ins10_v3_174_ ) , 
+MUXI2x1 ins1_ins10_ins2_U597 ( .A ( ins1_ins10_v3_174_ ) , 
     .B ( ins1_ins10_ins2_z4_58_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n255 ) ) ;
-MUX2x1 ins1_ins10_ins2_U596 ( .A ( ins1_ins10_v3_175_ ) , 
+MUXI2x1 ins1_ins10_ins2_U596 ( .A ( ins1_ins10_v3_175_ ) , 
     .B ( ins1_ins10_ins2_z4_59_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n256 ) ) ;
-MUX2x1 ins1_ins10_ins2_U595 ( .A ( ZBUF_68_283 ) , .B ( ropt_net_64846 ) , 
+MUXI2x1 ins1_ins10_ins2_U595 ( .A ( ZBUF_68_283 ) , .B ( ropt_net_64846 ) , 
     .S ( HFSNET_5920 ) , .Y ( ins1_ins10_ins2_n257 ) ) ;
-MUX2x1 ins1_ins10_ins2_U594 ( .A ( ins1_ins10_v3_181_ ) , 
+MUXI2x1 ins1_ins10_ins2_U594 ( .A ( ins1_ins10_v3_181_ ) , 
     .B ( ropt_net_64794 ) , .S ( HFSNET_5920 ) , .Y ( ins1_ins10_ins2_n258 ) ) ;
-MUX2x1 ins1_ins10_ins2_U593 ( .A ( ins1_ins10_v3_186_ ) , 
+MUXI2x1 ins1_ins10_ins2_U593 ( .A ( ins1_ins10_v3_186_ ) , 
     .B ( ins1_ins10_ins2_z4_62_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n259 ) ) ;
-MUX2x1 ins1_ins10_ins2_U592 ( .A ( ropt_net_64365 ) , .B ( ropt_net_64752 ) , 
+MUXI2x1 ins1_ins10_ins2_U592 ( .A ( ropt_net_64365 ) , .B ( ropt_net_64752 ) , 
     .S ( HFSNET_5920 ) , .Y ( ins1_ins10_ins2_n260 ) ) ;
 INVx1 RBINV_4829 ( .A ( ins1_ins11_n472 ) , .Y ( net_aps_4829 ) ) ;
 INVx1 HFSINV_3839_20014 ( .A ( HFSNET_6115 ) , .Y ( HFSNET_6109 ) ) ;
-MUX2x1 ins1_ins10_ins2_U589 ( .A ( ins1_ins10_v3_192_ ) , 
+MUXI2x1 ins1_ins10_ins2_U589 ( .A ( ins1_ins10_v3_192_ ) , 
     .B ( ins1_ins10_ins2_z4_64_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n261 ) ) ;
-MUX2x1 ins1_ins10_ins2_U588 ( .A ( ins1_ins10_v3_193_ ) , 
+MUXI2x1 ins1_ins10_ins2_U588 ( .A ( ins1_ins10_v3_193_ ) , 
     .B ( ins1_ins10_ins2_z4_65_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n262 ) ) ;
-MUX2x1 ins1_ins10_ins2_U587 ( .A ( gre_d_BUF_775_547 ) , 
+MUXI2x1 ins1_ins10_ins2_U587 ( .A ( gre_d_BUF_775_547 ) , 
     .B ( ins1_ins10_ins2_z4_66_ ) , .S ( HFSNET_5920 ) , 
     .Y ( ins1_ins10_ins2_n263 ) ) ;
-MUX2x1 ins1_ins10_ins2_U586 ( .A ( gre_BUF_487_379 ) , 
+MUXI2x1 ins1_ins10_ins2_U586 ( .A ( gre_BUF_487_379 ) , 
     .B ( ins1_ins10_ins2_z4_67_ ) , .S ( HFSNET_5922 ) , 
     .Y ( ins1_ins10_ins2_n264 ) ) ;
-MUX2x1 ins1_ins10_ins2_U585 ( .A ( gre_d_BUF_317_460 ) , 
+MUXI2x1 ins1_ins10_ins2_U585 ( .A ( gre_d_BUF_317_460 ) , 
     .B ( ins1_ins10_ins2_z4_68_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n265 ) ) ;
-MUX2x1 ins1_ins10_ins2_U584 ( .A ( gre_d_BUF_601_452 ) , 
+MUXI2x1 ins1_ins10_ins2_U584 ( .A ( gre_d_BUF_601_452 ) , 
     .B ( ins1_ins10_ins2_z4_69_ ) , .S ( HFSNET_5922 ) , 
     .Y ( ins1_ins10_ins2_n266 ) ) ;
-MUX2x1 ins1_ins10_ins2_U583 ( .A ( ZBUF_216_180 ) , 
+MUXI2x1 ins1_ins10_ins2_U583 ( .A ( ZBUF_216_180 ) , 
     .B ( ins1_ins10_ins2_z4_70_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n267 ) ) ;
-MUX2x1 ins1_ins10_ins2_U582 ( .A ( gre_d_BUF_542_567 ) , 
+MUXI2x1 ins1_ins10_ins2_U582 ( .A ( gre_d_BUF_542_567 ) , 
     .B ( ins1_ins10_ins2_z4_71_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n268 ) ) ;
-MUX2x1 ins1_ins10_ins2_U581 ( .A ( gre_d_BUF_400_422 ) , 
+MUXI2x1 ins1_ins10_ins2_U581 ( .A ( gre_d_BUF_400_422 ) , 
     .B ( ins1_ins10_ins2_z4_72_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n269 ) ) ;
-MUX2x1 ins1_ins10_ins2_U580 ( .A ( ropt_net_64226 ) , 
+MUXI2x1 ins1_ins10_ins2_U580 ( .A ( ropt_net_64226 ) , 
     .B ( ins1_ins10_ins2_z4_73_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n270 ) ) ;
-MUX2x1 ins1_ins10_ins2_U579 ( .A ( gre_d_BUF_407_415 ) , 
+MUXI2x1 ins1_ins10_ins2_U579 ( .A ( gre_d_BUF_407_415 ) , 
     .B ( ins1_ins10_ins2_z4_74_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n271 ) ) ;
-MUX2x1 ins1_ins10_ins2_U578 ( .A ( ZBUF_263_274 ) , 
+MUXI2x1 ins1_ins10_ins2_U578 ( .A ( ZBUF_263_274 ) , 
     .B ( copt_gre_net_63693 ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n272 ) ) ;
 NAND2x1 ctmTdsLR_3_109647 ( .A ( copt_net_56172 ) , .B ( copt_net_56173 ) , 
     .Y ( copt_net_56174 ) ) ;
-MUX2x1 ins1_ins10_ins2_U576 ( .A ( ZBUF_386_200 ) , 
+MUXI2x1 ins1_ins10_ins2_U576 ( .A ( ZBUF_386_200 ) , 
     .B ( ins1_ins10_ins2_z4_76_ ) , .S ( ZBUF_164_8 ) , 
     .Y ( ins1_ins10_ins2_n273 ) ) ;
-MUX2x1 ins1_ins10_ins2_U575 ( .A ( ZBUF_122_161 ) , 
+MUXI2x1 ins1_ins10_ins2_U575 ( .A ( ZBUF_122_161 ) , 
     .B ( ins1_ins10_ins2_z4_77_ ) , .S ( ZBUF_164_8 ) , 
     .Y ( ins1_ins10_ins2_n274 ) ) ;
-MUX2x1 ins1_ins10_ins2_U574 ( .A ( gre_BUF_542_532 ) , 
+MUXI2x1 ins1_ins10_ins2_U574 ( .A ( gre_BUF_542_532 ) , 
     .B ( ins1_ins10_ins2_z4_78_ ) , .S ( HFSNET_5922 ) , 
     .Y ( ins1_ins10_ins2_n275 ) ) ;
-MUX2x1 ins1_ins10_ins2_U573 ( .A ( gre_BUF_645_376 ) , 
+MUXI2x1 ins1_ins10_ins2_U573 ( .A ( gre_BUF_645_376 ) , 
     .B ( ins1_ins10_ins2_z4_79_ ) , .S ( ZBUF_473_8 ) , 
     .Y ( ins1_ins10_ins2_n276 ) ) ;
-MUX2x1 ins1_ins10_ins2_U572 ( .A ( gre_d_BUF_36_432 ) , 
+MUXI2x1 ins1_ins10_ins2_U572 ( .A ( gre_d_BUF_36_432 ) , 
     .B ( ropt_net_64490 ) , .S ( ZBUF_473_8 ) , .Y ( ins1_ins10_ins2_n277 ) ) ;
-MUX2x1 ins1_ins10_ins2_U571 ( .A ( ZBUF_540_280 ) , .B ( ropt_net_64481 ) , 
+MUXI2x1 ins1_ins10_ins2_U571 ( .A ( ZBUF_540_280 ) , .B ( ropt_net_64481 ) , 
     .S ( ZBUF_473_8 ) , .Y ( ins1_ins10_ins2_n278 ) ) ;
-MUX2x1 ins1_ins10_ins2_U570 ( .A ( ZBUF_607_144 ) , .B ( ropt_net_64561 ) , 
+MUXI2x1 ins1_ins10_ins2_U570 ( .A ( ZBUF_607_144 ) , .B ( ropt_net_64561 ) , 
     .S ( ZBUF_164_8 ) , .Y ( ins1_ins10_ins2_n279 ) ) ;
-MUX2x1 ins1_ins10_ins2_U569 ( .A ( ZBUF_326_243 ) , .B ( ropt_net_64537 ) , 
+MUXI2x1 ins1_ins10_ins2_U569 ( .A ( ZBUF_326_243 ) , .B ( ropt_net_64537 ) , 
     .S ( ZBUF_164_8 ) , .Y ( ins1_ins10_ins2_n280 ) ) ;
-MUX2x1 ins1_ins10_ins2_U568 ( .A ( ins1_ins10_ins2_z4_84_ ) , 
+MUXI2x1 ins1_ins10_ins2_U568 ( .A ( ins1_ins10_ins2_z4_84_ ) , 
     .B ( gre_BUF_36_517 ) , .S ( HFSNET_5925 ) , .Y ( ins1_ins10_ins2_n281 ) ) ;
-MUX2x1 ins1_ins10_ins2_U567 ( .A ( ropt_net_64115 ) , 
+MUXI2x1 ins1_ins10_ins2_U567 ( .A ( ropt_net_64115 ) , 
     .B ( ins1_ins10_ins2_z4_85_ ) , .S ( HFSNET_5922 ) , 
     .Y ( ins1_ins10_ins2_n282 ) ) ;
-MUX2x1 ins1_ins10_ins2_U566 ( .A ( ZBUF_356_167 ) , 
+MUXI2x1 ins1_ins10_ins2_U566 ( .A ( ZBUF_356_167 ) , 
     .B ( ins1_ins10_ins2_z4_86_ ) , .S ( ZBUF_164_8 ) , 
     .Y ( ins1_ins10_ins2_n283 ) ) ;
 NOR2x1 ctmTdsLR_2_78389 ( .A ( tmp_net45304 ) , .B ( tmp_net45305 ) , 
     .Y ( tmp_net45306 ) ) ;
-MUX2x1 ins1_ins10_ins2_U564 ( .A ( ZBUF_468_294 ) , 
+MUXI2x1 ins1_ins10_ins2_U564 ( .A ( ZBUF_468_294 ) , 
     .B ( ins1_ins10_ins2_z4_87_ ) , .S ( ZBUF_164_8 ) , 
     .Y ( ins1_ins10_ins2_n284 ) ) ;
-MUX2x1 ins1_ins10_ins2_U563 ( .A ( ins1_ins10_ins2_z4_88_ ) , 
+MUXI2x1 ins1_ins10_ins2_U563 ( .A ( ins1_ins10_ins2_z4_88_ ) , 
     .B ( ZBUF_436_90 ) , .S ( HFSNET_5925 ) , .Y ( ins1_ins10_ins2_n285 ) ) ;
-MUX2x1 ins1_ins10_ins2_U562 ( .A ( ZBUF_351_102 ) , 
+MUXI2x1 ins1_ins10_ins2_U562 ( .A ( ZBUF_351_102 ) , 
     .B ( ins1_ins10_ins2_z4_89_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n286 ) ) ;
-MUX2x1 ins1_ins10_ins2_U561 ( .A ( ZBUF_469_332 ) , .B ( ropt_net_64935 ) , 
+MUXI2x1 ins1_ins10_ins2_U561 ( .A ( ZBUF_469_332 ) , .B ( ropt_net_64935 ) , 
     .S ( HFSNET_5919 ) , .Y ( ins1_ins10_ins2_n287 ) ) ;
-MUX2x1 ins1_ins10_ins2_U560 ( .A ( ZBUF_377_283 ) , .B ( copt_net_62072 ) , 
+MUXI2x1 ins1_ins10_ins2_U560 ( .A ( ZBUF_377_283 ) , .B ( copt_net_62072 ) , 
     .S ( HFSNET_5919 ) , .Y ( ins1_ins10_ins2_n288 ) ) ;
-MUX2x1 ins1_ins10_ins2_U559 ( .A ( ropt_net_64147 ) , 
+MUXI2x1 ins1_ins10_ins2_U559 ( .A ( ropt_net_64147 ) , 
     .B ( ins1_ins10_ins2_z4_92_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n289 ) ) ;
-MUX2x1 ins1_ins10_ins2_U558 ( .A ( ins1_ins10_v1_93_ ) , 
+MUXI2x1 ins1_ins10_ins2_U558 ( .A ( ins1_ins10_v1_93_ ) , 
     .B ( ins1_ins10_ins2_z4_93_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n290 ) ) ;
-MUX2x1 ins1_ins10_ins2_U557 ( .A ( ins1_ins10_v1_94_ ) , 
+MUXI2x1 ins1_ins10_ins2_U557 ( .A ( ins1_ins10_v1_94_ ) , 
     .B ( ins1_ins10_ins2_z4_94_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n291 ) ) ;
-MUX2x1 ins1_ins10_ins2_U556 ( .A ( gre_d_BUF_36_430 ) , 
+MUXI2x1 ins1_ins10_ins2_U556 ( .A ( gre_d_BUF_36_430 ) , 
     .B ( ins1_ins10_ins2_z4_95_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n292 ) ) ;
-MUX2x1 ins1_ins10_ins2_U555 ( .A ( ins1_ins10_v1_96_ ) , 
+MUXI2x1 ins1_ins10_ins2_U555 ( .A ( ins1_ins10_v1_96_ ) , 
     .B ( ins1_ins10_ins2_z4_96_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n293 ) ) ;
-MUX2x1 ins1_ins10_ins2_U554 ( .A ( ropt_net_64244 ) , 
+MUXI2x1 ins1_ins10_ins2_U554 ( .A ( ropt_net_64244 ) , 
     .B ( ins1_ins10_ins2_z4_97_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n294 ) ) ;
-MUX2x1 ins1_ins10_ins2_U553 ( .A ( ins1_ins10_v1_98_ ) , 
+MUXI2x1 ins1_ins10_ins2_U553 ( .A ( ins1_ins10_v1_98_ ) , 
     .B ( ins1_ins10_ins2_z4_98_ ) , .S ( HFSNET_5919 ) , 
     .Y ( ins1_ins10_ins2_n295 ) ) ;
 INVx1 RBINV_4833 ( .A ( ins1_ins11_ins1_aa_1__aa_m1_n8 ) , 
     .Y ( net_aps_4833 ) ) ;
 INVx1 ctmTdsLR_1_82871 ( .A ( ins1_ins10_ins2_ins1_w187_1_ ) , 
     .Y ( tmp_net47456 ) ) ;
-MUX2x1 ins1_ins10_ins2_U550 ( .A ( ropt_net_64347 ) , .B ( ropt_net_64613 ) , 
+MUXI2x1 ins1_ins10_ins2_U550 ( .A ( ropt_net_64347 ) , .B ( ropt_net_64613 ) , 
     .S ( HFSNET_5919 ) , .Y ( ins1_ins10_ins2_n296 ) ) ;
-MUX2x1 ins1_ins10_ins2_U549 ( .A ( ZBUF_17_61 ) , .B ( ropt_net_64596 ) , 
+MUXI2x1 ins1_ins10_ins2_U549 ( .A ( ZBUF_17_61 ) , .B ( ropt_net_64596 ) , 
     .S ( ZINV_907_321 ) , .Y ( ins1_ins10_ins2_n297 ) ) ;
-MUX2x1 ins1_ins10_ins2_U548 ( .A ( ins1_ins10_v1_101_ ) , 
+MUXI2x1 ins1_ins10_ins2_U548 ( .A ( ins1_ins10_v1_101_ ) , 
     .B ( ropt_net_64579 ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n298 ) ) ;
-MUX2x1 ins1_ins10_ins2_U547 ( .A ( ZBUF_296_246 ) , .B ( ropt_net_64629 ) , 
+MUXI2x1 ins1_ins10_ins2_U547 ( .A ( ZBUF_296_246 ) , .B ( ropt_net_64629 ) , 
     .S ( ZINV_907_321 ) , .Y ( ins1_ins10_ins2_n299 ) ) ;
-MUX2x1 ins1_ins10_ins2_U546 ( .A ( ropt_net_64215 ) , .B ( ropt_net_64598 ) , 
+MUXI2x1 ins1_ins10_ins2_U546 ( .A ( ropt_net_64215 ) , .B ( ropt_net_64598 ) , 
     .S ( ZINV_907_321 ) , .Y ( ins1_ins10_ins2_n300 ) ) ;
-MUX2x1 ins1_ins10_ins2_U545 ( .A ( copt_net_61961 ) , 
+MUXI2x1 ins1_ins10_ins2_U545 ( .A ( copt_net_61961 ) , 
     .B ( ins1_ins10_ins2_z4_104_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n301 ) ) ;
-MUX2x1 ins1_ins10_ins2_U544 ( .A ( ZBUF_374_281 ) , 
+MUXI2x1 ins1_ins10_ins2_U544 ( .A ( ZBUF_374_281 ) , 
     .B ( ins1_ins10_ins2_z4_105_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n302 ) ) ;
-MUX2x1 ins1_ins10_ins2_U543 ( .A ( ins1_ins10_v1_106_ ) , 
+MUXI2x1 ins1_ins10_ins2_U543 ( .A ( ins1_ins10_v1_106_ ) , 
     .B ( ins1_ins10_ins2_z4_106_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n303 ) ) ;
-MUX2x1 ins1_ins10_ins2_U542 ( .A ( ins1_ins10_v1_107_ ) , 
+MUXI2x1 ins1_ins10_ins2_U542 ( .A ( ins1_ins10_v1_107_ ) , 
     .B ( ins1_ins10_ins2_z4_107_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n304 ) ) ;
-MUX2x1 ins1_ins10_ins2_U541 ( .A ( gre_d_BUF_458_420 ) , 
+MUXI2x1 ins1_ins10_ins2_U541 ( .A ( gre_d_BUF_458_420 ) , 
     .B ( ins1_ins10_ins2_z4_108_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n305 ) ) ;
-MUX2x1 ins1_ins10_ins2_U540 ( .A ( ZBUF_237_348 ) , 
+MUXI2x1 ins1_ins10_ins2_U540 ( .A ( ZBUF_237_348 ) , 
     .B ( ins1_ins10_ins2_z4_109_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n306 ) ) ;
-MUX2x1 ins1_ins10_ins2_U539 ( .A ( ZBUF_341_106 ) , .B ( ropt_net_64533 ) , 
+MUXI2x1 ins1_ins10_ins2_U539 ( .A ( ZBUF_341_106 ) , .B ( ropt_net_64533 ) , 
     .S ( HFSNET_5915 ) , .Y ( ins1_ins10_ins2_n307 ) ) ;
-MUX2x1 ins1_ins10_ins2_U538 ( .A ( ropt_net_64564 ) , 
+MUXI2x1 ins1_ins10_ins2_U538 ( .A ( ropt_net_64564 ) , 
     .B ( ins1_ins10_ins2_z4_111_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n308 ) ) ;
-MUX2x1 ins1_ins10_ins2_U537 ( .A ( ZINV_19_568 ) , .B ( ropt_net_64493 ) , 
+MUXI2x1 ins1_ins10_ins2_U537 ( .A ( ZINV_19_568 ) , .B ( ropt_net_64493 ) , 
     .S ( HFSNET_5915 ) , .Y ( ins1_ins10_ins2_n309 ) ) ;
-MUX2x1 ins1_ins10_ins2_U536 ( .A ( ZBUF_273_200 ) , 
+MUXI2x1 ins1_ins10_ins2_U536 ( .A ( ZBUF_273_200 ) , 
     .B ( ins1_ins10_ins2_z4_113_ ) , .S ( HFSNET_5915 ) , 
     .Y ( ins1_ins10_ins2_n310 ) ) ;
-MUX2x1 ins1_ins10_ins2_U535 ( .A ( ZBUF_282_380 ) , .B ( ropt_net_64443 ) , 
+MUXI2x1 ins1_ins10_ins2_U535 ( .A ( ZBUF_282_380 ) , .B ( ropt_net_64443 ) , 
     .S ( ZINV_238_36 ) , .Y ( ins1_ins10_ins2_n311 ) ) ;
-MUX2x1 ins1_ins10_ins2_U534 ( .A ( ZBUF_362_228 ) , .B ( ropt_net_64488 ) , 
+MUXI2x1 ins1_ins10_ins2_U534 ( .A ( ZBUF_362_228 ) , .B ( ropt_net_64488 ) , 
     .S ( ZINV_238_36 ) , .Y ( ins1_ins10_ins2_n312 ) ) ;
-MUX2x1 ins1_ins10_ins2_U533 ( .A ( gre_d_BUF_787_544 ) , 
+MUXI2x1 ins1_ins10_ins2_U533 ( .A ( gre_d_BUF_787_544 ) , 
     .B ( ins1_ins10_ins2_z4_116_ ) , .S ( ZINV_238_36 ) , 
     .Y ( ins1_ins10_ins2_n313 ) ) ;
 INVx3 ctmTdsLR_1_106770 ( .A ( HFSNET_6660 ) , .Y ( ZBUF_315_42 ) ) ;
-MUX2x1 ins1_ins10_ins2_U531 ( .A ( ZBUF_343_168 ) , 
+MUXI2x1 ins1_ins10_ins2_U531 ( .A ( ZBUF_343_168 ) , 
     .B ( ins1_ins10_ins2_z4_118_ ) , .S ( ZINV_238_36 ) , 
     .Y ( ins1_ins10_ins2_n315 ) ) ;
-MUX2x1 ins1_ins10_ins2_U530 ( .A ( ZBUF_306_21 ) , .B ( ropt_net_64457 ) , 
+MUXI2x1 ins1_ins10_ins2_U530 ( .A ( ZBUF_306_21 ) , .B ( ropt_net_64457 ) , 
     .S ( ZINV_238_36 ) , .Y ( ins1_ins10_ins2_n316 ) ) ;
-MUX2x1 ins1_ins10_ins2_U529 ( .A ( ins1_ins10_v1_120_ ) , 
+MUXI2x1 ins1_ins10_ins2_U529 ( .A ( ins1_ins10_v1_120_ ) , 
     .B ( ins1_ins10_ins2_z4_120_ ) , .S ( ZINV_238_36 ) , 
     .Y ( ins1_ins10_ins2_n317 ) ) ;
-MUX2x1 ins1_ins10_ins2_U528 ( .A ( ZBUF_327_98 ) , 
+MUXI2x1 ins1_ins10_ins2_U528 ( .A ( ZBUF_327_98 ) , 
     .B ( ins1_ins10_ins2_z4_121_ ) , .S ( ZINV_238_36 ) , 
     .Y ( ins1_ins10_ins2_n318 ) ) ;
-MUX2x1 ins1_ins10_ins2_U527 ( .A ( ZBUF_355_333 ) , 
+MUXI2x1 ins1_ins10_ins2_U527 ( .A ( ZBUF_355_333 ) , 
     .B ( ins1_ins10_ins2_z4_122_ ) , .S ( ZINV_238_36 ) , 
     .Y ( ins1_ins10_ins2_n319 ) ) ;
-MUX2x1 ins1_ins10_ins2_U526 ( .A ( ZBUF_461_215 ) , 
+MUXI2x1 ins1_ins10_ins2_U526 ( .A ( ZBUF_461_215 ) , 
     .B ( ins1_ins10_ins2_z4_123_ ) , .S ( ZINV_238_36 ) , 
     .Y ( ins1_ins10_ins2_n320 ) ) ;
-MUX2x1 ins1_ins10_ins2_U525 ( .A ( ZBUF_426_144 ) , 
+MUXI2x1 ins1_ins10_ins2_U525 ( .A ( ZBUF_426_144 ) , 
     .B ( ins1_ins10_ins2_z4_124_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n321 ) ) ;
-MUX2x1 ins1_ins10_ins2_U524 ( .A ( ropt_net_64143 ) , .B ( copt_net_61693 ) , 
+MUXI2x1 ins1_ins10_ins2_U524 ( .A ( ropt_net_64143 ) , .B ( copt_net_61693 ) , 
     .S ( ZINV_238_36 ) , .Y ( ins1_ins10_ins2_n322 ) ) ;
-MUX2x1 ins1_ins10_ins2_U523 ( .A ( ZBUF_629_273 ) , 
+MUXI2x1 ins1_ins10_ins2_U523 ( .A ( ZBUF_629_273 ) , 
     .B ( ins1_ins10_ins2_z4_126_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n323 ) ) ;
-MUX2x1 ins1_ins10_ins2_U522 ( .A ( ZBUF_454_284 ) , 
+MUXI2x1 ins1_ins10_ins2_U522 ( .A ( ZBUF_454_284 ) , 
     .B ( ins1_ins10_ins2_z4_127_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n324 ) ) ;
-MUX2x1 ins1_ins10_ins2_U521 ( .A ( ins1_ins10_v1_128_ ) , 
+MUXI2x1 ins1_ins10_ins2_U521 ( .A ( ins1_ins10_v1_128_ ) , 
     .B ( ins1_ins10_ins2_z4_128_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n325 ) ) ;
-MUX2x1 ins1_ins10_ins2_U520 ( .A ( ZBUF_492_242 ) , 
+MUXI2x1 ins1_ins10_ins2_U520 ( .A ( ZBUF_492_242 ) , 
     .B ( ins1_ins10_ins2_z4_129_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n326 ) ) ;
-MUX2x1 ins1_ins10_ins2_U519 ( .A ( ins1_ins10_ins2_z4_130_ ) , 
+MUXI2x1 ins1_ins10_ins2_U519 ( .A ( ins1_ins10_ins2_z4_130_ ) , 
     .B ( ZBUF_621_5 ) , .S ( ZINV_1643_246 ) , .Y ( ins1_ins10_ins2_n327 ) ) ;
-MUX2x1 ins1_ins10_ins2_U518 ( .A ( ins1_ins10_v1_131_ ) , 
+MUXI2x1 ins1_ins10_ins2_U518 ( .A ( ins1_ins10_v1_131_ ) , 
     .B ( ins1_ins10_ins2_z4_131_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n328 ) ) ;
-MUX2x1 ins1_ins10_ins2_U517 ( .A ( ZBUF_605_5 ) , 
+MUXI2x1 ins1_ins10_ins2_U517 ( .A ( ZBUF_605_5 ) , 
     .B ( ins1_ins10_ins2_z4_132_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n329 ) ) ;
-MUX2x1 ins1_ins10_ins2_U516 ( .A ( ins1_ins10_v1_133_ ) , 
+MUXI2x1 ins1_ins10_ins2_U516 ( .A ( ins1_ins10_v1_133_ ) , 
     .B ( ins1_ins10_ins2_z4_133_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n330 ) ) ;
-MUX2x1 ins1_ins10_ins2_U515 ( .A ( ZBUF_403_153 ) , 
+MUXI2x1 ins1_ins10_ins2_U515 ( .A ( ZBUF_403_153 ) , 
     .B ( ins1_ins10_ins2_z4_134_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n331 ) ) ;
-MUX2x1 ins1_ins10_ins2_U514 ( .A ( ins1_ins10_v1_135_ ) , 
+MUXI2x1 ins1_ins10_ins2_U514 ( .A ( ins1_ins10_v1_135_ ) , 
     .B ( ins1_ins10_ins2_z4_135_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n332 ) ) ;
-MUX2x1 ins1_ins10_ins2_U513 ( .A ( ZBUF_491_208 ) , 
+MUXI2x1 ins1_ins10_ins2_U513 ( .A ( ZBUF_491_208 ) , 
     .B ( ins1_ins10_ins2_z4_136_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n333 ) ) ;
-MUX2x1 ins1_ins10_ins2_U512 ( .A ( ZBUF_170_506 ) , 
+MUXI2x1 ins1_ins10_ins2_U512 ( .A ( ZBUF_170_506 ) , 
     .B ( ins1_ins10_ins2_z4_137_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n334 ) ) ;
-MUX2x1 ins1_ins10_ins2_U511 ( .A ( ZBUF_343_171 ) , 
+MUXI2x1 ins1_ins10_ins2_U511 ( .A ( ZBUF_343_171 ) , 
     .B ( ins1_ins10_ins2_z4_138_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n335 ) ) ;
-MUX2x1 ins1_ins10_ins2_U510 ( .A ( ins1_ins10_v1_139_ ) , 
+MUXI2x1 ins1_ins10_ins2_U510 ( .A ( ins1_ins10_v1_139_ ) , 
     .B ( ins1_ins10_ins2_z4_139_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n336 ) ) ;
-MUX2x1 ins1_ins10_ins2_U509 ( .A ( ins1_ins10_ins2_z4_140_ ) , 
+MUXI2x1 ins1_ins10_ins2_U509 ( .A ( ins1_ins10_ins2_z4_140_ ) , 
     .B ( ZBUF_156_25 ) , .S ( ZBUF_122_215 ) , .Y ( ins1_ins10_ins2_n337 ) ) ;
-MUX2x1 ins1_ins10_ins2_U508 ( .A ( copt_net_61924 ) , .B ( ZBUF_131_79 ) , 
+MUXI2x1 ins1_ins10_ins2_U508 ( .A ( copt_net_61924 ) , .B ( ZBUF_131_79 ) , 
     .S ( ZINV_1643_246 ) , .Y ( ins1_ins10_ins2_n338 ) ) ;
-MUX2x1 ins1_ins10_ins2_U507 ( .A ( ZBUF_564_167 ) , 
+MUXI2x1 ins1_ins10_ins2_U507 ( .A ( ZBUF_564_167 ) , 
     .B ( ins1_ins10_ins2_z4_142_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n339 ) ) ;
-MUX2x1 ins1_ins10_ins2_U506 ( .A ( ZBUF_259_278 ) , 
+MUXI2x1 ins1_ins10_ins2_U506 ( .A ( ZBUF_259_278 ) , 
     .B ( ins1_ins10_ins2_z4_143_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n340 ) ) ;
-MUX2x1 ins1_ins10_ins2_U505 ( .A ( ins1_ins10_ins2_z4_144_ ) , 
+MUXI2x1 ins1_ins10_ins2_U505 ( .A ( ins1_ins10_ins2_z4_144_ ) , 
     .B ( gre_d_BUF_708_400 ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n341 ) ) ;
-MUX2x1 ins1_ins10_ins2_U504 ( .A ( ins1_ins10_v1_145_ ) , 
+MUXI2x1 ins1_ins10_ins2_U504 ( .A ( ins1_ins10_v1_145_ ) , 
     .B ( ins1_ins10_ins2_z4_145_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n342 ) ) ;
-MUX2x1 ins1_ins10_ins2_U503 ( .A ( ins1_ins10_ins2_z4_146_ ) , 
+MUXI2x1 ins1_ins10_ins2_U503 ( .A ( ins1_ins10_ins2_z4_146_ ) , 
     .B ( gre_INV_47_363 ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n343 ) ) ;
-MUX2x1 ins1_ins10_ins2_U502 ( .A ( ins1_ins10_ins2_z4_147_ ) , 
+MUXI2x1 ins1_ins10_ins2_U502 ( .A ( ins1_ins10_ins2_z4_147_ ) , 
     .B ( gre_d_BUF_451_539 ) , .S ( ZBUF_122_215 ) , 
     .Y ( ins1_ins10_ins2_n344 ) ) ;
-MUX2x1 ins1_ins10_ins2_U501 ( .A ( ins1_ins10_ins2_z4_148_ ) , 
+MUXI2x1 ins1_ins10_ins2_U501 ( .A ( ins1_ins10_ins2_z4_148_ ) , 
     .B ( ins1_ins10_v1_148_ ) , .S ( ZBUF_122_215 ) , 
     .Y ( ins1_ins10_ins2_n345 ) ) ;
-MUX2x1 ins1_ins10_ins2_U500 ( .A ( ins1_ins10_v1_149_ ) , 
+MUXI2x1 ins1_ins10_ins2_U500 ( .A ( ins1_ins10_v1_149_ ) , 
     .B ( ins1_ins10_ins2_z4_149_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n346 ) ) ;
-MUX2x1 ins1_ins10_ins2_U499 ( .A ( ropt_net_64308 ) , 
+MUXI2x1 ins1_ins10_ins2_U499 ( .A ( ropt_net_64308 ) , 
     .B ( ins1_ins10_ins2_z4_150_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n347 ) ) ;
-MUX2x1 ins1_ins10_ins2_U498 ( .A ( ZBUF_463_474 ) , 
+MUXI2x1 ins1_ins10_ins2_U498 ( .A ( ZBUF_463_474 ) , 
     .B ( ins1_ins10_ins2_z4_151_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n348 ) ) ;
-MUX2x1 ins1_ins10_ins2_U497 ( .A ( ZBUF_489_2 ) , 
+MUXI2x1 ins1_ins10_ins2_U497 ( .A ( ZBUF_489_2 ) , 
     .B ( ins1_ins10_ins2_z4_152_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n349 ) ) ;
-MUX2x1 ins1_ins10_ins2_U496 ( .A ( ins1_ins10_ins2_z4_153_ ) , 
+MUXI2x1 ins1_ins10_ins2_U496 ( .A ( ins1_ins10_ins2_z4_153_ ) , 
     .B ( ins1_ins10_v1_153_ ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n350 ) ) ;
-MUX2x1 ins1_ins10_ins2_U495 ( .A ( ropt_net_64168 ) , 
+MUXI2x1 ins1_ins10_ins2_U495 ( .A ( ropt_net_64168 ) , 
     .B ( ins1_ins10_ins2_z4_154_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n351 ) ) ;
-MUX2x1 ins1_ins10_ins2_U494 ( .A ( gre_INV_837_520 ) , 
+MUXI2x1 ins1_ins10_ins2_U494 ( .A ( gre_INV_837_520 ) , 
     .B ( ins1_ins10_ins2_z4_155_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n352 ) ) ;
-MUX2x1 ins1_ins10_ins2_U493 ( .A ( ins1_ins10_ins2_z4_156_ ) , 
+MUXI2x1 ins1_ins10_ins2_U493 ( .A ( ins1_ins10_ins2_z4_156_ ) , 
     .B ( ZBUF_148_193 ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n353 ) ) ;
-MUX2x1 ins1_ins10_ins2_U492 ( .A ( ins1_ins10_ins2_z4_157_ ) , 
+MUXI2x1 ins1_ins10_ins2_U492 ( .A ( ins1_ins10_ins2_z4_157_ ) , 
     .B ( ZBUF_109_237 ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n354 ) ) ;
-MUX2x1 ins1_ins10_ins2_U491 ( .A ( ropt_net_64117 ) , 
+MUXI2x1 ins1_ins10_ins2_U491 ( .A ( ropt_net_64117 ) , 
     .B ( ins1_ins10_ins2_z4_158_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n355 ) ) ;
-MUX2x1 ins1_ins10_ins2_U490 ( .A ( ZBUF_741_267 ) , 
+MUXI2x1 ins1_ins10_ins2_U490 ( .A ( ZBUF_741_267 ) , 
     .B ( ins1_ins10_ins2_z4_159_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n356 ) ) ;
-MUX2x1 ins1_ins10_ins2_U489 ( .A ( ins1_ins10_ins2_z4_160_ ) , 
+MUXI2x1 ins1_ins10_ins2_U489 ( .A ( ins1_ins10_ins2_z4_160_ ) , 
     .B ( ZBUF_64_55 ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n357 ) ) ;
-MUX2x1 ins1_ins10_ins2_U488 ( .A ( ins1_ins10_v1_161_ ) , 
+MUXI2x1 ins1_ins10_ins2_U488 ( .A ( ins1_ins10_v1_161_ ) , 
     .B ( ins1_ins10_ins2_z4_161_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n358 ) ) ;
-MUX2x1 ins1_ins10_ins2_U487 ( .A ( ZBUF_436_2 ) , 
+MUXI2x1 ins1_ins10_ins2_U487 ( .A ( ZBUF_436_2 ) , 
     .B ( ins1_ins10_ins2_z4_162_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n359 ) ) ;
-MUX2x1 ins1_ins10_ins2_U486 ( .A ( ZBUF_232_166 ) , 
+MUXI2x1 ins1_ins10_ins2_U486 ( .A ( ZBUF_232_166 ) , 
     .B ( ins1_ins10_ins2_z4_163_ ) , .S ( HFSNET_5892 ) , 
     .Y ( ins1_ins10_ins2_n360 ) ) ;
-MUX2x1 ins1_ins10_ins2_U485 ( .A ( copt_gre_net_63638 ) , 
+MUXI2x1 ins1_ins10_ins2_U485 ( .A ( copt_gre_net_63638 ) , 
     .B ( gre_d_BUF_568_387 ) , .S ( gre_d_BUF_391_450 ) , 
     .Y ( ins1_ins10_ins2_n361 ) ) ;
-MUX2x1 ins1_ins10_ins2_U484 ( .A ( ZBUF_315_324 ) , .B ( ropt_net_65493 ) , 
+MUXI2x1 ins1_ins10_ins2_U484 ( .A ( ZBUF_315_324 ) , .B ( ropt_net_65493 ) , 
     .S ( HFSNET_5892 ) , .Y ( ins1_ins10_ins2_n362 ) ) ;
-MUX2x1 ins1_ins10_ins2_U483 ( .A ( ZBUF_323_224 ) , 
+MUXI2x1 ins1_ins10_ins2_U483 ( .A ( ZBUF_323_224 ) , 
     .B ( ins1_ins10_ins2_z4_166_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n363 ) ) ;
 AOI21x1 ctmTdsLR_2_107521 ( .A ( ZBUF_283_24 ) , .B ( net_aps_5733 ) , 
     .C ( tmp_net50971 ) , .Y ( copt_net_55370 ) ) ;
-MUX2x1 ins1_ins10_ins2_U481 ( .A ( ZBUF_500_2 ) , 
+MUXI2x1 ins1_ins10_ins2_U481 ( .A ( ZBUF_500_2 ) , 
     .B ( ins1_ins10_ins2_z4_168_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n365 ) ) ;
-MUX2x1 ins1_ins10_ins2_U480 ( .A ( ZBUF_360_212 ) , 
+MUXI2x1 ins1_ins10_ins2_U480 ( .A ( ZBUF_360_212 ) , 
     .B ( ins1_ins10_ins2_z4_169_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n366 ) ) ;
-MUX2x1 ins1_ins10_ins2_U479 ( .A ( ZBUF_307_174 ) , 
+MUXI2x1 ins1_ins10_ins2_U479 ( .A ( ZBUF_307_174 ) , 
     .B ( ins1_ins10_ins2_z4_170_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n367 ) ) ;
-MUX2x1 ins1_ins10_ins2_U478 ( .A ( ins1_ins10_v1_171_ ) , 
+MUXI2x1 ins1_ins10_ins2_U478 ( .A ( ins1_ins10_v1_171_ ) , 
     .B ( ins1_ins10_ins2_z4_171_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n368 ) ) ;
 OAI31x1 ctmTdsLR_2_119932 ( .A ( net_aps_1899 ) , .B ( HFSNET_6509 ) , 
     .C ( ins1_ins10_ins1_R_25_ ) , .D ( HFSNET_6578 ) , .Y ( tmp_net60657 ) ) ;
-MUX2x1 ins1_ins10_ins2_U476 ( .A ( ins1_ins10_v1_173_ ) , 
+MUXI2x1 ins1_ins10_ins2_U476 ( .A ( ins1_ins10_v1_173_ ) , 
     .B ( ins1_ins10_ins2_z4_173_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n370 ) ) ;
-MUX2x1 ins1_ins10_ins2_U475 ( .A ( ZBUF_477_41 ) , 
+MUXI2x1 ins1_ins10_ins2_U475 ( .A ( ZBUF_477_41 ) , 
     .B ( ins1_ins10_ins2_z4_174_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n371 ) ) ;
 OAI21x1 ctmTdsLR_3_119933 ( .A ( HFSNET_6506 ) , .B ( copt_net_52347 ) , 
     .C ( HFSNET_6579 ) , .Y ( tmp_net60658 ) ) ;
-MUX2x1 ins1_ins10_ins2_U473 ( .A ( ZBUF_331_220 ) , 
+MUXI2x1 ins1_ins10_ins2_U473 ( .A ( ZBUF_331_220 ) , 
     .B ( ins1_ins10_ins2_z4_176_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n373 ) ) ;
 INVx1 RBINV_4835 ( .A ( ins1_ins11_ins1_aa_2__aa_m1_n8 ) , 
@@ -107747,336 +107747,336 @@ OAI21x1 ctmTdsLR_2_119586 ( .A ( net_aps_5726 ) ,
 AOI31x1 ctmTdsLR_1_107677 ( .A ( copt_net_55400 ) , .B ( HFSNET_6188 ) , 
     .C ( ins1_ins10_ins1_ins1_label_146__s1_m1_n8 ) , .D ( tmp_net43586 ) , 
     .Y ( ins1_ins10_ins1_n1233 ) ) ;
-MUX2x1 ins1_ins10_ins2_U469 ( .A ( ins1_ins10_v1_179_ ) , 
+MUXI2x1 ins1_ins10_ins2_U469 ( .A ( ins1_ins10_v1_179_ ) , 
     .B ( ins1_ins10_ins2_z4_179_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n376 ) ) ;
-MUX2x1 ins1_ins10_ins2_U468 ( .A ( ZBUF_316_105 ) , 
+MUXI2x1 ins1_ins10_ins2_U468 ( .A ( ZBUF_316_105 ) , 
     .B ( ins1_ins10_ins2_z4_180_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n377 ) ) ;
-MUX2x1 ins1_ins10_ins2_U467 ( .A ( ZBUF_409_174 ) , 
+MUXI2x1 ins1_ins10_ins2_U467 ( .A ( ZBUF_409_174 ) , 
     .B ( ins1_ins10_ins2_z4_181_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n378 ) ) ;
-MUX2x1 ins1_ins10_ins2_U466 ( .A ( ZBUF_239_162 ) , 
+MUXI2x1 ins1_ins10_ins2_U466 ( .A ( ZBUF_239_162 ) , 
     .B ( ins1_ins10_ins2_z4_182_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n379 ) ) ;
-MUX2x1 ins1_ins10_ins2_U465 ( .A ( ZBUF_441_137 ) , 
+MUXI2x1 ins1_ins10_ins2_U465 ( .A ( ZBUF_441_137 ) , 
     .B ( ins1_ins10_ins2_z4_183_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n380 ) ) ;
-MUX2x1 ins1_ins10_ins2_U464 ( .A ( ZBUF_216_139 ) , 
+MUXI2x1 ins1_ins10_ins2_U464 ( .A ( ZBUF_216_139 ) , 
     .B ( ins1_ins10_ins2_z4_184_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n381 ) ) ;
-MUX2x1 ins1_ins10_ins2_U463 ( .A ( ZBUF_267_548 ) , 
+MUXI2x1 ins1_ins10_ins2_U463 ( .A ( ZBUF_267_548 ) , 
     .B ( ins1_ins10_ins2_z4_185_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n382 ) ) ;
-MUX2x1 ins1_ins10_ins2_U462 ( .A ( ZBUF_421_561 ) , 
+MUXI2x1 ins1_ins10_ins2_U462 ( .A ( ZBUF_421_561 ) , 
     .B ( ins1_ins10_ins2_z4_186_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n383 ) ) ;
-MUX2x1 ins1_ins10_ins2_U461 ( .A ( ZBUF_318_94 ) , 
+MUXI2x1 ins1_ins10_ins2_U461 ( .A ( ZBUF_318_94 ) , 
     .B ( ins1_ins10_ins2_z4_187_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n384 ) ) ;
-MUX2x1 ins1_ins10_ins2_U460 ( .A ( ins1_ins10_v1_193_ ) , 
+MUXI2x1 ins1_ins10_ins2_U460 ( .A ( ins1_ins10_v1_193_ ) , 
     .B ( ins1_ins10_ins2_z3_193_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n385 ) ) ;
 INVx1 RBINV_4836 ( .A ( ins1_ins11_ins1_aa_2__aa_m1_n2 ) , 
     .Y ( net_aps_4836 ) ) ;
-MUX2x1 ins1_ins10_ins2_U458 ( .A ( ZBUF_413_267 ) , .B ( ropt_net_64151 ) , 
+MUXI2x1 ins1_ins10_ins2_U458 ( .A ( ZBUF_413_267 ) , .B ( ropt_net_64151 ) , 
     .S ( ZBUF_1744_27 ) , .Y ( ins1_ins10_ins2_n386 ) ) ;
-MUX2x1 ins1_ins10_ins2_U457 ( .A ( ins1_ins10_ins2_z3_191_ ) , 
+MUXI2x1 ins1_ins10_ins2_U457 ( .A ( ins1_ins10_ins2_z3_191_ ) , 
     .B ( ZBUF_157_33 ) , .S ( ZINV_2100_246 ) , .Y ( ins1_ins10_ins2_n387 ) ) ;
-MUX2x1 ins1_ins10_ins2_U456 ( .A ( ZBUF_297_506 ) , 
+MUXI2x1 ins1_ins10_ins2_U456 ( .A ( ZBUF_297_506 ) , 
     .B ( ins1_ins10_ins2_z3_190_ ) , .S ( ZINV_2763_321 ) , 
     .Y ( ins1_ins10_ins2_n388 ) ) ;
-MUX2x1 ins1_ins10_ins2_U455 ( .A ( ZBUF_138_128 ) , 
+MUXI2x1 ins1_ins10_ins2_U455 ( .A ( ZBUF_138_128 ) , 
     .B ( ins1_ins10_ins2_z3_189_ ) , .S ( ZINV_2763_321 ) , 
     .Y ( ins1_ins10_ins2_n389 ) ) ;
-MUX2x1 ins1_ins10_ins2_U454 ( .A ( ins1_ins10_v1_188_ ) , 
+MUXI2x1 ins1_ins10_ins2_U454 ( .A ( ins1_ins10_v1_188_ ) , 
     .B ( gre_INV_6_531 ) , .S ( ZINV_2763_321 ) , 
     .Y ( ins1_ins10_ins2_n390 ) ) ;
-MUX2x1 ins1_ins10_ins2_U453 ( .A ( ZBUF_318_94 ) , 
+MUXI2x1 ins1_ins10_ins2_U453 ( .A ( ZBUF_318_94 ) , 
     .B ( ins1_ins10_ins2_z3_187_ ) , .S ( ZINV_3994_321 ) , 
     .Y ( ins1_ins10_ins2_n391 ) ) ;
-MUX2x1 ins1_ins10_ins2_U452 ( .A ( ropt_net_65555 ) , .B ( ropt_net_65467 ) , 
+MUXI2x1 ins1_ins10_ins2_U452 ( .A ( ropt_net_65555 ) , .B ( ropt_net_65467 ) , 
     .S ( ropt_net_64214 ) , .Y ( ins1_ins10_ins2_n392 ) ) ;
-MUX2x1 ins1_ins10_ins2_U451 ( .A ( ZBUF_56_548 ) , 
+MUXI2x1 ins1_ins10_ins2_U451 ( .A ( ZBUF_56_548 ) , 
     .B ( ins1_ins10_ins2_z3_185_ ) , .S ( ropt_net_64214 ) , 
     .Y ( ins1_ins10_ins2_n393 ) ) ;
-MUX2x1 ins1_ins10_ins2_U450 ( .A ( ZBUF_216_139 ) , .B ( ropt_net_64856 ) , 
+MUXI2x1 ins1_ins10_ins2_U450 ( .A ( ZBUF_216_139 ) , .B ( ropt_net_64856 ) , 
     .S ( ropt_net_64214 ) , .Y ( ins1_ins10_ins2_n394 ) ) ;
-MUX2x1 ins1_ins10_ins2_U449 ( .A ( ZBUF_441_137 ) , 
+MUXI2x1 ins1_ins10_ins2_U449 ( .A ( ZBUF_441_137 ) , 
     .B ( copt_gre_net_63690 ) , .S ( ZINV_724_246 ) , 
     .Y ( ins1_ins10_ins2_n395 ) ) ;
-MUX2x1 ins1_ins10_ins2_U448 ( .A ( ropt_net_65135 ) , .B ( ropt_net_65518 ) , 
+MUXI2x1 ins1_ins10_ins2_U448 ( .A ( ropt_net_65135 ) , .B ( ropt_net_65518 ) , 
     .S ( ropt_net_64214 ) , .Y ( ins1_ins10_ins2_n396 ) ) ;
-MUX2x1 ins1_ins10_ins2_U447 ( .A ( ZBUF_409_174 ) , 
+MUXI2x1 ins1_ins10_ins2_U447 ( .A ( ZBUF_409_174 ) , 
     .B ( ins1_ins10_ins2_z3_181_ ) , .S ( ZINV_724_246 ) , 
     .Y ( ins1_ins10_ins2_n397 ) ) ;
-MUX2x1 ins1_ins10_ins2_U446 ( .A ( ZBUF_316_105 ) , 
+MUXI2x1 ins1_ins10_ins2_U446 ( .A ( ZBUF_316_105 ) , 
     .B ( ins1_ins10_ins2_z3_180_ ) , .S ( ropt_net_64214 ) , 
     .Y ( ins1_ins10_ins2_n398 ) ) ;
-MUX2x1 ins1_ins10_ins2_U445 ( .A ( ins1_ins10_v1_179_ ) , 
+MUXI2x1 ins1_ins10_ins2_U445 ( .A ( ins1_ins10_v1_179_ ) , 
     .B ( copt_gre_net_63716 ) , .S ( ropt_net_64291 ) , 
     .Y ( ins1_ins10_ins2_n399 ) ) ;
-MUX2x1 ins1_ins10_ins2_U444 ( .A ( ZBUF_273_201 ) , .B ( ropt_net_64947 ) , 
+MUXI2x1 ins1_ins10_ins2_U444 ( .A ( ZBUF_273_201 ) , .B ( ropt_net_64947 ) , 
     .S ( ZINV_724_246 ) , .Y ( ins1_ins10_ins2_n400 ) ) ;
-MUX2x1 ins1_ins10_ins2_U443 ( .A ( ins1_ins10_v1_177_ ) , 
+MUXI2x1 ins1_ins10_ins2_U443 ( .A ( ins1_ins10_v1_177_ ) , 
     .B ( ins1_ins10_ins2_z3_177_ ) , .S ( ZINV_724_246 ) , 
     .Y ( ins1_ins10_ins2_n401 ) ) ;
-MUX2x1 ins1_ins10_ins2_U442 ( .A ( ZBUF_331_220 ) , .B ( ropt_net_64872 ) , 
+MUXI2x1 ins1_ins10_ins2_U442 ( .A ( ZBUF_331_220 ) , .B ( ropt_net_64872 ) , 
     .S ( ropt_net_64291 ) , .Y ( ins1_ins10_ins2_n402 ) ) ;
-MUX2x1 ins1_ins10_ins2_U441 ( .A ( ins1_ins10_v1_175_ ) , 
+MUXI2x1 ins1_ins10_ins2_U441 ( .A ( ins1_ins10_v1_175_ ) , 
     .B ( ins1_ins10_ins2_z3_175_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n403 ) ) ;
-MUX2x1 ins1_ins10_ins2_U440 ( .A ( ZBUF_477_41 ) , .B ( ropt_net_64817 ) , 
+MUXI2x1 ins1_ins10_ins2_U440 ( .A ( ZBUF_477_41 ) , .B ( ropt_net_64817 ) , 
     .S ( ropt_net_64291 ) , .Y ( ins1_ins10_ins2_n404 ) ) ;
-MUX2x1 ins1_ins10_ins2_U439 ( .A ( ins1_ins10_v1_173_ ) , 
+MUXI2x1 ins1_ins10_ins2_U439 ( .A ( ins1_ins10_v1_173_ ) , 
     .B ( ins1_ins10_ins2_z3_173_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n405 ) ) ;
 NOR2x2 ctmTdsLR_1_107041 ( .A ( tmp_net59961 ) , .B ( tmp_net59960 ) , 
     .Y ( ins1_ins11_v2_18_ ) ) ;
-MUX2x1 ins1_ins10_ins2_U437 ( .A ( ins1_ins10_v1_171_ ) , 
+MUXI2x1 ins1_ins10_ins2_U437 ( .A ( ins1_ins10_v1_171_ ) , 
     .B ( ins1_ins10_ins2_z3_171_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n407 ) ) ;
-MUX2x1 ins1_ins10_ins2_U436 ( .A ( ZBUF_307_174 ) , 
+MUXI2x1 ins1_ins10_ins2_U436 ( .A ( ZBUF_307_174 ) , 
     .B ( ins1_ins10_ins2_z3_170_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n408 ) ) ;
-MUX2x1 ins1_ins10_ins2_U435 ( .A ( ZBUF_360_212 ) , .B ( ZBUF_467_233 ) , 
+MUXI2x1 ins1_ins10_ins2_U435 ( .A ( ZBUF_360_212 ) , .B ( ZBUF_467_233 ) , 
     .S ( HFSNET_5891 ) , .Y ( ins1_ins10_ins2_n409 ) ) ;
-MUX2x1 ins1_ins10_ins2_U434 ( .A ( ZBUF_500_2 ) , 
+MUXI2x1 ins1_ins10_ins2_U434 ( .A ( ZBUF_500_2 ) , 
     .B ( ins1_ins10_ins2_z3_168_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n410 ) ) ;
-MUX2x1 ins1_ins10_ins2_U433 ( .A ( ZBUF_517_273 ) , 
+MUXI2x1 ins1_ins10_ins2_U433 ( .A ( ZBUF_517_273 ) , 
     .B ( ins1_ins10_ins2_z3_167_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n411 ) ) ;
-MUX2x1 ins1_ins10_ins2_U432 ( .A ( ZBUF_323_224 ) , 
+MUXI2x1 ins1_ins10_ins2_U432 ( .A ( ZBUF_323_224 ) , 
     .B ( ins1_ins10_ins2_z3_166_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n412 ) ) ;
-MUX2x1 ins1_ins10_ins2_U431 ( .A ( ZBUF_315_324 ) , 
+MUXI2x1 ins1_ins10_ins2_U431 ( .A ( ZBUF_315_324 ) , 
     .B ( ins1_ins10_ins2_z3_165_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n413 ) ) ;
-MUX2x1 ins1_ins10_ins2_U430 ( .A ( ZBUF_28_534 ) , 
+MUXI2x1 ins1_ins10_ins2_U430 ( .A ( ZBUF_28_534 ) , 
     .B ( ins1_ins10_ins2_z3_164_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n414 ) ) ;
-MUX2x1 ins1_ins10_ins2_U429 ( .A ( ZBUF_232_166 ) , 
+MUXI2x1 ins1_ins10_ins2_U429 ( .A ( ZBUF_232_166 ) , 
     .B ( ins1_ins10_ins2_z3_163_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n415 ) ) ;
-MUX2x1 ins1_ins10_ins2_U428 ( .A ( ZBUF_436_2 ) , 
+MUXI2x1 ins1_ins10_ins2_U428 ( .A ( ZBUF_436_2 ) , 
     .B ( ins1_ins10_ins2_z3_162_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n416 ) ) ;
-MUX2x1 ins1_ins10_ins2_U427 ( .A ( ins1_ins10_v1_161_ ) , 
+MUXI2x1 ins1_ins10_ins2_U427 ( .A ( ins1_ins10_v1_161_ ) , 
     .B ( ins1_ins10_ins2_z3_161_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n417 ) ) ;
-MUX2x1 ins1_ins10_ins2_U426 ( .A ( ZBUF_64_55 ) , 
+MUXI2x1 ins1_ins10_ins2_U426 ( .A ( ZBUF_64_55 ) , 
     .B ( ins1_ins10_ins2_z3_160_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n418 ) ) ;
-MUX2x1 ins1_ins10_ins2_U425 ( .A ( ins1_ins10_v1_159_ ) , 
+MUXI2x1 ins1_ins10_ins2_U425 ( .A ( ins1_ins10_v1_159_ ) , 
     .B ( ins1_ins10_ins2_z3_159_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n419 ) ) ;
-MUX2x1 ins1_ins10_ins2_U424 ( .A ( ropt_net_64117 ) , 
+MUXI2x1 ins1_ins10_ins2_U424 ( .A ( ropt_net_64117 ) , 
     .B ( ins1_ins10_ins2_z3_158_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n420 ) ) ;
-MUX2x1 ins1_ins10_ins2_U423 ( .A ( ZBUF_109_237 ) , 
+MUXI2x1 ins1_ins10_ins2_U423 ( .A ( ZBUF_109_237 ) , 
     .B ( ins1_ins10_ins2_z3_157_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n421 ) ) ;
-MUX2x1 ins1_ins10_ins2_U422 ( .A ( ZBUF_148_193 ) , .B ( ropt_net_64765 ) , 
+MUXI2x1 ins1_ins10_ins2_U422 ( .A ( ZBUF_148_193 ) , .B ( ropt_net_64765 ) , 
     .S ( HFSNET_5891 ) , .Y ( ins1_ins10_ins2_n422 ) ) ;
-MUX2x1 ins1_ins10_ins2_U421 ( .A ( gre_INV_956_520 ) , 
+MUXI2x1 ins1_ins10_ins2_U421 ( .A ( gre_INV_956_520 ) , 
     .B ( ins1_ins10_ins2_z3_155_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n423 ) ) ;
-MUX2x1 ins1_ins10_ins2_U420 ( .A ( gre_d_BUF_36_387 ) , 
+MUXI2x1 ins1_ins10_ins2_U420 ( .A ( gre_d_BUF_36_387 ) , 
     .B ( ropt_net_64612 ) , .S ( HFSNET_5893 ) , .Y ( ins1_ins10_ins2_n424 ) ) ;
-MUX2x1 ins1_ins10_ins2_U419 ( .A ( ins1_ins10_v1_153_ ) , 
+MUXI2x1 ins1_ins10_ins2_U419 ( .A ( ins1_ins10_v1_153_ ) , 
     .B ( ins1_ins10_ins2_z3_153_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n425 ) ) ;
 AOI21x1 ctmTdsLR_2_107933 ( .A ( HFSNET_4819 ) , .B ( ins1_y3c_110_ ) , 
     .C ( copt_net_55434 ) , .Y ( copt_net_55435 ) ) ;
-MUX2x1 ins1_ins10_ins2_U417 ( .A ( ins1_ins10_v1_151_ ) , 
+MUXI2x1 ins1_ins10_ins2_U417 ( .A ( ins1_ins10_v1_151_ ) , 
     .B ( ins1_ins10_ins2_z3_151_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n427 ) ) ;
-MUX2x1 ins1_ins10_ins2_U416 ( .A ( ZBUF_297_57 ) , 
+MUXI2x1 ins1_ins10_ins2_U416 ( .A ( ZBUF_297_57 ) , 
     .B ( ins1_ins10_ins2_z3_150_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n428 ) ) ;
-MUX2x1 ins1_ins10_ins2_U415 ( .A ( gre_BUF_4_364 ) , 
+MUXI2x1 ins1_ins10_ins2_U415 ( .A ( gre_BUF_4_364 ) , 
     .B ( ins1_ins10_ins2_z3_149_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n429 ) ) ;
 BUFx1 ctmTdsLR_1_110350 ( .A ( ZBUF_119_23 ) , .Y ( HFSNET_6488 ) ) ;
-MUX2x1 ins1_ins10_ins2_U413 ( .A ( gre_d_BUF_451_539 ) , 
+MUXI2x1 ins1_ins10_ins2_U413 ( .A ( gre_d_BUF_451_539 ) , 
     .B ( ins1_ins10_ins2_z3_147_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n431 ) ) ;
-MUX2x1 ins1_ins10_ins2_U412 ( .A ( ins1_ins10_ins2_z3_146_ ) , 
+MUXI2x1 ins1_ins10_ins2_U412 ( .A ( ins1_ins10_ins2_z3_146_ ) , 
     .B ( gre_BUF_4_363 ) , .S ( ZBUF_122_215 ) , .Y ( ins1_ins10_ins2_n432 ) ) ;
 NOR2x1 ctmTdsLR_1_67248 ( .A ( HFSNET_4243 ) , .B ( gre_BUF_198_521 ) , 
     .Y ( tmp_net38068 ) ) ;
-MUX2x1 ins1_ins10_ins2_U410 ( .A ( ins1_ins10_v1_145_ ) , 
+MUXI2x1 ins1_ins10_ins2_U410 ( .A ( ins1_ins10_v1_145_ ) , 
     .B ( ins1_ins10_ins2_z3_145_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n433 ) ) ;
-MUX2x1 ins1_ins10_ins2_U409 ( .A ( gre_d_BUF_708_400 ) , 
+MUXI2x1 ins1_ins10_ins2_U409 ( .A ( gre_d_BUF_708_400 ) , 
     .B ( ins1_ins10_ins2_z3_144_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n434 ) ) ;
-MUX2x1 ins1_ins10_ins2_U408 ( .A ( ZBUF_259_278 ) , 
+MUXI2x1 ins1_ins10_ins2_U408 ( .A ( ZBUF_259_278 ) , 
     .B ( ins1_ins10_ins2_z3_143_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n435 ) ) ;
-MUX2x1 ins1_ins10_ins2_U407 ( .A ( ZBUF_564_167 ) , 
+MUXI2x1 ins1_ins10_ins2_U407 ( .A ( ZBUF_564_167 ) , 
     .B ( ins1_ins10_ins2_z3_142_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n436 ) ) ;
-MUX2x1 ins1_ins10_ins2_U406 ( .A ( ZBUF_131_79 ) , 
+MUXI2x1 ins1_ins10_ins2_U406 ( .A ( ZBUF_131_79 ) , 
     .B ( ins1_ins10_ins2_z3_141_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n437 ) ) ;
-MUX2x1 ins1_ins10_ins2_U405 ( .A ( ZBUF_156_25 ) , 
+MUXI2x1 ins1_ins10_ins2_U405 ( .A ( ZBUF_156_25 ) , 
     .B ( ins1_ins10_ins2_z3_140_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n438 ) ) ;
-MUX2x1 ins1_ins10_ins2_U404 ( .A ( ins1_ins10_v1_139_ ) , 
+MUXI2x1 ins1_ins10_ins2_U404 ( .A ( ins1_ins10_v1_139_ ) , 
     .B ( ins1_ins10_ins2_z3_139_ ) , .S ( HFSNET_5891 ) , 
     .Y ( ins1_ins10_ins2_n439 ) ) ;
-MUX2x1 ins1_ins10_ins2_U403 ( .A ( ins1_ins10_ins2_z3_138_ ) , 
+MUXI2x1 ins1_ins10_ins2_U403 ( .A ( ins1_ins10_ins2_z3_138_ ) , 
     .B ( ZBUF_209_41 ) , .S ( ZBUF_122_215 ) , .Y ( ins1_ins10_ins2_n440 ) ) ;
 XNOR2x1 ctmTdsLR_1_110351 ( .A ( ins1_ins10_ins1_ins2_t_63_ ) , 
     .B ( ins1_ins10_ins1_V_62_ ) , 
     .Y ( ins1_ins10_ins1_ins2_label_62__s1_m1_n8 ) ) ;
-MUX2x1 ins1_ins10_ins2_U401 ( .A ( ZBUF_491_208 ) , 
+MUXI2x1 ins1_ins10_ins2_U401 ( .A ( ZBUF_491_208 ) , 
     .B ( ins1_ins10_ins2_z3_136_ ) , .S ( ZINV_478_118 ) , 
     .Y ( ins1_ins10_ins2_n442 ) ) ;
-MUX2x1 ins1_ins10_ins2_U400 ( .A ( ins1_ins10_v1_135_ ) , 
+MUXI2x1 ins1_ins10_ins2_U400 ( .A ( ins1_ins10_v1_135_ ) , 
     .B ( ins1_ins10_ins2_z3_135_ ) , .S ( ZINV_617_118 ) , 
     .Y ( ins1_ins10_ins2_n443 ) ) ;
-MUX2x1 ins1_ins10_ins2_U399 ( .A ( ZBUF_29_153 ) , 
+MUXI2x1 ins1_ins10_ins2_U399 ( .A ( ZBUF_29_153 ) , 
     .B ( ins1_ins10_ins2_z3_134_ ) , .S ( ZINV_617_118 ) , 
     .Y ( ins1_ins10_ins2_n444 ) ) ;
 NAND2x1 ctmTdsLR_3_117752 ( .A ( ZBUF_343_129 ) , .B ( ZBUF_26_59 ) , 
     .Y ( tmp_net59602 ) ) ;
-MUX2x1 ins1_ins10_ins2_U397 ( .A ( ins1_ins10_v1_133_ ) , 
+MUXI2x1 ins1_ins10_ins2_U397 ( .A ( ins1_ins10_v1_133_ ) , 
     .B ( ins1_ins10_ins2_z3_133_ ) , .S ( ZINV_617_118 ) , 
     .Y ( ins1_ins10_ins2_n445 ) ) ;
-MUX2x1 ins1_ins10_ins2_U396 ( .A ( ZBUF_605_5 ) , 
+MUXI2x1 ins1_ins10_ins2_U396 ( .A ( ZBUF_605_5 ) , 
     .B ( ins1_ins10_ins2_z3_132_ ) , .S ( ZINV_724_246 ) , 
     .Y ( ins1_ins10_ins2_n446 ) ) ;
-MUX2x1 ins1_ins10_ins2_U395 ( .A ( ins1_ins10_v1_131_ ) , 
+MUXI2x1 ins1_ins10_ins2_U395 ( .A ( ins1_ins10_v1_131_ ) , 
     .B ( ins1_ins10_ins2_z3_131_ ) , .S ( ZINV_724_246 ) , 
     .Y ( ins1_ins10_ins2_n447 ) ) ;
-MUX2x1 ins1_ins10_ins2_U394 ( .A ( ZBUF_30_5 ) , .B ( ZBUF_5_90 ) , 
+MUXI2x1 ins1_ins10_ins2_U394 ( .A ( ZBUF_30_5 ) , .B ( ZBUF_5_90 ) , 
     .S ( ZINV_724_246 ) , .Y ( ins1_ins10_ins2_n448 ) ) ;
-MUX2x1 ins1_ins10_ins2_U393 ( .A ( ZBUF_492_242 ) , 
+MUXI2x1 ins1_ins10_ins2_U393 ( .A ( ZBUF_492_242 ) , 
     .B ( ins1_ins10_ins2_z3_129_ ) , .S ( ZINV_724_246 ) , 
     .Y ( ins1_ins10_ins2_n449 ) ) ;
-MUX2x1 ins1_ins10_ins2_U392 ( .A ( ins1_ins10_v1_128_ ) , 
+MUXI2x1 ins1_ins10_ins2_U392 ( .A ( ins1_ins10_v1_128_ ) , 
     .B ( gre_INV_6_356 ) , .S ( ropt_net_64291 ) , 
     .Y ( ins1_ins10_ins2_n450 ) ) ;
-MUX2x1 ins1_ins10_ins2_U391 ( .A ( ZBUF_454_284 ) , 
+MUXI2x1 ins1_ins10_ins2_U391 ( .A ( ZBUF_454_284 ) , 
     .B ( copt_gre_net_63429 ) , .S ( ropt_net_64214 ) , 
     .Y ( ins1_ins10_ins2_n451 ) ) ;
-MUX2x1 ins1_ins10_ins2_U390 ( .A ( ZBUF_629_273 ) , .B ( ZBUF_9_186 ) , 
+MUXI2x1 ins1_ins10_ins2_U390 ( .A ( ZBUF_629_273 ) , .B ( ZBUF_9_186 ) , 
     .S ( ZINV_724_246 ) , .Y ( ins1_ins10_ins2_n452 ) ) ;
-MUX2x1 ins1_ins10_ins2_U389 ( .A ( ropt_net_64143 ) , .B ( ropt_net_64181 ) , 
+MUXI2x1 ins1_ins10_ins2_U389 ( .A ( ropt_net_64143 ) , .B ( ropt_net_64181 ) , 
     .S ( ZINV_2763_321 ) , .Y ( ins1_ins10_ins2_n453 ) ) ;
-MUX2x1 ins1_ins10_ins2_U388 ( .A ( ropt_net_64701 ) , .B ( copt_net_62286 ) , 
+MUXI2x1 ins1_ins10_ins2_U388 ( .A ( ropt_net_64701 ) , .B ( copt_net_62286 ) , 
     .S ( ZINV_2103_321 ) , .Y ( ins1_ins10_ins2_n454 ) ) ;
 OR2x1 ctmTdsLR_1_120729 ( .A ( ins1_y3c_28_ ) , .B ( HFSNET_6142 ) , 
     .Y ( tmp_net26861 ) ) ;
-MUX2x1 ins1_ins10_ins2_U386 ( .A ( ropt_net_64746 ) , .B ( copt_net_63013 ) , 
+MUXI2x1 ins1_ins10_ins2_U386 ( .A ( ropt_net_64746 ) , .B ( copt_net_63013 ) , 
     .S ( ZINV_2103_321 ) , .Y ( ins1_ins10_ins2_n456 ) ) ;
 INVx1 ctmTdsLR_1_82318 ( .A ( HFSNET_2150 ) , .Y ( tmp_net47169 ) ) ;
 INVx1 RBINV_4840 ( .A ( ins1_ins11_ins1_aa_4__aa_m1_n2 ) , 
     .Y ( net_aps_4840 ) ) ;
-MUX2x1 ins1_ins10_ins2_U383 ( .A ( ZBUF_327_98 ) , 
+MUXI2x1 ins1_ins10_ins2_U383 ( .A ( ZBUF_327_98 ) , 
     .B ( ins1_ins10_ins2_z3_121_ ) , .S ( ZBUF_1744_27 ) , 
     .Y ( ins1_ins10_ins2_n457 ) ) ;
-MUX2x1 ins1_ins10_ins2_U382 ( .A ( ropt_net_64910 ) , .B ( copt_net_61634 ) , 
+MUXI2x1 ins1_ins10_ins2_U382 ( .A ( ropt_net_64910 ) , .B ( copt_net_61634 ) , 
     .S ( ZINV_738_215 ) , .Y ( ins1_ins10_ins2_n458 ) ) ;
-MUX2x1 ins1_ins10_ins2_U381 ( .A ( ZBUF_306_21 ) , 
+MUXI2x1 ins1_ins10_ins2_U381 ( .A ( ZBUF_306_21 ) , 
     .B ( ins1_ins10_ins2_z3_119_ ) , .S ( ZBUF_1744_27 ) , 
     .Y ( ins1_ins10_ins2_n459 ) ) ;
-MUX2x1 ins1_ins10_ins2_U380 ( .A ( ZBUF_343_168 ) , 
+MUXI2x1 ins1_ins10_ins2_U380 ( .A ( ZBUF_343_168 ) , 
     .B ( ins1_ins10_ins2_z3_118_ ) , .S ( ZINV_738_215 ) , 
     .Y ( ins1_ins10_ins2_n460 ) ) ;
-MUX2x1 ins1_ins10_ins2_U379 ( .A ( ZBUF_307_103 ) , .B ( gre_d_BUF_514_568 ) , 
+MUXI2x1 ins1_ins10_ins2_U379 ( .A ( ZBUF_307_103 ) , .B ( gre_d_BUF_514_568 ) , 
     .S ( HFSNET_5909 ) , .Y ( ins1_ins10_ins2_n461 ) ) ;
-MUX2x1 ins1_ins10_ins2_U378 ( .A ( gre_d_BUF_787_544 ) , 
+MUXI2x1 ins1_ins10_ins2_U378 ( .A ( gre_d_BUF_787_544 ) , 
     .B ( ins1_ins10_ins2_z3_116_ ) , .S ( ZINV_3074_215 ) , 
     .Y ( ins1_ins10_ins2_n462 ) ) ;
-MUX2x1 ins1_ins10_ins2_U377 ( .A ( ZBUF_362_228 ) , 
+MUXI2x1 ins1_ins10_ins2_U377 ( .A ( ZBUF_362_228 ) , 
     .B ( ins1_ins10_ins2_z3_115_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n463 ) ) ;
-MUX2x1 ins1_ins10_ins2_U376 ( .A ( ZBUF_282_380 ) , 
+MUXI2x1 ins1_ins10_ins2_U376 ( .A ( ZBUF_282_380 ) , 
     .B ( ins1_ins10_ins2_z3_114_ ) , .S ( ZINV_3074_215 ) , 
     .Y ( ins1_ins10_ins2_n464 ) ) ;
-MUX2x1 ins1_ins10_ins2_U375 ( .A ( ZBUF_273_200 ) , 
+MUXI2x1 ins1_ins10_ins2_U375 ( .A ( ZBUF_273_200 ) , 
     .B ( ins1_ins10_ins2_z3_113_ ) , .S ( HFSNET_5914 ) , 
     .Y ( ins1_ins10_ins2_n465 ) ) ;
-MUX2x1 ins1_ins10_ins2_U374 ( .A ( gre_d_BUF_13_415 ) , 
+MUXI2x1 ins1_ins10_ins2_U374 ( .A ( gre_d_BUF_13_415 ) , 
     .B ( ins1_ins10_ins2_z3_112_ ) , .S ( ZINV_3074_215 ) , 
     .Y ( ins1_ins10_ins2_n466 ) ) ;
-MUX2x1 ins1_ins10_ins2_U373 ( .A ( gre_d_BUF_522_437 ) , 
+MUXI2x1 ins1_ins10_ins2_U373 ( .A ( gre_d_BUF_522_437 ) , 
     .B ( ins1_ins10_ins2_z3_111_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n467 ) ) ;
-MUX2x1 ins1_ins10_ins2_U372 ( .A ( ZBUF_341_106 ) , .B ( gre_d_BUF_13_393 ) , 
+MUXI2x1 ins1_ins10_ins2_U372 ( .A ( ZBUF_341_106 ) , .B ( gre_d_BUF_13_393 ) , 
     .S ( ZINV_3074_215 ) , .Y ( ins1_ins10_ins2_n468 ) ) ;
 INVx1 RBINV_4841 ( .A ( ins1_ins11_ins1_aa_5__aa_m1_n8 ) , 
     .Y ( net_aps_4841 ) ) ;
-MUX2x1 ins1_ins10_ins2_U370 ( .A ( ins1_ins10_v1_109_ ) , 
+MUXI2x1 ins1_ins10_ins2_U370 ( .A ( ins1_ins10_v1_109_ ) , 
     .B ( ins1_ins10_ins2_z3_109_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n469 ) ) ;
-MUX2x1 ins1_ins10_ins2_U369 ( .A ( gre_d_BUF_458_420 ) , 
+MUXI2x1 ins1_ins10_ins2_U369 ( .A ( gre_d_BUF_458_420 ) , 
     .B ( gre_INV_6_361 ) , .S ( ZINV_3074_215 ) , 
     .Y ( ins1_ins10_ins2_n470 ) ) ;
-MUX2x1 ins1_ins10_ins2_U368 ( .A ( ins1_ins10_v1_107_ ) , 
+MUXI2x1 ins1_ins10_ins2_U368 ( .A ( ins1_ins10_v1_107_ ) , 
     .B ( ins1_ins10_ins2_z3_107_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n471 ) ) ;
-MUX2x1 ins1_ins10_ins2_U367 ( .A ( copt_net_63059 ) , .B ( copt_net_63010 ) , 
+MUXI2x1 ins1_ins10_ins2_U367 ( .A ( copt_net_63059 ) , .B ( copt_net_63010 ) , 
     .S ( ZINV_3074_215 ) , .Y ( ins1_ins10_ins2_n472 ) ) ;
-MUX2x1 ins1_ins10_ins2_U366 ( .A ( ZBUF_374_281 ) , .B ( ZBUF_281_224 ) , 
+MUXI2x1 ins1_ins10_ins2_U366 ( .A ( ZBUF_374_281 ) , .B ( ZBUF_281_224 ) , 
     .S ( ZINV_907_321 ) , .Y ( ins1_ins10_ins2_n473 ) ) ;
-MUX2x1 ins1_ins10_ins2_U365 ( .A ( ins1_ins10_ins2_z3_104_ ) , 
+MUXI2x1 ins1_ins10_ins2_U365 ( .A ( ins1_ins10_ins2_z3_104_ ) , 
     .B ( copt_net_61961 ) , .S ( copt_gre_net_63645 ) , 
     .Y ( ins1_ins10_ins2_n474 ) ) ;
-MUX2x1 ins1_ins10_ins2_U364 ( .A ( ropt_net_64215 ) , 
+MUXI2x1 ins1_ins10_ins2_U364 ( .A ( ropt_net_64215 ) , 
     .B ( ins1_ins10_ins2_z3_103_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n475 ) ) ;
-MUX2x1 ins1_ins10_ins2_U363 ( .A ( ropt_net_64734 ) , .B ( copt_net_62952 ) , 
+MUXI2x1 ins1_ins10_ins2_U363 ( .A ( ropt_net_64734 ) , .B ( copt_net_62952 ) , 
     .S ( copt_gre_net_63644 ) , .Y ( ins1_ins10_ins2_n476 ) ) ;
-MUX2x1 ins1_ins10_ins2_U362 ( .A ( ins1_ins10_v1_101_ ) , 
+MUXI2x1 ins1_ins10_ins2_U362 ( .A ( ins1_ins10_v1_101_ ) , 
     .B ( ins1_ins10_ins2_z3_101_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n477 ) ) ;
-MUX2x1 ins1_ins10_ins2_U361 ( .A ( ZBUF_17_61 ) , 
+MUXI2x1 ins1_ins10_ins2_U361 ( .A ( ZBUF_17_61 ) , 
     .B ( ins1_ins10_ins2_z3_100_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n478 ) ) ;
-MUX2x1 ins1_ins10_ins2_U360 ( .A ( ropt_net_64347 ) , .B ( ropt_net_64161 ) , 
+MUXI2x1 ins1_ins10_ins2_U360 ( .A ( ropt_net_64347 ) , .B ( ropt_net_64161 ) , 
     .S ( ZINV_1508_321 ) , .Y ( ins1_ins10_ins2_n479 ) ) ;
-MUX2x1 ins1_ins10_ins2_U359 ( .A ( copt_net_62427 ) , 
+MUXI2x1 ins1_ins10_ins2_U359 ( .A ( copt_net_62427 ) , 
     .B ( ins1_ins10_ins2_z3_98_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n480 ) ) ;
 NAND3x1 ctmTdsLR_2_82872 ( .A ( gre_INV_164_361 ) , .B ( tmp_net26676 ) , 
     .C ( tmp_net47456 ) , .Y ( ins1_ins10_ins2_ins1_a194_n4 ) ) ;
-MUX2x1 ins1_ins10_ins2_U357 ( .A ( copt_net_62240 ) , .B ( ropt_net_64141 ) , 
+MUXI2x1 ins1_ins10_ins2_U357 ( .A ( copt_net_62240 ) , .B ( ropt_net_64141 ) , 
     .S ( ZINV_1432_8 ) , .Y ( ins1_ins10_ins2_n481 ) ) ;
-MUX2x1 ins1_ins10_ins2_U356 ( .A ( ropt_net_64782 ) , 
+MUXI2x1 ins1_ins10_ins2_U356 ( .A ( ropt_net_64782 ) , 
     .B ( ins1_ins10_ins2_z3_96_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n482 ) ) ;
-MUX2x1 ins1_ins10_ins2_U355 ( .A ( copt_net_62362 ) , 
+MUXI2x1 ins1_ins10_ins2_U355 ( .A ( copt_net_62362 ) , 
     .B ( ins1_ins10_ins2_z3_95_ ) , .S ( ZINV_1432_8 ) , 
     .Y ( ins1_ins10_ins2_n483 ) ) ;
-MUX2x1 ins1_ins10_ins2_U354 ( .A ( copt_net_62325 ) , 
+MUXI2x1 ins1_ins10_ins2_U354 ( .A ( copt_net_62325 ) , 
     .B ( ins1_ins10_ins2_z3_94_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n484 ) ) ;
-MUX2x1 ins1_ins10_ins2_U353 ( .A ( copt_net_61932 ) , 
+MUXI2x1 ins1_ins10_ins2_U353 ( .A ( copt_net_61932 ) , 
     .B ( ins1_ins10_ins2_z3_93_ ) , .S ( ZINV_1432_8 ) , 
     .Y ( ins1_ins10_ins2_n485 ) ) ;
-MUX2x1 ins1_ins10_ins2_U352 ( .A ( copt_net_62314 ) , 
+MUXI2x1 ins1_ins10_ins2_U352 ( .A ( copt_net_62314 ) , 
     .B ( ins1_ins10_ins2_z3_92_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n486 ) ) ;
-MUX2x1 ins1_ins10_ins2_U351 ( .A ( ZBUF_377_283 ) , 
+MUXI2x1 ins1_ins10_ins2_U351 ( .A ( ZBUF_377_283 ) , 
     .B ( ins1_ins10_ins2_z3_91_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n487 ) ) ;
-MUX2x1 ins1_ins10_ins2_U350 ( .A ( ins1_ins10_ins2_z3_90_ ) , 
+MUXI2x1 ins1_ins10_ins2_U350 ( .A ( ins1_ins10_ins2_z3_90_ ) , 
     .B ( ZBUF_469_332 ) , .S ( ZBUF_17_27 ) , .Y ( ins1_ins10_ins2_n488 ) ) ;
-MUX2x1 ins1_ins10_ins2_U349 ( .A ( ZBUF_351_102 ) , 
+MUXI2x1 ins1_ins10_ins2_U349 ( .A ( ZBUF_351_102 ) , 
     .B ( ins1_ins10_ins2_z3_89_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n489 ) ) ;
-MUX2x1 ins1_ins10_ins2_U348 ( .A ( ZBUF_436_90 ) , 
+MUXI2x1 ins1_ins10_ins2_U348 ( .A ( ZBUF_436_90 ) , 
     .B ( ins1_ins10_ins2_z3_88_ ) , .S ( ZBUF_478_8 ) , 
     .Y ( ins1_ins10_ins2_n490 ) ) ;
-MUX2x1 ins1_ins10_ins2_U347 ( .A ( ZBUF_468_294 ) , 
+MUXI2x1 ins1_ins10_ins2_U347 ( .A ( ZBUF_468_294 ) , 
     .B ( ins1_ins10_ins2_z3_87_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n491 ) ) ;
-MUX2x1 ins1_ins10_ins2_U346 ( .A ( ZBUF_356_167 ) , 
+MUXI2x1 ins1_ins10_ins2_U346 ( .A ( ZBUF_356_167 ) , 
     .B ( ins1_ins10_ins2_z3_86_ ) , .S ( ZBUF_478_8 ) , 
     .Y ( ins1_ins10_ins2_n492 ) ) ;
 AOI221x1 ctmTdsLR_2_60678 ( .A ( HFSNET_6891 ) , .B ( ZBUF_809_229 ) , 
@@ -108084,254 +108084,254 @@ AOI221x1 ctmTdsLR_2_60678 ( .A ( HFSNET_6891 ) , .B ( ZBUF_809_229 ) ,
     .Y ( ins1_ins10_ins1_n1370 ) ) ;
 INVx1 RBINV_4844 ( .A ( ins1_ins11_ins1_aa_6__aa_m1_n2 ) , 
     .Y ( net_aps_4844 ) ) ;
-MUX2x1 ins1_ins10_ins2_U343 ( .A ( gre_BUF_163_366 ) , 
+MUXI2x1 ins1_ins10_ins2_U343 ( .A ( gre_BUF_163_366 ) , 
     .B ( ins1_ins10_ins2_z3_85_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n493 ) ) ;
-MUX2x1 ins1_ins10_ins2_U342 ( .A ( gre_BUF_36_517 ) , 
+MUXI2x1 ins1_ins10_ins2_U342 ( .A ( gre_BUF_36_517 ) , 
     .B ( ins1_ins10_ins2_z3_84_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n494 ) ) ;
-MUX2x1 ins1_ins10_ins2_U341 ( .A ( ZBUF_326_243 ) , 
+MUXI2x1 ins1_ins10_ins2_U341 ( .A ( ZBUF_326_243 ) , 
     .B ( ins1_ins10_ins2_z3_83_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n495 ) ) ;
-MUX2x1 ins1_ins10_ins2_U340 ( .A ( ZBUF_607_144 ) , 
+MUXI2x1 ins1_ins10_ins2_U340 ( .A ( ZBUF_607_144 ) , 
     .B ( ins1_ins10_ins2_z3_82_ ) , .S ( ZBUF_478_8 ) , 
     .Y ( ins1_ins10_ins2_n496 ) ) ;
-MUX2x1 ins1_ins10_ins2_U339 ( .A ( ZBUF_385_5 ) , 
+MUXI2x1 ins1_ins10_ins2_U339 ( .A ( ZBUF_385_5 ) , 
     .B ( ins1_ins10_ins2_z3_81_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n497 ) ) ;
-MUX2x1 ins1_ins10_ins2_U338 ( .A ( gre_d_BUF_36_432 ) , 
+MUXI2x1 ins1_ins10_ins2_U338 ( .A ( gre_d_BUF_36_432 ) , 
     .B ( ins1_ins10_ins2_z3_80_ ) , .S ( ZBUF_478_8 ) , 
     .Y ( ins1_ins10_ins2_n498 ) ) ;
-MUX2x1 ins1_ins10_ins2_U337 ( .A ( gre_BUF_645_376 ) , 
+MUXI2x1 ins1_ins10_ins2_U337 ( .A ( gre_BUF_645_376 ) , 
     .B ( ins1_ins10_ins2_z3_79_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n499 ) ) ;
-MUX2x1 ins1_ins10_ins2_U336 ( .A ( gre_BUF_542_532 ) , 
+MUXI2x1 ins1_ins10_ins2_U336 ( .A ( gre_BUF_542_532 ) , 
     .B ( ins1_ins10_ins2_z3_78_ ) , .S ( ZBUF_478_8 ) , 
     .Y ( ins1_ins10_ins2_n500 ) ) ;
-MUX2x1 ins1_ins10_ins2_U335 ( .A ( ZBUF_122_161 ) , 
+MUXI2x1 ins1_ins10_ins2_U335 ( .A ( ZBUF_122_161 ) , 
     .B ( ins1_ins10_ins2_z3_77_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n501 ) ) ;
-MUX2x1 ins1_ins10_ins2_U334 ( .A ( ZBUF_386_200 ) , 
+MUXI2x1 ins1_ins10_ins2_U334 ( .A ( ZBUF_386_200 ) , 
     .B ( ins1_ins10_ins2_z3_76_ ) , .S ( ZBUF_478_8 ) , 
     .Y ( ins1_ins10_ins2_n502 ) ) ;
-MUX2x1 ins1_ins10_ins2_U333 ( .A ( ZBUF_263_274 ) , 
+MUXI2x1 ins1_ins10_ins2_U333 ( .A ( ZBUF_263_274 ) , 
     .B ( ins1_ins10_ins2_z3_75_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n503 ) ) ;
-MUX2x1 ins1_ins10_ins2_U332 ( .A ( gre_d_BUF_407_415 ) , 
+MUXI2x1 ins1_ins10_ins2_U332 ( .A ( gre_d_BUF_407_415 ) , 
     .B ( ins1_ins10_ins2_z3_74_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n504 ) ) ;
-MUX2x1 ins1_ins10_ins2_U331 ( .A ( ropt_net_64226 ) , 
+MUXI2x1 ins1_ins10_ins2_U331 ( .A ( ropt_net_64226 ) , 
     .B ( ins1_ins10_ins2_z3_73_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n505 ) ) ;
-MUX2x1 ins1_ins10_ins2_U330 ( .A ( gre_d_BUF_400_422 ) , 
+MUXI2x1 ins1_ins10_ins2_U330 ( .A ( gre_d_BUF_400_422 ) , 
     .B ( ropt_net_64126 ) , .S ( HFSNET_5928 ) , .Y ( ins1_ins10_ins2_n506 ) ) ;
-MUX2x1 ins1_ins10_ins2_U329 ( .A ( gre_d_BUF_542_567 ) , 
+MUXI2x1 ins1_ins10_ins2_U329 ( .A ( gre_d_BUF_542_567 ) , 
     .B ( ins1_ins10_ins2_z3_71_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n507 ) ) ;
-MUX2x1 ins1_ins10_ins2_U328 ( .A ( ZBUF_216_180 ) , 
+MUXI2x1 ins1_ins10_ins2_U328 ( .A ( ZBUF_216_180 ) , 
     .B ( ins1_ins10_ins2_z3_70_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n508 ) ) ;
-MUX2x1 ins1_ins10_ins2_U327 ( .A ( ropt_net_64919 ) , 
+MUXI2x1 ins1_ins10_ins2_U327 ( .A ( ropt_net_64919 ) , 
     .B ( ins1_ins10_ins2_z3_69_ ) , .S ( ZBUF_1008_8 ) , 
     .Y ( ins1_ins10_ins2_n509 ) ) ;
-MUX2x1 ins1_ins10_ins2_U326 ( .A ( gre_d_BUF_317_460 ) , 
+MUXI2x1 ins1_ins10_ins2_U326 ( .A ( gre_d_BUF_317_460 ) , 
     .B ( ins1_ins10_ins2_z3_68_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n510 ) ) ;
-MUX2x1 ins1_ins10_ins2_U325 ( .A ( gre_BUF_487_379 ) , 
+MUXI2x1 ins1_ins10_ins2_U325 ( .A ( gre_BUF_487_379 ) , 
     .B ( ins1_ins10_ins2_z3_67_ ) , .S ( ZINV_1432_8 ) , 
     .Y ( ins1_ins10_ins2_n511 ) ) ;
-MUX2x1 ins1_ins10_ins2_U324 ( .A ( ropt_net_64956 ) , 
+MUXI2x1 ins1_ins10_ins2_U324 ( .A ( ropt_net_64956 ) , 
     .B ( ins1_ins10_ins2_z3_66_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n512 ) ) ;
-MUX2x1 ins1_ins10_ins2_U323 ( .A ( ropt_net_64157 ) , 
+MUXI2x1 ins1_ins10_ins2_U323 ( .A ( ropt_net_64157 ) , 
     .B ( ins1_ins10_v3_193_ ) , .S ( copt_net_62962 ) , 
     .Y ( ins1_ins10_ins2_n513 ) ) ;
-MUX2x1 ins1_ins10_ins2_U322 ( .A ( ins1_ins10_v3_192_ ) , 
+MUXI2x1 ins1_ins10_ins2_U322 ( .A ( ins1_ins10_v3_192_ ) , 
     .B ( ins1_ins10_ins2_z3_64_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n514 ) ) ;
-MUX2x1 ins1_ins10_ins2_U321 ( .A ( copt_net_62825 ) , .B ( ropt_net_64365 ) , 
+MUXI2x1 ins1_ins10_ins2_U321 ( .A ( copt_net_62825 ) , .B ( ropt_net_64365 ) , 
     .S ( copt_net_62963 ) , .Y ( ins1_ins10_ins2_n515 ) ) ;
-MUX2x1 ins1_ins10_ins2_U320 ( .A ( ins1_ins10_v3_186_ ) , 
+MUXI2x1 ins1_ins10_ins2_U320 ( .A ( ins1_ins10_v3_186_ ) , 
     .B ( ins1_ins10_ins2_z3_62_ ) , .S ( HFSNET_5928 ) , 
     .Y ( ins1_ins10_ins2_n516 ) ) ;
-MUX2x1 ins1_ins10_ins2_U319 ( .A ( ins1_ins10_v3_181_ ) , 
+MUXI2x1 ins1_ins10_ins2_U319 ( .A ( ins1_ins10_v3_181_ ) , 
     .B ( copt_net_62202 ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n517 ) ) ;
-MUX2x1 ins1_ins10_ins2_U318 ( .A ( ZBUF_68_283 ) , 
+MUXI2x1 ins1_ins10_ins2_U318 ( .A ( ZBUF_68_283 ) , 
     .B ( ins1_ins10_ins2_z3_60_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n518 ) ) ;
-MUX2x1 ins1_ins10_ins2_U317 ( .A ( ins1_ins10_v3_175_ ) , 
+MUXI2x1 ins1_ins10_ins2_U317 ( .A ( ins1_ins10_v3_175_ ) , 
     .B ( ins1_ins10_ins2_z3_59_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n519 ) ) ;
-MUX2x1 ins1_ins10_ins2_U316 ( .A ( ins1_ins10_v3_174_ ) , 
+MUXI2x1 ins1_ins10_ins2_U316 ( .A ( ins1_ins10_v3_174_ ) , 
     .B ( ins1_ins10_ins2_z3_58_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n520 ) ) ;
-MUX2x1 ins1_ins10_ins2_U315 ( .A ( ins1_ins10_v3_169_ ) , 
+MUXI2x1 ins1_ins10_ins2_U315 ( .A ( ins1_ins10_v3_169_ ) , 
     .B ( ins1_ins10_ins2_z3_57_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n521 ) ) ;
-MUX2x1 ins1_ins10_ins2_U314 ( .A ( ins1_ins10_v3_168_ ) , 
+MUXI2x1 ins1_ins10_ins2_U314 ( .A ( ins1_ins10_v3_168_ ) , 
     .B ( ins1_ins10_ins2_z3_56_ ) , .S ( HFSNET_5927 ) , 
     .Y ( ins1_ins10_ins2_n522 ) ) ;
-MUX2x1 ins1_ins10_ins2_U313 ( .A ( ins1_ins10_v3_163_ ) , 
+MUXI2x1 ins1_ins10_ins2_U313 ( .A ( ins1_ins10_v3_163_ ) , 
     .B ( ins1_ins10_ins2_z3_55_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n523 ) ) ;
-MUX2x1 ins1_ins10_ins2_U312 ( .A ( ins1_ins10_ins2_z3_54_ ) , 
+MUXI2x1 ins1_ins10_ins2_U312 ( .A ( ins1_ins10_ins2_z3_54_ ) , 
     .B ( ZBUF_173_284 ) , .S ( ZBUF_228_226 ) , .Y ( ins1_ins10_ins2_n524 ) ) ;
-MUX2x1 ins1_ins10_ins2_U311 ( .A ( ins1_ins10_v3_157_ ) , 
+MUXI2x1 ins1_ins10_ins2_U311 ( .A ( ins1_ins10_v3_157_ ) , 
     .B ( ins1_ins10_ins2_z3_53_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n525 ) ) ;
-MUX2x1 ins1_ins10_ins2_U310 ( .A ( ins1_ins10_v3_156_ ) , 
+MUXI2x1 ins1_ins10_ins2_U310 ( .A ( ins1_ins10_v3_156_ ) , 
     .B ( ins1_ins10_ins2_z3_52_ ) , .S ( ZINV_1665_321 ) , 
     .Y ( ins1_ins10_ins2_n526 ) ) ;
-MUX2x1 ins1_ins10_ins2_U309 ( .A ( ins1_ins10_v3_151_ ) , 
+MUXI2x1 ins1_ins10_ins2_U309 ( .A ( ins1_ins10_v3_151_ ) , 
     .B ( ropt_net_64314 ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n527 ) ) ;
-MUX2x1 ins1_ins10_ins2_U308 ( .A ( ZBUF_147_252 ) , 
+MUXI2x1 ins1_ins10_ins2_U308 ( .A ( ZBUF_147_252 ) , 
     .B ( ins1_ins10_ins2_z3_50_ ) , .S ( ZINV_1665_321 ) , 
     .Y ( ins1_ins10_ins2_n528 ) ) ;
-MUX2x1 ins1_ins10_ins2_U307 ( .A ( ins1_ins10_v3_145_ ) , 
+MUXI2x1 ins1_ins10_ins2_U307 ( .A ( ins1_ins10_v3_145_ ) , 
     .B ( ins1_ins10_ins2_z3_49_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n529 ) ) ;
-MUX2x1 ins1_ins10_ins2_U306 ( .A ( ins1_ins10_v3_144_ ) , 
+MUXI2x1 ins1_ins10_ins2_U306 ( .A ( ins1_ins10_v3_144_ ) , 
     .B ( ins1_ins10_ins2_z3_48_ ) , .S ( ZINV_1665_321 ) , 
     .Y ( ins1_ins10_ins2_n530 ) ) ;
-MUX2x1 ins1_ins10_ins2_U305 ( .A ( ins1_ins10_v3_139_ ) , 
+MUXI2x1 ins1_ins10_ins2_U305 ( .A ( ins1_ins10_v3_139_ ) , 
     .B ( ins1_ins10_ins2_z3_47_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n531 ) ) ;
-MUX2x1 ins1_ins10_ins2_U304 ( .A ( ins1_ins10_v3_138_ ) , 
+MUXI2x1 ins1_ins10_ins2_U304 ( .A ( ins1_ins10_v3_138_ ) , 
     .B ( ins1_ins10_ins2_z3_46_ ) , .S ( ZINV_1665_321 ) , 
     .Y ( ins1_ins10_ins2_n532 ) ) ;
-MUX2x1 ins1_ins10_ins2_U303 ( .A ( ins1_ins10_v3_133_ ) , 
+MUXI2x1 ins1_ins10_ins2_U303 ( .A ( ins1_ins10_v3_133_ ) , 
     .B ( ins1_ins10_ins2_z3_45_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n533 ) ) ;
-MUX2x1 ins1_ins10_ins2_U302 ( .A ( ins1_ins10_v3_132_ ) , 
+MUXI2x1 ins1_ins10_ins2_U302 ( .A ( ins1_ins10_v3_132_ ) , 
     .B ( ins1_ins10_ins2_z3_44_ ) , .S ( ZBUF_287_247 ) , 
     .Y ( ins1_ins10_ins2_n534 ) ) ;
-MUX2x1 ins1_ins10_ins2_U301 ( .A ( ins1_ins10_ins2_z3_43_ ) , 
+MUXI2x1 ins1_ins10_ins2_U301 ( .A ( ins1_ins10_ins2_z3_43_ ) , 
     .B ( ins1_ins10_v3_127_ ) , .S ( gre_d_BUF_166_442 ) , 
     .Y ( ins1_ins10_ins2_n535 ) ) ;
-MUX2x1 ins1_ins10_ins2_U300 ( .A ( ins1_ins10_v3_126_ ) , 
+MUXI2x1 ins1_ins10_ins2_U300 ( .A ( ins1_ins10_v3_126_ ) , 
     .B ( ins1_ins10_ins2_z3_42_ ) , .S ( ZBUF_287_247 ) , 
     .Y ( ins1_ins10_ins2_n536 ) ) ;
-MUX2x1 ins1_ins10_ins2_U299 ( .A ( ins1_ins10_v3_121_ ) , 
+MUXI2x1 ins1_ins10_ins2_U299 ( .A ( ins1_ins10_v3_121_ ) , 
     .B ( ZBUF_433_280 ) , .S ( ZINV_907_321 ) , .Y ( ins1_ins10_ins2_n537 ) ) ;
-MUX2x1 ins1_ins10_ins2_U298 ( .A ( copt_net_62732 ) , 
+MUXI2x1 ins1_ins10_ins2_U298 ( .A ( copt_net_62732 ) , 
     .B ( ins1_ins10_v3_120_ ) , .S ( gre_d_BUF_166_442 ) , 
     .Y ( ins1_ins10_ins2_n538 ) ) ;
-MUX2x1 ins1_ins10_ins2_U297 ( .A ( ins1_ins10_v3_115_ ) , 
+MUXI2x1 ins1_ins10_ins2_U297 ( .A ( ins1_ins10_v3_115_ ) , 
     .B ( ins1_ins10_ins2_z3_39_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n539 ) ) ;
-MUX2x1 ins1_ins10_ins2_U296 ( .A ( ins1_ins10_v3_114_ ) , 
+MUXI2x1 ins1_ins10_ins2_U296 ( .A ( ins1_ins10_v3_114_ ) , 
     .B ( copt_gre_net_63680 ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n540 ) ) ;
-MUX2x1 ins1_ins10_ins2_U295 ( .A ( ins1_ins10_v3_109_ ) , 
+MUXI2x1 ins1_ins10_ins2_U295 ( .A ( ins1_ins10_v3_109_ ) , 
     .B ( ins1_ins10_ins2_z3_37_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n541 ) ) ;
-MUX2x1 ins1_ins10_ins2_U294 ( .A ( ins1_ins10_v3_108_ ) , 
+MUXI2x1 ins1_ins10_ins2_U294 ( .A ( ins1_ins10_v3_108_ ) , 
     .B ( copt_net_61781 ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n542 ) ) ;
-MUX2x1 ins1_ins10_ins2_U293 ( .A ( ins1_ins10_v3_103_ ) , 
+MUXI2x1 ins1_ins10_ins2_U293 ( .A ( ins1_ins10_v3_103_ ) , 
     .B ( ropt_net_64159 ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n543 ) ) ;
-MUX2x1 ins1_ins10_ins2_U292 ( .A ( ins1_ins10_v3_102_ ) , 
+MUXI2x1 ins1_ins10_ins2_U292 ( .A ( ins1_ins10_v3_102_ ) , 
     .B ( gre_INV_6_516 ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n544 ) ) ;
-MUX2x1 ins1_ins10_ins2_U291 ( .A ( ins1_ins10_v3_97_ ) , 
+MUXI2x1 ins1_ins10_ins2_U291 ( .A ( ins1_ins10_v3_97_ ) , 
     .B ( ins1_ins10_ins2_z3_33_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n545 ) ) ;
-MUX2x1 ins1_ins10_ins2_U290 ( .A ( ins1_ins10_v3_96_ ) , 
+MUXI2x1 ins1_ins10_ins2_U290 ( .A ( ins1_ins10_v3_96_ ) , 
     .B ( ropt_net_64858 ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n546 ) ) ;
-MUX2x1 ins1_ins10_ins2_U289 ( .A ( ins1_ins10_v3_91_ ) , 
+MUXI2x1 ins1_ins10_ins2_U289 ( .A ( ins1_ins10_v3_91_ ) , 
     .B ( ins1_ins10_ins2_z3_31_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n547 ) ) ;
-MUX2x1 ins1_ins10_ins2_U288 ( .A ( ins1_ins10_v3_90_ ) , 
+MUXI2x1 ins1_ins10_ins2_U288 ( .A ( ins1_ins10_v3_90_ ) , 
     .B ( ins1_ins10_ins2_z3_30_ ) , .S ( ZINV_1508_321 ) , 
     .Y ( ins1_ins10_ins2_n548 ) ) ;
-MUX2x1 ins1_ins10_ins2_U287 ( .A ( ins1_ins10_v3_85_ ) , 
+MUXI2x1 ins1_ins10_ins2_U287 ( .A ( ins1_ins10_v3_85_ ) , 
     .B ( ins1_ins10_ins2_z3_29_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n549 ) ) ;
-MUX2x1 ins1_ins10_ins2_U286 ( .A ( ins1_ins10_v3_84_ ) , 
+MUXI2x1 ins1_ins10_ins2_U286 ( .A ( ins1_ins10_v3_84_ ) , 
     .B ( ins1_ins10_ins2_z3_28_ ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n550 ) ) ;
-MUX2x1 ins1_ins10_ins2_U285 ( .A ( ins1_ins10_v3_79_ ) , 
+MUXI2x1 ins1_ins10_ins2_U285 ( .A ( ins1_ins10_v3_79_ ) , 
     .B ( ins1_ins10_ins2_z3_27_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n551 ) ) ;
-MUX2x1 ins1_ins10_ins2_U284 ( .A ( ins1_ins10_v3_78_ ) , 
+MUXI2x1 ins1_ins10_ins2_U284 ( .A ( ins1_ins10_v3_78_ ) , 
     .B ( copt_gre_net_63738 ) , .S ( ZINV_907_321 ) , 
     .Y ( ins1_ins10_ins2_n552 ) ) ;
-MUX2x1 ins1_ins10_ins2_U283 ( .A ( ins1_ins10_v3_73_ ) , 
+MUXI2x1 ins1_ins10_ins2_U283 ( .A ( ins1_ins10_v3_73_ ) , 
     .B ( ins1_ins10_ins2_z3_25_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n553 ) ) ;
-MUX2x1 ins1_ins10_ins2_U282 ( .A ( ins1_ins10_v3_72_ ) , 
+MUXI2x1 ins1_ins10_ins2_U282 ( .A ( ins1_ins10_v3_72_ ) , 
     .B ( ins1_ins10_ins2_z3_24_ ) , .S ( HFSNET_5913 ) , 
     .Y ( ins1_ins10_ins2_n554 ) ) ;
-MUX2x1 ins1_ins10_ins2_U281 ( .A ( ins1_ins10_v1_23_ ) , 
+MUXI2x1 ins1_ins10_ins2_U281 ( .A ( ins1_ins10_v1_23_ ) , 
     .B ( ins1_ins10_ins2_z3_23_ ) , .S ( ZINV_105_8 ) , 
     .Y ( ins1_ins10_ins2_n555 ) ) ;
-MUX2x1 ins1_ins10_ins2_U280 ( .A ( ropt_net_64191 ) , 
+MUXI2x1 ins1_ins10_ins2_U280 ( .A ( ropt_net_64191 ) , 
     .B ( ins1_ins10_ins2_z3_22_ ) , .S ( ZINV_105_8 ) , 
     .Y ( ins1_ins10_ins2_n556 ) ) ;
-MUX2x1 ins1_ins10_ins2_U279 ( .A ( ins1_ins10_v1_21_ ) , .B ( ZBUF_323_183 ) , 
+MUXI2x1 ins1_ins10_ins2_U279 ( .A ( ins1_ins10_v1_21_ ) , .B ( ZBUF_323_183 ) , 
     .S ( HFSNET_5909 ) , .Y ( ins1_ins10_ins2_n557 ) ) ;
-MUX2x1 ins1_ins10_ins2_U278 ( .A ( ZBUF_258_96 ) , .B ( ZBUF_12_187 ) , 
+MUXI2x1 ins1_ins10_ins2_U278 ( .A ( ZBUF_258_96 ) , .B ( ZBUF_12_187 ) , 
     .S ( HFSNET_5909 ) , .Y ( ins1_ins10_ins2_n558 ) ) ;
-MUX2x1 ins1_ins10_ins2_U277 ( .A ( ins1_ins10_v1_19_ ) , 
+MUXI2x1 ins1_ins10_ins2_U277 ( .A ( ins1_ins10_v1_19_ ) , 
     .B ( ins1_ins10_ins2_z3_19_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n559 ) ) ;
-MUX2x1 ins1_ins10_ins2_U276 ( .A ( gre_d_BUF_410_498 ) , 
+MUXI2x1 ins1_ins10_ins2_U276 ( .A ( gre_d_BUF_410_498 ) , 
     .B ( gre_d_BUF_13_384 ) , .S ( ZBUF_1744_27 ) , 
     .Y ( ins1_ins10_ins2_n560 ) ) ;
-MUX2x1 ins1_ins10_ins2_U275 ( .A ( ins1_ins10_v1_17_ ) , 
+MUXI2x1 ins1_ins10_ins2_U275 ( .A ( ins1_ins10_v1_17_ ) , 
     .B ( ins1_ins10_ins2_z3_17_ ) , .S ( HFSNET_5909 ) , 
     .Y ( ins1_ins10_ins2_n561 ) ) ;
-MUX2x1 ins1_ins10_ins2_U274 ( .A ( copt_gre_net_63685 ) , 
+MUXI2x1 ins1_ins10_ins2_U274 ( .A ( copt_gre_net_63685 ) , 
     .B ( ins1_ins10_ins2_z3_16_ ) , .S ( ZINV_253_215 ) , 
     .Y ( ins1_ins10_ins2_n562 ) ) ;
-MUX2x1 ins1_ins10_ins2_U273 ( .A ( copt_gre_net_63390 ) , 
+MUXI2x1 ins1_ins10_ins2_U273 ( .A ( copt_gre_net_63390 ) , 
     .B ( ins1_ins10_ins2_z3_15_ ) , .S ( ZBUF_1744_27 ) , 
     .Y ( ins1_ins10_ins2_n563 ) ) ;
-MUX2x1 ins1_ins10_ins2_U272 ( .A ( copt_net_62357 ) , 
+MUXI2x1 ins1_ins10_ins2_U272 ( .A ( copt_net_62357 ) , 
     .B ( ins1_ins10_ins2_z3_14_ ) , .S ( ZINV_253_215 ) , 
     .Y ( ins1_ins10_ins2_n564 ) ) ;
 AND3x1 ctmTdsLR_1_112243 ( .A ( copt_net_57240 ) , .B ( tmp_net47919 ) , 
     .C ( tmp_net32158 ) , .Y ( ins1_n1629 ) ) ;
-MUX2x1 ins1_ins10_ins2_U270 ( .A ( copt_net_62850 ) , .B ( copt_net_62939 ) , 
+MUXI2x1 ins1_ins10_ins2_U270 ( .A ( copt_net_62850 ) , .B ( copt_net_62939 ) , 
     .S ( ZINV_253_215 ) , .Y ( ins1_ins10_ins2_n566 ) ) ;
-MUX2x1 ins1_ins10_ins2_U269 ( .A ( ins1_ins10_v1_11_ ) , 
+MUXI2x1 ins1_ins10_ins2_U269 ( .A ( ins1_ins10_v1_11_ ) , 
     .B ( ins1_ins10_ins2_z3_11_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n567 ) ) ;
-MUX2x1 ins1_ins10_ins2_U268 ( .A ( copt_net_63061 ) , 
+MUXI2x1 ins1_ins10_ins2_U268 ( .A ( copt_net_63061 ) , 
     .B ( copt_gre_net_63681 ) , .S ( ZINV_738_215 ) , 
     .Y ( ins1_ins10_ins2_n568 ) ) ;
-MUX2x1 ins1_ins10_ins2_U267 ( .A ( ins1_ins10_v1_9_ ) , 
+MUXI2x1 ins1_ins10_ins2_U267 ( .A ( ins1_ins10_v1_9_ ) , 
     .B ( ins1_ins10_ins2_z3_9_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n569 ) ) ;
-MUX2x1 ins1_ins10_ins2_U266 ( .A ( copt_gre_net_63655 ) , 
+MUXI2x1 ins1_ins10_ins2_U266 ( .A ( copt_gre_net_63655 ) , 
     .B ( copt_net_62989 ) , .S ( ZINV_738_215 ) , 
     .Y ( ins1_ins10_ins2_n570 ) ) ;
-MUX2x1 ins1_ins10_ins2_U265 ( .A ( ins1_ins10_v1_7_ ) , 
+MUXI2x1 ins1_ins10_ins2_U265 ( .A ( ins1_ins10_v1_7_ ) , 
     .B ( ins1_ins10_ins2_z3_7_ ) , .S ( ZBUF_1744_27 ) , 
     .Y ( ins1_ins10_ins2_n571 ) ) ;
-MUX2x1 ins1_ins10_ins2_U264 ( .A ( ins1_ins10_v1_6_ ) , 
+MUXI2x1 ins1_ins10_ins2_U264 ( .A ( ins1_ins10_v1_6_ ) , 
     .B ( ins1_ins10_ins2_z3_6_ ) , .S ( ZBUF_922_27 ) , 
     .Y ( ins1_ins10_ins2_n572 ) ) ;
-MUX2x1 ins1_ins10_ins2_U263 ( .A ( ins1_ins10_v1_5_ ) , 
+MUXI2x1 ins1_ins10_ins2_U263 ( .A ( ins1_ins10_v1_5_ ) , 
     .B ( ins1_ins10_ins2_z3_5_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n573 ) ) ;
-MUX2x1 ins1_ins10_ins2_U262 ( .A ( ZBUF_5_171 ) , 
+MUXI2x1 ins1_ins10_ins2_U262 ( .A ( ZBUF_5_171 ) , 
     .B ( ins1_ins10_ins2_z3_4_ ) , .S ( ZBUF_922_27 ) , 
     .Y ( ins1_ins10_ins2_n574 ) ) ;
-MUX2x1 ins1_ins10_ins2_U261 ( .A ( ins1_ins10_v1_3_ ) , 
+MUXI2x1 ins1_ins10_ins2_U261 ( .A ( ins1_ins10_v1_3_ ) , 
     .B ( ins1_ins10_ins2_z3_3_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n575 ) ) ;
-MUX2x1 ins1_ins10_ins2_U260 ( .A ( ins1_ins10_v1_2_ ) , 
+MUXI2x1 ins1_ins10_ins2_U260 ( .A ( ins1_ins10_v1_2_ ) , 
     .B ( ins1_ins10_ins2_z3_2_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n576 ) ) ;
-MUX2x1 ins1_ins10_ins2_U259 ( .A ( ins1_ins10_v1_1_ ) , 
+MUXI2x1 ins1_ins10_ins2_U259 ( .A ( ins1_ins10_v1_1_ ) , 
     .B ( ins1_ins10_ins2_z3_1_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n577 ) ) ;
-MUX2x1 ins1_ins10_ins2_U258 ( .A ( ins1_ins10_v1_0_ ) , 
+MUXI2x1 ins1_ins10_ins2_U258 ( .A ( ins1_ins10_v1_0_ ) , 
     .B ( ins1_ins10_ins2_z3_0_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n578 ) ) ;
 OAI21x1 ins1_ins10_ins2_U257 ( .A ( ropt_net_64265 ) , 
@@ -108431,7 +108431,7 @@ NAND2x1 ins1_ins10_ins2_U210 ( .A ( ZINV_991_225 ) ,
     .B ( ins1_ins10_ins2_i_33_ ) , .Y ( ins1_ins10_ins2_n781 ) ) ;
 NAND2x1 ins1_ins10_ins2_U209 ( .A ( ZBUF_287_247 ) , 
     .B ( ins1_ins10_ins2_z2_0_ ) , .Y ( ins1_ins10_ins2_n780 ) ) ;
-MUX2x1 ctmTdsLR_1_79524 ( .A ( HFSNET_1048 ) , .B ( ins1_ins11_ins3_V_103_ ) , 
+MUXI2x1 ctmTdsLR_1_79524 ( .A ( HFSNET_1048 ) , .B ( ins1_ins11_ins3_V_103_ ) , 
     .S ( ins1_ins11_ins3_ins2_t_102_ ) , .Y ( tmp_net29101 ) ) ;
 NAND2x1 ins1_ins10_ins2_U207 ( .A ( ins1_ins10_ins2_z2_2_ ) , 
     .B ( copt_gre_net_63922 ) , .Y ( ins1_ins10_ins2_n778 ) ) ;
@@ -110479,7 +110479,7 @@ INVx1 RBINV_4326 ( .A ( ins1_ins10_ins3_a50_n8 ) , .Y ( net_aps_4326 ) ) ;
 NAND2x1 ctmTdsLR_5_38974 ( .A ( tmp_net21664 ) , .B ( tmp_net21665 ) , 
     .Y ( ins1_ins11_ins5_n939 ) ) ;
 INVx1 RBINV_4328 ( .A ( ins1_ins10_v3_83_ ) , .Y ( net_aps_4328 ) ) ;
-MUX2x1 ctmTdsLR_2_100946 ( .A ( tmp_net21116 ) , .B ( tmp_net16924 ) , 
+MUXI2x1 ctmTdsLR_2_100946 ( .A ( tmp_net21116 ) , .B ( tmp_net16924 ) , 
     .S ( ins1_ins10_ins2_ins1_w141_0_ ) , .Y ( copt_net_53312 ) ) ;
 OAI31x1 ctmTdsLR_1_80542 ( .A ( HFSNET_5320 ) , .B ( net_aps_8413 ) , 
     .C ( ins1_ins11_ins5_z3_177_ ) , .D ( ZINV_1596_249 ) , 
@@ -110529,7 +110529,7 @@ INVx1 RBINV_4356 ( .A ( ins1_ins10_ins3_a60_n8 ) , .Y ( net_aps_4356 ) ) ;
 OR2x1 ctmTdsLR_1_79528 ( .A ( net_aps_3712 ) , .B ( HFSNET_2895 ) , 
     .Y ( tmp_net45929 ) ) ;
 INVx1 RBINV_4358 ( .A ( ins1_ins10_v3_113_ ) , .Y ( net_aps_4358 ) ) ;
-MUX2x1 ctmTdsLR_3_100947 ( .A ( HFSNET_3594 ) , .B ( tmp_net16924 ) , 
+MUXI2x1 ctmTdsLR_3_100947 ( .A ( HFSNET_3594 ) , .B ( tmp_net16924 ) , 
     .S ( ins1_ins10_ins2_ins1_w141_1_ ) , .Y ( copt_net_53313 ) ) ;
 BUFx1 ZBUF_17_inst_102537 ( .A ( x2_32_ ) , .Y ( ZBUF_17_135 ) ) ;
 BUFx1 gre_d_BUF_36_inst_123739 ( .A ( ins1_ins10_ins2_ins1_w533_0_ ) , 
@@ -110832,7 +110832,7 @@ OAI31x1 ctmTdsLR_1_120524 ( .A ( net_aps_6726 ) , .B ( HFSNET_5549 ) ,
 NOR2x1 ins1_ins10_ins2_ins1_a28_U6 ( .A ( HFSNET_2073 ) , 
     .B ( ropt_net_65192 ) , .Y ( ins1_ins10_ins2_ins1_a28_n1 ) ) ;
 INVx1 RBINV_4428 ( .A ( ins1_ins10_ins3_a84_n8 ) , .Y ( net_aps_4428 ) ) ;
-MUX2x1 ctmTdsLR_1_119936 ( .A ( tmp_net60659 ) , 
+MUXI2x1 ctmTdsLR_1_119936 ( .A ( tmp_net60659 ) , 
     .B ( ins1_ins11_ins5_ins1_a314_n3 ) , .S ( HFSNET_3422 ) , 
     .Y ( copt_net_52128 ) ) ;
 NOR3x1 ctmTdsLR_2_79093 ( .A ( ins1_ins10_ins2_ins1_w233_0_ ) , 
@@ -110958,7 +110958,7 @@ AOI221x1 ctmTdsLR_2_59443 ( .A ( ins1_ins11_v1_43_ ) , .B ( HFSNET_6830 ) ,
     .Y ( ins1_ins11_ins3_n1319 ) ) ;
 OAI31x1 ctmTdsLR_1_83479 ( .A ( ZBUF_534_24 ) , .B ( net_aps_1912 ) , 
     .C ( ins1_ins10_ins1_R_51_ ) , .D ( ZBUF_943_15 ) , .Y ( tmp_net47749 ) ) ;
-MUX2x1 ctmTdsLR_2_99141 ( .A ( tmp_net29132 ) , .B ( copt_net_52417 ) , 
+MUXI2x1 ctmTdsLR_2_99141 ( .A ( tmp_net29132 ) , .B ( copt_net_52417 ) , 
     .S ( HFSNET_3510 ) , .Y ( copt_net_52418 ) ) ;
 INVx1 ctmTdsLR_1_32751 ( .A ( ins1_ins11_ins5_z_89_ ) , .Y ( tmp_net17659 ) ) ;
 OAI21x1 ctmTdsLR_2_35784 ( .A ( ins1_y3c_22_ ) , .B ( HFSNET_6141 ) , 
@@ -111025,7 +111025,7 @@ INVx1 ctmTdsLR_3_111813 ( .A ( ins1_ins10_ins1_ins2_t_90_ ) ,
     .Y ( ZINV_109_271 ) ) ;
 NAND2x1 ctmTdsLR_2_63702 ( .A ( HFSNET_6783 ) , 
     .B ( ins1_ins11_ins3_U_132_ ) , .Y ( tmp_net35737 ) ) ;
-MUX2x1 ctmTdsLR_4_111814 ( .A ( ZINV_109_271 ) , 
+MUXI2x1 ctmTdsLR_4_111814 ( .A ( ZINV_109_271 ) , 
     .B ( ins1_ins10_ins1_ins2_label_90__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_91_ ) , .Y ( tmp_net22166 ) ) ;
 AOI22x1 ctmTdsLR_4_64400 ( .A ( HFSNET_6247 ) , 
@@ -111097,7 +111097,7 @@ AOI221x1 ctmTdsLR_3_64609 ( .A ( HFSNET_6233 ) , .B ( ZBUF_27_230 ) ,
     .E ( tmp_net36325 ) , .Y ( ins1_ins11_ins3_n904 ) ) ;
 OAI21x1 ctmTdsLR_4_32754 ( .A ( ins1_ins11_ins5_ins2_aa_44__aa_n8 ) , 
     .B ( net_aps_9040 ) , .C ( tmp_net17661 ) , .Y ( ins1_ins11_ins5_n980 ) ) ;
-MUX2x1 ctmTdsLR_1_115727 ( .A ( gre_INV_47_363 ) , .B ( copt_net_58771 ) , 
+MUXI2x1 ctmTdsLR_1_115727 ( .A ( gre_INV_47_363 ) , .B ( copt_net_58771 ) , 
     .S ( ZINV_1404_246 ) , .Y ( ins1_ins10_ins1_n451 ) ) ;
 INVx1 RBINV_4483 ( .A ( ins1_ins10_ins4_aa_22__aa_n8 ) , .Y ( net_aps_4483 ) ) ;
 INVx1 RBINV_4484 ( .A ( ins1_ins10_ins4_aa_22__aa_n2 ) , .Y ( net_aps_4484 ) ) ;
@@ -111307,7 +111307,7 @@ AND2x1 ctmTdsLR_3_83481 ( .A ( tmp_net47750 ) , .B ( tmp_net47749 ) ,
 NOR4x1 ctmTdsLR_2_64402 ( .A ( ins1_ins10_ins1_ins2_label_142__s1_m1_n4 ) , 
     .B ( tmp_net22731 ) , .C ( tmp_net36190 ) , .D ( tmp_net19907 ) , 
     .Y ( tmp_net36191 ) ) ;
-MUX2x1 ctmTdsLR_2_79096 ( .A ( HFSNET_2427 ) , .B ( tmp_net45711 ) , 
+MUXI2x1 ctmTdsLR_2_79096 ( .A ( HFSNET_2427 ) , .B ( tmp_net45711 ) , 
     .S ( ins1_ins11_ins5_ins1_a524_n3 ) , .Y ( tmp_net45712 ) ) ;
 OAI21x1 ctmTdsLR_1_83482 ( .A ( HFSNET_2851 ) , .B ( HFSNET_2130 ) , 
     .C ( ins1_ins10_ins2_ins1_a544_n8 ) , .Y ( tmp_net47751 ) ) ;
@@ -111339,7 +111339,7 @@ AND2x1 ctmTdsLR_1_64263 ( .A ( HFSNET_6276 ) , .B ( ins1_ins10_ins1_V_129_ ) ,
     .Y ( tmp_net36095 ) ) ;
 NOR2x1 ctmTdsLR_3_81044 ( .A ( net_aps_6499 ) , .B ( HFSNET_3819 ) , 
     .Y ( tmp_net46589 ) ) ;
-MUX2x1 ctmTdsLR_1_79530 ( .A ( ins1_ins11_ins3_V_167_ ) , .B ( HFSNET_1083 ) , 
+MUXI2x1 ctmTdsLR_1_79530 ( .A ( ins1_ins11_ins3_V_167_ ) , .B ( HFSNET_1083 ) , 
     .S ( ZINV_183_318 ) , .Y ( tmp_net20068 ) ) ;
 AOI21x1 ctmTdsLR_4_81045 ( .A ( HFSNET_3819 ) , .B ( net_aps_6499 ) , 
     .C ( gre_INV_122_367 ) , .Y ( tmp_net46590 ) ) ;
@@ -111433,7 +111433,7 @@ BUFx2 ZBUF_572_inst_95619 ( .A ( ins1_ins11_ins4_z3_165_ ) ,
 INVx1 ctmTdsLR_1_27240 ( .A ( ins1_ins11_ins4_z_114_ ) , .Y ( tmp_net14820 ) ) ;
 OR2x1 ctmTdsLR_1_59444 ( .A ( gre_INV_723_516 ) , .B ( ropt_net_64159 ) , 
     .Y ( tmp_net32949 ) ) ;
-MUX2x1 ctmTdsLR_1_84186 ( .A ( x2_54_ ) , .B ( gre_d_BUF_769_568 ) , 
+MUXI2x1 ctmTdsLR_1_84186 ( .A ( x2_54_ ) , .B ( gre_d_BUF_769_568 ) , 
     .S ( ZBUF_978_280 ) , .Y ( HFSNET_4232 ) ) ;
 NOR3x1 ctmTdsLR_3_76409 ( .A ( ins1_ins11_ins4_ins1_w353_0_ ) , 
     .B ( tmp_net43980 ) , .C ( ins1_ins11_ins4_ins1_w353_1_ ) , 
@@ -112587,7 +112587,7 @@ AOI222x1 ctmTdsLR_1_118350 ( .A ( HFSNET_5678 ) ,
     .D ( ZINV_2250_257 ) , .E ( ins1_ins10_ins1_ins7_label_84__m_n5 ) , 
     .F ( HFSNET_5675 ) , .Y ( ins1_ins10_ins1_U2_85_ ) ) ;
 INVx4 ctmTdsLR_1_78019 ( .A ( tmp_net45072 ) , .Y ( HFSNET_6679 ) ) ;
-MUX2x1 ctmTdsLR_1_87222 ( .A ( ins1_ins11_ins5_z_90_ ) , 
+MUXI2x1 ctmTdsLR_1_87222 ( .A ( ins1_ins11_ins5_z_90_ ) , 
     .B ( ins1_ins11_ins5_z_91_ ) , .S ( net_aps_9051 ) , .Y ( tmp_net49967 ) ) ;
 NAND2x1 ctmTdsLR_2_63959 ( .A ( HFSNET_4948 ) , .B ( gre_d_BUF_335_497 ) , 
     .Y ( tmp_net35899 ) ) ;
@@ -113409,7 +113409,7 @@ XNOR2x1 ins1_ins10_ins2_ins1_a244_U7 ( .A ( HFSNET_1529 ) ,
     .Y ( ins1_ins10_ins2_ins1_a244_n8 ) ) ;
 AND2x1 ctmTdsLR_2_62217 ( .A ( ins1_ins10_ins2_ins1_a656_n9 ) , 
     .B ( tmp_net34771 ) , .Y ( tmp_net13244 ) ) ;
-MUX2x1 ctmTdsLR_1_98575 ( .A ( ins1_ins11_v2_20_ ) , 
+MUXI2x1 ctmTdsLR_1_98575 ( .A ( ins1_ins11_v2_20_ ) , 
     .B ( ins1_ins11_ins4_z3_20_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1105 ) ) ;
 INVx1 RBINV_5001 ( .A ( ins1_ins11_ins1_aa_85__aa_m1_n8 ) , 
@@ -113693,7 +113693,7 @@ NAND4x1 ctmTdsLR_5_38987 ( .A ( tmp_net21674 ) ,
     .Y ( ins1_ins11_ins5_n937 ) ) ;
 XOR2x1 ctmTdsLR_1_38385 ( .A ( ins1_ins10_ins2_z1_72_ ) , 
     .B ( ins1_ins10_ins2_z_72_ ) , .Y ( net_aps_4058 ) ) ;
-MUX2x1 ctmTdsLR_1_81062 ( .A ( net_aps_6425 ) , .B ( ZBUF_283_199 ) , 
+MUXI2x1 ctmTdsLR_1_81062 ( .A ( net_aps_6425 ) , .B ( ZBUF_283_199 ) , 
     .S ( ins1_ins11_ins6_a12_n8 ) , .Y ( tmp_net46599 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins1_a266_U9 ( .A ( HFSNET_2787 ) , 
     .B ( ins1_ins10_ins2_ins1_a266_n3 ) , 
@@ -113914,7 +113914,7 @@ OAI22x1 ctmTdsLR_2_71581 ( .A ( ZBUF_82_38 ) , .B ( tmp_net40775 ) ,
 NOR2x1 ctmTdsLR_2_32764 ( .A ( tmp_net17668 ) , .B ( tmp_net15642 ) , 
     .Y ( tmp_net17669 ) ) ;
 INVx1 ctmTdsLR_2_66273 ( .A ( tmp_net20908 ) , .Y ( tmp_net37417 ) ) ;
-MUX2x1 ctmTdsLR_3_66274 ( .A ( tmp_net37419 ) , .B ( HFSNET_3835 ) , 
+MUXI2x1 ctmTdsLR_3_66274 ( .A ( tmp_net37419 ) , .B ( HFSNET_3835 ) , 
     .S ( HFSNET_4104 ) , .Y ( tmp_net37420 ) ) ;
 BUFx2 ZBUF_433_inst_95608 ( .A ( ins1_ins10_ins1_U_133_ ) , 
     .Y ( ZBUF_433_129 ) ) ;
@@ -113943,7 +113943,7 @@ NAND2x1 ctmTdsLR_6_58486 ( .A ( HFSNET_6247 ) ,
 OAI22x1 ctmTdsLR_1_34761 ( .A ( ins1_ins11_ins3_ins2_label_90__s1_m1_n8 ) , 
     .B ( net_aps_5565 ) , .C ( ins1_ins11_ins3_V_91_ ) , .D ( HFSNET_3175 ) , 
     .Y ( tmp_net18951 ) ) ;
-MUX2x1 ctmTdsLR_1_98577 ( .A ( y2_3_ ) , .B ( y6_3_ ) , .S ( ZBUF_1238_218 ) , 
+MUXI2x1 ctmTdsLR_1_98577 ( .A ( y2_3_ ) , .B ( y6_3_ ) , .S ( ZBUF_1238_218 ) , 
     .Y ( n1863 ) ) ;
 NOR3x1 ctmTdsLR_1_116736 ( .A ( ZBUF_336_192 ) , .B ( tmp_net59164 ) , 
     .C ( ins1_ins11_v4_88_ ) , .Y ( copt_net_52148 ) ) ;
@@ -113998,7 +113998,7 @@ AOI22x1 ctmTdsLR_3_56173 ( .A ( gre_d_BUF_146_416 ) , .B ( ins1_x3b_175_ ) ,
 INVx3 RBINV_5108 ( .A ( tmp_net34260 ) , .Y ( net_aps_5108 ) ) ;
 NAND2x1 ctmTdsLR_3_67125 ( .A ( tmp_net37989 ) , .B ( tmp_net37990 ) , 
     .Y ( tmp_net37991 ) ) ;
-MUX2x1 ctmTdsLR_2_110845 ( .A ( copt_net_61569 ) , 
+MUXI2x1 ctmTdsLR_2_110845 ( .A ( copt_net_61569 ) , 
     .B ( ins1_ins10_ins2_z_184_ ) , .S ( HFSNET_4735 ) , 
     .Y ( ins1_ins10_ins2_n12 ) ) ;
 AND3x1 ctmTdsLR_1_84209 ( .A ( ZBUF_1873_223 ) , .B ( ZBUF_1220_604 ) , 
@@ -114021,7 +114021,7 @@ OR3x1 ins1_ins10_ins2_ins1_m292_U5 ( .A ( net_aps_2811 ) ,
     .Y ( ins1_ins10_ins2_ins1_m292_n2 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins1_m292_U4 ( .A ( ins1_ins10_ins2_z3_59_ ) , 
     .B ( net_aps_2811 ) , .Y ( ins1_ins10_ins2_ins1_m292_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_83506 ( .A ( ins1_ins11_ins5_ins1_w679_0_ ) , 
+MUXI2x1 ctmTdsLR_1_83506 ( .A ( ins1_ins11_ins5_ins1_w679_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w679_1_ ) , .S ( HFSNET_3514 ) , 
     .Y ( tmp_net47764 ) ) ;
 OAI21x1 ctmTdsLR_4_71043 ( .A ( ins1_ins10_ins2_ins1_m498_n6 ) , 
@@ -114080,7 +114080,7 @@ NAND2x1 ctmTdsLR_3_72888 ( .A ( tmp_net41645 ) , .B ( tmp_net41646 ) ,
 OAI22x1 ctmTdsLR_2_41905 ( .A ( ins1_ins11_ins3_ins1_label_170__s1_m1_n8 ) , 
     .B ( net_aps_5389 ) , .C ( HFSNET_2998 ) , .D ( ins1_ins11_ins3_S_171_ ) , 
     .Y ( tmp_net23724 ) ) ;
-MUX2x1 ctmTdsLR_1_79547 ( .A ( ins1_ins11_ins3_V_163_ ) , .B ( HFSNET_1081 ) , 
+MUXI2x1 ctmTdsLR_1_79547 ( .A ( ins1_ins11_ins3_V_163_ ) , .B ( HFSNET_1081 ) , 
     .S ( ZINV_163_274 ) , .Y ( tmp_net19010 ) ) ;
 NAND2x1 ctmTdsLR_2_83507 ( .A ( ins1_ins11_ins5_ins1_w677_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w679_0_ ) , .Y ( tmp_net47765 ) ) ;
@@ -114207,7 +114207,7 @@ OAI21x1 ctmTdsLR_2_51167 ( .A ( ins1_ins11_ins5_ins1_m94_n6 ) ,
 INVx1 RBINV_5148 ( .A ( ins1_ins11_ins2_aa_61__aa_m1_n2 ) , 
     .Y ( net_aps_5148 ) ) ;
 INVx1 ctmTdsLR_1_84210 ( .A ( HFSNET_6145 ) , .Y ( tmp_net48095 ) ) ;
-MUX2x1 ctmTdsLR_4_114906 ( .A ( ZINV_122_240 ) , 
+MUXI2x1 ctmTdsLR_4_114906 ( .A ( ZINV_122_240 ) , 
     .B ( ins1_ins10_ins1_ins2_label_92__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_93_ ) , .Y ( tmp_net22168 ) ) ;
 NOR2x1 ins1_ins10_ins2_ins1_a306_U1 ( .A ( ins1_ins10_ins2_ins1_w303_0_ ) , 
@@ -114359,7 +114359,7 @@ NAND2x1 ins1_ins10_ins2_ins1_m318_U6 ( .A ( ins1_ins10_ins2_z3_67_ ) ,
     .B ( net_aps_2807 ) , .Y ( ins1_ins10_ins2_ins1_m318_n6 ) ) ;
 INVx1 ctmTdsLR_1_82907 ( .A ( HFSNET_2264 ) , .Y ( tmp_net47473 ) ) ;
 INVx1 ctmTdsLR_2_82908 ( .A ( ZINV_315_267 ) , .Y ( tmp_net47474 ) ) ;
-MUX2x1 ctmTdsLR_1_75382 ( .A ( ins1_ins10_ins1_V_13_ ) , .B ( tmp_net38943 ) , 
+MUXI2x1 ctmTdsLR_1_75382 ( .A ( ins1_ins10_ins1_V_13_ ) , .B ( tmp_net38943 ) , 
     .S ( ZINV_205_317 ) , .Y ( tmp_net22075 ) ) ;
 AOI22x1 ctmTdsLR_1_69413 ( .A ( ZINV_103_82 ) , .B ( HFSNET_4566 ) , 
     .C ( ins1_ins10_ins1_R_162_ ) , .D ( HFSNET_6734 ) , .Y ( tmp_net39484 ) ) ;
@@ -114574,7 +114574,7 @@ INVx2 HFSINV_23439_20125 ( .A ( ZBUF_32_3 ) , .Y ( HFSNET_6220 ) ) ;
 INVx1 ctmTdsLR_1_83517 ( .A ( net_aps_5532 ) , .Y ( tmp_net47771 ) ) ;
 OR2x1 ctmTdsLR_2_107680 ( .A ( ins1_ins10_ins1_ins2_f_label_148__m_n6 ) , 
     .B ( ZBUF_1356_228 ) , .Y ( copt_net_55401 ) ) ;
-MUX2x1 ctmTdsLR_1_119951 ( .A ( HFSNET_3634 ) , .B ( tmp_net60668 ) , 
+MUXI2x1 ctmTdsLR_1_119951 ( .A ( HFSNET_3634 ) , .B ( tmp_net60668 ) , 
     .S ( ins1_ins11_ins5_ins1_w217_1_ ) , .Y ( copt_net_53669 ) ) ;
 INVx1 ctmTdsLR_2_68557 ( .A ( net_aps_2618 ) , .Y ( tmp_net38937 ) ) ;
 NOR2x1 ctmTdsLR_3_34769 ( .A ( tmp_net18955 ) , .B ( tmp_net18956 ) , 
@@ -114698,7 +114698,7 @@ NOR2x1 ins1_ins10_ins2_ins1_a346_U1 ( .A ( ins1_ins10_ins2_ins1_w343_0_ ) ,
     .B ( ins1_ins10_ins2_ins1_w343_1_ ) , 
     .Y ( ins1_ins10_ins2_ins1_a346_n3 ) ) ;
 INVx2 ctmTdsLR_1_107681 ( .A ( HFSNET_6081 ) , .Y ( HFSNET_6067 ) ) ;
-MUX2x1 ctmTdsLR_3_27754 ( .A ( tmp_net15135 ) , .B ( tmp_net15136 ) , 
+MUXI2x1 ctmTdsLR_3_27754 ( .A ( tmp_net15135 ) , .B ( tmp_net15136 ) , 
     .S ( ins1_ins11_ins4_ins2_aa_58__aa_n8 ) , .Y ( tmp_net15137 ) ) ;
 INVx1 ctmTdsLR_1_65957 ( .A ( HFSNET_6152 ) , .Y ( tmp_net37203 ) ) ;
 NAND2x1 ctmTdsLR_5_67127 ( .A ( HFSNET_6758 ) , .B ( ins1_ins10_ins1_U_15_ ) , 
@@ -114708,7 +114708,7 @@ NOR2x1 ctmTdsLR_2_117323 ( .A ( ZBUF_92_22 ) , .B ( tmp_net59418 ) ,
 INVx1 RBINV_5249 ( .A ( ins1_ins11_ins3_S_32_ ) , .Y ( net_aps_5249 ) ) ;
 INVx1 RBINV_5250 ( .A ( ins1_ins11_ins3_S_33_ ) , .Y ( net_aps_5250 ) ) ;
 INVx1 RBINV_5251 ( .A ( ins1_ins11_ins3_S_34_ ) , .Y ( net_aps_5251 ) ) ;
-MUX2x1 ctmTdsLR_4_110377 ( .A ( HFSNET_2724 ) , 
+MUXI2x1 ctmTdsLR_4_110377 ( .A ( HFSNET_2724 ) , 
     .B ( ins1_ins10_ins1_ins2_label_56__s1_m1_n9 ) , 
     .S ( ins1_ins10_ins1_V_57_ ) , .Y ( tmp_net22127 ) ) ;
 AOI222x1 ins1_ins10_ins2_ins1_m350_U9 ( .A ( HFSNET_5440 ) , 
@@ -114753,7 +114753,7 @@ INVx1 RBINV_5261 ( .A ( ins1_ins11_ins3_S_44_ ) , .Y ( net_aps_5261 ) ) ;
 OAI221x1 ctmTdsLR_3_118359 ( .A ( net_aps_6511 ) , .B ( net_aps_6512 ) , 
     .C ( net_aps_6511 ) , .D ( net_aps_6503 ) , 
     .E ( ins1_ins11_ins6_a59_n4 ) , .Y ( tmp_net59901 ) ) ;
-MUX2x1 ctmTdsLR_1_119367 ( .A ( ins1_ins11_ins8_aa_12__aa_n8 ) , 
+MUXI2x1 ctmTdsLR_1_119367 ( .A ( ins1_ins11_ins8_aa_12__aa_n8 ) , 
     .B ( net_aps_72 ) , .S ( ZINV_917_289 ) , .Y ( tmp_net60367 ) ) ;
 INVx1 RBINV_5262 ( .A ( ins1_ins11_ins3_S_45_ ) , .Y ( net_aps_5262 ) ) ;
 OAI21x1 ctmTdsLR_2_65958 ( .A ( ropt_net_65076 ) , .B ( HFSNET_6154 ) , 
@@ -115598,7 +115598,7 @@ XNOR2x1 ctmTdsLR_1_99153 ( .A ( copt_net_52072 ) , .B ( tmp_net47174 ) ,
     .Y ( ins1_ins11_ins4_ins1_a854_n9 ) ) ;
 NAND2x1 ctmTdsLR_5_101667 ( .A ( HFSNET_4839 ) , .B ( ins1_x3c_147_ ) , 
     .Y ( copt_net_53701 ) ) ;
-MUX2x1 ctmTdsLR_2_100041 ( .A ( net_aps_1287 ) , .B ( ins1_ins10_v1_93_ ) , 
+MUXI2x1 ctmTdsLR_2_100041 ( .A ( net_aps_1287 ) , .B ( ins1_ins10_v1_93_ ) , 
     .S ( ins1_ins10_ins3_a51_n8 ) , .Y ( copt_net_52864 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins1_a436_U9 ( .A ( ins1_ins10_ins2_ins1_a436_n3 ) , 
     .B ( HFSNET_2829 ) , .Y ( ins1_ins10_ins2_ins1_a436_n4 ) ) ;
@@ -116870,7 +116870,7 @@ AND3x1 ins1_ins10_ins2_ins1_a564_U10 ( .A ( net_aps_3503 ) ,
 NAND2x1 ins1_ins10_ins2_ins1_a564_U9 ( .A ( ins1_ins10_ins2_ins1_a564_n3 ) , 
     .B ( HFSNET_2855 ) , .Y ( ins1_ins10_ins2_ins1_a564_n4 ) ) ;
 INVx1 RBINV_5777 ( .A ( ins1_ins11_ins3_R_40_ ) , .Y ( net_aps_5777 ) ) ;
-MUX2x1 ctmTdsLR_1_103704 ( .A ( y6_151_ ) , .B ( y2_151_ ) , 
+MUXI2x1 ctmTdsLR_1_103704 ( .A ( y6_151_ ) , .B ( y2_151_ ) , 
     .S ( ZBUF_57_50 ) , .Y ( n1821 ) ) ;
 INVx1 RBINV_5778 ( .A ( ins1_ins11_ins3_R_42_ ) , .Y ( net_aps_5778 ) ) ;
 INVx1 ctmTdsLR_1_50065 ( .A ( ins1_ins11_ins5_ins1_w15_1_ ) , 
@@ -117620,7 +117620,7 @@ NAND2x1 ctmTdsLR_1_50707 ( .A ( net_aps_8247 ) , .B ( net_aps_8248 ) ,
     .Y ( tmp_net27287 ) ) ;
 OR2x1 ctmTdsLR_1_121026 ( .A ( ins1_ins11_ins4_ins1_w377_1_ ) , 
     .B ( ins1_ins11_ins4_ins1_w379_0_ ) , .Y ( tmp_net58967 ) ) ;
-MUX2x1 ctmTdsLR_2_66653 ( .A ( net_aps_5294 ) , 
+MUXI2x1 ctmTdsLR_2_66653 ( .A ( net_aps_5294 ) , 
     .B ( ins1_ins11_ins3_ins1_t_76_ ) , 
     .S ( ins1_ins11_ins3_ins1_label_76__s1_m1_n8 ) , .Y ( tmp_net37679 ) ) ;
 NAND2x1 ctmTdsLR_3_51460 ( .A ( HFSNET_4813 ) , .B ( ropt_net_64871 ) , 
@@ -117892,7 +117892,7 @@ NAND2x1 ins1_ins10_ins2_ins1_m652_U6 ( .A ( ins1_ins10_ins2_z3_135_ ) ,
 INVx1 ctmTdsLR_1_55831 ( .A ( ins1_ins10_ins2_z_61_ ) , .Y ( tmp_net30591 ) ) ;
 OAI21x1 ctmTdsLR_3_53662 ( .A ( tmp_net28218 ) , .B ( tmp_net29174 ) , 
     .C ( tmp_net29175 ) , .Y ( tmp_net29176 ) ) ;
-MUX2x1 ctmTdsLR_1_84234 ( .A ( ins1_ins11_v5_27_ ) , .B ( net_aps_10766 ) , 
+MUXI2x1 ctmTdsLR_1_84234 ( .A ( ins1_ins11_v5_27_ ) , .B ( net_aps_10766 ) , 
     .S ( net_aps_10100 ) , .Y ( tmp_net27812 ) ) ;
 NOR2x1 ctmTdsLR_2_34804 ( .A ( ins1_ins11_ins3_ins2_label_120__s1_m1_n8 ) , 
     .B ( net_aps_5520 ) , .Y ( tmp_net18980 ) ) ;
@@ -118025,7 +118025,7 @@ NOR4x1 ctmTdsLR_1_29658 ( .A ( k_66_ ) , .B ( k_63_ ) , .C ( k_64_ ) ,
     .D ( k_65_ ) , .Y ( tmp_net16408 ) ) ;
 OR2x1 ctmTdsLR_1_92306 ( .A ( tmp_net20846 ) , .B ( tmp_net20847 ) , 
     .Y ( net_aps_7786 ) ) ;
-MUX2x1 ctmTdsLR_4_100990 ( .A ( copt_net_52512 ) , .B ( HFSNET_3399 ) , 
+MUXI2x1 ctmTdsLR_4_100990 ( .A ( copt_net_52512 ) , .B ( HFSNET_3399 ) , 
     .S ( ZINV_241_288 ) , .Y ( copt_net_53334 ) ) ;
 NOR2x1 ctmTdsLR_3_34811 ( .A ( tmp_net18983 ) , .B ( tmp_net18984 ) , 
     .Y ( ins1_ins11_ins3_V1_124_ ) ) ;
@@ -118500,7 +118500,7 @@ OR3x1 ins1_ins10_ins2_ins1_m702_U7 ( .A ( net_aps_2769 ) ,
     .Y ( ins1_ins10_ins2_ins1_m702_n2 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins1_m702_U6 ( .A ( ins1_ins10_ins2_z3_143_ ) , 
     .B ( net_aps_2769 ) , .Y ( ins1_ins10_ins2_ins1_m702_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_107759 ( .A ( ZBUF_216_180 ) , 
+MUXI2x1 ctmTdsLR_1_107759 ( .A ( ZBUF_216_180 ) , 
     .B ( ins1_ins10_ins1_U2_70_ ) , .S ( ZBUF_246_6 ) , 
     .Y ( ins1_ins10_ins1_n527 ) ) ;
 INVx1 HFSINV_226_17028 ( .A ( ins1_ins11_ins3_ins2_t_24_ ) , 
@@ -119814,7 +119814,7 @@ AOI222x1 ctmTdsLR_1_118891 ( .A ( ZBUF_764_239 ) ,
 OR2x1 ctmTdsLR_1_117337 ( .A ( ins1_ins10_ins2_ins1_m578_n6 ) , 
     .B ( HFSNET_5232 ) , .Y ( tmp_net16209 ) ) ;
 INVx1 ctmTdsLR_3_36831 ( .A ( HFSNET_6152 ) , .Y ( tmp_net20358 ) ) ;
-MUX2x1 ctmTdsLR_3_32786 ( .A ( tmp_net17683 ) , .B ( tmp_net17684 ) , 
+MUXI2x1 ctmTdsLR_3_32786 ( .A ( tmp_net17683 ) , .B ( tmp_net17684 ) , 
     .S ( ins1_ins11_ins4_ins2_aa_17__aa_n8 ) , .Y ( tmp_net17685 ) ) ;
 NAND2x1 ctmTdsLR_4_36832 ( .A ( ins1_ins11_ins10_aa_28__aa_m1_n10 ) , 
     .B ( tmp_net20358 ) , .Y ( tmp_net20360 ) ) ;
@@ -120166,7 +120166,7 @@ OR3x1 ins1_ins10_ins2_ins1_m840_U7 ( .A ( net_aps_2756 ) ,
 NAND2x1 ins1_ins10_ins2_ins1_m840_U6 ( .A ( ZBUF_467_233 ) , 
     .B ( net_aps_2756 ) , .Y ( ins1_ins10_ins2_ins1_m840_n6 ) ) ;
 INVx2 RBINV_6459 ( .A ( ins1_ins11_v4_145_ ) , .Y ( net_aps_6459 ) ) ;
-MUX2x1 ctmTdsLR_2_83550 ( .A ( HFSNET_3288 ) , .B ( tmp_net47787 ) , 
+MUXI2x1 ctmTdsLR_2_83550 ( .A ( HFSNET_3288 ) , .B ( tmp_net47787 ) , 
     .S ( gre_BUF_79_356 ) , .Y ( tmp_net17415 ) ) ;
 INVx3 RBINV_6461 ( .A ( ZBUF_107_161 ) , .Y ( net_aps_6461 ) ) ;
 INVx1 RBINV_6462 ( .A ( ZBUF_373_220 ) , .Y ( net_aps_6462 ) ) ;
@@ -120320,7 +120320,7 @@ OAI31x1 ctmTdsLR_2_118379 ( .A ( HFSNET_5749 ) , .B ( net_aps_1598 ) ,
     .C ( ins1_ins10_ins1_U_157_ ) , .D ( ZINV_1155_237 ) , 
     .Y ( tmp_net59908 ) ) ;
 INVx1 RBINV_6496 ( .A ( ZBUF_330_134 ) , .Y ( net_aps_6496 ) ) ;
-MUX2x1 ctmTdsLR_1_105232 ( .A ( x2_61_ ) , .B ( ZBUF_276_284 ) , 
+MUXI2x1 ctmTdsLR_1_105232 ( .A ( x2_61_ ) , .B ( ZBUF_276_284 ) , 
     .S ( ZBUF_978_280 ) , .Y ( n1999 ) ) ;
 INVx1 RBINV_6498 ( .A ( ins1_ins11_v4_106_ ) , .Y ( net_aps_6498 ) ) ;
 BUFx2 ZBUF_388_inst_102677 ( .A ( x6_178_ ) , .Y ( ZBUF_388_230 ) ) ;
@@ -120808,7 +120808,7 @@ OAI21x1 ctmTdsLR_3_105728 ( .A ( ins1_ins10_ins1_ins2_f_label_24__m_n6 ) ,
     .B ( HFSNET_6480 ) , .C ( HFSNET_6563 ) , .Y ( copt_net_54935 ) ) ;
 OAI21x1 ctmTdsLR_3_119626 ( .A ( ins1_ins10_ins1_ins2_f_label_82__m_n6 ) , 
     .B ( HFSNET_6497 ) , .C ( HFSNET_6553 ) , .Y ( tmp_net60499 ) ) ;
-MUX2x1 ctmTdsLR_1_28556 ( .A ( tmp_net15689 ) , .B ( tmp_net15690 ) , 
+MUXI2x1 ctmTdsLR_1_28556 ( .A ( tmp_net15689 ) , .B ( tmp_net15690 ) , 
     .S ( ropt_net_65250 ) , .Y ( ins1_ins11_ins7_aa_11__aa_n8 ) ) ;
 XNOR2x1 ctmTdsLR_2_28557 ( .A ( ZBUF_581_228 ) , .B ( tmp_net14692 ) , 
     .Y ( tmp_net15689 ) ) ;
@@ -120833,7 +120833,7 @@ INVx1 RBINV_6619 ( .A ( ins1_ins11_ins4_z_123_ ) , .Y ( net_aps_6619 ) ) ;
 NAND2x1 ctmTdsLR_3_38432 ( .A ( net_aps_8155 ) , .B ( net_aps_8156 ) , 
     .Y ( tmp_net21316 ) ) ;
 INVx1 RBINV_6620 ( .A ( ins1_ins11_ins4_z_121_ ) , .Y ( net_aps_6620 ) ) ;
-MUX2x1 ctmTdsLR_1_28559 ( .A ( tmp_net15691 ) , .B ( tmp_net15692 ) , 
+MUXI2x1 ctmTdsLR_1_28559 ( .A ( tmp_net15691 ) , .B ( tmp_net15692 ) , 
     .S ( ZBUF_343_50 ) , .Y ( ins1_ins11_ins8_aa_58__aa_n8 ) ) ;
 INVx1 RBINV_6621 ( .A ( ins1_ins11_ins4_z_119_ ) , .Y ( net_aps_6621 ) ) ;
 INVx1 RBINV_6622 ( .A ( ins1_ins11_ins4_z_117_ ) , .Y ( net_aps_6622 ) ) ;
@@ -120912,7 +120912,7 @@ INVx1 RBINV_6639 ( .A ( ins1_ins11_ins4_z_83_ ) , .Y ( net_aps_6639 ) ) ;
 XNOR2x1 ins1_ins10_ins2_ins1_a914_U7 ( .A ( ins1_ins10_ins2_ins1_w909_0_ ) , 
     .B ( HFSNET_1642 ) , .Y ( ins1_ins10_ins2_ins1_a914_n8 ) ) ;
 INVx1 RBINV_6640 ( .A ( ins1_ins11_ins4_z_81_ ) , .Y ( net_aps_6640 ) ) ;
-MUX2x1 ctmTdsLR_2_116411 ( .A ( tmp_net36821 ) , .B ( tmp_net47551 ) , 
+MUXI2x1 ctmTdsLR_2_116411 ( .A ( tmp_net36821 ) , .B ( tmp_net47551 ) , 
     .S ( ins1_ins11_ins5_ins1_w813_0_ ) , .Y ( tmp_net59021 ) ) ;
 INVx1 RBINV_6641 ( .A ( copt_net_61336 ) , .Y ( net_aps_6641 ) ) ;
 INVx1 RBINV_6642 ( .A ( ins1_ins11_ins4_z_77_ ) , .Y ( net_aps_6642 ) ) ;
@@ -121699,7 +121699,7 @@ XNOR2x1 ins1_ins10_ins2_ins2_aa_6__aa_U7 ( .A ( ins1_ins10_ins2_z1_12_ ) ,
     .B ( ropt_net_64953 ) , .Y ( ins1_ins10_ins2_ins2_aa_6__aa_n9 ) ) ;
 INVx1 HFSINV_201_15678 ( .A ( ins1_ins11_ins4_ins1_w31_0_ ) , 
     .Y ( HFSNET_1777 ) ) ;
-MUX2x1 ctmTdsLR_1_28565 ( .A ( tmp_net15695 ) , .B ( tmp_net15696 ) , 
+MUXI2x1 ctmTdsLR_1_28565 ( .A ( tmp_net15695 ) , .B ( tmp_net15696 ) , 
     .S ( ZINV_469_50 ) , .Y ( ins1_ins11_ins7_aa_6__aa_n8 ) ) ;
 AOI22x1 ctmTdsLR_3_48183 ( .A ( tmp_net25694 ) , .B ( HFSNET_5252 ) , 
     .C ( tmp_net41310 ) , .D ( HFSNET_5254 ) , 
@@ -121907,7 +121907,7 @@ INVx1 RBINV_6867 ( .A ( ins1_ins11_ins4_ins1_w67_1_ ) , .Y ( net_aps_6867 ) ) ;
 XNOR2x1 ins1_ins10_ins2_ins2_aa_14__aa_U7 ( .A ( ins1_ins10_ins2_z1_28_ ) , 
     .B ( ins1_ins10_ins2_z_28_ ) , .Y ( ins1_ins10_ins2_ins2_aa_14__aa_n8 ) ) ;
 INVx1 ctmTdsLR_3_23564 ( .A ( ins1_ins11_ins3_U_149_ ) , .Y ( tmp_net12319 ) ) ;
-MUX2x1 ctmTdsLR_1_114925 ( .A ( ins1_ins11_ins3_V_125_ ) , 
+MUXI2x1 ctmTdsLR_1_114925 ( .A ( ins1_ins11_ins3_V_125_ ) , 
     .B ( HFSNET_1060 ) , .S ( HFSNET_3080 ) , .Y ( tmp_net18984 ) ) ;
 INVx1 RBINV_6869 ( .A ( ins1_ins11_ins4_ins1_a68_n2 ) , .Y ( net_aps_6869 ) ) ;
 INVx1 RBINV_6870 ( .A ( ins1_ins11_ins4_z1_12_ ) , .Y ( net_aps_6870 ) ) ;
@@ -122035,7 +122035,7 @@ OAI21x1 ctmTdsLR_3_40653 ( .A ( ins1_ins11_ins3_ins1_label_142__s1_m1_n8 ) ,
     .B ( net_aps_5361 ) , .C ( tmp_net22869 ) , .Y ( tmp_net22871 ) ) ;
 XNOR2x1 ctmTdsLR_2_119390 ( .A ( HFSNET_3923 ) , .B ( x6_74_ ) , 
     .Y ( tmp_net60379 ) ) ;
-MUX2x1 ctmTdsLR_1_37494 ( .A ( net_aps_1224 ) , .B ( ins1_ins10_ins3_w0_1_ ) , 
+MUXI2x1 ctmTdsLR_1_37494 ( .A ( net_aps_1224 ) , .B ( ins1_ins10_ins3_w0_1_ ) , 
     .S ( ins1_ins10_ins3_a37_n8 ) , .Y ( tmp_net13303 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins2_aa_20__aa_U9 ( 
     .A ( ins1_ins10_ins2_ins2_aa_20__aa_n3 ) , .B ( net_aps_2714 ) , 
@@ -122558,7 +122558,7 @@ AOI22x1 ins1_ins10_ins2_ins2_aa_41__aa_U6 ( .A ( ins1_ins10_ins2_z_82_ ) ,
     .B ( ins1_ins10_ins2_z1_82_ ) , .C ( net_aps_3341 ) , 
     .D ( ins1_ins10_ins2_z_83_ ) , .Y ( ins1_ins10_ins2_ins2_aa_41__aa_n1 ) ) ;
 INVx1 ctmTdsLR_2_119394 ( .A ( net_aps_10238 ) , .Y ( tmp_net60381 ) ) ;
-MUX2x1 ctmTdsLR_1_107828 ( .A ( ZBUF_173_284 ) , .B ( copt_gre_net_63605 ) , 
+MUXI2x1 ctmTdsLR_1_107828 ( .A ( ZBUF_173_284 ) , .B ( copt_gre_net_63605 ) , 
     .S ( gre_d_BUF_1080_511 ) , .Y ( ins1_ins10_ins1_n543 ) ) ;
 INVx2 HFSINV_222_17099 ( .A ( ins1_ins11_ins4_ins1_w181_1_ ) , 
     .Y ( HFSNET_3198 ) ) ;
@@ -122704,7 +122704,7 @@ INVx2 HFSINV_156_17104 ( .A ( ins1_ins11_ins4_ins1_w201_1_ ) ,
     .Y ( HFSNET_3203 ) ) ;
 NAND2x1 ctmTdsLR_2_114927 ( .A ( HFSNET_3136 ) , 
     .B ( ins1_ins11_ins3_ins2_label_34__s1_m1_n3 ) , .Y ( copt_net_58426 ) ) ;
-MUX2x1 ctmTdsLR_2_115776 ( .A ( ins1_ins10_v2_47_ ) , 
+MUXI2x1 ctmTdsLR_2_115776 ( .A ( ins1_ins10_v2_47_ ) , 
     .B ( ins1_ins10_ins2_z_47_ ) , .S ( ZBUF_12_71 ) , 
     .Y ( ins1_ins10_ins2_n149 ) ) ;
 INVx1 ctmTdsLR_1_80065 ( .A ( net_aps_3085 ) , .Y ( tmp_net46193 ) ) ;
@@ -122757,7 +122757,7 @@ NOR2x1 ins1_ins10_ins2_ins2_aa_49__aa_U1 ( .A ( ins1_ins10_ins2_z1_98_ ) ,
     .B ( ins1_ins10_ins2_z1_99_ ) , .Y ( ins1_ins10_ins2_ins2_aa_49__aa_n3 ) ) ;
 NOR2x2 ctmTdsLR_3_25778 ( .A ( tmp_net13792 ) , .B ( tmp_net13793 ) , 
     .Y ( ins1_ins10_ins2_ins1_w783_1_ ) ) ;
-MUX2x1 ctmTdsLR_1_25779 ( .A ( HFSNET_2186 ) , 
+MUXI2x1 ctmTdsLR_1_25779 ( .A ( HFSNET_2186 ) , 
     .B ( ins1_ins10_ins2_ins1_w799_1_ ) , 
     .S ( ins1_ins10_ins2_ins1_a804_n9 ) , .Y ( tmp_net13794 ) ) ;
 NOR2x1 ctmTdsLR_1_119395 ( .A ( tmp_net60382 ) , .B ( tmp_net60383 ) , 
@@ -123355,7 +123355,7 @@ INVx1 ctmTdsLR_2_120146 ( .A ( ins1_ins11_ins3_n295 ) , .Y ( tmp_net60771 ) ) ;
 OAI22x1 ctmTdsLR_1_24570 ( .A ( tmp_net14796 ) , .B ( net_aps_3318 ) , 
     .C ( net_aps_2695 ) , .D ( ins1_ins10_ins2_z1_79_ ) , 
     .Y ( tmp_net12980 ) ) ;
-MUX2x1 ctmTdsLR_1_27322 ( .A ( tmp_net14872 ) , .B ( tmp_net14873 ) , 
+MUXI2x1 ctmTdsLR_1_27322 ( .A ( tmp_net14872 ) , .B ( tmp_net14873 ) , 
     .S ( ZBUF_2_254 ) , .Y ( ins1_ins11_ins7_aa_58__aa_n8 ) ) ;
 NAND2x1 ctmTdsLR_2_66478 ( .A ( HFSNET_4946 ) , .B ( y6_87_ ) , 
     .Y ( tmp_net37562 ) ) ;
@@ -123385,7 +123385,7 @@ BUFx2 ZBUF_2_inst_95647 ( .A ( x2_140_ ) , .Y ( ZBUF_2_136 ) ) ;
 NAND2x1 ctmTdsLR_3_116060 ( .A ( tmp_net27531 ) , .B ( tmp_net27530 ) , 
     .Y ( copt_net_58895 ) ) ;
 INVx1 ctmTdsLR_2_92904 ( .A ( net_aps_6593 ) , .Y ( tmp_net50666 ) ) ;
-MUX2x1 ctmTdsLR_1_27325 ( .A ( tmp_net14874 ) , .B ( tmp_net14875 ) , 
+MUXI2x1 ctmTdsLR_1_27325 ( .A ( tmp_net14874 ) , .B ( tmp_net14875 ) , 
     .S ( ZBUF_182_624 ) , .Y ( ins1_ins11_ins8_aa_60__aa_n8 ) ) ;
 INVx1 ctmTdsLR_1_24067 ( .A ( ins1_ins10_ins2_ins1_w491_0_ ) , 
     .Y ( tmp_net12632 ) ) ;
@@ -123492,7 +123492,7 @@ OAI22x1 ctmTdsLR_2_25805 ( .A ( tmp_net20199 ) , .B ( HFSNET_2214 ) ,
     .C ( HFSNET_2939 ) , .D ( ins1_ins10_ins2_ins1_w927_1_ ) , 
     .Y ( tmp_net13816 ) ) ;
 BUFx2 ZBUF_371_inst_95652 ( .A ( ins1_ins11_v4_82_ ) , .Y ( ZBUF_371_136 ) ) ;
-MUX2x1 ctmTdsLR_1_27328 ( .A ( tmp_net14876 ) , .B ( tmp_net14877 ) , 
+MUXI2x1 ctmTdsLR_1_27328 ( .A ( tmp_net14876 ) , .B ( tmp_net14877 ) , 
     .S ( gre_BUF_1134_369 ) , .Y ( ins1_ins11_ins7_aa_9__aa_n8 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins2_aa_79__aa_U10 ( 
     .A ( ins1_ins10_ins2_ins2_aa_79__aa_n3 ) , .B ( net_aps_2655 ) , 
@@ -123531,7 +123531,7 @@ XNOR2x1 ins1_ins10_ins2_ins2_aa_80__aa_U7 ( .A ( ins1_ins10_ins2_z1_160_ ) ,
     .B ( ins1_ins10_ins2_z_160_ ) , .Y ( ins1_ins10_ins2_ins2_aa_80__aa_n8 ) ) ;
 NAND2x1 ctmTdsLR_4_40673 ( .A ( tmp_net22885 ) , .B ( tmp_net22884 ) , 
     .Y ( tmp_net22886 ) ) ;
-MUX2x1 ctmTdsLR_1_27331 ( .A ( tmp_net14878 ) , .B ( tmp_net14879 ) , 
+MUXI2x1 ctmTdsLR_1_27331 ( .A ( tmp_net14878 ) , .B ( tmp_net14879 ) , 
     .S ( gre_BUF_1134_369 ) , .Y ( ins1_ins11_ins7_aa_10__aa_n8 ) ) ;
 INVx2 HFSINV_167_17136 ( .A ( ins1_ins11_ins4_ins1_w337_1_ ) , 
     .Y ( HFSNET_3235 ) ) ;
@@ -123548,7 +123548,7 @@ AOI21x1 ins1_ins10_ins2_ins2_aa_81__aa_U12 (
 NOR2x1 ctmTdsLR_2_74772 ( .A ( tmp_net42936 ) , .B ( tmp_net42938 ) , 
     .Y ( tmp_net42939 ) ) ;
 INVx1 ctmTdsLR_2_120659 ( .A ( y6_99_ ) , .Y ( tmp_net60946 ) ) ;
-MUX2x1 ctmTdsLR_1_32198 ( .A ( HFSNET_3493 ) , .B ( tmp_net12723 ) , 
+MUXI2x1 ctmTdsLR_1_32198 ( .A ( HFSNET_3493 ) , .B ( tmp_net12723 ) , 
     .S ( ins1_ins11_ins5_ins1_w603_1_ ) , .Y ( tmp_net11547 ) ) ;
 INVx2 HFSINV_171_17138 ( .A ( ins1_ins11_ins4_ins1_w341_1_ ) , 
     .Y ( HFSNET_3237 ) ) ;
@@ -123593,7 +123593,7 @@ NAND2x1 ctmTdsLR_3_25813 ( .A ( ins1_ins10_ins3_a1_n8 ) ,
     .B ( ins1_ins10_ins3_a1_n4 ) , .Y ( tmp_net13823 ) ) ;
 AOI21x1 ctmTdsLR_4_25814 ( .A ( tmp_net13821 ) , .B ( tmp_net13822 ) , 
     .C ( tmp_net13823 ) , .Y ( ins1_ins10_ins3_w1_1_ ) ) ;
-MUX2x1 ctmTdsLR_1_27334 ( .A ( tmp_net14880 ) , .B ( tmp_net14881 ) , 
+MUXI2x1 ctmTdsLR_1_27334 ( .A ( tmp_net14880 ) , .B ( tmp_net14881 ) , 
     .S ( ZBUF_978_280 ) , .Y ( ins1_ins11_ins7_aa_27__aa_n8 ) ) ;
 NAND2x1 ins1_ins10_ins2_ins2_aa_83__aa_U9 ( 
     .A ( ins1_ins10_ins2_ins2_aa_83__aa_n3 ) , .B ( net_aps_2651 ) , 
@@ -124008,7 +124008,7 @@ NOR2x1 ctmTdsLR_3_94058 ( .A ( tmp_net51412 ) , .B ( tmp_net51413 ) ,
     .Y ( tmp_net51415 ) ) ;
 NAND2x1 ctmTdsLR_1_82396 ( .A ( tmp_net16258 ) , .B ( tmp_net20235 ) , 
     .Y ( tmp_net47205 ) ) ;
-MUX2x1 ctmTdsLR_2_28608 ( .A ( tmp_net15723 ) , .B ( tmp_net15724 ) , 
+MUXI2x1 ctmTdsLR_2_28608 ( .A ( tmp_net15723 ) , .B ( tmp_net15724 ) , 
     .S ( ZBUF_978_280 ) , .Y ( tmp_net15725 ) ) ;
 OAI31x1 ctmTdsLR_1_82955 ( .A ( net_aps_5701 ) , .B ( ZBUF_283_24 ) , 
     .C ( ins1_ins11_ins3_U_3_ ) , .D ( ZBUF_621_25 ) , .Y ( tmp_net28612 ) ) ;
@@ -124123,7 +124123,7 @@ OAI221x1 ctmTdsLR_1_41968 ( .A ( tmp_net23768 ) , .B ( ins1_ins11_v5_111_ ) ,
     .C ( net_aps_8187 ) , .D ( ins1_ins11_ins9_aa_55__aa_m1_n8 ) , 
     .E ( tmp_net23769 ) , .Y ( ins1_ins11_ins9_aa_55__aa_m1_n10 ) ) ;
 INVx1 RBINV_7310 ( .A ( ins1_ins11_ins4_ins1_w443_1_ ) , .Y ( net_aps_7310 ) ) ;
-MUX2x1 ctmTdsLR_2_28612 ( .A ( tmp_net15726 ) , .B ( tmp_net15727 ) , 
+MUXI2x1 ctmTdsLR_2_28612 ( .A ( tmp_net15726 ) , .B ( tmp_net15727 ) , 
     .S ( HFSNET_5006 ) , .Y ( tmp_net15728 ) ) ;
 NAND2x1 ctmTdsLR_3_25821 ( .A ( ZINV_629_267 ) , .B ( ZINV_575_506 ) , 
     .Y ( tmp_net13828 ) ) ;
@@ -124223,7 +124223,7 @@ NOR2x1 ctmTdsLR_1_119651 ( .A ( HFSNET_3319 ) ,
     .B ( ins1_ins11_ins4_ins1_w707_1_ ) , .Y ( tmp_net60513 ) ) ;
 NOR2x1 ins1_ins10_ins3_a8_U1 ( .A ( ZBUF_436_2 ) , .B ( ZBUF_232_166 ) , 
     .Y ( ins1_ins10_ins3_a8_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_119652 ( .A ( HFSNET_2324 ) , 
+MUXI2x1 ctmTdsLR_2_119652 ( .A ( HFSNET_2324 ) , 
     .B ( ins1_ins11_ins4_ins1_w709_1_ ) , 
     .S ( ins1_ins11_ins4_ins1_a714_n9 ) , .Y ( tmp_net60514 ) ) ;
 NOR2x1 ctmTdsLR_1_40682 ( .A ( ins1_ins11_ins3_ins2_f_label_168__m_n6 ) , 
@@ -124280,7 +124280,7 @@ NAND2x1 ins1_ins10_ins3_a11_U9 ( .A ( ins1_ins10_ins3_a11_n3 ) ,
 AOI31x1 ctmTdsLR_2_84273 ( .A ( tmp_net32424 ) , 
     .B ( ins1_ins11_ins10_aa_82__aa_m1_n8 ) , .C ( tmp_net48128 ) , 
     .D ( tmp_net32425 ) , .Y ( tmp_net32426 ) ) ;
-MUX2x1 ctmTdsLR_1_114936 ( .A ( y2_90_ ) , .B ( ropt_net_64555 ) , 
+MUXI2x1 ctmTdsLR_1_114936 ( .A ( y2_90_ ) , .B ( ropt_net_64555 ) , 
     .S ( HFSNET_5001 ) , .Y ( n1909 ) ) ;
 INVx2 HFSINV_154_17167 ( .A ( ins1_ins11_ins4_ins1_w471_1_ ) , 
     .Y ( HFSNET_3266 ) ) ;
@@ -124313,7 +124313,7 @@ INVx1 HFSINV_182_15692 ( .A ( ins1_ins11_ins4_ins1_w477_1_ ) ,
     .Y ( HFSNET_1791 ) ) ;
 NOR2x1 ins1_ins10_ins3_a12_U1 ( .A ( ZBUF_115_2 ) , 
     .B ( ins1_ins10_v1_179_ ) , .Y ( ins1_ins10_ins3_a12_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_23590 ( .A ( tmp_net12330 ) , .B ( tmp_net12331 ) , 
+MUXI2x1 ctmTdsLR_3_23590 ( .A ( tmp_net12330 ) , .B ( tmp_net12331 ) , 
     .S ( ZBUF_786_68 ) , .Y ( tmp_net12332 ) ) ;
 INVx3 ctmTdsLR_4_23591 ( .A ( tmp_net12332 ) , .Y ( ZBUF_83_2 ) ) ;
 AND3x1 ins1_ins10_ins3_a13_U10 ( .A ( ins1_ins10_ins3_a13_n8 ) , 
@@ -124353,7 +124353,7 @@ NAND2x1 ctmTdsLR_1_39043 ( .A ( ZBUF_563_27 ) ,
 OAI21x1 ctmTdsLR_2_46681 ( .A ( ins1_ins11_ins4_ins1_m200_n6 ) , 
     .B ( ZINV_1631_257 ) , .C ( HFSNET_5197 ) , .Y ( tmp_net24981 ) ) ;
 INVx1 ctmTdsLR_2_30679 ( .A ( tmp_net15646 ) , .Y ( tmp_net16432 ) ) ;
-MUX2x1 ctmTdsLR_1_109693 ( .A ( copt_net_56190 ) , .B ( copt_net_56192 ) , 
+MUXI2x1 ctmTdsLR_1_109693 ( .A ( copt_net_56190 ) , .B ( copt_net_56192 ) , 
     .S ( ZBUF_1060_326 ) , .Y ( tmp_net16323 ) ) ;
 AOI21x1 ctmTdsLR_1_51179 ( .A ( tmp_net11449 ) , 
     .B ( ins1_ins11_ins4_ins1_a696_n8 ) , .C ( tmp_net11451 ) , 
@@ -124718,9 +124718,9 @@ NOR3x1 ctmTdsLR_1_84277 ( .A ( tmp_net20892 ) , .B ( tmp_net27951 ) ,
     .C ( tmp_net20893 ) , .Y ( tmp_net48131 ) ) ;
 NOR2x1 ins1_ins10_ins3_a29_U1 ( .A ( gre_d_BUF_601_452 ) , 
     .B ( gre_d_BUF_317_460 ) , .Y ( ins1_ins10_ins3_a29_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_109694 ( .A ( ZINV_1147_262 ) , .B ( tmp_net49270 ) , 
+MUXI2x1 ctmTdsLR_2_109694 ( .A ( ZINV_1147_262 ) , .B ( tmp_net49270 ) , 
     .S ( y6_126_ ) , .Y ( copt_net_56190 ) ) ;
-MUX2x1 ctmTdsLR_3_109695 ( .A ( ZINV_1147_262 ) , .B ( tmp_net49270 ) , 
+MUXI2x1 ctmTdsLR_3_109695 ( .A ( ZINV_1147_262 ) , .B ( tmp_net49270 ) , 
     .S ( copt_net_56191 ) , .Y ( copt_net_56192 ) ) ;
 AOI21x1 ctmTdsLR_1_81119 ( .A ( net_aps_1801 ) , .B ( net_aps_2531 ) , 
     .C ( net_aps_1799 ) , .Y ( tmp_net46623 ) ) ;
@@ -125005,7 +125005,7 @@ NOR2x1 ctmTdsLR_3_84279 ( .A ( tmp_net48131 ) , .B ( tmp_net48132 ) ,
     .Y ( net_aps_10769 ) ) ;
 NOR2x1 ins1_ins10_ins3_a41_U1 ( .A ( ZBUF_386_200 ) , .B ( ZBUF_122_161 ) , 
     .Y ( ins1_ins10_ins3_a41_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_104768 ( .A ( ins1_ins11_v2_139_ ) , 
+MUXI2x1 ctmTdsLR_1_104768 ( .A ( ins1_ins11_v2_139_ ) , 
     .B ( ins1_ins11_ins4_z3_139_ ) , .S ( HFSNET_5966 ) , 
     .Y ( ins1_ins11_ins4_n1224 ) ) ;
 INVx2 ctmTdsLR_1_104769 ( .A ( n2122 ) , .Y ( HFSNET_3880 ) ) ;
@@ -125127,7 +125127,7 @@ NOR2x1 ins1_ins10_ins3_a46_U1 ( .A ( ZBUF_489_2 ) ,
 AOI21x1 ins1_ins10_ins3_a47_U12 ( .A ( ZBUF_540_280 ) , .B ( ZBUF_436_90 ) , 
     .C ( ins1_ins10_ins3_a47_n10 ) , .Y ( ins1_ins10_v3_70_ ) ) ;
 INVx1 ctmTdsLR_4_109696 ( .A ( y6_126_ ) , .Y ( copt_net_56191 ) ) ;
-MUX2x1 ctmTdsLR_2_117355 ( .A ( net_aps_1339 ) , .B ( ZBUF_316_105 ) , 
+MUXI2x1 ctmTdsLR_2_117355 ( .A ( net_aps_1339 ) , .B ( ZBUF_316_105 ) , 
     .S ( ins1_ins10_ins3_a27_n8 ) , .Y ( tmp_net59432 ) ) ;
 OAI31x1 ctmTdsLR_1_80603 ( .A ( HFSNET_5098 ) , .B ( net_aps_8416 ) , 
     .C ( ins1_ins11_ins5_z3_171_ ) , .D ( ZBUF_1111_40 ) , 
@@ -125363,13 +125363,13 @@ NOR2x1 ins1_ins10_ins3_a56_U1 ( .A ( ZBUF_232_166 ) , .B ( ZBUF_436_2 ) ,
     .Y ( ins1_ins10_ins3_a56_n3 ) ) ;
 NAND2x1 ctmTdsLR_2_110885 ( .A ( ins1_ins11_ins3_ins2_t_82_ ) , 
     .B ( tmp_net14782 ) , .Y ( copt_net_56684 ) ) ;
-MUX2x1 ctmTdsLR_1_106546 ( .A ( x2_53_ ) , .B ( ropt_net_64178 ) , 
+MUXI2x1 ctmTdsLR_1_106546 ( .A ( x2_53_ ) , .B ( ropt_net_64178 ) , 
     .S ( ZBUF_1067_64 ) , .Y ( n2007 ) ) ;
 AND2x1 ctmTdsLR_1_113665 ( .A ( copt_net_57796 ) , .B ( copt_net_57797 ) , 
     .Y ( ins1_ins11_ins5_ins1_w509_0_ ) ) ;
 AOI21x1 ctmTdsLR_2_81714 ( .A ( net_aps_9800 ) , .B ( net_aps_6480 ) , 
     .C ( net_aps_6479 ) , .Y ( tmp_net46872 ) ) ;
-MUX2x1 ctmTdsLR_1_116750 ( .A ( x2_145_ ) , .B ( gre_d_BUF_351_496 ) , 
+MUXI2x1 ctmTdsLR_1_116750 ( .A ( x2_145_ ) , .B ( gre_d_BUF_351_496 ) , 
     .S ( HFSNET_4995 ) , .Y ( HFSNET_3867 ) ) ;
 AND3x1 ctmTdsLR_1_115289 ( .A ( tmp_net35536 ) , .B ( copt_net_58595 ) , 
     .C ( tmp_net35535 ) , .Y ( ins1_ins10_ins1_n637 ) ) ;
@@ -125785,7 +125785,7 @@ NOR2x1 ins1_ins10_ins3_a74_U1 ( .A ( ZBUF_152_2 ) , .B ( ZBUF_149_174 ) ,
 INVx1 ctmTdsLR_4_118917 ( .A ( ZBUF_818_298 ) , .Y ( tmp_net60162 ) ) ;
 NAND2x1 ctmTdsLR_4_75738 ( .A ( HFSNET_6280 ) , 
     .B ( ins1_ins10_ins1_R_147_ ) , .Y ( tmp_net43584 ) ) ;
-MUX2x1 ctmTdsLR_1_112721 ( .A ( ins1_ins10_v2_40_ ) , 
+MUXI2x1 ctmTdsLR_1_112721 ( .A ( ins1_ins10_v2_40_ ) , 
     .B ( ins1_ins10_ins2_z_40_ ) , .S ( ZINV_405_226 ) , 
     .Y ( ins1_ins10_ins2_n156 ) ) ;
 NAND2x1 ins1_ins10_ins3_a75_U9 ( .A ( net_aps_1254 ) , 
@@ -126105,7 +126105,7 @@ INVx1 ctmTdsLR_2_117017 ( .A ( ins1_ins10_ins5_aa_89__aa_n8 ) ,
 OAI221x1 ctmTdsLR_1_117018 ( .A ( HFSNET_4008 ) , .B ( net_aps_99 ) , 
     .C ( ZBUF_316_118 ) , .D ( HFSNET_4009 ) , .E ( tmp_net59274 ) , 
     .Y ( tmp_net51285 ) ) ;
-MUX2x1 ctmTdsLR_1_31808 ( .A ( ZINV_292_497 ) , 
+MUXI2x1 ctmTdsLR_1_31808 ( .A ( ZINV_292_497 ) , 
     .B ( ins1_ins10_ins3_w10_1_ ) , .S ( ins1_ins10_ins3_a76_n8 ) , 
     .Y ( tmp_net17128 ) ) ;
 XNOR2x1 ins1_ins10_ins4_aa_0__aa_U7 ( .A ( ZBUF_466_67 ) , 
@@ -126322,7 +126322,7 @@ NAND2x1 ctmTdsLR_5_60686 ( .A ( tmp_net33754 ) , .B ( tmp_net33755 ) ,
     .Y ( ins1_ins10_n208 ) ) ;
 OAI21x1 ctmTdsLR_3_60849 ( .A ( ins1_ins10_ins4_aa_57__aa_n8 ) , 
     .B ( HFSNET_3851 ) , .C ( tmp_net33861 ) , .Y ( tmp_net33862 ) ) ;
-MUX2x1 ctmTdsLR_1_99174 ( .A ( x2_164_ ) , .B ( x6_164_ ) , 
+MUXI2x1 ctmTdsLR_1_99174 ( .A ( x2_164_ ) , .B ( x6_164_ ) , 
     .S ( HFSNET_4997 ) , .Y ( n2054 ) ) ;
 INVx4 ctmTdsLR_1_107829 ( .A ( HFSNET_5816 ) , .Y ( HFSNET_5815 ) ) ;
 BUFx1 copt_h_inst_121709 ( .A ( copt_net_61444 ) , .Y ( copt_net_61445 ) ) ;
@@ -126336,7 +126336,7 @@ INVx1 ctmTdsLR_1_29672 ( .A ( ins1_ins10_ins2_ins1_w819_0_ ) ,
     .Y ( tmp_net16419 ) ) ;
 NOR2x2 ctmTdsLR_3_31810 ( .A ( tmp_net17128 ) , .B ( tmp_net17129 ) , 
     .Y ( ZINV_4_117 ) ) ;
-MUX2x1 ctmTdsLR_1_75638 ( .A ( ZINV_102_294 ) , 
+MUXI2x1 ctmTdsLR_1_75638 ( .A ( ZINV_102_294 ) , 
     .B ( ins1_ins10_ins1_ins1_label_184__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_S_185_ ) , .Y ( tmp_net23677 ) ) ;
 AOI221x1 ctmTdsLR_3_59173 ( .A ( ZBUF_1015_17 ) , 
@@ -126416,7 +126416,7 @@ AOI221x1 ctmTdsLR_3_62953 ( .A ( HFSNET_6209 ) ,
     .B ( ins1_ins10_ins1_R_121_ ) , .C ( HFSNET_6747 ) , 
     .D ( ins1_ins10_ins1_S2_121_ ) , .E ( tmp_net35256 ) , 
     .Y ( ins1_ins10_ins1_n716 ) ) ;
-MUX2x1 ctmTdsLR_1_120666 ( .A ( net_aps_54 ) , .B ( HFSNET_4535 ) , 
+MUXI2x1 ctmTdsLR_1_120666 ( .A ( net_aps_54 ) , .B ( HFSNET_4535 ) , 
     .S ( ins1_ins11_ins2_aa_21__aa_m1_n8 ) , .Y ( copt_net_58155 ) ) ;
 AOI21x1 ctmTdsLR_1_120667 ( .A ( tmp_net60950 ) , .B ( ZINV_4215_292 ) , 
     .C ( tmp_net60951 ) , .Y ( ZBUF_179_46 ) ) ;
@@ -126533,7 +126533,7 @@ NOR2x1 ins1_ins10_ins4_aa_17__aa_U1 ( .A ( ZINV_428_186 ) ,
 NAND2x1 ctmTdsLR_4_65965 ( .A ( tmp_net37209 ) , .B ( tmp_net37208 ) , 
     .Y ( tmp_net37210 ) ) ;
 INVx1 ctmTdsLR_1_57114 ( .A ( ins1_ins10_ins2_z_3_ ) , .Y ( tmp_net31425 ) ) ;
-MUX2x1 ctmTdsLR_1_118928 ( .A ( net_aps_4 ) , .B ( HFSNET_4596 ) , 
+MUXI2x1 ctmTdsLR_1_118928 ( .A ( net_aps_4 ) , .B ( HFSNET_4596 ) , 
     .S ( ins1_ins11_ins2_aa_46__aa_m1_n8 ) , .Y ( tmp_net60168 ) ) ;
 OAI21x1 ctmTdsLR_2_118929 ( .A ( HFSNET_4597 ) , .B ( y6_93_ ) , 
     .C ( copt_net_52976 ) , .Y ( tmp_net60169 ) ) ;
@@ -126633,7 +126633,7 @@ INVx1 HFSINV_67_16255 ( .A ( ins1_ins11_ins4_ins1_w887_1_ ) ,
     .Y ( HFSNET_2354 ) ) ;
 XNOR2x1 ins1_ins10_ins4_aa_22__aa_U7 ( .A ( HFSNET_4238 ) , 
     .B ( ins1_ins10_v2_44_ ) , .Y ( ins1_ins10_ins4_aa_22__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_84307 ( .A ( ins1_ins11_ins5_z_99_ ) , .B ( ZBUF_120_10 ) , 
+MUXI2x1 ctmTdsLR_1_84307 ( .A ( ins1_ins11_ins5_z_99_ ) , .B ( ZBUF_120_10 ) , 
     .S ( tmp_net60404 ) , .Y ( tmp_net48149 ) ) ;
 OR2x1 ctmTdsLR_2_115299 ( .A ( HFSNET_6621 ) , 
     .B ( ins1_ins11_ins3_ins2_f_label_34__m_n6 ) , .Y ( copt_net_58600 ) ) ;
@@ -126666,7 +126666,7 @@ AOI22x1 ctmTdsLR_1_119663 ( .A ( tmp_net60518 ) , .B ( HFSNET_6643 ) ,
     .Y ( ins1_ins11_ins3_ins2_t_117_ ) ) ;
 NOR2x2 ctmTdsLR_5_52646 ( .A ( tmp_net44427 ) , .B ( tmp_net44428 ) , 
     .Y ( ins1_ins11_v1_52_ ) ) ;
-MUX2x1 ctmTdsLR_2_69901 ( .A ( tmp_net39792 ) , .B ( ins1_ins10_v3_186_ ) , 
+MUXI2x1 ctmTdsLR_2_69901 ( .A ( tmp_net39792 ) , .B ( ins1_ins10_v3_186_ ) , 
     .S ( HFSNET_4670 ) , .Y ( tmp_net39793 ) ) ;
 NOR2x1 ctmTdsLR_14_74115 ( .A ( tmp_net31905 ) , .B ( tmp_net42491 ) , 
     .Y ( tmp_net42494 ) ) ;
@@ -126800,7 +126800,7 @@ XNOR2x1 ins1_ins10_ins4_aa_29__aa_U7 ( .A ( ZBUF_313_219 ) ,
 INVx1 ctmTdsLR_1_81140 ( .A ( ZBUF_4142_278 ) , .Y ( tmp_net46633 ) ) ;
 NOR3x1 ctmTdsLR_2_56737 ( .A ( tmp_net22784 ) , .B ( tmp_net31187 ) , 
     .C ( tmp_net22783 ) , .Y ( tmp_net31188 ) ) ;
-MUX2x1 ctmTdsLR_1_98599 ( .A ( y2_161_ ) , .B ( ropt_net_64315 ) , 
+MUXI2x1 ctmTdsLR_1_98599 ( .A ( y2_161_ ) , .B ( ropt_net_64315 ) , 
     .S ( ZBUF_362_23 ) , .Y ( n1850 ) ) ;
 OR2x1 ctmTdsLR_1_117365 ( .A ( ins1_ins10_ins2_ins1_m178_n6 ) , 
     .B ( ZBUF_1645_28 ) , .Y ( ZINV_4_316 ) ) ;
@@ -127532,7 +127532,7 @@ AOI222x1 ins1_ins10_ins4_aa_59__aa_U5 ( .A ( HFSNET_4261 ) ,
     .Y ( ins1_ins10_ins4_aa_59__aa_n2 ) ) ;
 INVx1 ctmTdsLR_1_29674 ( .A ( ins1_ins11_ins4_ins1_w889_0_ ) , 
     .Y ( tmp_net16421 ) ) ;
-MUX2x1 ctmTdsLR_1_76592 ( .A ( tmp_net44110 ) , .B ( tmp_net44111 ) , 
+MUXI2x1 ctmTdsLR_1_76592 ( .A ( tmp_net44110 ) , .B ( tmp_net44111 ) , 
     .S ( ZINV_698_50 ) , .Y ( ins1_ins11_ins1_aa_1__aa_m1_n8 ) ) ;
 OAI21x1 ctmTdsLR_2_28641 ( .A ( ins1_ins11_ins4_ins1_m420_n6 ) , 
     .B ( gre_BUF_1419_534 ) , .C ( ZBUF_261_207 ) , .Y ( tmp_net15746 ) ) ;
@@ -127717,7 +127717,7 @@ AOI21x1 ctmTdsLR_1_121113 ( .A ( HFSNET_6701 ) , .B ( ZINV_1009_259 ) ,
     .C ( tmp_net23892 ) , .Y ( ins1_ins11_ins3_ins1_t_17_ ) ) ;
 AND2x1 ctmTdsLR_3_82432 ( .A ( tmp_net47224 ) , .B ( tmp_net47225 ) , 
     .Y ( ins1_ins10_ins1_U2_145_ ) ) ;
-MUX2x1 ctmTdsLR_2_47814 ( .A ( tmp_net25459 ) , .B ( tmp_net25460 ) , 
+MUXI2x1 ctmTdsLR_2_47814 ( .A ( tmp_net25459 ) , .B ( tmp_net25460 ) , 
     .S ( ZBUF_85_23 ) , .Y ( tmp_net25461 ) ) ;
 BUFx1 copt_h_inst_121723 ( .A ( ins1_ins11_ins4_z_83_ ) , 
     .Y ( copt_net_61459 ) ) ;
@@ -127995,7 +127995,7 @@ INVx1 RBINV_8122 ( .A ( ins1_ins11_v5_176_ ) , .Y ( net_aps_8122 ) ) ;
 NOR2x1 ins1_ins10_ins4_aa_78__aa_U1 ( .A ( HFSNET_4284 ) , 
     .B ( HFSNET_3986 ) , .Y ( ins1_ins10_ins4_aa_78__aa_n3 ) ) ;
 BUFx1 ZCTSBUF_33199_96455 ( .A ( ctsctobgt_st1_6 ) , .Y ( ZCTSNET_389 ) ) ;
-MUX2x1 ctmTdsLR_1_108015 ( .A ( ins1_ins10_v2_190_ ) , 
+MUXI2x1 ctmTdsLR_1_108015 ( .A ( ins1_ins10_v2_190_ ) , 
     .B ( ins1_ins10_ins2_z_190_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n6 ) ) ;
 AND2x1 ctmTdsLR_1_78030 ( .A ( tmp_net38940 ) , .B ( tmp_net38941 ) , 
@@ -128052,7 +128052,7 @@ INVx1 RBINV_8136 ( .A ( ins1_ins11_v5_162_ ) , .Y ( net_aps_8136 ) ) ;
 INVx1 RBINV_8137 ( .A ( ins1_ins11_v5_161_ ) , .Y ( net_aps_8137 ) ) ;
 NOR2x1 ins1_ins10_ins4_aa_81__aa_U1 ( .A ( HFSNET_4286 ) , 
     .B ( HFSNET_3988 ) , .Y ( ins1_ins10_ins4_aa_81__aa_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_108016 ( .A ( ins1_ins10_v2_29_ ) , 
+MUXI2x1 ctmTdsLR_1_108016 ( .A ( ins1_ins10_v2_29_ ) , 
     .B ( ins1_ins10_ins2_z_29_ ) , .S ( HFSNET_4731 ) , 
     .Y ( ins1_ins10_ins2_n167 ) ) ;
 AOI22x1 ctmTdsLR_7_78193 ( .A ( tmp_net35890 ) , .B ( tmp_net45172 ) , 
@@ -128204,7 +128204,7 @@ INVx1 RBINV_8173 ( .A ( ins1_ins11_v5_125_ ) , .Y ( net_aps_8173 ) ) ;
 XNOR2x1 ins1_ins10_ins4_aa_89__aa_U7 ( .A ( HFSNET_4314 ) , 
     .B ( ropt_net_65164 ) , .Y ( ins1_ins10_ins4_aa_89__aa_n8 ) ) ;
 INVx1 RBINV_8174 ( .A ( ins1_ins11_v5_124_ ) , .Y ( net_aps_8174 ) ) ;
-MUX2x1 ctmTdsLR_4_119425 ( .A ( net_aps_8294 ) , .B ( ins1_ins11_v5_4_ ) , 
+MUXI2x1 ctmTdsLR_4_119425 ( .A ( net_aps_8294 ) , .B ( ins1_ins11_v5_4_ ) , 
     .S ( ins1_ins11_v7_5_ ) , .Y ( tmp_net46151 ) ) ;
 INVx1 RBINV_8175 ( .A ( ins1_ins11_v5_123_ ) , .Y ( net_aps_8175 ) ) ;
 INVx1 RBINV_8176 ( .A ( ins1_ins11_v5_122_ ) , .Y ( net_aps_8176 ) ) ;
@@ -128314,7 +128314,7 @@ INVx1 RBINV_8201 ( .A ( ins1_ins11_v5_97_ ) , .Y ( net_aps_8201 ) ) ;
 INVx1 RBINV_8202 ( .A ( ins1_ins11_v5_96_ ) , .Y ( net_aps_8202 ) ) ;
 NOR2x1 ins1_ins10_ins4_aa_94__aa_U1 ( .A ( HFSNET_4148 ) , 
     .B ( HFSNET_3882 ) , .Y ( ins1_ins10_ins4_aa_94__aa_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_119427 ( .A ( tmp_net60399 ) , .B ( ins1_ins10_v3_96_ ) , 
+MUXI2x1 ctmTdsLR_2_119427 ( .A ( tmp_net60399 ) , .B ( ins1_ins10_v3_96_ ) , 
     .S ( HFSNET_4529 ) , .Y ( tmp_net60400 ) ) ;
 AOI21x1 ctmTdsLR_3_69906 ( .A ( HFSNET_5974 ) , 
     .B ( ins1_ins11_ins4_z3_185_ ) , .C ( tmp_net39795 ) , 
@@ -128613,7 +128613,7 @@ NOR2x1 ins1_ins10_ins5_aa_12__aa_U1 ( .A ( HFSNET_4656 ) ,
 INVx1 ctmTdsLR_2_48837 ( .A ( HFSNET_6028 ) , .Y ( tmp_net26107 ) ) ;
 NAND2x1 ctmTdsLR_1_35865 ( .A ( ins1_ins11_ins10_aa_48__aa_m1_n4 ) , 
     .B ( ins1_ins11_ins10_aa_48__aa_m1_n8 ) , .Y ( tmp_net19701 ) ) ;
-MUX2x1 ctmTdsLR_4_101748 ( .A ( net_aps_1251 ) , .B ( ZBUF_492_242 ) , 
+MUXI2x1 ctmTdsLR_4_101748 ( .A ( net_aps_1251 ) , .B ( ZBUF_492_242 ) , 
     .S ( ins1_ins10_ins3_a87_n8 ) , .Y ( copt_net_53748 ) ) ;
 NAND2x1 ins1_ins10_ins5_aa_13__aa_U9 ( .A ( ins1_ins10_ins5_aa_13__aa_n3 ) , 
     .B ( net_aps_4250 ) , .Y ( ins1_ins10_ins5_aa_13__aa_n4 ) ) ;
@@ -129046,7 +129046,7 @@ NOR2x1 ins1_ins10_ins5_aa_35__aa_U1 ( .A ( HFSNET_4457 ) ,
     .B ( ropt_net_65043 ) , .Y ( ins1_ins10_ins5_aa_35__aa_n3 ) ) ;
 AOI21x1 ins1_ins10_ins5_aa_36__aa_U12 ( .A ( ins1_ins10_ins5_aa_36__aa_n8 ) , 
     .B ( tmp_net30089 ) , .C ( tmp_net30090 ) , .Y ( ins1_ins10_v6_73_ ) ) ;
-MUX2x1 ctmTdsLR_2_115884 ( .A ( ins1_ins10_v2_78_ ) , 
+MUXI2x1 ctmTdsLR_2_115884 ( .A ( ins1_ins10_v2_78_ ) , 
     .B ( ins1_ins10_ins2_z_78_ ) , .S ( gre_d_BUF_4_439 ) , 
     .Y ( ins1_ins10_ins2_n118 ) ) ;
 AOI21x1 ctmTdsLR_2_60863 ( .A ( gre_BUF_405_529 ) , .B ( ins1_ins10_v2_54_ ) , 
@@ -129780,7 +129780,7 @@ OAI22x1 ctmTdsLR_1_28745 ( .A ( net_aps_1200 ) ,
 XOR2x1 ctmTdsLR_3_76594 ( .A ( x6_2_ ) , .B ( x6_3_ ) , .Y ( tmp_net44111 ) ) ;
 XNOR2x1 ins1_ins10_ins5_aa_70__aa_U7 ( .A ( ZINV_4_222 ) , 
     .B ( ZBUF_722_289 ) , .Y ( ins1_ins10_ins5_aa_70__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_69907 ( .A ( net_aps_313 ) , .B ( ZBUF_276_29 ) , 
+MUXI2x1 ctmTdsLR_1_69907 ( .A ( net_aps_313 ) , .B ( ZBUF_276_29 ) , 
     .S ( ins1_ins11_ins2_aa_85__aa_m1_n8 ) , .Y ( tmp_net39797 ) ) ;
 NOR2x1 ctmTdsLR_2_28746 ( .A ( net_aps_4416 ) , 
     .B ( ins1_ins10_ins3_w12_1_ ) , .Y ( tmp_net15815 ) ) ;
@@ -129930,7 +129930,7 @@ AOI22x1 ctmTdsLR_2_40706 ( .A ( ins1_ins10_ins1_ins1_t_12_ ) ,
     .B ( tmp_net22906 ) , .C ( tmp_net22905 ) , .D ( tmp_net22904 ) , 
     .Y ( tmp_net22907 ) ) ;
 BUFx1 ZBUF_264_inst_45068 ( .A ( ZBUF_1275_250 ) , .Y ( ZBUF_264_289 ) ) ;
-MUX2x1 ctmTdsLR_2_117380 ( .A ( net_aps_1190 ) , .B ( ZBUF_138_128 ) , 
+MUXI2x1 ctmTdsLR_2_117380 ( .A ( net_aps_1190 ) , .B ( ZBUF_138_128 ) , 
     .S ( ins1_ins10_ins3_a13_n8 ) , .Y ( tmp_net59440 ) ) ;
 NOR2x1 ctmTdsLR_3_62101 ( .A ( tmp_net34696 ) , .B ( tmp_net34697 ) , 
     .Y ( tmp_net34698 ) ) ;
@@ -130051,7 +130051,7 @@ OAI21x1 ctmTdsLR_2_27410 ( .A ( HFSNET_5262 ) , .B ( tmp_net14930 ) ,
     .C ( ZBUF_1290_302 ) , .Y ( tmp_net14931 ) ) ;
 INVx1 RBINV_8621 ( .A ( ins1_ins11_ins5_ins1_a98_n2 ) , .Y ( net_aps_8621 ) ) ;
 INVx1 ctmTdsLR_4_40708 ( .A ( net_aps_1360 ) , .Y ( tmp_net22905 ) ) ;
-MUX2x1 ctmTdsLR_1_117382 ( .A ( net_aps_1255 ) , .B ( ZBUF_367_171 ) , 
+MUXI2x1 ctmTdsLR_1_117382 ( .A ( net_aps_1255 ) , .B ( ZBUF_367_171 ) , 
     .S ( ins1_ins10_ins3_a83_n8 ) , .Y ( copt_net_56018 ) ) ;
 BUFx3 ctmTdsLR_1_25899 ( .A ( HFSNET_6709 ) , .Y ( HFSNET_6707 ) ) ;
 NOR2x1 ctmTdsLR_2_119996 ( .A ( ins1_x3b_74_ ) , .B ( HFSNET_6048 ) , 
@@ -130250,7 +130250,7 @@ NAND2x1 ctmTdsLR_4_114961 ( .A ( HFSNET_6740 ) ,
     .B ( ins1_ins10_ins1_R_107_ ) , .Y ( copt_net_58437 ) ) ;
 NAND2x1 ctmTdsLR_5_114962 ( .A ( ZBUF_879_225 ) , 
     .B ( ins1_ins10_ins1_R_105_ ) , .Y ( copt_net_58438 ) ) ;
-MUX2x1 ctmTdsLR_1_101050 ( .A ( copt_net_53362 ) , .B ( tmp_net24881 ) , 
+MUXI2x1 ctmTdsLR_1_101050 ( .A ( copt_net_53362 ) , .B ( tmp_net24881 ) , 
     .S ( copt_net_53363 ) , .Y ( tmp_net25243 ) ) ;
 OAI221x1 ctmTdsLR_3_42004 ( .A ( net_aps_10517 ) , 
     .B ( ins1_ins11_ins10_aa_41__aa_m1_n8 ) , .C ( ins1_ins11_v8_83_ ) , 
@@ -130278,7 +130278,7 @@ INVx2 HFSINV_216_17287 ( .A ( ins1_ins11_ins5_ins1_w139_1_ ) ,
 INVx1 ctmTdsLR_1_64063 ( .A ( ZBUF_534_24 ) , .Y ( tmp_net35972 ) ) ;
 OR2x1 ctmTdsLR_1_28754 ( .A ( net_aps_5767 ) , .B ( ins1_ins11_ins3_R_21_ ) , 
     .Y ( tmp_net15820 ) ) ;
-MUX2x1 ctmTdsLR_2_31821 ( .A ( HFSNET_2934 ) , .B ( tmp_net14593 ) , 
+MUXI2x1 ctmTdsLR_2_31821 ( .A ( HFSNET_2934 ) , .B ( tmp_net14593 ) , 
     .S ( ins1_ins10_ins2_ins1_w903_1_ ) , .Y ( tmp_net13271 ) ) ;
 AOI22x1 ctmTdsLR_2_37540 ( .A ( HFSNET_6553 ) , .B ( tmp_net20746 ) , 
     .C ( HFSNET_6555 ) , .D ( ins1_ins10_ins1_ins2_f_label_34__m_n5 ) , 
@@ -130798,7 +130798,7 @@ OAI221x1 ins1_ins11_U507 ( .A ( HFSNET_6171 ) , .B ( ins1_x3c_135_ ) ,
     .Y ( ins1_ins11_n147 ) ) ;
 AOI21x1 ctmTdsLR_1_82996 ( .A ( HFSNET_3468 ) , .B ( HFSNET_1404 ) , 
     .C ( HFSNET_3470 ) , .Y ( ins1_ins11_ins5_ins1_a474_n7 ) ) ;
-MUX2x1 ctmTdsLR_1_76909 ( .A ( tmp_net44330 ) , .B ( tmp_net44331 ) , 
+MUXI2x1 ctmTdsLR_1_76909 ( .A ( tmp_net44330 ) , .B ( tmp_net44331 ) , 
     .S ( HFSNET_5033 ) , .Y ( ins1_ins11_ins7_aa_2__aa_n8 ) ) ;
 OAI221x1 ins1_ins11_U504 ( .A ( HFSNET_6171 ) , .B ( ins1_x3c_137_ ) , 
     .C ( HFSNET_6174 ) , .D ( ins1_ins11_v9_137_ ) , .E ( HFSNET_6917 ) , 
@@ -131192,7 +131192,7 @@ INVx1 HFSINV_186_16283 ( .A ( ins1_ins11_ins5_ins1_w207_1_ ) ,
 OAI221x1 ins1_ins11_U341 ( .A ( ins1_y3c_77_ ) , .B ( HFSNET_6146 ) , 
     .C ( ins1_ins11_v10_77_ ) , .D ( HFSNET_6145 ) , .E ( HFSNET_6890 ) , 
     .Y ( ins1_ins11_n284 ) ) ;
-MUX2x1 ctmTdsLR_2_83616 ( .A ( HFSNET_3382 ) , .B ( tmp_net47817 ) , 
+MUXI2x1 ctmTdsLR_2_83616 ( .A ( HFSNET_3382 ) , .B ( tmp_net47817 ) , 
     .S ( HFSNET_3383 ) , .Y ( tmp_net24719 ) ) ;
 OAI21x1 ctmTdsLR_3_111853 ( .A ( HFSNET_6507 ) , 
     .B ( ins1_ins10_ins1_ins1_f_label_54__m_n6 ) , .C ( HFSNET_6580 ) , 
@@ -131212,7 +131212,7 @@ OAI221x1 ins1_ins11_U333 ( .A ( ins1_y3c_84_ ) , .B ( HFSNET_6150 ) ,
     .Y ( ins1_ins11_n291 ) ) ;
 BUFx1 copt_gre_h_inst_125414 ( .A ( ropt_net_64665 ) , 
     .Y ( copt_gre_net_63278 ) ) ;
-MUX2x1 ctmTdsLR_1_79886 ( .A ( HFSNET_3351 ) , .B ( tmp_net12648 ) , 
+MUXI2x1 ctmTdsLR_1_79886 ( .A ( HFSNET_3351 ) , .B ( tmp_net12648 ) , 
     .S ( ins1_ins11_ins4_ins1_w87_1_ ) , .Y ( tmp_net11312 ) ) ;
 NAND2x1 ctmTdsLR_5_40743 ( .A ( net_aps_1454 ) , .B ( net_aps_1455 ) , 
     .Y ( tmp_net22932 ) ) ;
@@ -131386,7 +131386,7 @@ OAI221x1 ins1_ins11_U257 ( .A ( HFSNET_6179 ) , .B ( ins1_y3c_152_ ) ,
 OAI221x1 ins1_ins11_U256 ( .A ( HFSNET_6179 ) , .B ( ins1_y3c_153_ ) , 
     .C ( HFSNET_6176 ) , .D ( ins1_ins11_v10_153_ ) , .E ( ropt_net_64362 ) , 
     .Y ( ins1_ins11_n360 ) ) ;
-MUX2x1 ctmTdsLR_3_69315 ( .A ( tmp_net39422 ) , .B ( tmp_net39423 ) , 
+MUXI2x1 ctmTdsLR_3_69315 ( .A ( tmp_net39422 ) , .B ( tmp_net39423 ) , 
     .S ( gre_BUF_1134_369 ) , .Y ( tmp_net39424 ) ) ;
 OAI21x1 ctmTdsLR_3_65974 ( .A ( tmp_net29133 ) , .B ( HFSNET_5588 ) , 
     .C ( HFSNET_5599 ) , .Y ( tmp_net37217 ) ) ;
@@ -132479,7 +132479,7 @@ XNOR2x1 ins1_ins11_ins1_aa_7__aa_m1_U7 ( .A ( x6_14_ ) , .B ( HFSNET_3901 ) ,
     .Y ( ins1_ins11_ins1_aa_7__aa_m1_n8 ) ) ;
 INVx1 HFSINV_103_16292 ( .A ( ins1_ins11_ins5_ins1_w247_1_ ) , 
     .Y ( HFSNET_2391 ) ) ;
-MUX2x1 ctmTdsLR_1_119683 ( .A ( ZINV_204_326 ) , .B ( tmp_net60528 ) , 
+MUXI2x1 ctmTdsLR_1_119683 ( .A ( ZINV_204_326 ) , .B ( tmp_net60528 ) , 
     .S ( ins1_ins11_ins4_ins1_w317_1_ ) , .Y ( tmp_net16884 ) ) ;
 INVx1 RBINV_346 ( .A ( ZBUF_357_96 ) , .Y ( net_aps_346 ) ) ;
 INVx1 HFSINV_60_15359 ( .A ( ins1_ins11_ins5_ins1_w247_0_ ) , 
@@ -132560,7 +132560,7 @@ NOR2x1 ins1_ins11_ins1_aa_10__aa_m1_U1 ( .A ( x6_20_ ) , .B ( x6_21_ ) ,
     .Y ( ins1_ins11_ins1_aa_10__aa_m1_n3 ) ) ;
 OAI21x1 ctmTdsLR_2_117853 ( .A ( ins1_ins11_ins4_ins1_m642_n6 ) , 
     .B ( ZBUF_518_289 ) , .C ( HFSNET_5207 ) , .Y ( tmp_net59647 ) ) ;
-MUX2x1 ctmTdsLR_1_65820 ( .A ( net_aps_10172 ) , 
+MUXI2x1 ctmTdsLR_1_65820 ( .A ( net_aps_10172 ) , 
     .B ( ins1_ins11_ins9_aa_37__aa_m1_n8 ) , .S ( ins1_ins11_v5_75_ ) , 
     .Y ( tmp_net19102 ) ) ;
 AND3x1 ins1_ins11_ins1_aa_11__aa_m1_U10 ( .A ( net_aps_4854 ) , 
@@ -132581,7 +132581,7 @@ AOI222x1 ins1_ins11_ins1_aa_11__aa_m1_U5 ( .A ( net_aps_270 ) ,
     .E ( gre_d_BUF_562_421 ) , .F ( net_aps_269 ) , 
     .Y ( ins1_ins11_ins1_aa_11__aa_m1_n2 ) ) ;
 INVx1 RBINV_389 ( .A ( ZBUF_80_248 ) , .Y ( net_aps_389 ) ) ;
-MUX2x1 ctmTdsLR_1_121041 ( .A ( tmp_net47500 ) , 
+MUXI2x1 ctmTdsLR_1_121041 ( .A ( tmp_net47500 ) , 
     .B ( ins1_ins11_ins4_ins1_a704_n9 ) , .S ( HFSNET_3623 ) , 
     .Y ( tmp_net50985 ) ) ;
 OAI21x1 ctmTdsLR_2_28759 ( .A ( HFSNET_6699 ) , .B ( tmp_net15823 ) , 
@@ -132664,7 +132664,7 @@ INVx1 HFSINV_161_17312 ( .A ( ins1_ins11_ins5_ins1_w269_1_ ) ,
     .Y ( HFSNET_3411 ) ) ;
 NOR2x1 ins1_ins11_ins1_aa_14__aa_m1_U1 ( .A ( x6_28_ ) , .B ( x6_29_ ) , 
     .Y ( ins1_ins11_ins1_aa_14__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_79888 ( .A ( HFSNET_3216 ) , .B ( HFSNET_736 ) , 
+MUXI2x1 ctmTdsLR_1_79888 ( .A ( HFSNET_3216 ) , .B ( HFSNET_736 ) , 
     .S ( ins1_ins11_ins4_ins1_w263_1_ ) , .Y ( tmp_net11337 ) ) ;
 NOR2x1 ctmTdsLR_3_100146 ( .A ( net_aps_4236 ) , 
     .B ( ins1_ins10_ins3_w14_1_ ) , .Y ( copt_net_52919 ) ) ;
@@ -133049,7 +133049,7 @@ NAND2x1 ins1_ins11_ins1_aa_31__aa_m1_U9 (
     .Y ( ins1_ins11_ins1_aa_31__aa_m1_n4 ) ) ;
 INVx1 HFSINV_70_15363 ( .A ( ins1_ins11_ins5_ins1_w327_0_ ) , 
     .Y ( HFSNET_1462 ) ) ;
-MUX2x1 ctmTdsLR_1_65821 ( .A ( net_aps_10187 ) , 
+MUXI2x1 ctmTdsLR_1_65821 ( .A ( net_aps_10187 ) , 
     .B ( ins1_ins11_ins9_aa_42__aa_m1_n8 ) , .S ( ins1_ins11_v5_85_ ) , 
     .Y ( tmp_net19104 ) ) ;
 INVx1 ctmTdsLR_1_83014 ( .A ( net_aps_9833 ) , .Y ( tmp_net47520 ) ) ;
@@ -133073,7 +133073,7 @@ BUFx1 ZBUF_190_inst_84564 ( .A ( ZBUF_814_40 ) , .Y ( ZBUF_190_606 ) ) ;
 NAND2x1 ins1_ins11_ins1_aa_32__aa_m1_U9 ( 
     .A ( ins1_ins11_ins1_aa_32__aa_m1_n3 ) , .B ( HFSNET_4223 ) , 
     .Y ( ins1_ins11_ins1_aa_32__aa_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_2_86097 ( .A ( tmp_net49157 ) , .B ( tmp_net49159 ) , 
+MUXI2x1 ctmTdsLR_2_86097 ( .A ( tmp_net49157 ) , .B ( tmp_net49159 ) , 
     .S ( ZINV_29_169 ) , .Y ( tmp_net49160 ) ) ;
 XNOR2x1 ins1_ins11_ins1_aa_32__aa_m1_U7 ( .A ( HFSNET_3933 ) , 
     .B ( ZBUF_462_348 ) , .Y ( ins1_ins11_ins1_aa_32__aa_m1_n8 ) ) ;
@@ -133419,7 +133419,7 @@ OAI31x1 ctmTdsLR_1_119685 ( .A ( HFSNET_6697 ) ,
     .B ( ins1_ins11_ins3_R_77_ ) , .C ( net_aps_5795 ) , 
     .D ( ZBUF_3997_259 ) , .Y ( tmp_net18101 ) ) ;
 INVx1 RBINV_8967 ( .A ( ins1_ins11_ins5_ins1_w393_1_ ) , .Y ( net_aps_8967 ) ) ;
-MUX2x1 ctmTdsLR_3_23610 ( .A ( tmp_net12345 ) , .B ( tmp_net12346 ) , 
+MUXI2x1 ctmTdsLR_3_23610 ( .A ( tmp_net12345 ) , .B ( tmp_net12346 ) , 
     .S ( HFSNET_4999 ) , .Y ( tmp_net12347 ) ) ;
 INVx1 ctmTdsLR_3_120542 ( .A ( copt_net_56578 ) , .Y ( tmp_net60899 ) ) ;
 NOR2x1 ins1_ins11_ins1_aa_46__aa_m1_U1 ( .A ( ZBUF_305_28 ) , 
@@ -133823,7 +133823,7 @@ OAI222x1 ctmTdsLR_1_118468 ( .A ( net_aps_379 ) , .B ( net_aps_380 ) ,
     .F ( HFSNET_4545 ) , .Y ( tmp_net35699 ) ) ;
 NAND3x1 ctmTdsLR_1_118469 ( .A ( HFSNET_4845 ) , .B ( HFSNET_4940 ) , 
     .C ( y6_188_ ) , .Y ( tmp_net50789 ) ) ;
-MUX2x1 ctmTdsLR_1_29505 ( .A ( HFSNET_4034 ) , .B ( gre_d_BUF_167_567 ) , 
+MUXI2x1 ctmTdsLR_1_29505 ( .A ( HFSNET_4034 ) , .B ( gre_d_BUF_167_567 ) , 
     .S ( ins1_ins11_ins8_aa_42__aa_n8 ) , .Y ( tmp_net16320 ) ) ;
 XNOR2x1 ins1_ins11_ins1_aa_63__aa_m1_U7 ( .A ( HFSNET_3864 ) , 
     .B ( x6_126_ ) , .Y ( ins1_ins11_ins1_aa_63__aa_m1_n8 ) ) ;
@@ -133890,7 +133890,7 @@ NAND2x1 ctmTdsLR_3_110459 ( .A ( tmp_net36610 ) , .B ( tmp_net40790 ) ,
     .Y ( copt_net_56519 ) ) ;
 OR2x1 ctmTdsLR_1_59889 ( .A ( ins1_ins11_ins4_ins1_m838_n6 ) , 
     .B ( HFSNET_5505 ) , .Y ( tmp_net33237 ) ) ;
-MUX2x1 ctmTdsLR_1_118470 ( .A ( net_aps_349 ) , .B ( HFSNET_4501 ) , 
+MUXI2x1 ctmTdsLR_1_118470 ( .A ( net_aps_349 ) , .B ( HFSNET_4501 ) , 
     .S ( ins1_ins11_ins2_aa_67__aa_m1_n8 ) , .Y ( tmp_net59947 ) ) ;
 OAI21x1 ctmTdsLR_2_118471 ( .A ( HFSNET_4502 ) , .B ( gre_d_BUF_792_410 ) , 
     .C ( tmp_net33887 ) , .Y ( tmp_net59948 ) ) ;
@@ -134045,7 +134045,7 @@ OAI222x1 ins1_ins11_ins1_aa_72__aa_m1_U11 ( .A ( net_aps_4975 ) ,
 OAI31x1 ctmTdsLR_2_109713 ( .A ( net_aps_1872 ) , 
     .B ( ins1_ins10_ins1_R_163_ ) , .C ( ZBUF_1658_2 ) , .D ( HFSNET_6540 ) , 
     .Y ( copt_net_56198 ) ) ;
-MUX2x1 ctmTdsLR_1_103731 ( .A ( y6_129_ ) , .B ( y2_129_ ) , 
+MUXI2x1 ctmTdsLR_1_103731 ( .A ( y6_129_ ) , .B ( y2_129_ ) , 
     .S ( copt_net_54358 ) , .Y ( n1804 ) ) ;
 INVx1 RBINV_9094 ( .A ( ins1_ins11_ins5_ins1_w503_1_ ) , .Y ( net_aps_9094 ) ) ;
 XNOR2x1 ins1_ins11_ins1_aa_72__aa_m1_U7 ( .A ( copt_net_61979 ) , 
@@ -134163,7 +134163,7 @@ XNOR2x1 ctmTdsLR_1_100160 ( .A ( ins1_ins10_v1_136_ ) ,
 NOR2x1 ins1_ins11_ins1_aa_76__aa_m1_U1 ( .A ( x6_153_ ) , 
     .B ( ZBUF_216_271 ) , .Y ( ins1_ins11_ins1_aa_76__aa_m1_n3 ) ) ;
 INVx1 ctmTdsLR_1_69318 ( .A ( gre_INV_1869_370 ) , .Y ( tmp_net39425 ) ) ;
-MUX2x1 ctmTdsLR_1_100161 ( .A ( y6_100_ ) , .B ( y2_100_ ) , 
+MUXI2x1 ctmTdsLR_1_100161 ( .A ( y6_100_ ) , .B ( y2_100_ ) , 
     .S ( copt_net_52926 ) , .Y ( n2123 ) ) ;
 AND3x1 ins1_ins11_ins1_aa_77__aa_m1_U10 ( .A ( net_aps_4986 ) , 
     .B ( ins1_ins11_ins1_aa_77__aa_m1_n8 ) , 
@@ -134200,7 +134200,7 @@ XNOR2x1 ins1_ins11_ins1_aa_78__aa_m1_U7 ( .A ( HFSNET_3986 ) ,
     .B ( ZBUF_413_179 ) , .Y ( ins1_ins11_ins1_aa_78__aa_m1_n8 ) ) ;
 INVx2 HFSINV_108_17382 ( .A ( ins1_ins11_ins5_ins1_w529_1_ ) , 
     .Y ( HFSNET_3481 ) ) ;
-MUX2x1 ctmTdsLR_1_116651 ( .A ( net_aps_305 ) , .B ( HFSNET_4672 ) , 
+MUXI2x1 ctmTdsLR_1_116651 ( .A ( net_aps_305 ) , .B ( HFSNET_4672 ) , 
     .S ( tmp_net59125 ) , .Y ( tmp_net51856 ) ) ;
 INVx1 HFSINV_168_17383 ( .A ( ins1_ins11_ins5_ins1_w531_1_ ) , 
     .Y ( HFSNET_3482 ) ) ;
@@ -134352,7 +134352,7 @@ AOI222x1 ctmTdsLR_1_117863 ( .A ( ZINV_458_200 ) , .B ( HFSNET_5511 ) ,
     .Y ( ins1_ins11_ins4_ins1_w607_1_ ) ) ;
 NOR2x1 ins1_ins11_ins1_aa_84__aa_m1_U1 ( .A ( x6_168_ ) , .B ( x6_169_ ) , 
     .Y ( ins1_ins11_ins1_aa_84__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_117394 ( .A ( copt_net_52319 ) , .B ( tmp_net59444 ) , 
+MUXI2x1 ctmTdsLR_3_117394 ( .A ( copt_net_52319 ) , .B ( tmp_net59444 ) , 
     .S ( net_aps_1282 ) , .Y ( tmp_net59445 ) ) ;
 NAND2x1 ctmTdsLR_4_107315 ( .A ( ZINV_1420_266 ) , .B ( copt_net_55324 ) , 
     .Y ( copt_net_55325 ) ) ;
@@ -134491,7 +134491,7 @@ XNOR2x1 ins1_ins11_ins1_aa_90__aa_m1_U7 ( .A ( ropt_net_64232 ) ,
     .B ( HFSNET_4016 ) , .Y ( ins1_ins11_ins1_aa_90__aa_m1_n8 ) ) ;
 INVx2 HFSINV_179_17392 ( .A ( ins1_ins11_ins5_ins1_w581_1_ ) , 
     .Y ( HFSNET_3491 ) ) ;
-MUX2x1 ctmTdsLR_1_78495 ( .A ( ins1_ins10_ins1_V_153_ ) , .B ( HFSNET_883 ) , 
+MUXI2x1 ctmTdsLR_1_78495 ( .A ( ins1_ins10_ins1_V_153_ ) , .B ( HFSNET_883 ) , 
     .S ( HFSNET_2677 ) , .Y ( tmp_net18816 ) ) ;
 INVx1 RBINV_9186 ( .A ( ins1_ins11_ins5_ins1_w583_1_ ) , .Y ( net_aps_9186 ) ) ;
 INVx1 RBINV_9187 ( .A ( ins1_ins11_ins5_ins1_a584_n8 ) , .Y ( net_aps_9187 ) ) ;
@@ -134733,7 +134733,7 @@ OAI22x1 ctmTdsLR_1_83037 ( .A ( HFSNET_2074 ) , .B ( tmp_net13591 ) ,
     .Y ( tmp_net13729 ) ) ;
 XOR2x1 ctmTdsLR_1_94133 ( .A ( ins1_ins11_ins4_z1_18_ ) , 
     .B ( ins1_ins11_ins4_z_18_ ) , .Y ( tmp_net51470 ) ) ;
-MUX2x1 ctmTdsLR_1_118481 ( .A ( tmp_net50449 ) , 
+MUXI2x1 ctmTdsLR_1_118481 ( .A ( tmp_net50449 ) , 
     .B ( ins1_ins11_ins4_z_16_ ) , .S ( ins1_ins11_ins4_z1_16_ ) , 
     .Y ( net_aps_7963 ) ) ;
 BUFx3 gre_BUF_36_inst_123460 ( .A ( n2054 ) , .Y ( gre_BUF_36_357 ) ) ;
@@ -134760,7 +134760,7 @@ AND3x1 ins1_ins11_ins2_aa_4__aa_m1_U10 ( .A ( net_aps_5034 ) ,
 NAND2x1 ins1_ins11_ins2_aa_4__aa_m1_U9 ( .A ( ZINV_377_229 ) , 
     .B ( ins1_ins11_ins2_aa_4__aa_m1_n3 ) , 
     .Y ( ins1_ins11_ins2_aa_4__aa_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_1_116197 ( .A ( ins1_ins11_v6_72_ ) , .B ( tmp_net58931 ) , 
+MUXI2x1 ctmTdsLR_1_116197 ( .A ( ins1_ins11_v6_72_ ) , .B ( tmp_net58931 ) , 
     .S ( HFSNET_6012 ) , .Y ( ins1_ins11_ins5_n1117 ) ) ;
 BUFx5 ctmTdsLR_1_103733 ( .A ( gre_d_BUF_54_554 ) , .Y ( HFSNET_6505 ) ) ;
 INVx1 HFSINV_200_17402 ( .A ( ins1_ins11_ins5_ins1_w629_1_ ) , 
@@ -135170,7 +135170,7 @@ INVx1 ctmTdsLR_2_115830 ( .A ( ZBUF_121_5 ) , .Y ( copt_net_58813 ) ) ;
 OAI21x1 ctmTdsLR_1_84365 ( .A ( HFSNET_6042 ) , .B ( ins1_x3b_179_ ) , 
     .C ( ZINV_2991_260 ) , .Y ( tmp_net48181 ) ) ;
 BUFx3 ctmTdsLR_1_38533 ( .A ( HFSNET_6561 ) , .Y ( ZBUF_1076_17 ) ) ;
-MUX2x1 ctmTdsLR_1_114281 ( .A ( x2_50_ ) , .B ( x6_50_ ) , 
+MUXI2x1 ctmTdsLR_1_114281 ( .A ( x2_50_ ) , .B ( x6_50_ ) , 
     .S ( ZBUF_978_280 ) , .Y ( n2008 ) ) ;
 NOR2x1 ins1_ins11_ins2_aa_21__aa_m1_U1 ( .A ( y6_42_ ) , 
     .B ( gre_d_BUF_1054_451 ) , .Y ( ins1_ins11_ins2_aa_21__aa_m1_n3 ) ) ;
@@ -135264,7 +135264,7 @@ INVx1 HFSINV_204_17426 ( .A ( ins1_ins11_ins5_ins1_w721_1_ ) ,
 INVx2 ctmTdsLR_1_38535 ( .A ( ZBUF_505_15 ) , .Y ( ZBUF_1037_17 ) ) ;
 NOR2x1 ins1_ins11_ins2_aa_25__aa_m1_U1 ( .A ( ropt_net_64547 ) , 
     .B ( ZBUF_484_211 ) , .Y ( ins1_ins11_ins2_aa_25__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_101764 ( .A ( gre_d_BUF_1054_451 ) , .B ( y2_43_ ) , 
+MUXI2x1 ctmTdsLR_2_101764 ( .A ( gre_d_BUF_1054_451 ) , .B ( y2_43_ ) , 
     .S ( ZBUF_482_1 ) , .Y ( n1853 ) ) ;
 AOI221x1 ctmTdsLR_1_107770 ( .A ( ZBUF_365_211 ) , .B ( HFSNET_6911 ) , 
     .C ( ins1_ins10_ins1_S2_47_ ) , .D ( HFSNET_6201 ) , 
@@ -135282,7 +135282,7 @@ OAI222x1 ctmTdsLR_1_118484 ( .A ( ZBUF_203_3 ) , .B ( net_aps_2585 ) ,
     .C ( ZBUF_203_3 ) , .D ( ZBUF_28_36 ) , .E ( net_aps_2585 ) , 
     .F ( ZBUF_28_36 ) , .Y ( tmp_net36298 ) ) ;
 INVx1 RBINV_9351 ( .A ( ins1_ins11_ins5_ins1_a724_n2 ) , .Y ( net_aps_9351 ) ) ;
-MUX2x1 ctmTdsLR_2_118975 ( .A ( ropt_net_65102 ) , .B ( HFSNET_4216 ) , 
+MUXI2x1 ctmTdsLR_2_118975 ( .A ( ropt_net_65102 ) , .B ( HFSNET_4216 ) , 
     .S ( ins1_ins11_ins1_aa_35__aa_m1_n8 ) , .Y ( tmp_net60190 ) ) ;
 INVx1 RBINV_9353 ( .A ( ins1_ins11_ins5_z1_143_ ) , .Y ( net_aps_9353 ) ) ;
 NOR2x1 ins1_ins11_ins2_aa_26__aa_m1_U1 ( .A ( gre_d_BUF_321_483 ) , 
@@ -135424,7 +135424,7 @@ NAND2x1 ins1_ins11_ins2_aa_32__aa_m1_U9 (
     .A ( ins1_ins11_ins2_aa_32__aa_m1_n3 ) , .B ( HFSNET_4569 ) , 
     .Y ( ins1_ins11_ins2_aa_32__aa_m1_n4 ) ) ;
 INVx1 ctmTdsLR_1_79897 ( .A ( net_aps_8619 ) , .Y ( tmp_net46123 ) ) ;
-MUX2x1 ctmTdsLR_2_100165 ( .A ( copt_net_52927 ) , .B ( ins1_ins10_v2_190_ ) , 
+MUXI2x1 ctmTdsLR_2_100165 ( .A ( copt_net_52927 ) , .B ( ins1_ins10_v2_190_ ) , 
     .S ( HFSNET_4306 ) , .Y ( copt_net_52928 ) ) ;
 INVx1 HFSINV_172_16370 ( .A ( ins1_ins11_ins5_ins1_w747_1_ ) , 
     .Y ( HFSNET_2469 ) ) ;
@@ -135777,7 +135777,7 @@ NAND2x1 ctmTdsLR_1_121048 ( .A ( tmp_net16224 ) , .B ( tmp_net16225 ) ,
     .Y ( tmp_net60528 ) ) ;
 INVx1 RBINV_9456 ( .A ( ins1_ins11_ins5_z1_160_ ) , .Y ( net_aps_9456 ) ) ;
 INVx1 RBINV_9457 ( .A ( ins1_ins11_ins5_z1_161_ ) , .Y ( net_aps_9457 ) ) ;
-MUX2x1 ctmTdsLR_3_23184 ( .A ( net_aps_1238 ) , .B ( ZBUF_17_79 ) , 
+MUXI2x1 ctmTdsLR_3_23184 ( .A ( net_aps_1238 ) , .B ( ZBUF_17_79 ) , 
     .S ( ins1_ins10_ins3_a1_n8 ) , .Y ( tmp_net12075 ) ) ;
 NOR2x1 ins1_ins11_ins2_aa_47__aa_m1_U1 ( .A ( ropt_net_64298 ) , 
     .B ( copt_gre_net_63514 ) , .Y ( ins1_ins11_ins2_aa_47__aa_m1_n3 ) ) ;
@@ -135974,7 +135974,7 @@ INVx1 ctmTdsLR_2_120544 ( .A ( tmp_net26255 ) , .Y ( tmp_net60900 ) ) ;
 INVx2 ctmTdsLR_1_115473 ( .A ( ZINV_333_4 ) , .Y ( ZINV_1784_287 ) ) ;
 BUFx1 copt_gre_h_inst_125434 ( .A ( copt_gre_net_63300 ) , 
     .Y ( copt_gre_net_63298 ) ) ;
-MUX2x1 ctmTdsLR_2_115474 ( .A ( x2_174_ ) , .B ( x6_174_ ) , 
+MUXI2x1 ctmTdsLR_2_115474 ( .A ( x2_174_ ) , .B ( x6_174_ ) , 
     .S ( ZINV_1784_287 ) , .Y ( n2178 ) ) ;
 NAND3x1 ctmTdsLR_1_84374 ( .A ( HFSNET_4977 ) , .B ( ZBUF_334_290 ) , 
     .C ( ZINV_1266_225 ) , .Y ( tmp_net48186 ) ) ;
@@ -136102,7 +136102,7 @@ NAND2x1 ctmTdsLR_4_67461 ( .A ( tmp_net38205 ) , .B ( tmp_net38206 ) ,
     .Y ( tmp_net38208 ) ) ;
 NAND2x1 ctmTdsLR_2_29679 ( .A ( ZBUF_994_2 ) , 
     .B ( ins1_ins11_ins5_ins1_m710_n2 ) , .Y ( tmp_net16425 ) ) ;
-MUX2x1 ctmTdsLR_1_29515 ( .A ( ZINV_985_289 ) , .B ( gre_d_BUF_1030_431 ) , 
+MUXI2x1 ctmTdsLR_1_29515 ( .A ( ZINV_985_289 ) , .B ( gre_d_BUF_1030_431 ) , 
     .S ( ins1_ins11_ins8_aa_40__aa_n8 ) , .Y ( tmp_net16327 ) ) ;
 INVx1 HFSINV_102_16388 ( .A ( ins1_ins11_ins5_ins1_w877_1_ ) , 
     .Y ( HFSNET_2487 ) ) ;
@@ -136144,7 +136144,7 @@ XNOR2x1 ins1_ins11_ins2_aa_63__aa_m1_U7 ( .A ( y6_126_ ) ,
     .B ( ZINV_1147_262 ) , .Y ( ins1_ins11_ins2_aa_63__aa_m1_n8 ) ) ;
 NAND2x1 ctmTdsLR_5_48523 ( .A ( tmp_net21844 ) , .B ( tmp_net25904 ) , 
     .Y ( tmp_net25906 ) ) ;
-MUX2x1 ctmTdsLR_2_101085 ( .A ( copt_net_53384 ) , .B ( copt_net_53385 ) , 
+MUXI2x1 ctmTdsLR_2_101085 ( .A ( copt_net_53384 ) , .B ( copt_net_53385 ) , 
     .S ( HFSNET_3409 ) , .Y ( copt_net_53386 ) ) ;
 NAND2x1 ctmTdsLR_4_86099 ( .A ( tmp_net49158 ) , .B ( tmp_net11417 ) , 
     .Y ( tmp_net49159 ) ) ;
@@ -136286,7 +136286,7 @@ NAND2x1 ctmTdsLR_2_54151 ( .A ( HFSNET_4816 ) , .B ( ins1_y3c_87_ ) ,
     .Y ( tmp_net29499 ) ) ;
 INVx1 HFSINV_120_16394 ( .A ( ins1_ins11_ins5_ins1_w907_1_ ) , 
     .Y ( HFSNET_2493 ) ) ;
-MUX2x1 ctmTdsLR_1_120019 ( .A ( net_aps_9851 ) , 
+MUXI2x1 ctmTdsLR_1_120019 ( .A ( net_aps_9851 ) , 
     .B ( ins1_ins11_ins10_aa_3__aa_m1_n8 ) , .S ( ins1_ins11_v8_7_ ) , 
     .Y ( tmp_net16532 ) ) ;
 INVx1 ctmTdsLR_1_66296 ( .A ( net_aps_10401 ) , .Y ( tmp_net37436 ) ) ;
@@ -136655,7 +136655,7 @@ NOR2x1 ins1_ins11_ins2_aa_84__aa_m1_U1 ( .A ( gre_d_BUF_411_541 ) ,
     .B ( ZBUF_431_107 ) , .Y ( ins1_ins11_ins2_aa_84__aa_m1_n3 ) ) ;
 OAI21x1 ctmTdsLR_3_106320 ( .A ( net_aps_4283 ) , .B ( HFSNET_4481 ) , 
     .C ( ZBUF_125_131 ) , .Y ( copt_net_55117 ) ) ;
-MUX2x1 ctmTdsLR_3_70014 ( .A ( tmp_net39859 ) , .B ( ZINV_559_257 ) , 
+MUXI2x1 ctmTdsLR_3_70014 ( .A ( tmp_net39859 ) , .B ( ZINV_559_257 ) , 
     .S ( ZBUF_489_218 ) , .Y ( tmp_net39861 ) ) ;
 INVx1 ctmTdsLR_2_64896 ( .A ( ZINV_112_36 ) , .Y ( tmp_net36513 ) ) ;
 OAI21x1 ctmTdsLR_1_118985 ( .A ( HFSNET_4417 ) , .B ( net_aps_62 ) , 
@@ -136852,7 +136852,7 @@ INVx1 ctmTdsLR_1_36961 ( .A ( ins1_ins11_ins4_ins1_w901_1_ ) ,
     .Y ( tmp_net20423 ) ) ;
 NOR2x1 ins1_ins11_ins2_aa_92__aa_m1_U1 ( .A ( y6_185_ ) , 
     .B ( ZBUF_444_601 ) , .Y ( ins1_ins11_ins2_aa_92__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_116657 ( .A ( tmp_net22665 ) , .B ( tmp_net59127 ) , 
+MUXI2x1 ctmTdsLR_3_116657 ( .A ( tmp_net22665 ) , .B ( tmp_net59127 ) , 
     .S ( HFSNET_3073 ) , .Y ( tmp_net59128 ) ) ;
 AOI22x1 ctmTdsLR_1_112159 ( .A ( HFSNET_6717 ) , 
     .B ( ins1_ins10_ins1_d1_147_ ) , .C ( ins1_ins10_ins1_d1_145_ ) , 
@@ -136880,7 +136880,7 @@ NOR2x1 ins1_ins11_ins2_aa_93__aa_m1_U1 ( .A ( gre_d_BUF_929_483 ) ,
     .B ( ropt_net_64203 ) , .Y ( ins1_ins11_ins2_aa_93__aa_m1_n3 ) ) ;
 OAI21x1 ctmTdsLR_3_62466 ( .A ( ins1_y3b_3_ ) , .B ( HFSNET_6073 ) , 
     .C ( HFSNET_6897 ) , .Y ( tmp_net34938 ) ) ;
-MUX2x1 ctmTdsLR_1_100175 ( .A ( copt_net_52933 ) , .B ( copt_net_52934 ) , 
+MUXI2x1 ctmTdsLR_1_100175 ( .A ( copt_net_52933 ) , .B ( copt_net_52934 ) , 
     .S ( ZINV_2030_292 ) , .Y ( tmp_net18454 ) ) ;
 OR2x1 ctmTdsLR_2_120947 ( .A ( net_aps_317 ) , .B ( net_aps_318 ) , 
     .Y ( tmp_net61065 ) ) ;
@@ -136952,76 +136952,76 @@ OR3x1 ctmTdsLR_1_119702 ( .A ( ZINV_1069_240 ) , .B ( tmp_net60537 ) ,
     .C ( ZBUF_414_329 ) , .Y ( ins1_ins11_ins3_ins2_f_label_96__m_n5 ) ) ;
 NOR2x1 ins1_ins11_ins2_aa_96__aa_m1_U1 ( .A ( y6_193_ ) , 
     .B ( ZBUF_461_121 ) , .Y ( ins1_ins11_ins2_aa_96__aa_m1_n3 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2609 ( .A ( ins1_ins11_ins3_U2_193_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2609 ( .A ( ins1_ins11_ins3_U2_193_ ) , 
     .B ( ins1_ins11_v3_193_ ) , .S ( tmp_net45618 ) , 
     .Y ( ins1_ins11_ins3_n404 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2608 ( .A ( ins1_ins11_v3_192_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2608 ( .A ( ins1_ins11_v3_192_ ) , 
     .B ( ins1_ins11_ins3_U2_192_ ) , .S ( ZBUF_159_6 ) , 
     .Y ( ins1_ins11_ins3_n405 ) ) ;
 INVx1 ctmTdsLR_2_119703 ( .A ( ins1_ins11_ins3_U_96_ ) , .Y ( tmp_net60537 ) ) ;
 INVx1 ctmTdsLR_4_104809 ( .A ( tmp_net38041 ) , .Y ( copt_net_54691 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2605 ( .A ( ins1_ins11_v3_190_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2605 ( .A ( ins1_ins11_v3_190_ ) , 
     .B ( ins1_ins11_ins3_U2_190_ ) , .S ( ZBUF_263_6 ) , 
     .Y ( ins1_ins11_ins3_n407 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2604 ( .A ( ins1_ins11_v3_189_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2604 ( .A ( ins1_ins11_v3_189_ ) , 
     .B ( ins1_ins11_ins3_U2_189_ ) , .S ( ZBUF_263_6 ) , 
     .Y ( ins1_ins11_ins3_n408 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2603 ( .A ( ins1_ins11_v3_188_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2603 ( .A ( ins1_ins11_v3_188_ ) , 
     .B ( ins1_ins11_ins3_U2_188_ ) , .S ( ZBUF_263_6 ) , 
     .Y ( ins1_ins11_ins3_n409 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2602 ( .A ( ins1_ins11_v3_187_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2602 ( .A ( ins1_ins11_v3_187_ ) , 
     .B ( ins1_ins11_ins3_U2_187_ ) , .S ( ZBUF_159_6 ) , 
     .Y ( ins1_ins11_ins3_n410 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2601 ( .A ( ins1_ins11_v3_186_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2601 ( .A ( ins1_ins11_v3_186_ ) , 
     .B ( ins1_ins11_ins3_U2_186_ ) , .S ( ZBUF_159_6 ) , 
     .Y ( ins1_ins11_ins3_n411 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2600 ( .A ( ins1_ins11_v3_185_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2600 ( .A ( ins1_ins11_v3_185_ ) , 
     .B ( ins1_ins11_ins3_U2_185_ ) , .S ( ZBUF_159_6 ) , 
     .Y ( ins1_ins11_ins3_n412 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2599 ( .A ( ins1_ins11_v3_184_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2599 ( .A ( ins1_ins11_v3_184_ ) , 
     .B ( ins1_ins11_ins3_U2_184_ ) , .S ( ZBUF_263_6 ) , 
     .Y ( ins1_ins11_ins3_n413 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2598 ( .A ( ins1_ins11_v3_183_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2598 ( .A ( ins1_ins11_v3_183_ ) , 
     .B ( ins1_ins11_ins3_U2_183_ ) , .S ( ZBUF_32_73 ) , 
     .Y ( ins1_ins11_ins3_n414 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2597 ( .A ( ins1_ins11_v3_182_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2597 ( .A ( ins1_ins11_v3_182_ ) , 
     .B ( ins1_ins11_ins3_U2_182_ ) , .S ( ZBUF_32_73 ) , 
     .Y ( ins1_ins11_ins3_n415 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2596 ( .A ( ins1_ins11_v3_181_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2596 ( .A ( ins1_ins11_v3_181_ ) , 
     .B ( ins1_ins11_ins3_U2_181_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n416 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2595 ( .A ( ins1_ins11_v3_180_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2595 ( .A ( ins1_ins11_v3_180_ ) , 
     .B ( tmp_net36697 ) , .S ( ZBUF_621_73 ) , .Y ( ins1_ins11_ins3_n417 ) ) ;
 AND2x1 ctmTdsLR_1_117400 ( .A ( tmp_net59447 ) , .B ( tmp_net59448 ) , 
     .Y ( ins1_ins11_ins5_ins1_w631_0_ ) ) ;
-MUX2x1 ins1_ins11_ins3_U2593 ( .A ( ins1_ins11_v3_179_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2593 ( .A ( ins1_ins11_v3_179_ ) , 
     .B ( ins1_ins11_ins3_U2_179_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n418 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2592 ( .A ( ins1_ins11_v3_178_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2592 ( .A ( ins1_ins11_v3_178_ ) , 
     .B ( ins1_ins11_ins3_U2_178_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n419 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2591 ( .A ( ins1_ins11_v3_177_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2591 ( .A ( ins1_ins11_v3_177_ ) , 
     .B ( ins1_ins11_ins3_U2_177_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n420 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2590 ( .A ( ins1_ins11_v3_176_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2590 ( .A ( ins1_ins11_v3_176_ ) , 
     .B ( ins1_ins11_ins3_U2_176_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n421 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2589 ( .A ( ins1_ins11_v3_175_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2589 ( .A ( ins1_ins11_v3_175_ ) , 
     .B ( ins1_ins11_ins3_U2_175_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n422 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2588 ( .A ( ins1_ins11_v3_174_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2588 ( .A ( ins1_ins11_v3_174_ ) , 
     .B ( ins1_ins11_ins3_U2_174_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n423 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2587 ( .A ( ins1_ins11_v3_173_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2587 ( .A ( ins1_ins11_v3_173_ ) , 
     .B ( ins1_ins11_ins3_U2_173_ ) , .S ( ZBUF_71_600 ) , 
     .Y ( ins1_ins11_ins3_n424 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2586 ( .A ( ins1_ins11_v3_172_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2586 ( .A ( ins1_ins11_v3_172_ ) , 
     .B ( ins1_ins11_ins3_U2_172_ ) , .S ( HFSNET_4704 ) , 
     .Y ( ins1_ins11_ins3_n425 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2585 ( .A ( ins1_ins11_ins3_U2_171_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2585 ( .A ( ins1_ins11_ins3_U2_171_ ) , 
     .B ( ins1_ins11_v3_171_ ) , .S ( tmp_net40249 ) , 
     .Y ( ins1_ins11_ins3_n426 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2584 ( .A ( ins1_ins11_v3_170_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2584 ( .A ( ins1_ins11_v3_170_ ) , 
     .B ( ins1_ins11_ins3_U2_170_ ) , .S ( ZBUF_71_600 ) , 
     .Y ( ins1_ins11_ins3_n427 ) ) ;
 INVx2 ctmTdsLR_1_106820 ( .A ( ins1_ins10_ins1_ins2_t_80_ ) , 
@@ -137032,515 +137032,515 @@ NAND2x1 ctmTdsLR_2_52144 ( .A ( net_aps_8230 ) , .B ( net_aps_8229 ) ,
     .Y ( tmp_net28199 ) ) ;
 OAI21x1 ctmTdsLR_1_120285 ( .A ( net_aps_6509 ) , .B ( tmp_net59249 ) , 
     .C ( tmp_net60821 ) , .Y ( tmp_net59250 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2579 ( .A ( ins1_ins11_v3_167_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2579 ( .A ( ins1_ins11_v3_167_ ) , 
     .B ( ins1_ins11_ins3_U2_167_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n430 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2578 ( .A ( ins1_ins11_v3_166_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2578 ( .A ( ins1_ins11_v3_166_ ) , 
     .B ( ins1_ins11_ins3_U2_166_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n431 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2577 ( .A ( ins1_ins11_v3_165_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2577 ( .A ( ins1_ins11_v3_165_ ) , 
     .B ( ins1_ins11_ins3_U2_165_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n432 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2576 ( .A ( ins1_ins11_v3_164_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2576 ( .A ( ins1_ins11_v3_164_ ) , 
     .B ( ins1_ins11_ins3_U2_164_ ) , .S ( ZBUF_71_600 ) , 
     .Y ( ins1_ins11_ins3_n433 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2575 ( .A ( ins1_ins11_v3_163_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2575 ( .A ( ins1_ins11_v3_163_ ) , 
     .B ( ins1_ins11_ins3_U2_163_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n434 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2574 ( .A ( ins1_ins11_v3_162_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2574 ( .A ( ins1_ins11_v3_162_ ) , 
     .B ( ins1_ins11_ins3_U2_162_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n435 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2573 ( .A ( ins1_ins11_v3_161_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2573 ( .A ( ins1_ins11_v3_161_ ) , 
     .B ( ins1_ins11_ins3_U2_161_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n436 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2572 ( .A ( ins1_ins11_v3_160_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2572 ( .A ( ins1_ins11_v3_160_ ) , 
     .B ( ins1_ins11_ins3_U2_160_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n437 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2571 ( .A ( ins1_ins11_v3_159_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2571 ( .A ( ins1_ins11_v3_159_ ) , 
     .B ( ins1_ins11_ins3_U2_159_ ) , .S ( ZBUF_351_6 ) , 
     .Y ( ins1_ins11_ins3_n438 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2570 ( .A ( ins1_ins11_v3_158_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2570 ( .A ( ins1_ins11_v3_158_ ) , 
     .B ( ins1_ins11_ins3_U2_158_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n439 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2569 ( .A ( ins1_ins11_v3_157_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2569 ( .A ( ins1_ins11_v3_157_ ) , 
     .B ( ins1_ins11_ins3_U2_157_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n440 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2568 ( .A ( ins1_ins11_v3_156_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2568 ( .A ( ins1_ins11_v3_156_ ) , 
     .B ( ins1_ins11_ins3_U2_156_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n441 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2567 ( .A ( ins1_ins11_v3_155_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2567 ( .A ( ins1_ins11_v3_155_ ) , 
     .B ( ins1_ins11_ins3_U2_155_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n442 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2566 ( .A ( ins1_ins11_v3_154_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2566 ( .A ( ins1_ins11_v3_154_ ) , 
     .B ( ins1_ins11_ins3_U2_154_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n443 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2565 ( .A ( ins1_ins11_v3_153_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2565 ( .A ( ins1_ins11_v3_153_ ) , 
     .B ( ins1_ins11_ins3_U2_153_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n444 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2564 ( .A ( ins1_ins11_v3_152_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2564 ( .A ( ins1_ins11_v3_152_ ) , 
     .B ( ins1_ins11_ins3_U2_152_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n445 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2563 ( .A ( ins1_ins11_v3_151_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2563 ( .A ( ins1_ins11_v3_151_ ) , 
     .B ( ins1_ins11_ins3_U2_151_ ) , .S ( ZBUF_858_255 ) , 
     .Y ( ins1_ins11_ins3_n446 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2562 ( .A ( ins1_ins11_v3_150_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2562 ( .A ( ins1_ins11_v3_150_ ) , 
     .B ( ins1_ins11_ins3_U2_150_ ) , .S ( ZBUF_858_255 ) , 
     .Y ( ins1_ins11_ins3_n447 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2561 ( .A ( ins1_ins11_ins3_U2_149_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2561 ( .A ( ins1_ins11_ins3_U2_149_ ) , 
     .B ( copt_net_62167 ) , .S ( tmp_net43739 ) , 
     .Y ( ins1_ins11_ins3_n448 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2560 ( .A ( ins1_ins11_v3_148_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2560 ( .A ( ins1_ins11_v3_148_ ) , 
     .B ( ins1_ins11_ins3_U2_148_ ) , .S ( ZBUF_858_255 ) , 
     .Y ( ins1_ins11_ins3_n449 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2559 ( .A ( ins1_ins11_v3_147_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2559 ( .A ( ins1_ins11_v3_147_ ) , 
     .B ( ins1_ins11_ins3_U2_147_ ) , .S ( tmp_net43767 ) , 
     .Y ( ins1_ins11_ins3_n450 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2558 ( .A ( ins1_ins11_v3_146_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2558 ( .A ( ins1_ins11_v3_146_ ) , 
     .B ( ins1_ins11_ins3_U2_146_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n451 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2557 ( .A ( ins1_ins11_v3_145_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2557 ( .A ( ins1_ins11_v3_145_ ) , 
     .B ( ins1_ins11_ins3_U2_145_ ) , .S ( ZBUF_858_255 ) , 
     .Y ( ins1_ins11_ins3_n452 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2556 ( .A ( ins1_ins11_v3_144_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2556 ( .A ( ins1_ins11_v3_144_ ) , 
     .B ( ins1_ins11_ins3_U2_144_ ) , .S ( ZBUF_1393_255 ) , 
     .Y ( ins1_ins11_ins3_n453 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2555 ( .A ( ins1_ins11_v3_143_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2555 ( .A ( ins1_ins11_v3_143_ ) , 
     .B ( ins1_ins11_ins3_U2_143_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n454 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2554 ( .A ( ins1_ins11_v3_142_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2554 ( .A ( ins1_ins11_v3_142_ ) , 
     .B ( ins1_ins11_ins3_U2_142_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n455 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2553 ( .A ( ins1_ins11_v3_141_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2553 ( .A ( ins1_ins11_v3_141_ ) , 
     .B ( ins1_ins11_ins3_U2_141_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n456 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2552 ( .A ( ins1_ins11_v3_140_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2552 ( .A ( ins1_ins11_v3_140_ ) , 
     .B ( ins1_ins11_ins3_U2_140_ ) , .S ( ZBUF_858_255 ) , 
     .Y ( ins1_ins11_ins3_n457 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2551 ( .A ( ins1_ins11_v3_139_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2551 ( .A ( ins1_ins11_v3_139_ ) , 
     .B ( ins1_ins11_ins3_U2_139_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n458 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2550 ( .A ( ins1_ins11_v3_138_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2550 ( .A ( ins1_ins11_v3_138_ ) , 
     .B ( ins1_ins11_ins3_U2_138_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n459 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2549 ( .A ( ins1_ins11_v3_137_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2549 ( .A ( ins1_ins11_v3_137_ ) , 
     .B ( ins1_ins11_ins3_U2_137_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n460 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2548 ( .A ( ins1_ins11_v3_136_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2548 ( .A ( ins1_ins11_v3_136_ ) , 
     .B ( ins1_ins11_ins3_U2_136_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n461 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2547 ( .A ( ins1_ins11_v3_135_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2547 ( .A ( ins1_ins11_v3_135_ ) , 
     .B ( ins1_ins11_ins3_U2_135_ ) , .S ( ZINV_1878_226 ) , 
     .Y ( ins1_ins11_ins3_n462 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2546 ( .A ( ins1_ins11_v3_134_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2546 ( .A ( ins1_ins11_v3_134_ ) , 
     .B ( ins1_ins11_ins3_U2_134_ ) , .S ( ZINV_307_216 ) , 
     .Y ( ins1_ins11_ins3_n463 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2545 ( .A ( ins1_ins11_v3_133_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2545 ( .A ( ins1_ins11_v3_133_ ) , 
     .B ( ins1_ins11_ins3_U2_133_ ) , .S ( ZINV_1878_226 ) , 
     .Y ( ins1_ins11_ins3_n464 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2544 ( .A ( ins1_ins11_v3_132_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2544 ( .A ( ins1_ins11_v3_132_ ) , 
     .B ( ins1_ins11_ins3_U2_132_ ) , .S ( ZINV_1878_226 ) , 
     .Y ( ins1_ins11_ins3_n465 ) ) ;
 XOR2x1 ctmTdsLR_1_40791 ( .A ( ins1_ins10_ins1_ins1_t_109_ ) , 
     .B ( ins1_ins10_ins1_S_108_ ) , .Y ( HFSNET_761 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2542 ( .A ( ins1_ins11_v3_131_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2542 ( .A ( ins1_ins11_v3_131_ ) , 
     .B ( ins1_ins11_ins3_U2_131_ ) , .S ( copt_net_62878 ) , 
     .Y ( ins1_ins11_ins3_n466 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2541 ( .A ( ins1_ins11_v3_130_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2541 ( .A ( ins1_ins11_v3_130_ ) , 
     .B ( ins1_ins11_ins3_U2_130_ ) , .S ( ZINV_1878_226 ) , 
     .Y ( ins1_ins11_ins3_n467 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2540 ( .A ( ins1_ins11_v3_129_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2540 ( .A ( ins1_ins11_v3_129_ ) , 
     .B ( ins1_ins11_ins3_U2_129_ ) , .S ( ZINV_1878_226 ) , 
     .Y ( ins1_ins11_ins3_n468 ) ) ;
 INVx1 ctmTdsLR_2_121050 ( .A ( copt_net_52815 ) , .Y ( tmp_net61115 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2538 ( .A ( ins1_ins11_ins3_U2_127_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2538 ( .A ( ins1_ins11_ins3_U2_127_ ) , 
     .B ( ins1_ins11_v3_127_ ) , .S ( ZBUF_1480_255 ) , 
     .Y ( ins1_ins11_ins3_n470 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2537 ( .A ( ins1_ins11_v3_126_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2537 ( .A ( ins1_ins11_v3_126_ ) , 
     .B ( ins1_ins11_ins3_U2_126_ ) , .S ( gre_d_BUF_87_475 ) , 
     .Y ( ins1_ins11_ins3_n471 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2536 ( .A ( ins1_ins11_v3_125_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2536 ( .A ( ins1_ins11_v3_125_ ) , 
     .B ( ins1_ins11_ins3_U2_125_ ) , .S ( gre_d_BUF_87_475 ) , 
     .Y ( ins1_ins11_ins3_n472 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2535 ( .A ( ins1_ins11_ins3_U2_124_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2535 ( .A ( ins1_ins11_ins3_U2_124_ ) , 
     .B ( ins1_ins11_v3_124_ ) , .S ( ZBUF_1480_255 ) , 
     .Y ( ins1_ins11_ins3_n473 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2534 ( .A ( ins1_ins11_v3_123_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2534 ( .A ( ins1_ins11_v3_123_ ) , 
     .B ( ins1_ins11_ins3_U2_123_ ) , .S ( gre_d_BUF_87_475 ) , 
     .Y ( ins1_ins11_ins3_n474 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2533 ( .A ( ins1_ins11_ins3_U2_122_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2533 ( .A ( ins1_ins11_ins3_U2_122_ ) , 
     .B ( ins1_ins11_v3_122_ ) , .S ( ZBUF_1480_255 ) , 
     .Y ( ins1_ins11_ins3_n475 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2532 ( .A ( ins1_ins11_ins3_U2_121_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2532 ( .A ( ins1_ins11_ins3_U2_121_ ) , 
     .B ( ins1_ins11_v3_121_ ) , .S ( ZBUF_88_403 ) , 
     .Y ( ins1_ins11_ins3_n476 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2531 ( .A ( ins1_ins11_v3_120_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2531 ( .A ( ins1_ins11_v3_120_ ) , 
     .B ( ins1_ins11_ins3_U2_120_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n477 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2530 ( .A ( ins1_ins11_v3_119_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2530 ( .A ( ins1_ins11_v3_119_ ) , 
     .B ( ins1_ins11_ins3_U2_119_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n478 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2529 ( .A ( ins1_ins11_v3_118_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2529 ( .A ( ins1_ins11_v3_118_ ) , 
     .B ( ins1_ins11_ins3_U2_118_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n479 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2528 ( .A ( ins1_ins11_v3_117_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2528 ( .A ( ins1_ins11_v3_117_ ) , 
     .B ( ins1_ins11_ins3_U2_117_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n480 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2527 ( .A ( ins1_ins11_v3_116_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2527 ( .A ( ins1_ins11_v3_116_ ) , 
     .B ( ins1_ins11_ins3_U2_116_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n481 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2526 ( .A ( ins1_ins11_v3_115_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2526 ( .A ( ins1_ins11_v3_115_ ) , 
     .B ( ins1_ins11_ins3_U2_115_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n482 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2525 ( .A ( ins1_ins11_v3_114_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2525 ( .A ( ins1_ins11_v3_114_ ) , 
     .B ( ins1_ins11_ins3_U2_114_ ) , .S ( ZINV_400_255 ) , 
     .Y ( ins1_ins11_ins3_n483 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2524 ( .A ( ins1_ins11_v3_113_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2524 ( .A ( ins1_ins11_v3_113_ ) , 
     .B ( ins1_ins11_ins3_U2_113_ ) , .S ( ZBUF_528_6 ) , 
     .Y ( ins1_ins11_ins3_n484 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2523 ( .A ( ins1_ins11_ins3_U2_112_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2523 ( .A ( ins1_ins11_ins3_U2_112_ ) , 
     .B ( ins1_ins11_v3_112_ ) , .S ( ZBUF_1480_255 ) , 
     .Y ( ins1_ins11_ins3_n485 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2522 ( .A ( ins1_ins11_v3_111_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2522 ( .A ( ins1_ins11_v3_111_ ) , 
     .B ( ins1_ins11_ins3_U2_111_ ) , .S ( ZBUF_528_6 ) , 
     .Y ( ins1_ins11_ins3_n486 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2521 ( .A ( ins1_ins11_v3_110_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2521 ( .A ( ins1_ins11_v3_110_ ) , 
     .B ( ins1_ins11_ins3_U2_110_ ) , .S ( ZBUF_528_6 ) , 
     .Y ( ins1_ins11_ins3_n487 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2520 ( .A ( ins1_ins11_v3_109_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2520 ( .A ( ins1_ins11_v3_109_ ) , 
     .B ( ins1_ins11_ins3_U2_109_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n488 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2519 ( .A ( ins1_ins11_v3_108_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2519 ( .A ( ins1_ins11_v3_108_ ) , 
     .B ( ins1_ins11_ins3_U2_108_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n489 ) ) ;
 AND2x1 ctmTdsLR_5_74785 ( .A ( HFSNET_6225 ) , .B ( ins1_ins11_ins3_U_91_ ) , 
     .Y ( tmp_net42947 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2517 ( .A ( ins1_ins11_ins3_U2_107_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2517 ( .A ( ins1_ins11_ins3_U2_107_ ) , 
     .B ( ins1_ins11_v3_107_ ) , .S ( ZBUF_1491_226 ) , 
     .Y ( ins1_ins11_ins3_n490 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2516 ( .A ( ins1_ins11_v3_106_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2516 ( .A ( ins1_ins11_v3_106_ ) , 
     .B ( ins1_ins11_ins3_U2_106_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n491 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2515 ( .A ( ins1_ins11_v3_105_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2515 ( .A ( ins1_ins11_v3_105_ ) , 
     .B ( ins1_ins11_ins3_U2_105_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n492 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2514 ( .A ( ins1_ins11_v3_104_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2514 ( .A ( ins1_ins11_v3_104_ ) , 
     .B ( ins1_ins11_ins3_U2_104_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n493 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2513 ( .A ( ins1_ins11_v3_103_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2513 ( .A ( ins1_ins11_v3_103_ ) , 
     .B ( ins1_ins11_ins3_U2_103_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n494 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2512 ( .A ( ins1_ins11_v3_102_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2512 ( .A ( ins1_ins11_v3_102_ ) , 
     .B ( ins1_ins11_ins3_U2_102_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n495 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2511 ( .A ( ins1_ins11_v3_101_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2511 ( .A ( ins1_ins11_v3_101_ ) , 
     .B ( ins1_ins11_ins3_U2_101_ ) , .S ( ZINV_540_226 ) , 
     .Y ( ins1_ins11_ins3_n496 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2510 ( .A ( ins1_ins11_ins3_U2_100_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2510 ( .A ( ins1_ins11_ins3_U2_100_ ) , 
     .B ( ins1_ins11_v3_100_ ) , .S ( ZBUF_1491_226 ) , 
     .Y ( ins1_ins11_ins3_n497 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2509 ( .A ( ins1_ins11_v3_99_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2509 ( .A ( ins1_ins11_v3_99_ ) , 
     .B ( ins1_ins11_ins3_U2_99_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n498 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2508 ( .A ( ins1_ins11_v3_98_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2508 ( .A ( ins1_ins11_v3_98_ ) , 
     .B ( ins1_ins11_ins3_U2_98_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n499 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2507 ( .A ( ins1_ins11_v3_97_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2507 ( .A ( ins1_ins11_v3_97_ ) , 
     .B ( ins1_ins11_ins3_U2_97_ ) , .S ( ZINV_1001_226 ) , 
     .Y ( ins1_ins11_ins3_n500 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2506 ( .A ( ins1_ins11_v3_96_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2506 ( .A ( ins1_ins11_v3_96_ ) , 
     .B ( ins1_ins11_ins3_U2_96_ ) , .S ( ZINV_1001_226 ) , 
     .Y ( ins1_ins11_ins3_n501 ) ) ;
 NAND2x1 ctmTdsLR_3_120759 ( .A ( tmp_net50573 ) , .B ( tmp_net50574 ) , 
     .Y ( tmp_net60979 ) ) ;
 OR2x1 ctmTdsLR_1_28793 ( .A ( net_aps_5710 ) , .B ( ins1_ins11_ins3_R_99_ ) , 
     .Y ( tmp_net15847 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2503 ( .A ( ins1_ins11_v3_95_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2503 ( .A ( ins1_ins11_v3_95_ ) , 
     .B ( ins1_ins11_ins3_U2_95_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n502 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2502 ( .A ( ins1_ins11_v3_94_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2502 ( .A ( ins1_ins11_v3_94_ ) , 
     .B ( ins1_ins11_ins3_U2_94_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n503 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2501 ( .A ( ins1_ins11_v3_93_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2501 ( .A ( ins1_ins11_v3_93_ ) , 
     .B ( ins1_ins11_ins3_U2_93_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n504 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2500 ( .A ( ins1_ins11_v3_92_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2500 ( .A ( ins1_ins11_v3_92_ ) , 
     .B ( ins1_ins11_ins3_U2_92_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n505 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2499 ( .A ( ins1_ins11_v3_91_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2499 ( .A ( ins1_ins11_v3_91_ ) , 
     .B ( ins1_ins11_ins3_U2_91_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n506 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2498 ( .A ( ins1_ins11_v3_90_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2498 ( .A ( ins1_ins11_v3_90_ ) , 
     .B ( ins1_ins11_ins3_U2_90_ ) , .S ( ZINV_953_226 ) , 
     .Y ( ins1_ins11_ins3_n507 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2497 ( .A ( ins1_ins11_v3_89_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2497 ( .A ( ins1_ins11_v3_89_ ) , 
     .B ( ins1_ins11_ins3_U2_89_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n508 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2496 ( .A ( ins1_ins11_v3_88_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2496 ( .A ( ins1_ins11_v3_88_ ) , 
     .B ( ins1_ins11_ins3_U2_88_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n509 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2495 ( .A ( ins1_ins11_v3_87_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2495 ( .A ( ins1_ins11_v3_87_ ) , 
     .B ( ins1_ins11_ins3_U2_87_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n510 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2494 ( .A ( ins1_ins11_v3_86_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2494 ( .A ( ins1_ins11_v3_86_ ) , 
     .B ( ins1_ins11_ins3_U2_86_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n511 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2493 ( .A ( ins1_ins11_v3_85_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2493 ( .A ( ins1_ins11_v3_85_ ) , 
     .B ( ins1_ins11_ins3_U2_85_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n512 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2492 ( .A ( ins1_ins11_v3_84_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2492 ( .A ( ins1_ins11_v3_84_ ) , 
     .B ( ins1_ins11_ins3_U2_84_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n513 ) ) ;
 OAI21x1 ctmTdsLR_2_28794 ( .A ( HFSNET_6699 ) , .B ( tmp_net15847 ) , 
     .C ( HFSNET_6605 ) , .Y ( tmp_net15848 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2490 ( .A ( ins1_ins11_v3_83_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2490 ( .A ( ins1_ins11_v3_83_ ) , 
     .B ( ins1_ins11_ins3_U2_83_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n514 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2489 ( .A ( ins1_ins11_v3_82_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2489 ( .A ( ins1_ins11_v3_82_ ) , 
     .B ( ins1_ins11_ins3_U2_82_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n515 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2488 ( .A ( ins1_ins11_v3_81_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2488 ( .A ( ins1_ins11_v3_81_ ) , 
     .B ( ins1_ins11_ins3_U2_81_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n516 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2487 ( .A ( ins1_ins11_v3_80_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2487 ( .A ( ins1_ins11_v3_80_ ) , 
     .B ( ins1_ins11_ins3_U2_80_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n517 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2486 ( .A ( ins1_ins11_v3_79_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2486 ( .A ( ins1_ins11_v3_79_ ) , 
     .B ( ins1_ins11_ins3_U2_79_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n518 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2485 ( .A ( ins1_ins11_v3_78_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2485 ( .A ( ins1_ins11_v3_78_ ) , 
     .B ( ins1_ins11_ins3_U2_78_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n519 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2484 ( .A ( ins1_ins11_ins3_U2_77_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2484 ( .A ( ins1_ins11_ins3_U2_77_ ) , 
     .B ( ins1_ins11_v3_77_ ) , .S ( ZBUF_1511_255 ) , 
     .Y ( ins1_ins11_ins3_n520 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2483 ( .A ( ins1_ins11_v3_76_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2483 ( .A ( ins1_ins11_v3_76_ ) , 
     .B ( ins1_ins11_ins3_U2_76_ ) , .S ( ZBUF_521_73 ) , 
     .Y ( ins1_ins11_ins3_n521 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2482 ( .A ( ins1_ins11_v3_75_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2482 ( .A ( ins1_ins11_v3_75_ ) , 
     .B ( ins1_ins11_ins3_U2_75_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n522 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2481 ( .A ( ins1_ins11_v3_74_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2481 ( .A ( ins1_ins11_v3_74_ ) , 
     .B ( ins1_ins11_ins3_U2_74_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n523 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2480 ( .A ( ins1_ins11_v3_73_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2480 ( .A ( ins1_ins11_v3_73_ ) , 
     .B ( ins1_ins11_ins3_U2_73_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n524 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2479 ( .A ( ins1_ins11_v3_72_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2479 ( .A ( ins1_ins11_v3_72_ ) , 
     .B ( ins1_ins11_ins3_U2_72_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n525 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2478 ( .A ( ins1_ins11_v3_71_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2478 ( .A ( ins1_ins11_v3_71_ ) , 
     .B ( ins1_ins11_ins3_U2_71_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n526 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2477 ( .A ( ins1_ins11_v3_70_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2477 ( .A ( ins1_ins11_v3_70_ ) , 
     .B ( ins1_ins11_ins3_U2_70_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n527 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2476 ( .A ( ins1_ins11_v3_69_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2476 ( .A ( ins1_ins11_v3_69_ ) , 
     .B ( ins1_ins11_ins3_U2_69_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n528 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2475 ( .A ( ins1_ins11_v3_68_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2475 ( .A ( ins1_ins11_v3_68_ ) , 
     .B ( ins1_ins11_ins3_U2_68_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n529 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2474 ( .A ( ins1_ins11_v3_67_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2474 ( .A ( ins1_ins11_v3_67_ ) , 
     .B ( ins1_ins11_ins3_U2_67_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n530 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2473 ( .A ( ins1_ins11_v3_66_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2473 ( .A ( ins1_ins11_v3_66_ ) , 
     .B ( ins1_ins11_ins3_U2_66_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n531 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2472 ( .A ( ins1_ins11_v3_65_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2472 ( .A ( ins1_ins11_v3_65_ ) , 
     .B ( ins1_ins11_ins3_U2_65_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n532 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2471 ( .A ( ins1_ins11_ins3_U2_64_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2471 ( .A ( ins1_ins11_ins3_U2_64_ ) , 
     .B ( ins1_ins11_v3_64_ ) , .S ( ZBUF_1511_255 ) , 
     .Y ( ins1_ins11_ins3_n533 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2470 ( .A ( ins1_ins11_v3_63_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2470 ( .A ( ins1_ins11_v3_63_ ) , 
     .B ( ins1_ins11_ins3_U2_63_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n534 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2469 ( .A ( ins1_ins11_v3_62_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2469 ( .A ( ins1_ins11_v3_62_ ) , 
     .B ( ins1_ins11_ins3_U2_62_ ) , .S ( HFSNET_4694 ) , 
     .Y ( ins1_ins11_ins3_n535 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2468 ( .A ( ins1_ins11_v3_61_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2468 ( .A ( ins1_ins11_v3_61_ ) , 
     .B ( ins1_ins11_ins3_U2_61_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n536 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2467 ( .A ( ins1_ins11_v3_60_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2467 ( .A ( ins1_ins11_v3_60_ ) , 
     .B ( ins1_ins11_ins3_U2_60_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n537 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2466 ( .A ( ins1_ins11_v3_59_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2466 ( .A ( ins1_ins11_v3_59_ ) , 
     .B ( ins1_ins11_ins3_U2_59_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n538 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2465 ( .A ( ins1_ins11_v3_58_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2465 ( .A ( ins1_ins11_v3_58_ ) , 
     .B ( ins1_ins11_ins3_U2_58_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n539 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2464 ( .A ( ins1_ins11_v3_57_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2464 ( .A ( ins1_ins11_v3_57_ ) , 
     .B ( ins1_ins11_ins3_U2_57_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n540 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2463 ( .A ( ins1_ins11_v3_56_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2463 ( .A ( ins1_ins11_v3_56_ ) , 
     .B ( ins1_ins11_ins3_U2_56_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n541 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2462 ( .A ( ins1_ins11_v3_55_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2462 ( .A ( ins1_ins11_v3_55_ ) , 
     .B ( ins1_ins11_ins3_U2_55_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n542 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2461 ( .A ( ins1_ins11_v3_54_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2461 ( .A ( ins1_ins11_v3_54_ ) , 
     .B ( ins1_ins11_ins3_U2_54_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n543 ) ) ;
 OAI21x1 ctmTdsLR_1_120949 ( .A ( ins1_ins11_ins4_ins2_aa_56__aa_n9 ) , 
     .B ( net_aps_7472 ) , .C ( tmp_net61068 ) , .Y ( ins1_ins11_ins4_n996 ) ) ;
-MUX2x1 ctmTdsLR_1_106321 ( .A ( x6_38_ ) , .B ( x2_38_ ) , 
+MUXI2x1 ctmTdsLR_1_106321 ( .A ( x6_38_ ) , .B ( x2_38_ ) , 
     .S ( copt_net_55118 ) , .Y ( n2021 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2458 ( .A ( ins1_ins11_v3_51_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2458 ( .A ( ins1_ins11_v3_51_ ) , 
     .B ( ins1_ins11_ins3_U2_51_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n546 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2457 ( .A ( ins1_ins11_v3_50_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2457 ( .A ( ins1_ins11_v3_50_ ) , 
     .B ( ins1_ins11_ins3_U2_50_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n547 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2456 ( .A ( ins1_ins11_v3_49_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2456 ( .A ( ins1_ins11_v3_49_ ) , 
     .B ( ins1_ins11_ins3_U2_49_ ) , .S ( gre_INV_1128_383 ) , 
     .Y ( ins1_ins11_ins3_n548 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2455 ( .A ( ins1_ins11_v3_48_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2455 ( .A ( ins1_ins11_v3_48_ ) , 
     .B ( ins1_ins11_ins3_U2_48_ ) , .S ( tmp_net43750 ) , 
     .Y ( ins1_ins11_ins3_n549 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2454 ( .A ( ins1_ins11_v3_47_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2454 ( .A ( ins1_ins11_v3_47_ ) , 
     .B ( ins1_ins11_ins3_U2_47_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n550 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2453 ( .A ( ins1_ins11_v3_46_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2453 ( .A ( ins1_ins11_v3_46_ ) , 
     .B ( ins1_ins11_ins3_U2_46_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n551 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2452 ( .A ( ins1_ins11_v3_45_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2452 ( .A ( ins1_ins11_v3_45_ ) , 
     .B ( ins1_ins11_ins3_U2_45_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n552 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2451 ( .A ( ins1_ins11_v3_44_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2451 ( .A ( ins1_ins11_v3_44_ ) , 
     .B ( ins1_ins11_ins3_U2_44_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n553 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2450 ( .A ( ins1_ins11_v3_43_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2450 ( .A ( ins1_ins11_v3_43_ ) , 
     .B ( ins1_ins11_ins3_U2_43_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n554 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2449 ( .A ( ins1_ins11_v3_42_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2449 ( .A ( ins1_ins11_v3_42_ ) , 
     .B ( ins1_ins11_ins3_U2_42_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n555 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2448 ( .A ( ins1_ins11_v3_41_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2448 ( .A ( ins1_ins11_v3_41_ ) , 
     .B ( ins1_ins11_ins3_U2_41_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n556 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2447 ( .A ( ins1_ins11_v3_40_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2447 ( .A ( ins1_ins11_v3_40_ ) , 
     .B ( ins1_ins11_ins3_U2_40_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n557 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2446 ( .A ( ins1_ins11_v3_39_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2446 ( .A ( ins1_ins11_v3_39_ ) , 
     .B ( ins1_ins11_ins3_U2_39_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n558 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2445 ( .A ( ins1_ins11_v3_38_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2445 ( .A ( ins1_ins11_v3_38_ ) , 
     .B ( ins1_ins11_ins3_U2_38_ ) , .S ( ZBUF_234_6 ) , 
     .Y ( ins1_ins11_ins3_n559 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2444 ( .A ( ins1_ins11_ins3_U2_37_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2444 ( .A ( ins1_ins11_ins3_U2_37_ ) , 
     .B ( ins1_ins11_v3_37_ ) , .S ( tmp_net40129 ) , 
     .Y ( ins1_ins11_ins3_n560 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2443 ( .A ( ins1_ins11_v3_36_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2443 ( .A ( ins1_ins11_v3_36_ ) , 
     .B ( ins1_ins11_ins3_U2_36_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n561 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2442 ( .A ( ins1_ins11_v3_35_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2442 ( .A ( ins1_ins11_v3_35_ ) , 
     .B ( ins1_ins11_ins3_U2_35_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n562 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2441 ( .A ( ins1_ins11_v3_34_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2441 ( .A ( ins1_ins11_v3_34_ ) , 
     .B ( ins1_ins11_ins3_U2_34_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n563 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2440 ( .A ( ins1_ins11_v3_33_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2440 ( .A ( ins1_ins11_v3_33_ ) , 
     .B ( ins1_ins11_ins3_U2_33_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n564 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2439 ( .A ( ins1_ins11_v3_32_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2439 ( .A ( ins1_ins11_v3_32_ ) , 
     .B ( ins1_ins11_ins3_U2_32_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n565 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2438 ( .A ( ins1_ins11_v3_31_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2438 ( .A ( ins1_ins11_v3_31_ ) , 
     .B ( ins1_ins11_ins3_U2_31_ ) , .S ( ZBUF_63_73 ) , 
     .Y ( ins1_ins11_ins3_n566 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2437 ( .A ( ins1_ins11_v3_30_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2437 ( .A ( ins1_ins11_v3_30_ ) , 
     .B ( ins1_ins11_ins3_U2_30_ ) , .S ( HFSNET_4703 ) , 
     .Y ( ins1_ins11_ins3_n567 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2436 ( .A ( ins1_ins11_v3_29_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2436 ( .A ( ins1_ins11_v3_29_ ) , 
     .B ( ins1_ins11_ins3_U2_29_ ) , .S ( ZBUF_63_73 ) , 
     .Y ( ins1_ins11_ins3_n568 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2435 ( .A ( ins1_ins11_v3_28_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2435 ( .A ( ins1_ins11_v3_28_ ) , 
     .B ( ins1_ins11_ins3_U2_28_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n569 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2434 ( .A ( ins1_ins11_v3_27_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2434 ( .A ( ins1_ins11_v3_27_ ) , 
     .B ( ins1_ins11_ins3_U2_27_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n570 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2433 ( .A ( ins1_ins11_v3_26_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2433 ( .A ( ins1_ins11_v3_26_ ) , 
     .B ( ins1_ins11_ins3_U2_26_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n571 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2432 ( .A ( ins1_ins11_v3_25_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2432 ( .A ( ins1_ins11_v3_25_ ) , 
     .B ( ins1_ins11_ins3_U2_25_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n572 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2431 ( .A ( ins1_ins11_v3_24_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2431 ( .A ( ins1_ins11_v3_24_ ) , 
     .B ( ins1_ins11_ins3_U2_24_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n573 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2430 ( .A ( ins1_ins11_v3_23_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2430 ( .A ( ins1_ins11_v3_23_ ) , 
     .B ( ins1_ins11_ins3_U2_23_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n574 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2429 ( .A ( ins1_ins11_v3_22_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2429 ( .A ( ins1_ins11_v3_22_ ) , 
     .B ( ins1_ins11_ins3_U2_22_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n575 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2428 ( .A ( ins1_ins11_v3_21_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2428 ( .A ( ins1_ins11_v3_21_ ) , 
     .B ( ins1_ins11_ins3_U2_21_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n576 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2427 ( .A ( ins1_ins11_v3_20_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2427 ( .A ( ins1_ins11_v3_20_ ) , 
     .B ( ins1_ins11_ins3_U2_20_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n577 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2426 ( .A ( ins1_ins11_v3_19_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2426 ( .A ( ins1_ins11_v3_19_ ) , 
     .B ( ins1_ins11_ins3_U2_19_ ) , .S ( ZBUF_159_6 ) , 
     .Y ( ins1_ins11_ins3_n578 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2425 ( .A ( ins1_ins11_v3_18_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2425 ( .A ( ins1_ins11_v3_18_ ) , 
     .B ( ins1_ins11_ins3_U2_18_ ) , .S ( HFSNET_4702 ) , 
     .Y ( ins1_ins11_ins3_n579 ) ) ;
 INVx1 ctmTdsLR_2_107771 ( .A ( ins1_ins10_ins1_n167 ) , 
     .Y ( copt_net_55411 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2423 ( .A ( ins1_ins11_v3_16_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2423 ( .A ( ins1_ins11_v3_16_ ) , 
     .B ( ins1_ins11_ins3_U2_16_ ) , .S ( ZBUF_587_6 ) , 
     .Y ( ins1_ins11_ins3_n581 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2422 ( .A ( ins1_ins11_v3_15_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2422 ( .A ( ins1_ins11_v3_15_ ) , 
     .B ( ins1_ins11_ins3_U2_15_ ) , .S ( ZBUF_509_6 ) , 
     .Y ( ins1_ins11_ins3_n582 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2421 ( .A ( ins1_ins11_ins3_U2_14_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2421 ( .A ( ins1_ins11_ins3_U2_14_ ) , 
     .B ( ins1_ins11_v3_14_ ) , .S ( tmp_net36624 ) , 
     .Y ( ins1_ins11_ins3_n583 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2420 ( .A ( ins1_ins11_v3_13_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2420 ( .A ( ins1_ins11_v3_13_ ) , 
     .B ( ins1_ins11_ins3_U2_13_ ) , .S ( ZBUF_509_6 ) , 
     .Y ( ins1_ins11_ins3_n584 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2419 ( .A ( ins1_ins11_v3_12_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2419 ( .A ( ins1_ins11_v3_12_ ) , 
     .B ( ins1_ins11_ins3_U2_12_ ) , .S ( ZBUF_509_6 ) , 
     .Y ( ins1_ins11_ins3_n585 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2418 ( .A ( ins1_ins11_v3_11_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2418 ( .A ( ins1_ins11_v3_11_ ) , 
     .B ( ins1_ins11_ins3_U2_11_ ) , .S ( ZBUF_509_6 ) , 
     .Y ( ins1_ins11_ins3_n586 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2417 ( .A ( ins1_ins11_v3_10_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2417 ( .A ( ins1_ins11_v3_10_ ) , 
     .B ( ins1_ins11_ins3_U2_10_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n587 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2416 ( .A ( ins1_ins11_v3_9_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2416 ( .A ( ins1_ins11_v3_9_ ) , 
     .B ( ins1_ins11_ins3_U2_9_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n588 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2415 ( .A ( ins1_ins11_v3_8_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2415 ( .A ( ins1_ins11_v3_8_ ) , 
     .B ( ins1_ins11_ins3_U2_8_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n589 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2414 ( .A ( ins1_ins11_v3_7_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2414 ( .A ( ins1_ins11_v3_7_ ) , 
     .B ( ins1_ins11_ins3_U2_7_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n590 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2413 ( .A ( ins1_ins11_v3_6_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2413 ( .A ( ins1_ins11_v3_6_ ) , 
     .B ( ins1_ins11_ins3_U2_6_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n591 ) ) ;
 INVx1 ctmTdsLR_1_93015 ( .A ( ins1_ins11_ins4_ins1_w75_1_ ) , 
     .Y ( tmp_net50726 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2411 ( .A ( ins1_ins11_v3_4_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2411 ( .A ( ins1_ins11_v3_4_ ) , 
     .B ( ins1_ins11_ins3_U2_4_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n593 ) ) ;
 NAND2x1 ctmTdsLR_2_116764 ( .A ( gre_d_BUF_652_451 ) , .B ( ZINV_469_50 ) , 
     .Y ( tmp_net59171 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2409 ( .A ( ins1_ins11_v3_2_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2409 ( .A ( ins1_ins11_v3_2_ ) , 
     .B ( ins1_ins11_ins3_U2_2_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n595 ) ) ;
-MUX2x1 ins1_ins11_ins3_U2408 ( .A ( ins1_ins11_v3_1_ ) , 
+MUXI2x1 ins1_ins11_ins3_U2408 ( .A ( ins1_ins11_v3_1_ ) , 
     .B ( ins1_ins11_ins3_U2_1_ ) , .S ( ZBUF_401_26 ) , 
     .Y ( ins1_ins11_ins3_n596 ) ) ;
 NOR2x1 ctmTdsLR_2_116207 ( .A ( ins1_ins10_ins2_ins1_w653_0_ ) , 
     .B ( ins1_ins10_ins2_ins1_w653_1_ ) , .Y ( tmp_net58933 ) ) ;
 OAI21x1 ctmTdsLR_3_28795 ( .A ( ins1_ins11_ins3_ins1_f_label_98__m_n6 ) , 
     .B ( ZBUF_501_5 ) , .C ( HFSNET_6607 ) , .Y ( tmp_net15849 ) ) ;
-MUX2x1 ctmTdsLR_1_107080 ( .A ( y6_93_ ) , .B ( y2_93_ ) , 
+MUXI2x1 ctmTdsLR_1_107080 ( .A ( y6_93_ ) , .B ( y2_93_ ) , 
     .S ( copt_net_55280 ) , .Y ( n1790 ) ) ;
 NOR2x1 ctmTdsLR_2_118497 ( .A ( ins1_ins11_ins2_aa_9__aa_m1_n8 ) , 
     .B ( net_aps_78 ) , .Y ( tmp_net59961 ) ) ;
@@ -137591,7 +137591,7 @@ AOI222x1 ins1_ins11_ins3_U2388 ( .A ( HFSNET_6231 ) ,
     .F ( ins1_ins11_ins3_S_19_ ) , .Y ( ins1_ins11_ins3_n613 ) ) ;
 AOI21x1 ctmTdsLR_4_55063 ( .A ( ins1_ins10_v3_72_ ) , .B ( ZBUF_216_597 ) , 
     .C ( tmp_net30086 ) , .Y ( tmp_net30087 ) ) ;
-MUX2x1 ctmTdsLR_1_82503 ( .A ( HFSNET_4416 ) , .B ( ropt_net_64116 ) , 
+MUXI2x1 ctmTdsLR_1_82503 ( .A ( HFSNET_4416 ) , .B ( ropt_net_64116 ) , 
     .S ( ins1_ins11_ins8_aa_15__aa_n8 ) , .Y ( tmp_net27925 ) ) ;
 NOR2x1 ctmTdsLR_6_52294 ( .A ( tmp_net28290 ) , .B ( tmp_net28291 ) , 
     .Y ( tmp_net28292 ) ) ;
@@ -137607,7 +137607,7 @@ AOI222x1 ins1_ins11_ins3_U2380 ( .A ( HFSNET_6237 ) ,
     .B ( ins1_ins11_ins3_R_26_ ) , .C ( HFSNET_6781 ) , 
     .D ( ins1_ins11_ins3_S2_26_ ) , .E ( ZBUF_282_120 ) , 
     .F ( ins1_ins11_ins3_S_26_ ) , .Y ( ins1_ins11_ins3_n620 ) ) ;
-MUX2x1 ctmTdsLR_1_116424 ( .A ( gre_d_BUF_36_387 ) , .B ( tmp_net58942 ) , 
+MUXI2x1 ctmTdsLR_1_116424 ( .A ( gre_d_BUF_36_387 ) , .B ( tmp_net58942 ) , 
     .S ( ZINV_1404_246 ) , .Y ( ins1_ins10_ins1_n443 ) ) ;
 NAND2x1 ctmTdsLR_2_118986 ( .A ( HFSNET_4621 ) , .B ( y6_34_ ) , 
     .Y ( tmp_net60197 ) ) ;
@@ -137649,7 +137649,7 @@ OR2x1 ctmTdsLR_1_60154 ( .A ( net_aps_1826 ) , .B ( tmp_net32614 ) ,
     .Y ( tmp_net33407 ) ) ;
 NOR2x1 ctmTdsLR_2_106324 ( .A ( net_aps_384 ) , .B ( net_aps_383 ) , 
     .Y ( copt_net_55119 ) ) ;
-MUX2x1 ctmTdsLR_1_116425 ( .A ( HFSNET_3516 ) , 
+MUXI2x1 ctmTdsLR_1_116425 ( .A ( HFSNET_3516 ) , 
     .B ( ins1_ins11_ins5_ins1_a686_n8 ) , 
     .S ( ins1_ins11_ins5_ins1_w683_1_ ) , .Y ( tmp_net15886 ) ) ;
 AOI222x1 ins1_ins11_ins3_U2357 ( .A ( ZBUF_994_40 ) , 
@@ -137763,7 +137763,7 @@ AND2x1 ctmTdsLR_2_58503 ( .A ( ins1_ins11_ins2_aa_73__aa_m1_n8 ) ,
     .B ( tmp_net32344 ) , .Y ( tmp_net30326 ) ) ;
 OAI31x1 ctmTdsLR_1_83666 ( .A ( ZBUF_2358_25 ) , .B ( net_aps_5724 ) , 
     .C ( ins1_ins11_ins3_R_127_ ) , .D ( HFSNET_6599 ) , .Y ( tmp_net47842 ) ) ;
-MUX2x1 ctmTdsLR_1_79907 ( .A ( ins1_ins10_ins1_V_49_ ) , .B ( HFSNET_920 ) , 
+MUXI2x1 ctmTdsLR_1_79907 ( .A ( ins1_ins10_ins1_V_49_ ) , .B ( HFSNET_920 ) , 
     .S ( tmp_net14241 ) , .Y ( tmp_net31248 ) ) ;
 AOI222x1 ins1_ins11_ins3_U2307 ( .A ( ZBUF_307_40 ) , 
     .B ( ins1_ins11_ins3_R_84_ ) , .C ( HFSNET_6773 ) , 
@@ -138004,7 +138004,7 @@ AND2x1 ctmTdsLR_1_69673 ( .A ( ins1_ins11_ins3_ins1_label_178__s1_m1_n4 ) ,
 OAI21x1 ctmTdsLR_2_28810 ( .A ( ZBUF_1669_4 ) , 
     .B ( ins1_ins11_ins3_ins1_f_label_128__m_n6 ) , .C ( HFSNET_6603 ) , 
     .Y ( tmp_net15860 ) ) ;
-MUX2x1 ctmTdsLR_1_112279 ( .A ( ins1_ins10_v2_178_ ) , 
+MUXI2x1 ctmTdsLR_1_112279 ( .A ( ins1_ins10_v2_178_ ) , 
     .B ( ins1_ins10_ins2_z_178_ ) , .S ( ZINV_1404_257 ) , 
     .Y ( ins1_ins10_ins2_n18 ) ) ;
 OAI21x1 ctmTdsLR_4_117877 ( .A ( ins1_ins11_ins5_ins1_m44_n6 ) , 
@@ -138025,7 +138025,7 @@ INVx2 ctmTdsLR_4_60456 ( .A ( tmp_net24177 ) , .Y ( tmp_net33612 ) ) ;
 INVx1 ctmTdsLR_3_120025 ( .A ( ins1_ins11_v8_75_ ) , .Y ( tmp_net60705 ) ) ;
 NOR2x1 ctmTdsLR_6_55845 ( .A ( tmp_net30598 ) , .B ( tmp_net30599 ) , 
     .Y ( ins1_ins11_ins3_n1004 ) ) ;
-MUX2x1 ctmTdsLR_4_67847 ( .A ( tmp_net38466 ) , .B ( ZBUF_165_182 ) , 
+MUXI2x1 ctmTdsLR_4_67847 ( .A ( tmp_net38466 ) , .B ( ZBUF_165_182 ) , 
     .S ( ZINV_74_144 ) , .Y ( tmp_net38468 ) ) ;
 INVx3 ZINV_834_inst_43535 ( .A ( ZBUF_869_1 ) , .Y ( ZINV_834_218 ) ) ;
 NAND2x1 ctmTdsLR_2_121205 ( .A ( ins1_ins11_ins4_ins1_w503_1_ ) , 
@@ -138288,7 +138288,7 @@ OAI22x1 ctmTdsLR_1_67143 ( .A ( ins1_ins11_ins3_ins2_t_74_ ) ,
     .Y ( tmp_net38000 ) ) ;
 NOR2x1 ctmTdsLR_3_59072 ( .A ( tmp_net32707 ) , .B ( tmp_net32708 ) , 
     .Y ( ins1_ins11_v6_170_ ) ) ;
-MUX2x1 ctmTdsLR_1_115485 ( .A ( ZBUF_386_200 ) , 
+MUXI2x1 ctmTdsLR_1_115485 ( .A ( ZBUF_386_200 ) , 
     .B ( ins1_ins10_ins1_U2_76_ ) , .S ( ZBUF_549_6 ) , 
     .Y ( ins1_ins10_ins1_n521 ) ) ;
 OR2x1 ctmTdsLR_1_58767 ( .A ( ins1_ins10_ins2_ins1_m2_n6 ) , 
@@ -138355,7 +138355,7 @@ OAI221x1 ctmTdsLR_4_30685 ( .A ( ZINV_118_271 ) , .B ( tmp_net14798 ) ,
     .Y ( ins1_ins10_ins2_n644 ) ) ;
 OAI21x1 ctmTdsLR_1_79131 ( .A ( HFSNET_2252 ) , .B ( HFSNET_3211 ) , 
     .C ( ins1_ins11_ins4_ins1_a244_n8 ) , .Y ( tmp_net45726 ) ) ;
-MUX2x1 ctmTdsLR_1_104811 ( .A ( x6_118_ ) , .B ( x2_118_ ) , 
+MUXI2x1 ctmTdsLR_1_104811 ( .A ( x6_118_ ) , .B ( x2_118_ ) , 
     .S ( copt_net_54692 ) , .Y ( n2059 ) ) ;
 BUFx1 ZBUF_2_inst_84593 ( .A ( ins1_ins11_ins3_R_195_ ) , .Y ( ZBUF_2_611 ) ) ;
 AOI222x1 ins1_ins11_ins3_U2058 ( .A ( HFSNET_6220 ) , 
@@ -138580,7 +138580,7 @@ AOI222x1 ins1_ins11_ins3_U1962 ( .A ( HFSNET_6234 ) ,
     .Y ( ins1_ins11_ins3_n951 ) ) ;
 AND2x1 ctmTdsLR_1_117407 ( .A ( tmp_net59450 ) , .B ( tmp_net59451 ) , 
     .Y ( ins1_ins11_ins5_ins1_w41_1_ ) ) ;
-MUX2x1 ctmTdsLR_2_107556 ( .A ( copt_net_55375 ) , .B ( copt_net_55376 ) , 
+MUXI2x1 ctmTdsLR_2_107556 ( .A ( copt_net_55375 ) , .B ( copt_net_55376 ) , 
     .S ( ZINV_3602_292 ) , .Y ( copt_net_55377 ) ) ;
 INVx2 RBINV_9806 ( .A ( ins1_ins11_ins6_w3_1_ ) , .Y ( net_aps_9806 ) ) ;
 INVx1 RBINV_9807 ( .A ( ins1_ins11_ins6_a3_n8 ) , .Y ( net_aps_9807 ) ) ;
@@ -138723,7 +138723,7 @@ NAND3x1 ctmTdsLR_1_119489 ( .A ( ZBUF_664_604 ) , .B ( HFSNET_4986 ) ,
     .C ( HFSNET_4131 ) , .Y ( copt_net_53881 ) ) ;
 NAND2x1 ctmTdsLR_1_110927 ( .A ( ZBUF_872_29 ) , 
     .B ( ins1_ins11_ins3_R_31_ ) , .Y ( tmp_net29967 ) ) ;
-MUX2x1 ctmTdsLR_1_114289 ( .A ( y2_123_ ) , .B ( y6_123_ ) , 
+MUXI2x1 ctmTdsLR_1_114289 ( .A ( y2_123_ ) , .B ( y6_123_ ) , 
     .S ( ZINV_1029_287 ) , .Y ( n1797 ) ) ;
 NOR2x2 ctmTdsLR_1_31838 ( .A ( tmp_net17143 ) , .B ( tmp_net17144 ) , 
     .Y ( ZINV_37_37 ) ) ;
@@ -139042,7 +139042,7 @@ OAI31x1 ctmTdsLR_1_93951 ( .A ( net_aps_5698 ) , .B ( ZINV_462_237 ) ,
     .C ( ins1_ins11_ins3_U_5_ ) , .D ( ZBUF_609_30 ) , .Y ( tmp_net40176 ) ) ;
 OAI21x1 ctmTdsLR_3_117409 ( .A ( ins1_ins11_ins5_ins1_m42_n6 ) , 
     .B ( ZINV_1490_218 ) , .C ( ZBUF_1071_30 ) , .Y ( tmp_net59451 ) ) ;
-MUX2x1 ctmTdsLR_1_107889 ( .A ( ZBUF_489_2 ) , 
+MUXI2x1 ctmTdsLR_1_107889 ( .A ( ZBUF_489_2 ) , 
     .B ( ins1_ins10_ins2_z3_152_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n426 ) ) ;
 OAI22x1 ctmTdsLR_2_27792 ( .A ( net_aps_2853 ) , .B ( tmp_net23839 ) , 
@@ -139079,7 +139079,7 @@ XOR2x1 ctmTdsLR_1_42058 ( .A ( ZINV_13_48 ) , .B ( ins1_ins10_ins1_V_118_ ) ,
     .Y ( HFSNET_864 ) ) ;
 AND2x1 ctmTdsLR_1_60459 ( .A ( HFSNET_4595 ) , .B ( net_aps_1298 ) , 
     .Y ( tmp_net32574 ) ) ;
-MUX2x1 ctmTdsLR_3_56755 ( .A ( tmp_net31198 ) , .B ( tmp_net31199 ) , 
+MUXI2x1 ctmTdsLR_3_56755 ( .A ( tmp_net31198 ) , .B ( tmp_net31199 ) , 
     .S ( ZBUF_978_280 ) , .Y ( tmp_net31200 ) ) ;
 INVx1 ctmTdsLR_1_62337 ( .A ( ins1_ins11_ins3_n1788 ) , .Y ( tmp_net34853 ) ) ;
 NAND2x1 ctmTdsLR_2_67850 ( .A ( HFSNET_4968 ) , .B ( ZBUF_225_210 ) , 
@@ -139540,7 +139540,7 @@ BUFx3 ZBUF_364_inst_95779 ( .A ( ins1_ins11_v4_84_ ) , .Y ( ZBUF_364_171 ) ) ;
 AOI22x1 ins1_ins11_ins3_U1515 ( .A ( ZINV_1059_278 ) , 
     .B ( ins1_ins11_ins3_R_141_ ) , .C ( HFSNET_6305 ) , .D ( ZBUF_27_234 ) , 
     .Y ( ins1_ins11_ins3_n392 ) ) ;
-MUX2x1 ctmTdsLR_2_110489 ( .A ( ins1_ins10_ins1_V_137_ ) , 
+MUXI2x1 ctmTdsLR_2_110489 ( .A ( ins1_ins10_ins1_V_137_ ) , 
     .B ( copt_net_56536 ) , .S ( HFSNET_2667 ) , .Y ( tmp_net18806 ) ) ;
 INVx1 ctmTdsLR_1_61149 ( .A ( tmp_net32838 ) , .Y ( tmp_net34060 ) ) ;
 AOI22x1 ins1_ins11_ins3_U1512 ( .A ( HFSNET_6768 ) , 
@@ -139735,7 +139735,7 @@ AND3x1 ctmTdsLR_2_54453 ( .A ( tmp_net15821 ) , .B ( ins1_ins11_ins3_S_20_ ) ,
 AOI22x1 ins1_ins11_ins3_U1428 ( .A ( ZINV_2195_278 ) , 
     .B ( ins1_ins11_ins3_R_168_ ) , .C ( HFSNET_6312 ) , 
     .D ( ins1_ins11_ins3_R_166_ ) , .Y ( ins1_ins11_ins3_n332 ) ) ;
-MUX2x1 ctmTdsLR_1_82511 ( .A ( net_aps_124 ) , .B ( HFSNET_4282 ) , 
+MUXI2x1 ctmTdsLR_1_82511 ( .A ( net_aps_124 ) , .B ( HFSNET_4282 ) , 
     .S ( ins1_ins11_ins1_aa_83__aa_m1_n8 ) , .Y ( tmp_net47264 ) ) ;
 OAI222x1 ctmTdsLR_2_80256 ( .A ( net_aps_6470 ) , .B ( net_aps_6461 ) , 
     .C ( net_aps_6470 ) , .D ( net_aps_6469 ) , .E ( net_aps_6461 ) , 
@@ -139796,7 +139796,7 @@ AOI22x1 ins1_ins11_ins3_U1405 ( .A ( ZINV_2195_278 ) ,
 INVx1 ctmTdsLR_1_58241 ( .A ( ins1_ins11_ins3_n125 ) , .Y ( tmp_net32173 ) ) ;
 NAND2x1 ctmTdsLR_3_67851 ( .A ( tmp_net38469 ) , .B ( tmp_net38470 ) , 
     .Y ( HFSNET_491 ) ) ;
-MUX2x1 ctmTdsLR_1_103740 ( .A ( tmp_net39862 ) , .B ( copt_net_54359 ) , 
+MUXI2x1 ctmTdsLR_1_103740 ( .A ( tmp_net39862 ) , .B ( copt_net_54359 ) , 
     .S ( ZBUF_573_229 ) , .Y ( tmp_net39864 ) ) ;
 AND2x1 ctmTdsLR_1_59767 ( .A ( HFSNET_6266 ) , .B ( ins1_ins10_ins1_V_177_ ) , 
     .Y ( tmp_net33154 ) ) ;
@@ -139838,7 +139838,7 @@ NAND2x1 ctmTdsLR_3_93502 ( .A ( net_aps_6717 ) , .B ( tmp_net51032 ) ,
 AOI22x1 ins1_ins11_ins3_U1384 ( .A ( ZINV_1307_29 ) , 
     .B ( ins1_ins11_ins3_R_182_ ) , .C ( HFSNET_6311 ) , 
     .D ( ins1_ins11_ins3_R_180_ ) , .Y ( ins1_ins11_ins3_n301 ) ) ;
-MUX2x1 ctmTdsLR_4_101780 ( .A ( tmp_net14670 ) , .B ( tmp_net14669 ) , 
+MUXI2x1 ctmTdsLR_4_101780 ( .A ( tmp_net14670 ) , .B ( tmp_net14669 ) , 
     .S ( ZBUF_96_13 ) , .Y ( HFSNET_4189 ) ) ;
 INVx4 ctmTdsLR_1_101781 ( .A ( ZBUF_117_2 ) , .Y ( HFSNET_6484 ) ) ;
 AOI22x1 ctmTdsLR_2_107340 ( .A ( ZBUF_664_211 ) , .B ( ZBUF_208_28 ) , 
@@ -139939,7 +139939,7 @@ AOI221x1 ctmTdsLR_2_53865 ( .A ( ins1_ins11_v1_31_ ) , .B ( ropt_net_64394 ) ,
     .Y ( ins1_ins11_ins3_n1307 ) ) ;
 NAND2x1 ctmTdsLR_2_84402 ( .A ( tmp_net60623 ) , .B ( tmp_net60624 ) , 
     .Y ( tmp_net35810 ) ) ;
-MUX2x1 ctmTdsLR_1_111583 ( .A ( ins1_ins10_v1_171_ ) , .B ( copt_net_56996 ) , 
+MUXI2x1 ctmTdsLR_1_111583 ( .A ( ins1_ins10_v1_171_ ) , .B ( copt_net_56996 ) , 
     .S ( ZINV_347_403 ) , .Y ( ins1_ins10_ins1_n426 ) ) ;
 NAND2x1 ctmTdsLR_2_72907 ( .A ( ZINV_2225_223 ) , .B ( HFSNET_4268 ) , 
     .Y ( tmp_net41660 ) ) ;
@@ -140473,7 +140473,7 @@ OAI21x1 ctmTdsLR_1_49796 ( .A ( net_aps_8284 ) , .B ( net_aps_8283 ) ,
 AOI22x1 ins1_ins11_ins3_U1097 ( .A ( ZBUF_716_29 ) , 
     .B ( ins1_ins11_ins3_R_82_ ) , .C ( HFSNET_6320 ) , 
     .D ( ins1_ins11_ins3_R_80_ ) , .Y ( ins1_ins11_ins3_n106 ) ) ;
-MUX2x1 ctmTdsLR_1_83683 ( .A ( HFSNET_3354 ) , .B ( tmp_net17231 ) , 
+MUXI2x1 ctmTdsLR_1_83683 ( .A ( HFSNET_3354 ) , .B ( tmp_net17231 ) , 
     .S ( tmp_net51409 ) , .Y ( tmp_net16945 ) ) ;
 INVx1 ctmTdsLR_1_57806 ( .A ( tmp_net31888 ) , .Y ( ins1_ins11_ins3_n1021 ) ) ;
 AOI22x1 ins1_ins11_ins3_U1094 ( .A ( ZBUF_716_29 ) , 
@@ -140511,7 +140511,7 @@ AOI31x1 ctmTdsLR_1_119501 ( .A ( HFSNET_4867 ) , .B ( HFSNET_4958 ) ,
 NAND2x1 ctmTdsLR_2_52670 ( .A ( HFSNET_4968 ) , .B ( HFSNET_4364 ) , 
     .Y ( tmp_net28532 ) ) ;
 INVx1 ctmTdsLR_3_116432 ( .A ( HFSNET_2854 ) , .Y ( tmp_net59030 ) ) ;
-MUX2x1 ctmTdsLR_1_109039 ( .A ( x6_140_ ) , .B ( x2_140_ ) , 
+MUXI2x1 ctmTdsLR_1_109039 ( .A ( x6_140_ ) , .B ( x2_140_ ) , 
     .S ( copt_net_55896 ) , .Y ( n2101 ) ) ;
 INVx1 ctmTdsLR_1_56883 ( .A ( ins1_ins10_ins2_ins1_w521_0_ ) , 
     .Y ( tmp_net31281 ) ) ;
@@ -140612,7 +140612,7 @@ AOI22x1 ins1_ins11_ins3_U1039 ( .A ( HFSNET_6809 ) ,
 AOI22x1 ins1_ins11_ins3_U1038 ( .A ( gre_d_BUF_551_434 ) , 
     .B ( ins1_ins11_ins3_d1_185_ ) , .C ( ins1_ins11_ins3_d1_183_ ) , 
     .D ( gre_d_BUF_735_473 ) , .Y ( ins1_ins11_ins3_n1385 ) ) ;
-MUX2x1 ctmTdsLR_1_107891 ( .A ( ins1_ins10_v1_177_ ) , 
+MUXI2x1 ctmTdsLR_1_107891 ( .A ( ins1_ins10_v1_177_ ) , 
     .B ( ins1_ins10_ins2_z4_177_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n374 ) ) ;
 AOI22x1 ins1_ins11_ins3_U1036 ( .A ( gre_d_BUF_551_434 ) , 
@@ -140652,7 +140652,7 @@ AOI22x1 ins1_ins11_ins3_U1024 ( .A ( gre_d_BUF_1201_434 ) ,
     .B ( ins1_ins11_ins3_d1_171_ ) , .C ( ins1_ins11_ins3_d1_169_ ) , 
     .D ( ins1_ins11_ins3_n42 ) , .Y ( ins1_ins11_ins3_n1399 ) ) ;
 INVx1 RBINV_9915 ( .A ( ins1_ins11_ins6_a39_n8 ) , .Y ( net_aps_9915 ) ) ;
-MUX2x1 ctmTdsLR_1_109041 ( .A ( x2_14_ ) , .B ( x6_14_ ) , 
+MUXI2x1 ctmTdsLR_1_109041 ( .A ( x2_14_ ) , .B ( x6_14_ ) , 
     .S ( gre_BUF_1134_369 ) , .Y ( HFSNET_4192 ) ) ;
 AND2x1 ctmTdsLR_3_114294 ( .A ( ZBUF_1037_17 ) , .B ( HFSNET_6642 ) , 
     .Y ( copt_net_58111 ) ) ;
@@ -140863,7 +140863,7 @@ AOI22x1 ins1_ins11_ins3_U948 ( .A ( HFSNET_6804 ) ,
 AOI22x1 ins1_ins11_ins3_U947 ( .A ( HFSNET_6805 ) , 
     .B ( ins1_ins11_ins3_d1_104_ ) , .C ( ins1_ins11_ins3_d1_102_ ) , 
     .D ( HFSNET_4739 ) , .Y ( ins1_ins11_ins3_n1466 ) ) ;
-MUX2x1 ctmTdsLR_1_101786 ( .A ( net_aps_1192 ) , .B ( ZBUF_318_94 ) , 
+MUXI2x1 ctmTdsLR_1_101786 ( .A ( net_aps_1192 ) , .B ( ZBUF_318_94 ) , 
     .S ( copt_net_53762 ) , .Y ( tmp_net12106 ) ) ;
 AOI22x1 ins1_ins11_ins3_U945 ( .A ( HFSNET_6804 ) , 
     .B ( ins1_ins11_ins3_d1_102_ ) , .C ( ins1_ins11_ins3_d1_100_ ) , 
@@ -141662,7 +141662,7 @@ NOR2x2 ctmTdsLR_3_28836 ( .A ( tmp_net15875 ) , .B ( tmp_net15876 ) ,
     .Y ( ins1_ins11_ins4_z1_20_ ) ) ;
 OAI31x1 ctmTdsLR_1_72775 ( .A ( HFSNET_5407 ) , .B ( net_aps_2794 ) , 
     .C ( ins1_ins10_ins2_z3_93_ ) , .D ( HFSNET_5376 ) , .Y ( tmp_net41569 ) ) ;
-MUX2x1 ctmTdsLR_1_23198 ( .A ( gre_INV_362_364 ) , .B ( ins1_ins10_v1_157_ ) , 
+MUXI2x1 ctmTdsLR_1_23198 ( .A ( gre_INV_362_364 ) , .B ( ins1_ins10_v1_157_ ) , 
     .S ( ins1_ins10_ins3_a5_n8 ) , .Y ( tmp_net12086 ) ) ;
 AOI22x1 ins1_ins11_ins3_U579 ( .A ( HFSNET_6237 ) , 
     .B ( ins1_ins11_ins3_R_24_ ) , .C ( ZBUF_757_120 ) , 
@@ -145048,7 +145048,7 @@ INVx1 RBINV_10124 ( .A ( ins1_ins11_v7_42_ ) , .Y ( net_aps_10124 ) ) ;
 INVx3 ctmTdsLR_1_107344 ( .A ( n1803 ) , .Y ( ZINV_1147_262 ) ) ;
 NOR2x1 ctmTdsLR_1_54456 ( .A ( gre_BUF_370_532 ) , .B ( x6_187_ ) , 
     .Y ( tmp_net29693 ) ) ;
-MUX2x1 ctmTdsLR_4_101794 ( .A ( net_aps_6502 ) , .B ( ins1_ins11_v4_111_ ) , 
+MUXI2x1 ctmTdsLR_4_101794 ( .A ( net_aps_6502 ) , .B ( ins1_ins11_v4_111_ ) , 
     .S ( ins1_ins11_ins6_a69_n8 ) , .Y ( copt_net_53766 ) ) ;
 OR3x1 ins1_ins11_ins3_ins1_f_label_72__m_U5 ( .A ( net_aps_5793 ) , 
     .B ( ZBUF_3997_259 ) , .C ( ins1_ins11_ins3_R_73_ ) , 
@@ -145082,7 +145082,7 @@ INVx1 ctmTdsLR_1_24077 ( .A ( ins1_ins10_ins2_ins1_w951_0_ ) ,
     .Y ( tmp_net12642 ) ) ;
 NAND2x1 ins1_ins11_ins3_ins1_f_label_76__m_U5 ( .A ( ins1_ins11_ins3_R_77_ ) , 
     .B ( net_aps_5795 ) , .Y ( ins1_ins11_ins3_ins1_f_label_76__m_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_66669 ( .A ( HFSNET_4005 ) , .B ( ZBUF_243_233 ) , 
+MUXI2x1 ctmTdsLR_1_66669 ( .A ( HFSNET_4005 ) , .B ( ZBUF_243_233 ) , 
     .S ( ins1_ins11_ins7_aa_12__aa_n8 ) , .Y ( tmp_net37690 ) ) ;
 INVx1 ctmTdsLR_4_53067 ( .A ( tmp_net28783 ) , .Y ( ins1_n1660 ) ) ;
 NAND2x1 ctmTdsLR_1_104293 ( .A ( copt_net_54530 ) , .B ( tmp_net39070 ) , 
@@ -145121,7 +145121,7 @@ INVx1 RBINV_10140 ( .A ( ins1_ins11_ins7_aa_26__aa_n8 ) ,
     .Y ( net_aps_10140 ) ) ;
 AND2x1 ctmTdsLR_2_120761 ( .A ( HFSNET_4786 ) , .B ( ins1_x3b_89_ ) , 
     .Y ( tmp_net60980 ) ) ;
-MUX2x1 ctmTdsLR_1_101795 ( .A ( y6_128_ ) , .B ( y2_128_ ) , 
+MUXI2x1 ctmTdsLR_1_101795 ( .A ( y6_128_ ) , .B ( y2_128_ ) , 
     .S ( copt_net_53767 ) , .Y ( n2037 ) ) ;
 BUFx3 ctmTdsLR_1_23623 ( .A ( ZBUF_51_10 ) , .Y ( HFSNET_5394 ) ) ;
 NOR2x1 ctmTdsLR_1_79920 ( .A ( net_aps_10597 ) , .B ( net_aps_9989 ) , 
@@ -145154,7 +145154,7 @@ NAND2x1 ins1_ins11_ins3_ins1_f_label_84__m_U4 ( .A ( ins1_ins11_ins3_R_85_ ) ,
 OAI21x1 ctmTdsLR_2_85035 ( .A ( gre_BUF_79_364 ) , .B ( ins1_ins11_v8_32_ ) , 
     .C ( tmp_net22654 ) , .Y ( tmp_net48427 ) ) ;
 INVx2 RBINV_10148 ( .A ( ins1_ins11_v7_58_ ) , .Y ( net_aps_10148 ) ) ;
-MUX2x1 ctmTdsLR_3_46997 ( .A ( ropt_net_65114 ) , .B ( tmp_net25187 ) , 
+MUXI2x1 ctmTdsLR_3_46997 ( .A ( ropt_net_65114 ) , .B ( tmp_net25187 ) , 
     .S ( ZBUF_1759_280 ) , .Y ( tmp_net25188 ) ) ;
 NAND2x1 ctmTdsLR_3_29047 ( .A ( net_aps_8130 ) , .B ( net_aps_8129 ) , 
     .Y ( tmp_net16029 ) ) ;
@@ -145226,7 +145226,7 @@ INVx1 RBINV_10161 ( .A ( ins1_ins11_ins7_aa_33__aa_n8 ) ,
     .Y ( net_aps_10161 ) ) ;
 OAI21x1 ctmTdsLR_2_72776 ( .A ( ins1_ins10_ins2_ins1_m448_n6 ) , 
     .B ( HFSNET_5411 ) , .C ( HFSNET_5379 ) , .Y ( tmp_net41570 ) ) ;
-MUX2x1 ctmTdsLR_1_98626 ( .A ( gre_d_BUF_1137_568 ) , .B ( y2_66_ ) , 
+MUXI2x1 ctmTdsLR_1_98626 ( .A ( gre_d_BUF_1137_568 ) , .B ( y2_66_ ) , 
     .S ( copt_net_52255 ) , .Y ( n1927 ) ) ;
 OR3x1 ins1_ins11_ins3_ins1_f_label_94__m_U8 ( .A ( net_aps_5804 ) , 
     .B ( HFSNET_6698 ) , .C ( ins1_ins11_ins3_R_95_ ) , 
@@ -145480,7 +145480,7 @@ AND2x1 ctmTdsLR_2_66851 ( .A ( ins1_ins11_ins5_ins1_a836_n8 ) ,
     .B ( tmp_net37807 ) , .Y ( tmp_net13460 ) ) ;
 OAI22x1 ctmTdsLR_5_78500 ( .A ( tmp_net45374 ) , .B ( tmp_net45375 ) , 
     .C ( tmp_net45376 ) , .D ( tmp_net45377 ) , .Y ( net_aps_4796 ) ) ;
-MUX2x1 ctmTdsLR_4_111325 ( .A ( HFSNET_2669 ) , 
+MUXI2x1 ctmTdsLR_4_111325 ( .A ( HFSNET_2669 ) , 
     .B ( ins1_ins10_ins1_ins2_label_140__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_141_ ) , .Y ( copt_net_54849 ) ) ;
 OR3x1 ins1_ins11_ins3_ins1_f_label_120__m_U7 ( .A ( net_aps_5721 ) , 
@@ -145618,7 +145618,7 @@ AND3x1 ctmTdsLR_2_62801 ( .A ( tmp_net23025 ) , .B ( tmp_net23024 ) ,
 INVx2 ZCTSINV_100126_96483 ( .A ( ZCTSNET_419 ) , .Y ( ZCTSNET_417 ) ) ;
 NAND2x1 ins1_ins11_ins3_ins1_f_label_134__m_U6 ( .A ( copt_net_62396 ) , 
     .B ( net_aps_5728 ) , .Y ( ins1_ins11_ins3_ins1_f_label_134__m_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_114299 ( .A ( tmp_net18524 ) , .B ( copt_net_58113 ) , 
+MUXI2x1 ctmTdsLR_1_114299 ( .A ( tmp_net18524 ) , .B ( copt_net_58113 ) , 
     .S ( ZINV_2379_280 ) , .Y ( HFSNET_3832 ) ) ;
 INVx1 ctmTdsLR_1_49534 ( .A ( net_aps_6661 ) , .Y ( tmp_net26563 ) ) ;
 INVx1 RBINV_10263 ( .A ( ins1_ins11_ins7_aa_67__aa_n8 ) , 
@@ -145647,7 +145647,7 @@ OR2x1 ctmTdsLR_1_42085 ( .A ( tmp_net23146 ) , .B ( tmp_net23147 ) ,
     .Y ( net_aps_9284 ) ) ;
 AND2x1 ctmTdsLR_2_111589 ( .A ( ZBUF_1244_237 ) , .B ( tmp_net23068 ) , 
     .Y ( copt_net_56997 ) ) ;
-MUX2x1 ctmTdsLR_4_109742 ( .A ( copt_net_56214 ) , .B ( copt_net_56215 ) , 
+MUXI2x1 ctmTdsLR_4_109742 ( .A ( copt_net_56214 ) , .B ( copt_net_56215 ) , 
     .S ( ins1_ins10_ins4_aa_86__aa_n8 ) , .Y ( copt_net_56216 ) ) ;
 NAND2x1 ctmTdsLR_1_76138 ( .A ( tmp_net36512 ) , .B ( tmp_net36513 ) , 
     .Y ( tmp_net43801 ) ) ;
@@ -145704,7 +145704,7 @@ BUFx2 ZBUF_238_inst_95826 ( .A ( ins1_ins10_ins1_U_191_ ) ,
     .Y ( ZBUF_238_181 ) ) ;
 NOR2x1 ctmTdsLR_6_109744 ( .A ( ins1_ins10_v2_173_ ) , .B ( HFSNET_6105 ) , 
     .Y ( copt_net_56215 ) ) ;
-MUX2x1 ctmTdsLR_1_42087 ( .A ( tmp_net23842 ) , .B ( tmp_net23843 ) , 
+MUXI2x1 ctmTdsLR_1_42087 ( .A ( tmp_net23842 ) , .B ( tmp_net23843 ) , 
     .S ( ZINV_1061_292 ) , .Y ( ins1_ins11_ins2_aa_53__aa_m1_n8 ) ) ;
 NAND2x1 ins1_ins11_ins3_ins1_f_label_144__m_U6 ( 
     .A ( ins1_ins11_ins3_R_145_ ) , .B ( net_aps_5733 ) , 
@@ -145847,7 +145847,7 @@ OAI22x1 ctmTdsLR_2_48530 ( .A ( ZINV_60_283 ) ,
     .B ( ins1_ins11_ins4_z_177_ ) , .C ( ins1_ins11_ins4_z1_177_ ) , 
     .D ( net_aps_6592 ) , .Y ( tmp_net25912 ) ) ;
 INVx1 RBINV_10322 ( .A ( ins1_ins11_v7_174_ ) , .Y ( net_aps_10322 ) ) ;
-MUX2x1 ctmTdsLR_1_42090 ( .A ( tmp_net23844 ) , .B ( tmp_net23845 ) , 
+MUXI2x1 ctmTdsLR_1_42090 ( .A ( tmp_net23844 ) , .B ( tmp_net23845 ) , 
     .S ( ZBUF_31_68 ) , .Y ( ins1_ins11_ins2_aa_58__aa_m1_n8 ) ) ;
 XNOR2x1 ctmTdsLR_2_42091 ( .A ( ZBUF_473_90 ) , .B ( tmp_net19393 ) , 
     .Y ( tmp_net23844 ) ) ;
@@ -145879,7 +145879,7 @@ NAND2x1 ctmTdsLR_3_25937 ( .A ( ins1_ins11_ins5_ins1_a714_n8 ) ,
     .B ( tmp_net13909 ) , .Y ( tmp_net13910 ) ) ;
 NAND2x1 ins1_ins11_ins3_ins1_f_label_162__m_U6 ( .A ( ropt_net_64790 ) , 
     .B ( net_aps_5742 ) , .Y ( ins1_ins11_ins3_ins1_f_label_162__m_n6 ) ) ;
-MUX2x1 ctmTdsLR_5_85724 ( .A ( tmp_net48914 ) , .B ( tmp_net48915 ) , 
+MUXI2x1 ctmTdsLR_5_85724 ( .A ( tmp_net48914 ) , .B ( tmp_net48915 ) , 
     .S ( HFSNET_1904 ) , .Y ( tmp_net48916 ) ) ;
 OAI21x1 ctmTdsLR_1_52296 ( .A ( net_aps_8106 ) , .B ( net_aps_8105 ) , 
     .C ( net_aps_10349 ) , .Y ( tmp_net28293 ) ) ;
@@ -145978,7 +145978,7 @@ INVx1 RBINV_10354 ( .A ( ins1_ins11_ins8_aa_0__aa_n8 ) ,
 OAI21x1 ctmTdsLR_2_82531 ( .A ( HFSNET_4066 ) , .B ( net_aps_323 ) , 
     .C ( tmp_net47275 ) , .Y ( tmp_net19333 ) ) ;
 INVx1 ZINV_63_inst_84673 ( .A ( tmp_net36652 ) , .Y ( ZINV_63_625 ) ) ;
-MUX2x1 ctmTdsLR_2_109746 ( .A ( net_aps_1267 ) , .B ( ZBUF_273_200 ) , 
+MUXI2x1 ctmTdsLR_2_109746 ( .A ( net_aps_1267 ) , .B ( ZBUF_273_200 ) , 
     .S ( ins1_ins10_ins3_a71_n8 ) , .Y ( copt_net_56217 ) ) ;
 NAND3x1 ctmTdsLR_2_72576 ( .A ( HFSNET_4854 ) , .B ( HFSNET_4520 ) , 
     .C ( ZBUF_1043_403 ) , .Y ( tmp_net41430 ) ) ;
@@ -146184,7 +146184,7 @@ XNOR2x1 ins1_ins11_ins3_ins1_label_0__s1_m1_U7 (
 AOI31x1 ctmTdsLR_2_79639 ( .A ( ins1_ins11_ins10_aa_90__aa_m1_n8 ) , 
     .B ( tmp_net29181 ) , .C ( tmp_net45981 ) , .D ( tmp_net29182 ) , 
     .Y ( tmp_net29183 ) ) ;
-MUX2x1 ctmTdsLR_1_42093 ( .A ( tmp_net23846 ) , .B ( tmp_net23847 ) , 
+MUXI2x1 ctmTdsLR_1_42093 ( .A ( tmp_net23846 ) , .B ( tmp_net23847 ) , 
     .S ( ZBUF_1581_292 ) , .Y ( ins1_ins11_ins2_aa_59__aa_m1_n8 ) ) ;
 OAI21x1 ctmTdsLR_2_71221 ( .A ( HFSNET_6554 ) , .B ( tmp_net40551 ) , 
     .C ( HFSNET_6487 ) , .Y ( tmp_net20755 ) ) ;
@@ -146419,7 +146419,7 @@ OAI21x1 ctmTdsLR_2_35904 ( .A ( ins1_y3c_168_ ) , .B ( HFSNET_6150 ) ,
 NOR2x1 ins1_ins11_ins3_ins1_label_18__s1_m1_U1 ( 
     .A ( ins1_ins11_ins3_S_18_ ) , .B ( ins1_ins11_ins3_S_19_ ) , 
     .Y ( ins1_ins11_ins3_ins1_label_18__s1_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_78406 ( .A ( HFSNET_2953 ) , .B ( tmp_net14598 ) , 
+MUXI2x1 ctmTdsLR_3_78406 ( .A ( HFSNET_2953 ) , .B ( tmp_net14598 ) , 
     .S ( ins1_ins10_ins2_ins1_w973_1_ ) , .Y ( tmp_net45317 ) ) ;
 OAI21x1 ctmTdsLR_1_83708 ( .A ( HFSNET_3206 ) , .B ( HFSNET_2246 ) , 
     .C ( ins1_ins11_ins4_ins1_a224_n8 ) , .Y ( tmp_net18592 ) ) ;
@@ -146823,12 +146823,12 @@ NAND2x1 ctmTdsLR_1_36998 ( .A ( ins1_ins10_ins2_ins1_w903_1_ ) ,
 XNOR2x1 ins1_ins11_ins3_ins1_label_50__s1_m1_U7 ( 
     .A ( ins1_ins11_ins3_ins1_t_51_ ) , .B ( ins1_ins11_ins3_S_50_ ) , 
     .Y ( ins1_ins11_ins3_ins1_label_50__s1_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_115340 ( .A ( copt_gre_net_63390 ) , .B ( copt_net_58617 ) , 
+MUXI2x1 ctmTdsLR_1_115340 ( .A ( copt_gre_net_63390 ) , .B ( copt_net_58617 ) , 
     .S ( ZINV_495_600 ) , .Y ( ins1_ins10_ins1_n582 ) ) ;
 NAND2x1 ctmTdsLR_3_50427 ( .A ( tmp_net27116 ) , .B ( tmp_net27117 ) , 
     .Y ( tmp_net27118 ) ) ;
 INVx1 RBINV_10532 ( .A ( ins1_ins11_v8_90_ ) , .Y ( net_aps_10532 ) ) ;
-MUX2x1 ctmTdsLR_1_104297 ( .A ( tmp_net21436 ) , .B ( tmp_net21437 ) , 
+MUXI2x1 ctmTdsLR_1_104297 ( .A ( tmp_net21436 ) , .B ( tmp_net21437 ) , 
     .S ( ZBUF_682_218 ) , .Y ( tmp_net21438 ) ) ;
 INVx1 RBINV_10534 ( .A ( ins1_ins11_ins8_aa_45__aa_n8 ) , 
     .Y ( net_aps_10534 ) ) ;
@@ -146932,7 +146932,7 @@ XNOR2x1 ins1_ins11_ins3_ins1_label_58__s1_m1_U7 (
     .Y ( ins1_ins11_ins3_ins1_label_58__s1_m1_n8 ) ) ;
 NOR2x1 ctmTdsLR_1_120959 ( .A ( tmp_net31627 ) , .B ( tmp_net61073 ) , 
     .Y ( ins1_n1400 ) ) ;
-MUX2x1 ctmTdsLR_1_103749 ( .A ( y6_110_ ) , .B ( y2_110_ ) , 
+MUXI2x1 ctmTdsLR_1_103749 ( .A ( y6_110_ ) , .B ( y2_110_ ) , 
     .S ( ropt_net_64109 ) , .Y ( n1938 ) ) ;
 AOI21x1 ctmTdsLR_2_120050 ( .A ( tmp_net60722 ) , .B ( gre_INV_23_361 ) , 
     .C ( tmp_net25031 ) , .Y ( tmp_net60723 ) ) ;
@@ -147099,7 +147099,7 @@ OAI21x1 ctmTdsLR_2_27470 ( .A ( HFSNET_5134 ) , .B ( tmp_net14968 ) ,
     .C ( ZBUF_1226_30 ) , .Y ( tmp_net14969 ) ) ;
 NOR2x1 ctmTdsLR_3_117036 ( .A ( ins1_ins11_ins4_z1_18_ ) , 
     .B ( ins1_ins11_ins4_z1_19_ ) , .Y ( tmp_net59282 ) ) ;
-MUX2x1 ctmTdsLR_4_109751 ( .A ( net_aps_1271 ) , .B ( ZBUF_237_348 ) , 
+MUXI2x1 ctmTdsLR_4_109751 ( .A ( net_aps_1271 ) , .B ( ZBUF_237_348 ) , 
     .S ( ins1_ins10_ins3_a67_n8 ) , .Y ( copt_net_56221 ) ) ;
 OAI311x1 ctmTdsLR_3_83099 ( .A ( HFSNET_4314 ) , .B ( copt_net_62290 ) , 
     .C ( ropt_net_64716 ) , .D ( tmp_net47556 ) , .E ( tmp_net47557 ) , 
@@ -147173,7 +147173,7 @@ AND3x1 ins1_ins11_ins3_ins1_label_78__s1_m1_U10 ( .A ( tmp_net14292 ) ,
 NAND2x1 ins1_ins11_ins3_ins1_label_78__s1_m1_U9 ( 
     .A ( ins1_ins11_ins3_ins1_label_78__s1_m1_n3 ) , .B ( HFSNET_3052 ) , 
     .Y ( ins1_ins11_ins3_ins1_label_78__s1_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_1_80128 ( .A ( ins1_ins10_ins1_S_39_ ) , .B ( HFSNET_819 ) , 
+MUXI2x1 ctmTdsLR_1_80128 ( .A ( ins1_ins10_ins1_S_39_ ) , .B ( HFSNET_819 ) , 
     .S ( HFSNET_2598 ) , .Y ( tmp_net34361 ) ) ;
 XNOR2x1 ins1_ins11_ins3_ins1_label_78__s1_m1_U7 ( 
     .A ( ins1_ins11_ins3_ins1_t_79_ ) , .B ( ins1_ins11_ins3_S_78_ ) , 
@@ -147504,7 +147504,7 @@ NAND2x1 ins1_ins11_ins3_ins1_label_104__s1_m1_U9 (
     .A ( ins1_ins11_ins3_ins1_label_104__s1_m1_n3 ) , .B ( HFSNET_2957 ) , 
     .Y ( ins1_ins11_ins3_ins1_label_104__s1_m1_n4 ) ) ;
 INVx1 RBINV_10665 ( .A ( ins1_ins11_v8_157_ ) , .Y ( net_aps_10665 ) ) ;
-MUX2x1 ctmTdsLR_2_103278 ( .A ( copt_net_54219 ) , .B ( copt_net_54220 ) , 
+MUXI2x1 ctmTdsLR_2_103278 ( .A ( copt_net_54219 ) , .B ( copt_net_54220 ) , 
     .S ( ZBUF_978_218 ) , .Y ( copt_net_54221 ) ) ;
 INVx1 ctmTdsLR_2_118534 ( .A ( ins1_ins10_ins5_aa_78__aa_n8 ) , 
     .Y ( tmp_net59981 ) ) ;
@@ -147695,7 +147695,7 @@ NAND2x1 ctmTdsLR_2_54762 ( .A ( HFSNET_4952 ) , .B ( x6_137_ ) ,
     .Y ( tmp_net29888 ) ) ;
 NAND2x1 ctmTdsLR_1_79147 ( .A ( tmp_net16219 ) , .B ( HFSNET_3254 ) , 
     .Y ( tmp_net45734 ) ) ;
-MUX2x1 ctmTdsLR_1_83100 ( .A ( tmp_net26438 ) , .B ( copt_net_61963 ) , 
+MUXI2x1 ctmTdsLR_1_83100 ( .A ( tmp_net26438 ) , .B ( copt_net_61963 ) , 
     .S ( ins1_ins11_ins7_aa_9__aa_n8 ) , .Y ( tmp_net26198 ) ) ;
 AND2x1 ctmTdsLR_1_117037 ( .A ( HFSNET_6296 ) , .B ( ins1_ins10_ins1_S_87_ ) , 
     .Y ( copt_net_54261 ) ) ;
@@ -148059,7 +148059,7 @@ INVx1 RBINV_10770 ( .A ( ins1_ins11_ins9_aa_15__aa_m1_n8 ) ,
 XNOR2x1 ins1_ins11_ins3_ins1_label_146__s1_m1_U7 ( 
     .A ( ins1_ins11_ins3_ins1_t_147_ ) , .B ( copt_net_62299 ) , 
     .Y ( ins1_ins11_ins3_ins1_label_146__s1_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_115011 ( .A ( y2_191_ ) , .B ( tmp_net51700 ) , 
+MUXI2x1 ctmTdsLR_1_115011 ( .A ( y2_191_ ) , .B ( tmp_net51700 ) , 
     .S ( ZBUF_489_218 ) , .Y ( ZBUF_32_264 ) ) ;
 AND2x1 ctmTdsLR_2_27474 ( .A ( ins1_ins10_ins2_ins1_m14_n2 ) , 
     .B ( tmp_net14971 ) , .Y ( ins1_ins10_ins2_ins1_w13_0_ ) ) ;
@@ -148453,7 +148453,7 @@ INVx1 ctmTdsLR_1_76930 ( .A ( ins1_ins10_ins2_ins1_w421_0_ ) ,
     .Y ( tmp_net44343 ) ) ;
 INVx1 gre_INV_15_inst_123464 ( .A ( gre_INV_253_358 ) , 
     .Y ( gre_INV_15_358 ) ) ;
-MUX2x1 ctmTdsLR_2_79666 ( .A ( tmp_net45998 ) , .B ( net_aps_8376 ) , 
+MUXI2x1 ctmTdsLR_2_79666 ( .A ( tmp_net45998 ) , .B ( net_aps_8376 ) , 
     .S ( ins1_ins11_ins5_ins2_aa_19__aa_n2 ) , .Y ( tmp_net45999 ) ) ;
 NOR2x1 ins1_ins11_ins3_ins1_label_174__s1_m1_U1 ( 
     .A ( ins1_ins11_ins3_S_174_ ) , .B ( ins1_ins11_ins3_S_175_ ) , 
@@ -148473,7 +148473,7 @@ NAND3x1 ctmTdsLR_3_79667 ( .A ( tmp_net45999 ) , .B ( tmp_net49208 ) ,
 NAND2x1 ctmTdsLR_3_71824 ( .A ( tmp_net40914 ) , .B ( tmp_net40915 ) , 
     .Y ( HFSNET_3602 ) ) ;
 BUFx1 ZBUF_9_inst_95861 ( .A ( ins1_ins10_ins2_z3_126_ ) , .Y ( ZBUF_9_186 ) ) ;
-MUX2x1 ctmTdsLR_1_83105 ( .A ( net_aps_26 ) , .B ( HFSNET_4457 ) , 
+MUXI2x1 ctmTdsLR_1_83105 ( .A ( net_aps_26 ) , .B ( HFSNET_4457 ) , 
     .S ( ins1_ins11_ins2_aa_35__aa_m1_n8 ) , .Y ( tmp_net47560 ) ) ;
 AOI21x1 ctmTdsLR_2_51651 ( .A ( ZBUF_305_28 ) , .B ( HFSNET_4195 ) , 
     .C ( tmp_net27885 ) , .Y ( tmp_net27886 ) ) ;
@@ -148536,7 +148536,7 @@ OAI21x1 ctmTdsLR_1_81823 ( .A ( gre_BUF_291_532 ) , .B ( net_aps_2565 ) ,
 NOR2x1 ctmTdsLR_2_51192 ( .A ( tmp_net27601 ) , .B ( tmp_net14987 ) , 
     .Y ( tmp_net27602 ) ) ;
 INVx1 ctmTdsLR_1_79668 ( .A ( net_aps_9062 ) , .Y ( tmp_net46000 ) ) ;
-MUX2x1 ctmTdsLR_2_79669 ( .A ( net_aps_8349 ) , .B ( tmp_net46000 ) , 
+MUXI2x1 ctmTdsLR_2_79669 ( .A ( net_aps_8349 ) , .B ( tmp_net46000 ) , 
     .S ( tmp_net60012 ) , .Y ( tmp_net46001 ) ) ;
 NOR2x1 ins1_ins11_ins3_ins1_label_180__s1_m1_U1 ( 
     .A ( ins1_ins11_ins3_S_180_ ) , .B ( ins1_ins11_ins3_S_181_ ) , 
@@ -148818,7 +148818,7 @@ NAND4x1 ctmTdsLR_1_27584 ( .A ( ins1_ins11_ins4_ins2_aa_58__aa_n4 ) ,
     .D ( tmp_net14139 ) , .Y ( ins1_ins11_ins4_n1001 ) ) ;
 NOR2x1 ctmTdsLR_4_61853 ( .A ( ins1_ins10_ins4_aa_32__aa_n8 ) , 
     .B ( copt_net_63024 ) , .Y ( tmp_net34530 ) ) ;
-MUX2x1 ctmTdsLR_1_116450 ( .A ( ins1_ins10_ins1_V_131_ ) , 
+MUXI2x1 ctmTdsLR_1_116450 ( .A ( ins1_ins10_ins1_V_131_ ) , 
     .B ( net_aps_1635 ) , .S ( tmp_net59037 ) , .Y ( copt_net_56261 ) ) ;
 NOR3x1 ctmTdsLR_3_100205 ( .A ( ins1_ins11_v8_101_ ) , .B ( copt_net_52951 ) , 
     .C ( net_aps_9968 ) , .Y ( copt_net_52952 ) ) ;
@@ -149139,7 +149139,7 @@ NAND2x2 ctmTdsLR_3_81193 ( .A ( tmp_net46655 ) , .B ( tmp_net46656 ) ,
     .Y ( HFSNET_3637 ) ) ;
 AOI21x1 ctmTdsLR_1_81194 ( .A ( tmp_net12950 ) , .B ( ZINV_1227_0 ) , 
     .C ( ZBUF_3139_218 ) , .Y ( tmp_net11884 ) ) ;
-MUX2x1 ctmTdsLR_1_119732 ( .A ( ins1_ins11_v5_107_ ) , .B ( net_aps_10846 ) , 
+MUXI2x1 ctmTdsLR_1_119732 ( .A ( ins1_ins11_v5_107_ ) , .B ( net_aps_10846 ) , 
     .S ( net_aps_10220 ) , .Y ( tmp_net28332 ) ) ;
 OR3x1 ins1_ins11_ins3_ins2_f_label_40__m_U6 ( .A ( net_aps_5642 ) , 
     .B ( HFSNET_6625 ) , .C ( ins1_ins11_ins3_U_41_ ) , 
@@ -149200,7 +149200,7 @@ INVx1 ctmTdsLR_1_35932 ( .A ( tmp_net19750 ) , .Y ( ins1_ins11_ins3_n1140 ) ) ;
 AOI21x1 ctmTdsLR_2_27621 ( .A ( tmp_net15056 ) , 
     .B ( ins1_ins10_ins2_ins1_a10_n8 ) , .C ( tmp_net12362 ) , 
     .Y ( ins1_ins10_ins2_z1_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_100207 ( .A ( x6_89_ ) , .B ( x2_89_ ) , 
+MUXI2x1 ctmTdsLR_1_100207 ( .A ( x6_89_ ) , .B ( x2_89_ ) , 
     .S ( copt_net_52953 ) , .Y ( n1968 ) ) ;
 NAND2x1 ins1_ins11_ins3_ins2_f_label_46__m_U6 ( .A ( ins1_ins11_ins3_U_47_ ) , 
     .B ( net_aps_5633 ) , .Y ( ins1_ins11_ins3_ins2_f_label_46__m_n6 ) ) ;
@@ -149226,7 +149226,7 @@ XOR2x1 ctmTdsLR_1_59913 ( .A ( ins1_ins10_ins1_ins1_t_39_ ) ,
 NOR2x1 ctmTdsLR_1_27623 ( .A ( net_aps_2998 ) , .B ( HFSNET_3684 ) , 
     .Y ( tmp_net15057 ) ) ;
 BUFx3 ZBUF_365_inst_43366 ( .A ( HFSNET_4060 ) , .Y ( ZBUF_365_211 ) ) ;
-MUX2x1 ctmTdsLR_1_37623 ( .A ( tmp_net20801 ) , .B ( tmp_net20802 ) , 
+MUXI2x1 ctmTdsLR_1_37623 ( .A ( tmp_net20801 ) , .B ( tmp_net20802 ) , 
     .S ( ZINV_1361_280 ) , .Y ( ins1_ins11_ins1_aa_42__aa_m1_n8 ) ) ;
 XOR2x1 ctmTdsLR_1_27624 ( .A ( ins1_ins10_ins2_ins1_a226_n10 ) , 
     .B ( ins1_ins10_ins2_z_42_ ) , .Y ( ins1_ins10_ins2_ins2_aa_21__aa_n8 ) ) ;
@@ -149297,7 +149297,7 @@ NAND2x2 ins1_ins11_ins3_ins2_f_label_56__m_U5 ( .A ( ins1_ins11_ins3_U_57_ ) ,
     .B ( net_aps_5618 ) , .Y ( ins1_ins11_ins3_ins2_f_label_56__m_n6 ) ) ;
 NAND2x2 ctmTdsLR_4_35167 ( .A ( tmp_net13388 ) , .B ( tmp_net19225 ) , 
     .Y ( ins1_ins11_ins3_ins2_t_149_ ) ) ;
-MUX2x1 ctmTdsLR_3_23218 ( .A ( net_aps_1204 ) , .B ( ins1_ins10_v1_175_ ) , 
+MUXI2x1 ctmTdsLR_3_23218 ( .A ( net_aps_1204 ) , .B ( ins1_ins10_v1_175_ ) , 
     .S ( ins1_ins10_ins3_a10_n8 ) , .Y ( tmp_net12101 ) ) ;
 BUFx1 ZBUF_5_inst_43367 ( .A ( ZINV_502_218 ) , .Y ( ZBUF_5_211 ) ) ;
 AOI22x1 ctmTdsLR_2_40862 ( .A ( HFSNET_6553 ) , .B ( tmp_net23005 ) , 
@@ -149700,7 +149700,7 @@ BUFx1 gre_d_BUF_72_inst_123762 ( .A ( ins1_ins11_ins5_ins1_w869_0_ ) ,
     .Y ( gre_d_BUF_72_398 ) ) ;
 OAI21x1 ctmTdsLR_2_37025 ( .A ( tmp_net16199 ) , .B ( tmp_net16200 ) , 
     .C ( gre_d_BUF_32_538 ) , .Y ( tmp_net20467 ) ) ;
-MUX2x1 ctmTdsLR_1_106841 ( .A ( ins1_ins10_v1_5_ ) , 
+MUXI2x1 ctmTdsLR_1_106841 ( .A ( ins1_ins10_v1_5_ ) , 
     .B ( ins1_ins10_ins2_z4_5_ ) , .S ( ZINV_1013_321 ) , 
     .Y ( ins1_ins10_ins2_n202 ) ) ;
 INVx5 ZCTSINV_85925_96501 ( .A ( ctosc_gls_cln_6 ) , .Y ( ZCTSNET_435 ) ) ;
@@ -149905,7 +149905,7 @@ INVx1 ZCTSINV_286737_96553 ( .A ( ZCTSNET_509 ) , .Y ( ZCTSNET_487 ) ) ;
 INVx1 ZCTSINV_289751_96554 ( .A ( ZCTSNET_508 ) , .Y ( ZCTSNET_488 ) ) ;
 AND2x1 ctmTdsLR_3_69197 ( .A ( ZINV_4491_245 ) , 
     .B ( ins1_ins10_ins1_S_163_ ) , .Y ( tmp_net39349 ) ) ;
-MUX2x1 ctmTdsLR_4_109756 ( .A ( HFSNET_3134 ) , 
+MUXI2x1 ctmTdsLR_4_109756 ( .A ( HFSNET_3134 ) , 
     .B ( ins1_ins11_ins3_ins2_label_32__s1_m1_n8 ) , 
     .S ( ins1_ins11_ins3_V_33_ ) , .Y ( tmp_net17765 ) ) ;
 NAND2x1 ctmTdsLR_2_120766 ( .A ( ins1_ins11_ins2_aa_7__aa_m1_n8 ) , 
@@ -149919,7 +149919,7 @@ INVx2 ZCTSINV_294172_96555 ( .A ( ctsctobgt_st1_18 ) , .Y ( ZCTSNET_489 ) ) ;
 NOR2x1 ctmTdsLR_1_27658 ( .A ( ins1_ins10_ins1_V_22_ ) , 
     .B ( ins1_ins10_ins1_ins2_t_23_ ) , .Y ( tmp_net15070 ) ) ;
 INVx8 ZCTSINV_295834_96556 ( .A ( ctsctobgt_st1_18 ) , .Y ( ZCTSNET_490 ) ) ;
-MUX2x1 ctmTdsLR_1_103758 ( .A ( tmp_net20799 ) , .B ( tmp_net20800 ) , 
+MUXI2x1 ctmTdsLR_1_103758 ( .A ( tmp_net20799 ) , .B ( tmp_net20800 ) , 
     .S ( ZBUF_583_229 ) , .Y ( ins1_ins11_ins1_aa_29__aa_m1_n8 ) ) ;
 OR2x1 ctmTdsLR_5_94301 ( .A ( tmp_net51592 ) , .B ( y6_180_ ) , 
     .Y ( tmp_net51593 ) ) ;
@@ -150311,7 +150311,7 @@ NAND2x1 ctmTdsLR_3_52310 ( .A ( tmp_net28301 ) , .B ( tmp_net28302 ) ,
     .Y ( tmp_net28303 ) ) ;
 OR2x1 ctmTdsLR_1_27683 ( .A ( gre_BUF_862_534 ) , .B ( net_aps_6745 ) , 
     .Y ( tmp_net15087 ) ) ;
-MUX2x1 ctmTdsLR_1_68018 ( .A ( tmp_net38583 ) , .B ( tmp_net38584 ) , 
+MUXI2x1 ctmTdsLR_1_68018 ( .A ( tmp_net38583 ) , .B ( tmp_net38584 ) , 
     .S ( ropt_net_65239 ) , .Y ( ins1_ins10_ins4_aa_58__aa_n8 ) ) ;
 OR2x1 ctmTdsLR_1_83743 ( .A ( ins1_ins11_ins3_ins1_f_label_16__m_n6 ) , 
     .B ( ZINV_1009_259 ) , .Y ( tmp_net30543 ) ) ;
@@ -150930,7 +150930,7 @@ OAI21x1 ctmTdsLR_2_37065 ( .A ( ZBUF_552_290 ) , .B ( tmp_net20494 ) ,
 NAND2x1 ins1_ins11_ins3_ins2_label_44__s1_m1_U9 ( .A ( HFSNET_3144 ) , 
     .B ( ins1_ins11_ins3_ins2_label_44__s1_m1_n3 ) , 
     .Y ( ins1_ins11_ins3_ins2_label_44__s1_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_1_115500 ( .A ( ins1_ins11_v3_0_ ) , .B ( copt_net_58686 ) , 
+MUXI2x1 ctmTdsLR_1_115500 ( .A ( ins1_ins11_v3_0_ ) , .B ( copt_net_58686 ) , 
     .S ( ZBUF_401_26 ) , .Y ( ins1_ins11_ins3_n597 ) ) ;
 NAND2x2 ctmTdsLR_2_27705 ( .A ( ins1_ins11_ins3_q1_n1 ) , .B ( HFSNET_5799 ) , 
     .Y ( tmp_net15100 ) ) ;
@@ -150951,7 +150951,7 @@ INVx1 ctmTdsLR_1_82552 ( .A ( net_aps_6619 ) , .Y ( tmp_net47286 ) ) ;
 NAND2x1 ins1_ins11_ins3_ins2_label_46__s1_m1_U9 ( .A ( HFSNET_3146 ) , 
     .B ( ins1_ins11_ins3_ins2_label_46__s1_m1_n3 ) , 
     .Y ( ins1_ins11_ins3_ins2_label_46__s1_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_3_119743 ( .A ( ins1_ins11_ins5_z1_64_ ) , 
+MUXI2x1 ctmTdsLR_3_119743 ( .A ( ins1_ins11_ins5_z1_64_ ) , 
     .B ( ins1_ins11_ins5_ins2_aa_32__aa_n8 ) , .S ( net_aps_8363 ) , 
     .Y ( tmp_net60557 ) ) ;
 INVx1 ctmTdsLR_3_84791 ( .A ( ins1_ins11_ins4_z_26_ ) , .Y ( tmp_net48260 ) ) ;
@@ -151390,7 +151390,7 @@ NOR2x1 ins1_ins11_ins3_ins2_label_84__s1_m1_U1 (
     .A ( ins1_ins11_ins3_V_84_ ) , .B ( ins1_ins11_ins3_V_85_ ) , 
     .Y ( ins1_ins11_ins3_ins2_label_84__s1_m1_n3 ) ) ;
 INVx1 ctmTdsLR_1_84800 ( .A ( net_aps_6644 ) , .Y ( tmp_net48267 ) ) ;
-MUX2x1 ctmTdsLR_2_84801 ( .A ( ins1_ins11_ins4_z_72_ ) , .B ( tmp_net48267 ) , 
+MUXI2x1 ctmTdsLR_2_84801 ( .A ( ins1_ins11_ins4_z_72_ ) , .B ( tmp_net48267 ) , 
     .S ( ins1_ins11_ins4_z1_72_ ) , .Y ( tmp_net48268 ) ) ;
 OAI21x1 ctmTdsLR_2_82553 ( .A ( ins1_ins11_ins4_z1_122_ ) , 
     .B ( ins1_ins11_ins4_z1_123_ ) , .C ( tmp_net47286 ) , 
@@ -151402,7 +151402,7 @@ BUFx1 copt_h_inst_121832 ( .A ( copt_net_61569 ) , .Y ( copt_net_61568 ) ) ;
 OR3x1 ctmTdsLR_1_37133_roptpi_121426 ( .A ( tmp_net20538 ) , 
     .B ( ZINV_1061_292 ) , .C ( net_aps_377 ) , .Y ( tmp_net13559 ) ) ;
 BUFx1 copt_h_inst_121833 ( .A ( copt_net_61571 ) , .Y ( copt_net_61569 ) ) ;
-MUX2x1 ctmTdsLR_2_110956 ( .A ( ins1_ins10_ins1_S_73_ ) , 
+MUXI2x1 ctmTdsLR_2_110956 ( .A ( ins1_ins10_ins1_S_73_ ) , 
     .B ( copt_net_56717 ) , .S ( HFSNET_2624 ) , .Y ( tmp_net31695 ) ) ;
 BUFx3 ZBUF_16_inst_97056 ( .A ( HFSNET_6916 ) , .Y ( ZBUF_16_23 ) ) ;
 BUFx3 ZBUF_1002_inst_97585 ( .A ( n1790 ) , .Y ( ZBUF_1002_265 ) ) ;
@@ -151524,7 +151524,7 @@ XNOR2x1 ins1_ins11_ins3_ins2_label_96__s1_m1_U7 (
     .A ( ins1_ins11_ins3_ins2_t_97_ ) , .B ( ins1_ins11_ins3_V_96_ ) , 
     .Y ( ins1_ins11_ins3_ins2_label_96__s1_m1_n8 ) ) ;
 BUFx1 ZBUF_54_inst_97078 ( .A ( HFSNET_4162 ) , .Y ( ZBUF_54_25 ) ) ;
-MUX2x1 ctmTdsLR_1_82554 ( .A ( net_aps_307 ) , .B ( HFSNET_4658 ) , 
+MUXI2x1 ctmTdsLR_1_82554 ( .A ( net_aps_307 ) , .B ( HFSNET_4658 ) , 
     .S ( ins1_ins11_ins2_aa_88__aa_m1_n8 ) , .Y ( tmp_net47287 ) ) ;
 BUFx1 ZBUF_11_inst_97079 ( .A ( ZINV_170_25 ) , .Y ( ZBUF_11_25 ) ) ;
 NAND2x1 ctmTdsLR_4_115503 ( .A ( ZINV_462_237 ) , .B ( ZBUF_609_30 ) , 
@@ -151814,7 +151814,7 @@ NAND2x2 ctmTdsLR_1_37094 ( .A ( tmp_net20511 ) , .B ( tmp_net20512 ) ,
     .Y ( ins1_ins11_ins10_aa_48__aa_m1_n8 ) ) ;
 BUFx1 ZBUF_32_inst_95890 ( .A ( x2_156_ ) , .Y ( ZBUF_32_192 ) ) ;
 INVx1 ctmTdsLR_2_46129 ( .A ( HFSNET_5191 ) , .Y ( tmp_net24635 ) ) ;
-MUX2x1 ctmTdsLR_1_112747 ( .A ( ins1_ins10_v1_175_ ) , 
+MUXI2x1 ctmTdsLR_1_112747 ( .A ( ins1_ins10_v1_175_ ) , 
     .B ( ins1_ins10_ins2_z4_175_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n372 ) ) ;
 NOR2x1 ins1_ins11_ins3_ins2_label_120__s1_m1_U1 ( 
@@ -151976,7 +151976,7 @@ XOR2x1 ctmTdsLR_1_42126 ( .A ( ins1_ins11_ins5_z1_136_ ) ,
     .B ( ins1_ins11_ins5_z_136_ ) , .Y ( net_aps_9748 ) ) ;
 NAND2x1 ctmTdsLR_3_93957 ( .A ( tmp_net51344 ) , .B ( net_aps_2771 ) , 
     .Y ( tmp_net51345 ) ) ;
-MUX2x1 ctmTdsLR_1_107578 ( .A ( ZBUF_289_167 ) , 
+MUXI2x1 ctmTdsLR_1_107578 ( .A ( ZBUF_289_167 ) , 
     .B ( ins1_ins10_ins1_U2_73_ ) , .S ( ZBUF_246_6 ) , 
     .Y ( ins1_ins10_ins1_n524 ) ) ;
 INVx1 ctmTdsLR_2_118560 ( .A ( ins1_ins10_ins4_aa_25__aa_n8 ) , 
@@ -152051,7 +152051,7 @@ NAND2x1 ins1_ins11_ins3_ins2_label_140__s1_m1_U9 (
     .A ( ins1_ins11_ins3_ins2_label_140__s1_m1_n3 ) , .B ( HFSNET_3090 ) , 
     .Y ( ins1_ins11_ins3_ins2_label_140__s1_m1_n4 ) ) ;
 BUFx3 ZBUF_330_inst_97131 ( .A ( n1966 ) , .Y ( ZBUF_330_37 ) ) ;
-MUX2x1 ctmTdsLR_3_111345 ( .A ( y2_138_ ) , .B ( ropt_net_64209 ) , 
+MUXI2x1 ctmTdsLR_3_111345 ( .A ( y2_138_ ) , .B ( ropt_net_64209 ) , 
     .S ( HFSNET_4999 ) , .Y ( n1914 ) ) ;
 BUFx1 copt_gre_h_inst_125488 ( .A ( copt_gre_net_63351 ) , 
     .Y ( copt_gre_net_63352 ) ) ;
@@ -152807,7 +152807,7 @@ NAND2x1 ctmTdsLR_1_120966 ( .A ( ZBUF_626_4 ) , .B ( HFSNET_4137 ) ,
 OAI21x1 ctmTdsLR_1_92198 ( .A ( ins1_ins11_ins4_ins1_m760_n6 ) , 
     .B ( HFSNET_5530 ) , .C ( ZBUF_1958_302 ) , .Y ( tmp_net50243 ) ) ;
 BUFx3 ZBUF_651_inst_95953 ( .A ( ins1_ins11_v4_123_ ) , .Y ( ZBUF_651_212 ) ) ;
-MUX2x1 ctmTdsLR_5_110537 ( .A ( x2_120_ ) , .B ( ZBUF_552_160 ) , 
+MUXI2x1 ctmTdsLR_5_110537 ( .A ( x2_120_ ) , .B ( ZBUF_552_160 ) , 
     .S ( gre_BUF_241_369 ) , .Y ( copt_net_56555 ) ) ;
 INVx2 ZINV_1148_inst_43889 ( .A ( ZBUF_20_194 ) , .Y ( ZINV_1148_228 ) ) ;
 OAI21x1 ctmTdsLR_2_118566 ( .A ( tmp_net59998 ) , .B ( gre_d_BUF_543_420 ) , 
@@ -152927,7 +152927,7 @@ AND2x1 ctmTdsLR_1_117919 ( .A ( tmp_net59677 ) , .B ( tmp_net59678 ) ,
 OR3x1 ins1_ins11_ins3_ins7_label_14__m_U7 ( .A ( ZINV_462_237 ) , 
     .B ( net_aps_5683 ) , .C ( ins1_ins11_ins3_U_15_ ) , 
     .Y ( ins1_ins11_ins3_ins7_label_14__m_n5 ) ) ;
-MUX2x1 ctmTdsLR_1_105811 ( .A ( ins1_ins10_v2_130_ ) , 
+MUXI2x1 ctmTdsLR_1_105811 ( .A ( ins1_ins10_v2_130_ ) , 
     .B ( ins1_ins10_ins2_z_130_ ) , .S ( ZINV_996_257 ) , 
     .Y ( ins1_ins10_ins2_n66 ) ) ;
 OR3x1 ins1_ins11_ins3_ins7_label_14__m_U5 ( .A ( ZINV_1373_225 ) , 
@@ -153542,7 +153542,7 @@ AOI21x1 ctmTdsLR_1_101141 ( .A ( ins1_ins11_ins4_ins1_a744_n8 ) ,
     .Y ( ins1_ins11_ins4_ins1_w743_0_ ) ) ;
 NAND2x1 ctmTdsLR_3_94139 ( .A ( ins1_ins11_ins4_ins2_aa_66__aa_n2 ) , 
     .B ( net_aps_6614 ) , .Y ( tmp_net51474 ) ) ;
-MUX2x1 ctmTdsLR_1_116246 ( .A ( HFSNET_2875 ) , .B ( tmp_net14582 ) , 
+MUXI2x1 ctmTdsLR_1_116246 ( .A ( HFSNET_2875 ) , .B ( tmp_net14582 ) , 
     .S ( ins1_ins10_ins2_ins1_w653_1_ ) , .Y ( tmp_net13243 ) ) ;
 AOI222x1 ins1_ins11_ins3_ins7_label_70__m_U8 ( .A ( HFSNET_5734 ) , 
     .B ( HFSNET_5791 ) , .C ( HFSNET_5734 ) , 
@@ -154951,1253 +154951,1253 @@ INVx1 ctmTdsLR_4_92201 ( .A ( tmp_net50245 ) ,
 BUFx1 copt_h_inst_121939 ( .A ( tmp_net41391 ) , .Y ( copt_net_61675 ) ) ;
 NOR2x1 ins1_ins11_ins3_ins8_a11_U1 ( .A ( gre_BUF_1163_522 ) , 
     .B ( gre_d_BUF_657_554 ) , .Y ( ins1_ins11_ins3_ins8_a11_n3 ) ) ;
-MUX2x1 ins1_ins11_ins4_U852 ( .A ( ins1_ins11_v4_193_ ) , 
+MUXI2x1 ins1_ins11_ins4_U852 ( .A ( ins1_ins11_v4_193_ ) , 
     .B ( ins1_ins11_ins4_z_193_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1660 ) ) ;
-MUX2x1 ins1_ins11_ins4_U851 ( .A ( ZBUF_283_273 ) , 
+MUXI2x1 ins1_ins11_ins4_U851 ( .A ( ZBUF_283_273 ) , 
     .B ( ins1_ins11_ins4_z_192_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1659 ) ) ;
-MUX2x1 ins1_ins11_ins4_U850 ( .A ( ins1_ins11_v4_191_ ) , 
+MUXI2x1 ins1_ins11_ins4_U850 ( .A ( ins1_ins11_v4_191_ ) , 
     .B ( ins1_ins11_ins4_z_191_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1658 ) ) ;
-MUX2x1 ins1_ins11_ins4_U849 ( .A ( ZBUF_225_324 ) , 
+MUXI2x1 ins1_ins11_ins4_U849 ( .A ( ZBUF_225_324 ) , 
     .B ( ins1_ins11_ins4_z_190_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1657 ) ) ;
-MUX2x1 ins1_ins11_ins4_U848 ( .A ( ZBUF_118_108 ) , 
+MUXI2x1 ins1_ins11_ins4_U848 ( .A ( ZBUF_118_108 ) , 
     .B ( ins1_ins11_ins4_z_189_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1656 ) ) ;
-MUX2x1 ins1_ins11_ins4_U847 ( .A ( ZBUF_118_167 ) , 
+MUXI2x1 ins1_ins11_ins4_U847 ( .A ( ZBUF_118_167 ) , 
     .B ( ins1_ins11_ins4_z_188_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1655 ) ) ;
-MUX2x1 ins1_ins11_ins4_U846 ( .A ( ZBUF_283_199 ) , 
+MUXI2x1 ins1_ins11_ins4_U846 ( .A ( ZBUF_283_199 ) , 
     .B ( ins1_ins11_ins4_z_187_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1654 ) ) ;
-MUX2x1 ins1_ins11_ins4_U845 ( .A ( gre_d_BUF_521_490 ) , 
+MUXI2x1 ins1_ins11_ins4_U845 ( .A ( gre_d_BUF_521_490 ) , 
     .B ( ins1_ins11_ins4_z_186_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1653 ) ) ;
-MUX2x1 ins1_ins11_ins4_U844 ( .A ( gre_d_BUF_751_416 ) , 
+MUXI2x1 ins1_ins11_ins4_U844 ( .A ( gre_d_BUF_751_416 ) , 
     .B ( ins1_ins11_ins4_z_185_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1652 ) ) ;
-MUX2x1 ins1_ins11_ins4_U843 ( .A ( ZBUF_643_146 ) , 
+MUXI2x1 ins1_ins11_ins4_U843 ( .A ( ZBUF_643_146 ) , 
     .B ( ins1_ins11_ins4_z_184_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1651 ) ) ;
-MUX2x1 ins1_ins11_ins4_U842 ( .A ( ZBUF_343_129 ) , 
+MUXI2x1 ins1_ins11_ins4_U842 ( .A ( ZBUF_343_129 ) , 
     .B ( ins1_ins11_ins4_z_183_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1650 ) ) ;
-MUX2x1 ins1_ins11_ins4_U841 ( .A ( ZBUF_551_144 ) , 
+MUXI2x1 ins1_ins11_ins4_U841 ( .A ( ZBUF_551_144 ) , 
     .B ( ins1_ins11_ins4_z_182_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1649 ) ) ;
 BUFx1 copt_h_inst_121940 ( .A ( copt_net_61675 ) , .Y ( copt_net_61676 ) ) ;
-MUX2x1 ins1_ins11_ins4_U839 ( .A ( ZBUF_289_200 ) , 
+MUXI2x1 ins1_ins11_ins4_U839 ( .A ( ZBUF_289_200 ) , 
     .B ( ins1_ins11_ins4_z_181_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1648 ) ) ;
-MUX2x1 ins1_ins11_ins4_U838 ( .A ( ZBUF_663_119 ) , 
+MUXI2x1 ins1_ins11_ins4_U838 ( .A ( ZBUF_663_119 ) , 
     .B ( ins1_ins11_ins4_z_180_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1647 ) ) ;
-MUX2x1 ins1_ins11_ins4_U837 ( .A ( ins1_ins11_v4_179_ ) , 
+MUXI2x1 ins1_ins11_ins4_U837 ( .A ( ins1_ins11_v4_179_ ) , 
     .B ( ins1_ins11_ins4_z_179_ ) , .S ( ZINV_2639_246 ) , 
     .Y ( ins1_ins11_ins4_n1646 ) ) ;
-MUX2x1 ins1_ins11_ins4_U836 ( .A ( ins1_ins11_v4_178_ ) , 
+MUXI2x1 ins1_ins11_ins4_U836 ( .A ( ins1_ins11_v4_178_ ) , 
     .B ( ins1_ins11_ins4_z_178_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1645 ) ) ;
-MUX2x1 ins1_ins11_ins4_U835 ( .A ( ins1_ins11_v4_177_ ) , 
+MUXI2x1 ins1_ins11_ins4_U835 ( .A ( ins1_ins11_v4_177_ ) , 
     .B ( ins1_ins11_ins4_z_177_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1644 ) ) ;
-MUX2x1 ins1_ins11_ins4_U834 ( .A ( ZBUF_146_227 ) , 
+MUXI2x1 ins1_ins11_ins4_U834 ( .A ( ZBUF_146_227 ) , 
     .B ( ins1_ins11_ins4_z_176_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1643 ) ) ;
-MUX2x1 ins1_ins11_ins4_U833 ( .A ( ZBUF_186_208 ) , 
+MUXI2x1 ins1_ins11_ins4_U833 ( .A ( ZBUF_186_208 ) , 
     .B ( ins1_ins11_ins4_z_175_ ) , .S ( ZINV_389_7 ) , 
     .Y ( ins1_ins11_ins4_n1642 ) ) ;
-MUX2x1 ins1_ins11_ins4_U832 ( .A ( ins1_ins11_v4_174_ ) , 
+MUXI2x1 ins1_ins11_ins4_U832 ( .A ( ins1_ins11_v4_174_ ) , 
     .B ( ropt_net_65567 ) , .S ( ZINV_389_7 ) , .Y ( ins1_ins11_ins4_n1641 ) ) ;
-MUX2x1 ins1_ins11_ins4_U831 ( .A ( ZBUF_297_212 ) , 
+MUXI2x1 ins1_ins11_ins4_U831 ( .A ( ZBUF_297_212 ) , 
     .B ( ins1_ins11_ins4_z_173_ ) , .S ( ZINV_389_7 ) , 
     .Y ( ins1_ins11_ins4_n1640 ) ) ;
-MUX2x1 ins1_ins11_ins4_U830 ( .A ( ins1_ins11_v4_172_ ) , 
+MUXI2x1 ins1_ins11_ins4_U830 ( .A ( ins1_ins11_v4_172_ ) , 
     .B ( ins1_ins11_ins4_z_172_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1639 ) ) ;
-MUX2x1 ins1_ins11_ins4_U829 ( .A ( ins1_ins11_v4_171_ ) , 
+MUXI2x1 ins1_ins11_ins4_U829 ( .A ( ins1_ins11_v4_171_ ) , 
     .B ( ins1_ins11_ins4_z_171_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1638 ) ) ;
-MUX2x1 ins1_ins11_ins4_U828 ( .A ( ins1_ins11_v4_170_ ) , 
+MUXI2x1 ins1_ins11_ins4_U828 ( .A ( ins1_ins11_v4_170_ ) , 
     .B ( ins1_ins11_ins4_z_170_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1637 ) ) ;
-MUX2x1 ins1_ins11_ins4_U827 ( .A ( ins1_ins11_v4_169_ ) , 
+MUXI2x1 ins1_ins11_ins4_U827 ( .A ( ins1_ins11_v4_169_ ) , 
     .B ( ins1_ins11_ins4_z_169_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1636 ) ) ;
-MUX2x1 ins1_ins11_ins4_U826 ( .A ( ins1_ins11_v4_168_ ) , 
+MUXI2x1 ins1_ins11_ins4_U826 ( .A ( ins1_ins11_v4_168_ ) , 
     .B ( ins1_ins11_ins4_z_168_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1635 ) ) ;
-MUX2x1 ins1_ins11_ins4_U825 ( .A ( ins1_ins11_v4_167_ ) , 
+MUXI2x1 ins1_ins11_ins4_U825 ( .A ( ins1_ins11_v4_167_ ) , 
     .B ( ins1_ins11_ins4_z_167_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1634 ) ) ;
-MUX2x1 ins1_ins11_ins4_U824 ( .A ( ins1_ins11_v4_166_ ) , 
+MUXI2x1 ins1_ins11_ins4_U824 ( .A ( ins1_ins11_v4_166_ ) , 
     .B ( ins1_ins11_ins4_z_166_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1633 ) ) ;
-MUX2x1 ins1_ins11_ins4_U823 ( .A ( ins1_ins11_v4_165_ ) , 
+MUXI2x1 ins1_ins11_ins4_U823 ( .A ( ins1_ins11_v4_165_ ) , 
     .B ( ins1_ins11_ins4_z_165_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1632 ) ) ;
-MUX2x1 ins1_ins11_ins4_U822 ( .A ( ins1_ins11_v4_164_ ) , 
+MUXI2x1 ins1_ins11_ins4_U822 ( .A ( ins1_ins11_v4_164_ ) , 
     .B ( ins1_ins11_ins4_z_164_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1631 ) ) ;
-MUX2x1 ins1_ins11_ins4_U821 ( .A ( ins1_ins11_v4_163_ ) , 
+MUXI2x1 ins1_ins11_ins4_U821 ( .A ( ins1_ins11_v4_163_ ) , 
     .B ( ins1_ins11_ins4_z_163_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1630 ) ) ;
-MUX2x1 ins1_ins11_ins4_U820 ( .A ( ZBUF_194_191 ) , 
+MUXI2x1 ins1_ins11_ins4_U820 ( .A ( ZBUF_194_191 ) , 
     .B ( ins1_ins11_ins4_z_162_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1629 ) ) ;
-MUX2x1 ins1_ins11_ins4_U819 ( .A ( ins1_ins11_v4_161_ ) , 
+MUXI2x1 ins1_ins11_ins4_U819 ( .A ( ins1_ins11_v4_161_ ) , 
     .B ( ins1_ins11_ins4_z_161_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1628 ) ) ;
-MUX2x1 ins1_ins11_ins4_U818 ( .A ( ins1_ins11_v4_160_ ) , 
+MUXI2x1 ins1_ins11_ins4_U818 ( .A ( ins1_ins11_v4_160_ ) , 
     .B ( ins1_ins11_ins4_z_160_ ) , .S ( ZINV_810_257 ) , 
     .Y ( ins1_ins11_ins4_n1627 ) ) ;
-MUX2x1 ins1_ins11_ins4_U817 ( .A ( gre_d_BUF_417_386 ) , 
+MUXI2x1 ins1_ins11_ins4_U817 ( .A ( gre_d_BUF_417_386 ) , 
     .B ( ins1_ins11_ins4_z_159_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1626 ) ) ;
-MUX2x1 ins1_ins11_ins4_U816 ( .A ( gre_BUF_550_362 ) , 
+MUXI2x1 ins1_ins11_ins4_U816 ( .A ( gre_BUF_550_362 ) , 
     .B ( ins1_ins11_ins4_z_158_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1625 ) ) ;
-MUX2x1 ins1_ins11_ins4_U815 ( .A ( ins1_ins11_v4_157_ ) , 
+MUXI2x1 ins1_ins11_ins4_U815 ( .A ( ins1_ins11_v4_157_ ) , 
     .B ( ins1_ins11_ins4_z_157_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1624 ) ) ;
-MUX2x1 ins1_ins11_ins4_U814 ( .A ( gre_BUF_753_373 ) , 
+MUXI2x1 ins1_ins11_ins4_U814 ( .A ( gre_BUF_753_373 ) , 
     .B ( ins1_ins11_ins4_z_156_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1623 ) ) ;
-MUX2x1 ins1_ins11_ins4_U813 ( .A ( ropt_net_64303 ) , 
+MUXI2x1 ins1_ins11_ins4_U813 ( .A ( ropt_net_64303 ) , 
     .B ( ins1_ins11_ins4_z_155_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1622 ) ) ;
-MUX2x1 ins1_ins11_ins4_U812 ( .A ( ZBUF_272_18 ) , 
+MUXI2x1 ins1_ins11_ins4_U812 ( .A ( ZBUF_272_18 ) , 
     .B ( ins1_ins11_ins4_z_154_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1621 ) ) ;
-MUX2x1 ins1_ins11_ins4_U811 ( .A ( ins1_ins11_v4_153_ ) , 
+MUXI2x1 ins1_ins11_ins4_U811 ( .A ( ins1_ins11_v4_153_ ) , 
     .B ( ins1_ins11_ins4_z_153_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1620 ) ) ;
-MUX2x1 ins1_ins11_ins4_U810 ( .A ( gre_d_BUF_461_393 ) , 
+MUXI2x1 ins1_ins11_ins4_U810 ( .A ( gre_d_BUF_461_393 ) , 
     .B ( ins1_ins11_ins4_z_152_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1619 ) ) ;
-MUX2x1 ins1_ins11_ins4_U809 ( .A ( gre_BUF_842_515 ) , 
+MUXI2x1 ins1_ins11_ins4_U809 ( .A ( gre_BUF_842_515 ) , 
     .B ( ins1_ins11_ins4_z_151_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1618 ) ) ;
-MUX2x1 ins1_ins11_ins4_U808 ( .A ( ZBUF_92_621 ) , 
+MUXI2x1 ins1_ins11_ins4_U808 ( .A ( ZBUF_92_621 ) , 
     .B ( ins1_ins11_ins4_z_150_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1617 ) ) ;
-MUX2x1 ins1_ins11_ins4_U807 ( .A ( gre_BUF_312_520 ) , 
+MUXI2x1 ins1_ins11_ins4_U807 ( .A ( gre_BUF_312_520 ) , 
     .B ( ins1_ins11_ins4_z_149_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1616 ) ) ;
-MUX2x1 ins1_ins11_ins4_U806 ( .A ( ZBUF_344_90 ) , 
+MUXI2x1 ins1_ins11_ins4_U806 ( .A ( ZBUF_344_90 ) , 
     .B ( ins1_ins11_ins4_z_148_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1615 ) ) ;
-MUX2x1 ins1_ins11_ins4_U805 ( .A ( ins1_ins11_v4_147_ ) , 
+MUXI2x1 ins1_ins11_ins4_U805 ( .A ( ins1_ins11_v4_147_ ) , 
     .B ( ins1_ins11_ins4_z_147_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1614 ) ) ;
-MUX2x1 ins1_ins11_ins4_U804 ( .A ( ZBUF_542_70 ) , 
+MUXI2x1 ins1_ins11_ins4_U804 ( .A ( ZBUF_542_70 ) , 
     .B ( ins1_ins11_ins4_z_146_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1613 ) ) ;
 BUFx1 HFSBUF_191_16212 ( .A ( ins1_ins11_ins4_ins1_w637_1_ ) , 
     .Y ( HFSNET_2311 ) ) ;
-MUX2x1 ins1_ins11_ins4_U802 ( .A ( ins1_ins11_v4_145_ ) , 
+MUXI2x1 ins1_ins11_ins4_U802 ( .A ( ins1_ins11_v4_145_ ) , 
     .B ( ins1_ins11_ins4_z_145_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1612 ) ) ;
-MUX2x1 ins1_ins11_ins4_U801 ( .A ( ins1_ins11_v4_144_ ) , 
+MUXI2x1 ins1_ins11_ins4_U801 ( .A ( ins1_ins11_v4_144_ ) , 
     .B ( ins1_ins11_ins4_z_144_ ) , .S ( ZINV_1980_257 ) , 
     .Y ( ins1_ins11_ins4_n1611 ) ) ;
-MUX2x1 ins1_ins11_ins4_U800 ( .A ( ins1_ins11_v4_143_ ) , 
+MUXI2x1 ins1_ins11_ins4_U800 ( .A ( ins1_ins11_v4_143_ ) , 
     .B ( ins1_ins11_ins4_z_143_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1610 ) ) ;
-MUX2x1 ins1_ins11_ins4_U799 ( .A ( ZBUF_373_220 ) , 
+MUXI2x1 ins1_ins11_ins4_U799 ( .A ( ZBUF_373_220 ) , 
     .B ( ins1_ins11_ins4_z_142_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1609 ) ) ;
-MUX2x1 ins1_ins11_ins4_U798 ( .A ( ZBUF_338_139 ) , 
+MUXI2x1 ins1_ins11_ins4_U798 ( .A ( ZBUF_338_139 ) , 
     .B ( ins1_ins11_ins4_z_141_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1608 ) ) ;
-MUX2x1 ins1_ins11_ins4_U797 ( .A ( ZBUF_492_164 ) , 
+MUXI2x1 ins1_ins11_ins4_U797 ( .A ( ZBUF_492_164 ) , 
     .B ( ins1_ins11_ins4_z_140_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1607 ) ) ;
-MUX2x1 ins1_ins11_ins4_U796 ( .A ( ZBUF_297_188 ) , 
+MUXI2x1 ins1_ins11_ins4_U796 ( .A ( ZBUF_297_188 ) , 
     .B ( ins1_ins11_ins4_z_139_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1606 ) ) ;
-MUX2x1 ins1_ins11_ins4_U795 ( .A ( ZBUF_399_38 ) , 
+MUXI2x1 ins1_ins11_ins4_U795 ( .A ( ZBUF_399_38 ) , 
     .B ( ins1_ins11_ins4_z_138_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1605 ) ) ;
-MUX2x1 ins1_ins11_ins4_U794 ( .A ( ZBUF_436_106 ) , 
+MUXI2x1 ins1_ins11_ins4_U794 ( .A ( ZBUF_436_106 ) , 
     .B ( ins1_ins11_ins4_z_137_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1604 ) ) ;
-MUX2x1 ins1_ins11_ins4_U793 ( .A ( gre_d_BUF_422_410 ) , 
+MUXI2x1 ins1_ins11_ins4_U793 ( .A ( gre_d_BUF_422_410 ) , 
     .B ( ins1_ins11_ins4_z_136_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1603 ) ) ;
-MUX2x1 ins1_ins11_ins4_U792 ( .A ( ZBUF_386_152 ) , 
+MUXI2x1 ins1_ins11_ins4_U792 ( .A ( ZBUF_386_152 ) , 
     .B ( ins1_ins11_ins4_z_135_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1602 ) ) ;
-MUX2x1 ins1_ins11_ins4_U791 ( .A ( ZBUF_315_94 ) , 
+MUXI2x1 ins1_ins11_ins4_U791 ( .A ( ZBUF_315_94 ) , 
     .B ( ins1_ins11_ins4_z_134_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1601 ) ) ;
-MUX2x1 ins1_ins11_ins4_U790 ( .A ( ins1_ins11_v4_133_ ) , 
+MUXI2x1 ins1_ins11_ins4_U790 ( .A ( ins1_ins11_v4_133_ ) , 
     .B ( ins1_ins11_ins4_z_133_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1600 ) ) ;
-MUX2x1 ins1_ins11_ins4_U789 ( .A ( ZBUF_563_149 ) , 
+MUXI2x1 ins1_ins11_ins4_U789 ( .A ( ZBUF_563_149 ) , 
     .B ( ins1_ins11_ins4_z_132_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1599 ) ) ;
-MUX2x1 ins1_ins11_ins4_U788 ( .A ( ZBUF_181_227 ) , 
+MUXI2x1 ins1_ins11_ins4_U788 ( .A ( ZBUF_181_227 ) , 
     .B ( ins1_ins11_ins4_z_131_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1598 ) ) ;
-MUX2x1 ins1_ins11_ins4_U787 ( .A ( ins1_ins11_v4_130_ ) , 
+MUXI2x1 ins1_ins11_ins4_U787 ( .A ( ins1_ins11_v4_130_ ) , 
     .B ( ins1_ins11_ins4_z_130_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1597 ) ) ;
-MUX2x1 ins1_ins11_ins4_U786 ( .A ( ins1_ins11_v4_129_ ) , 
+MUXI2x1 ins1_ins11_ins4_U786 ( .A ( ins1_ins11_v4_129_ ) , 
     .B ( ins1_ins11_ins4_z_129_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1596 ) ) ;
-MUX2x1 ins1_ins11_ins4_U785 ( .A ( ins1_ins11_v4_128_ ) , 
+MUXI2x1 ins1_ins11_ins4_U785 ( .A ( ins1_ins11_v4_128_ ) , 
     .B ( ins1_ins11_ins4_z_128_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1595 ) ) ;
-MUX2x1 ins1_ins11_ins4_U784 ( .A ( ZBUF_416_166 ) , 
+MUXI2x1 ins1_ins11_ins4_U784 ( .A ( ZBUF_416_166 ) , 
     .B ( ins1_ins11_ins4_z_127_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1594 ) ) ;
-MUX2x1 ins1_ins11_ins4_U783 ( .A ( ins1_ins11_v4_126_ ) , 
+MUXI2x1 ins1_ins11_ins4_U783 ( .A ( ins1_ins11_v4_126_ ) , 
     .B ( ins1_ins11_ins4_z_126_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1593 ) ) ;
-MUX2x1 ins1_ins11_ins4_U782 ( .A ( ZBUF_364_187 ) , 
+MUXI2x1 ins1_ins11_ins4_U782 ( .A ( ZBUF_364_187 ) , 
     .B ( ins1_ins11_ins4_z_125_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1592 ) ) ;
-MUX2x1 ins1_ins11_ins4_U781 ( .A ( ins1_ins11_v4_124_ ) , 
+MUXI2x1 ins1_ins11_ins4_U781 ( .A ( ins1_ins11_v4_124_ ) , 
     .B ( ins1_ins11_ins4_z_124_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1591 ) ) ;
-MUX2x1 ins1_ins11_ins4_U780 ( .A ( ZBUF_651_212 ) , 
+MUXI2x1 ins1_ins11_ins4_U780 ( .A ( ZBUF_651_212 ) , 
     .B ( ins1_ins11_ins4_z_123_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1590 ) ) ;
-MUX2x1 ins1_ins11_ins4_U779 ( .A ( HFSNET_3887 ) , 
+MUXI2x1 ins1_ins11_ins4_U779 ( .A ( HFSNET_3887 ) , 
     .B ( ins1_ins11_ins4_z_122_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1589 ) ) ;
-MUX2x1 ins1_ins11_ins4_U778 ( .A ( ZBUF_250_181 ) , 
+MUXI2x1 ins1_ins11_ins4_U778 ( .A ( ZBUF_250_181 ) , 
     .B ( ins1_ins11_ins4_z_121_ ) , .S ( gre_d_BUF_1444_451 ) , 
     .Y ( ins1_ins11_ins4_n1588 ) ) ;
-MUX2x1 ins1_ins11_ins4_U777 ( .A ( gre_BUF_75_520 ) , 
+MUXI2x1 ins1_ins11_ins4_U777 ( .A ( gre_BUF_75_520 ) , 
     .B ( ins1_ins11_ins4_z_120_ ) , .S ( ropt_net_64884 ) , 
     .Y ( ins1_ins11_ins4_n1587 ) ) ;
-MUX2x1 ins1_ins11_ins4_U776 ( .A ( ZBUF_229_90 ) , 
+MUXI2x1 ins1_ins11_ins4_U776 ( .A ( ZBUF_229_90 ) , 
     .B ( ins1_ins11_ins4_z_119_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1586 ) ) ;
-MUX2x1 ins1_ins11_ins4_U775 ( .A ( ZBUF_351_348 ) , 
+MUXI2x1 ins1_ins11_ins4_U775 ( .A ( ZBUF_351_348 ) , 
     .B ( ins1_ins11_ins4_z_118_ ) , .S ( ZBUF_452_331 ) , 
     .Y ( ins1_ins11_ins4_n1585 ) ) ;
-MUX2x1 ins1_ins11_ins4_U774 ( .A ( ZBUF_279_46 ) , 
+MUXI2x1 ins1_ins11_ins4_U774 ( .A ( ZBUF_279_46 ) , 
     .B ( ins1_ins11_ins4_z_117_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1584 ) ) ;
-MUX2x1 ins1_ins11_ins4_U773 ( .A ( ZBUF_226_208 ) , 
+MUXI2x1 ins1_ins11_ins4_U773 ( .A ( ZBUF_226_208 ) , 
     .B ( ins1_ins11_ins4_z_116_ ) , .S ( ZBUF_452_331 ) , 
     .Y ( ins1_ins11_ins4_n1583 ) ) ;
-MUX2x1 ins1_ins11_ins4_U772 ( .A ( HFSNET_3825 ) , 
+MUXI2x1 ins1_ins11_ins4_U772 ( .A ( HFSNET_3825 ) , 
     .B ( ins1_ins11_ins4_z_115_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1582 ) ) ;
-MUX2x1 ins1_ins11_ins4_U771 ( .A ( ropt_net_64144 ) , 
+MUXI2x1 ins1_ins11_ins4_U771 ( .A ( ropt_net_64144 ) , 
     .B ( ins1_ins11_ins4_z_114_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1581 ) ) ;
-MUX2x1 ins1_ins11_ins4_U770 ( .A ( HFSNET_3817 ) , 
+MUXI2x1 ins1_ins11_ins4_U770 ( .A ( HFSNET_3817 ) , 
     .B ( ins1_ins11_ins4_z_113_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1580 ) ) ;
-MUX2x1 ins1_ins11_ins4_U769 ( .A ( ZBUF_320_8 ) , 
+MUXI2x1 ins1_ins11_ins4_U769 ( .A ( ZBUF_320_8 ) , 
     .B ( ins1_ins11_ins4_z_112_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1579 ) ) ;
-MUX2x1 ins1_ins11_ins4_U768 ( .A ( ins1_ins11_v4_111_ ) , 
+MUXI2x1 ins1_ins11_ins4_U768 ( .A ( ins1_ins11_v4_111_ ) , 
     .B ( ins1_ins11_ins4_z_111_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1578 ) ) ;
-MUX2x1 ins1_ins11_ins4_U767 ( .A ( ins1_ins11_v4_110_ ) , 
+MUXI2x1 ins1_ins11_ins4_U767 ( .A ( ins1_ins11_v4_110_ ) , 
     .B ( ins1_ins11_ins4_z_110_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1577 ) ) ;
 BUFx1 copt_gre_h_inst_125541 ( .A ( copt_net_63149 ) , 
     .Y ( copt_gre_net_63405 ) ) ;
-MUX2x1 ins1_ins11_ins4_U765 ( .A ( ZBUF_306_106 ) , 
+MUXI2x1 ins1_ins11_ins4_U765 ( .A ( ZBUF_306_106 ) , 
     .B ( ins1_ins11_ins4_z_109_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1576 ) ) ;
-MUX2x1 ins1_ins11_ins4_U764 ( .A ( ins1_ins11_v4_108_ ) , 
+MUXI2x1 ins1_ins11_ins4_U764 ( .A ( ins1_ins11_v4_108_ ) , 
     .B ( ins1_ins11_ins4_z_108_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1575 ) ) ;
-MUX2x1 ins1_ins11_ins4_U763 ( .A ( ins1_ins11_v4_107_ ) , 
+MUXI2x1 ins1_ins11_ins4_U763 ( .A ( ins1_ins11_v4_107_ ) , 
     .B ( ins1_ins11_ins4_z_107_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1574 ) ) ;
-MUX2x1 ins1_ins11_ins4_U762 ( .A ( ins1_ins11_v4_106_ ) , 
+MUXI2x1 ins1_ins11_ins4_U762 ( .A ( ins1_ins11_v4_106_ ) , 
     .B ( ins1_ins11_ins4_z_106_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1573 ) ) ;
-MUX2x1 ins1_ins11_ins4_U761 ( .A ( ZBUF_332_281 ) , 
+MUXI2x1 ins1_ins11_ins4_U761 ( .A ( ZBUF_332_281 ) , 
     .B ( ins1_ins11_ins4_z_105_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1572 ) ) ;
-MUX2x1 ins1_ins11_ins4_U760 ( .A ( ins1_ins11_v4_104_ ) , 
+MUXI2x1 ins1_ins11_ins4_U760 ( .A ( ins1_ins11_v4_104_ ) , 
     .B ( ins1_ins11_ins4_z_104_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1571 ) ) ;
-MUX2x1 ins1_ins11_ins4_U759 ( .A ( ropt_net_64152 ) , 
+MUXI2x1 ins1_ins11_ins4_U759 ( .A ( ropt_net_64152 ) , 
     .B ( ins1_ins11_ins4_z_103_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1570 ) ) ;
-MUX2x1 ins1_ins11_ins4_U758 ( .A ( ZBUF_301_186 ) , 
+MUXI2x1 ins1_ins11_ins4_U758 ( .A ( ZBUF_301_186 ) , 
     .B ( ins1_ins11_ins4_z_102_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1569 ) ) ;
-MUX2x1 ins1_ins11_ins4_U757 ( .A ( ZBUF_488_176 ) , 
+MUXI2x1 ins1_ins11_ins4_U757 ( .A ( ZBUF_488_176 ) , 
     .B ( ins1_ins11_ins4_z_101_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1568 ) ) ;
-MUX2x1 ins1_ins11_ins4_U756 ( .A ( ins1_ins11_v4_100_ ) , 
+MUXI2x1 ins1_ins11_ins4_U756 ( .A ( ins1_ins11_v4_100_ ) , 
     .B ( ins1_ins11_ins4_z_100_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1567 ) ) ;
-MUX2x1 ins1_ins11_ins4_U755 ( .A ( ins1_ins11_v4_99_ ) , 
+MUXI2x1 ins1_ins11_ins4_U755 ( .A ( ins1_ins11_v4_99_ ) , 
     .B ( ins1_ins11_ins4_z_99_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1566 ) ) ;
-MUX2x1 ins1_ins11_ins4_U754 ( .A ( ins1_ins11_v4_98_ ) , 
+MUXI2x1 ins1_ins11_ins4_U754 ( .A ( ins1_ins11_v4_98_ ) , 
     .B ( ins1_ins11_ins4_z_98_ ) , .S ( gre_d_BUF_332_508 ) , 
     .Y ( ins1_ins11_ins4_n1565 ) ) ;
-MUX2x1 ins1_ins11_ins4_U753 ( .A ( ZBUF_232_231 ) , 
+MUXI2x1 ins1_ins11_ins4_U753 ( .A ( ZBUF_232_231 ) , 
     .B ( ins1_ins11_ins4_z_97_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1564 ) ) ;
-MUX2x1 ins1_ins11_ins4_U752 ( .A ( ZBUF_385_105 ) , 
+MUXI2x1 ins1_ins11_ins4_U752 ( .A ( ZBUF_385_105 ) , 
     .B ( ins1_ins11_ins4_z_96_ ) , .S ( gre_d_BUF_332_508 ) , 
     .Y ( ins1_ins11_ins4_n1563 ) ) ;
-MUX2x1 ins1_ins11_ins4_U751 ( .A ( ins1_ins11_v4_95_ ) , 
+MUXI2x1 ins1_ins11_ins4_U751 ( .A ( ins1_ins11_v4_95_ ) , 
     .B ( ins1_ins11_ins4_z_95_ ) , .S ( gre_d_BUF_242_423 ) , 
     .Y ( ins1_ins11_ins4_n1562 ) ) ;
-MUX2x1 ins1_ins11_ins4_U750 ( .A ( ins1_ins11_v4_94_ ) , 
+MUXI2x1 ins1_ins11_ins4_U750 ( .A ( ins1_ins11_v4_94_ ) , 
     .B ( ins1_ins11_ins4_z_94_ ) , .S ( gre_d_BUF_242_423 ) , 
     .Y ( ins1_ins11_ins4_n1561 ) ) ;
-MUX2x1 ins1_ins11_ins4_U749 ( .A ( ZBUF_225_107 ) , 
+MUXI2x1 ins1_ins11_ins4_U749 ( .A ( ZBUF_225_107 ) , 
     .B ( ins1_ins11_ins4_z_93_ ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1560 ) ) ;
-MUX2x1 ins1_ins11_ins4_U748 ( .A ( ZBUF_384_118 ) , 
+MUXI2x1 ins1_ins11_ins4_U748 ( .A ( ZBUF_384_118 ) , 
     .B ( ins1_ins11_ins4_z_92_ ) , .S ( gre_d_BUF_242_423 ) , 
     .Y ( ins1_ins11_ins4_n1559 ) ) ;
-MUX2x1 ins1_ins11_ins4_U747 ( .A ( ins1_ins11_v4_91_ ) , 
+MUXI2x1 ins1_ins11_ins4_U747 ( .A ( ins1_ins11_v4_91_ ) , 
     .B ( ins1_ins11_ins4_z_91_ ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1558 ) ) ;
-MUX2x1 ins1_ins11_ins4_U746 ( .A ( ZBUF_257_125 ) , 
+MUXI2x1 ins1_ins11_ins4_U746 ( .A ( ZBUF_257_125 ) , 
     .B ( ins1_ins11_ins4_z_90_ ) , .S ( gre_d_BUF_242_423 ) , 
     .Y ( ins1_ins11_ins4_n1557 ) ) ;
-MUX2x1 ins1_ins11_ins4_U745 ( .A ( ZBUF_336_192 ) , 
+MUXI2x1 ins1_ins11_ins4_U745 ( .A ( ZBUF_336_192 ) , 
     .B ( ins1_ins11_ins4_z_89_ ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1556 ) ) ;
-MUX2x1 ins1_ins11_ins4_U744 ( .A ( ins1_ins11_v4_88_ ) , 
+MUXI2x1 ins1_ins11_ins4_U744 ( .A ( ins1_ins11_v4_88_ ) , 
     .B ( ins1_ins11_ins4_z_88_ ) , .S ( gre_d_BUF_242_423 ) , 
     .Y ( ins1_ins11_ins4_n1555 ) ) ;
-MUX2x1 ins1_ins11_ins4_U743 ( .A ( ZBUF_217_81 ) , 
+MUXI2x1 ins1_ins11_ins4_U743 ( .A ( ZBUF_217_81 ) , 
     .B ( ins1_ins11_ins4_z_87_ ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1554 ) ) ;
-MUX2x1 ins1_ins11_ins4_U742 ( .A ( ins1_ins11_v4_86_ ) , 
+MUXI2x1 ins1_ins11_ins4_U742 ( .A ( ins1_ins11_v4_86_ ) , 
     .B ( ins1_ins11_ins4_z_86_ ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1553 ) ) ;
-MUX2x1 ins1_ins11_ins4_U741 ( .A ( ZBUF_228_167 ) , .B ( ropt_net_64917 ) , 
+MUXI2x1 ins1_ins11_ins4_U741 ( .A ( ZBUF_228_167 ) , .B ( ropt_net_64917 ) , 
     .S ( ZBUF_305_331 ) , .Y ( ins1_ins11_ins4_n1552 ) ) ;
-MUX2x1 ins1_ins11_ins4_U740 ( .A ( ZBUF_364_171 ) , .B ( copt_net_61543 ) , 
+MUXI2x1 ins1_ins11_ins4_U740 ( .A ( ZBUF_364_171 ) , .B ( copt_net_61543 ) , 
     .S ( ZBUF_305_331 ) , .Y ( ins1_ins11_ins4_n1551 ) ) ;
-MUX2x1 ins1_ins11_ins4_U739 ( .A ( ins1_ins11_v4_83_ ) , 
+MUXI2x1 ins1_ins11_ins4_U739 ( .A ( ins1_ins11_v4_83_ ) , 
     .B ( ropt_net_64603 ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1550 ) ) ;
-MUX2x1 ins1_ins11_ins4_U738 ( .A ( ZBUF_371_136 ) , .B ( copt_net_61531 ) , 
+MUXI2x1 ins1_ins11_ins4_U738 ( .A ( ZBUF_371_136 ) , .B ( copt_net_61531 ) , 
     .S ( ZBUF_305_331 ) , .Y ( ins1_ins11_ins4_n1549 ) ) ;
-MUX2x1 ins1_ins11_ins4_U737 ( .A ( ZBUF_236_176 ) , 
+MUXI2x1 ins1_ins11_ins4_U737 ( .A ( ZBUF_236_176 ) , 
     .B ( copt_gre_net_63740 ) , .S ( ZBUF_452_331 ) , 
     .Y ( ins1_ins11_ins4_n1548 ) ) ;
-MUX2x1 ins1_ins11_ins4_U736 ( .A ( ins1_ins11_v4_80_ ) , 
+MUXI2x1 ins1_ins11_ins4_U736 ( .A ( ins1_ins11_v4_80_ ) , 
     .B ( ropt_net_64830 ) , .S ( gre_d_BUF_242_423 ) , 
     .Y ( ins1_ins11_ins4_n1547 ) ) ;
-MUX2x1 ins1_ins11_ins4_U735 ( .A ( ZBUF_275_154 ) , .B ( copt_net_61336 ) , 
+MUXI2x1 ins1_ins11_ins4_U735 ( .A ( ZBUF_275_154 ) , .B ( copt_net_61336 ) , 
     .S ( HFSNET_4760 ) , .Y ( ins1_ins11_ins4_n1546 ) ) ;
-MUX2x1 ins1_ins11_ins4_U734 ( .A ( ins1_ins11_v4_78_ ) , 
+MUXI2x1 ins1_ins11_ins4_U734 ( .A ( ins1_ins11_v4_78_ ) , 
     .B ( ins1_ins11_ins4_z_78_ ) , .S ( gre_d_BUF_332_508 ) , 
     .Y ( ins1_ins11_ins4_n1545 ) ) ;
-MUX2x1 ins1_ins11_ins4_U733 ( .A ( ZBUF_160_317 ) , 
+MUXI2x1 ins1_ins11_ins4_U733 ( .A ( ZBUF_160_317 ) , 
     .B ( ins1_ins11_ins4_z_77_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1544 ) ) ;
-MUX2x1 ins1_ins11_ins4_U732 ( .A ( ins1_ins11_v4_76_ ) , 
+MUXI2x1 ins1_ins11_ins4_U732 ( .A ( ins1_ins11_v4_76_ ) , 
     .B ( ins1_ins11_ins4_z_76_ ) , .S ( ZBUF_305_331 ) , 
     .Y ( ins1_ins11_ins4_n1543 ) ) ;
-MUX2x1 ins1_ins11_ins4_U731 ( .A ( ZBUF_303_199 ) , 
+MUXI2x1 ins1_ins11_ins4_U731 ( .A ( ZBUF_303_199 ) , 
     .B ( ins1_ins11_ins4_z_75_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1542 ) ) ;
-MUX2x1 ins1_ins11_ins4_U730 ( .A ( ins1_ins11_v4_74_ ) , 
+MUXI2x1 ins1_ins11_ins4_U730 ( .A ( ins1_ins11_v4_74_ ) , 
     .B ( ins1_ins11_ins4_z_74_ ) , .S ( ZBUF_452_331 ) , 
     .Y ( ins1_ins11_ins4_n1541 ) ) ;
 BUFx1 copt_gre_h_inst_125542 ( .A ( ins1_ins10_n36 ) , 
     .Y ( copt_gre_net_63406 ) ) ;
-MUX2x1 ins1_ins11_ins4_U728 ( .A ( ins1_ins11_v6_23_ ) , 
+MUXI2x1 ins1_ins11_ins4_U728 ( .A ( ins1_ins11_v6_23_ ) , 
     .B ( ins1_ins11_ins4_z_73_ ) , .S ( ZBUF_452_331 ) , 
     .Y ( ins1_ins11_ins4_n1540 ) ) ;
-MUX2x1 ins1_ins11_ins4_U727 ( .A ( ins1_ins11_v6_22_ ) , 
+MUXI2x1 ins1_ins11_ins4_U727 ( .A ( ins1_ins11_v6_22_ ) , 
     .B ( ins1_ins11_ins4_z_72_ ) , .S ( gre_d_BUF_332_508 ) , 
     .Y ( ins1_ins11_ins4_n1539 ) ) ;
-MUX2x1 ins1_ins11_ins4_U726 ( .A ( ins1_ins11_v6_17_ ) , 
+MUXI2x1 ins1_ins11_ins4_U726 ( .A ( ins1_ins11_v6_17_ ) , 
     .B ( ins1_ins11_ins4_z_71_ ) , .S ( ZBUF_452_331 ) , 
     .Y ( ins1_ins11_ins4_n1538 ) ) ;
-MUX2x1 ins1_ins11_ins4_U725 ( .A ( ins1_ins11_v6_16_ ) , 
+MUXI2x1 ins1_ins11_ins4_U725 ( .A ( ins1_ins11_v6_16_ ) , 
     .B ( ins1_ins11_ins4_z_70_ ) , .S ( HFSNET_4760 ) , 
     .Y ( ins1_ins11_ins4_n1537 ) ) ;
-MUX2x1 ins1_ins11_ins4_U724 ( .A ( ZBUF_552_305 ) , 
+MUXI2x1 ins1_ins11_ins4_U724 ( .A ( ZBUF_552_305 ) , 
     .B ( ins1_ins11_ins4_z_69_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1536 ) ) ;
-MUX2x1 ins1_ins11_ins4_U723 ( .A ( ins1_ins11_v6_10_ ) , 
+MUXI2x1 ins1_ins11_ins4_U723 ( .A ( ins1_ins11_v6_10_ ) , 
     .B ( ins1_ins11_ins4_z_68_ ) , .S ( HFSNET_4759 ) , 
     .Y ( ins1_ins11_ins4_n1535 ) ) ;
-MUX2x1 ins1_ins11_ins4_U722 ( .A ( ZBUF_17_185 ) , 
+MUXI2x1 ins1_ins11_ins4_U722 ( .A ( ZBUF_17_185 ) , 
     .B ( ins1_ins11_ins4_z_67_ ) , .S ( gre_d_BUF_1444_451 ) , 
     .Y ( ins1_ins11_ins4_n1534 ) ) ;
-MUX2x1 ins1_ins11_ins4_U721 ( .A ( gre_INV_38_376 ) , .B ( ZBUF_86_192 ) , 
+MUXI2x1 ins1_ins11_ins4_U721 ( .A ( gre_INV_38_376 ) , .B ( ZBUF_86_192 ) , 
     .S ( gre_d_BUF_1444_451 ) , .Y ( ins1_ins11_ins4_n1533 ) ) ;
-MUX2x1 ins1_ins11_ins4_U720 ( .A ( ins1_ins11_v6_193_ ) , 
+MUXI2x1 ins1_ins11_ins4_U720 ( .A ( ins1_ins11_v6_193_ ) , 
     .B ( ins1_ins11_ins4_z_65_ ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1532 ) ) ;
-MUX2x1 ins1_ins11_ins4_U719 ( .A ( ins1_ins11_v6_192_ ) , 
+MUXI2x1 ins1_ins11_ins4_U719 ( .A ( ins1_ins11_v6_192_ ) , 
     .B ( ins1_ins11_ins4_z_64_ ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1531 ) ) ;
-MUX2x1 ins1_ins11_ins4_U718 ( .A ( gre_d_INV_108_471 ) , 
+MUXI2x1 ins1_ins11_ins4_U718 ( .A ( gre_d_INV_108_471 ) , 
     .B ( ins1_ins11_ins4_z_63_ ) , .S ( ZINV_389_7 ) , 
     .Y ( ins1_ins11_ins4_n1530 ) ) ;
-MUX2x1 ins1_ins11_ins4_U717 ( .A ( HFSNET_3785 ) , 
+MUXI2x1 ins1_ins11_ins4_U717 ( .A ( HFSNET_3785 ) , 
     .B ( ins1_ins11_ins4_z_62_ ) , .S ( ZINV_389_7 ) , 
     .Y ( ins1_ins11_ins4_n1529 ) ) ;
-MUX2x1 ins1_ins11_ins4_U716 ( .A ( ins1_ins11_v6_181_ ) , .B ( HFSNET_3676 ) , 
+MUXI2x1 ins1_ins11_ins4_U716 ( .A ( ins1_ins11_v6_181_ ) , .B ( HFSNET_3676 ) , 
     .S ( ZINV_389_7 ) , .Y ( ins1_ins11_ins4_n1528 ) ) ;
-MUX2x1 ins1_ins11_ins4_U715 ( .A ( ins1_ins11_v6_180_ ) , .B ( HFSNET_754 ) , 
+MUXI2x1 ins1_ins11_ins4_U715 ( .A ( ins1_ins11_v6_180_ ) , .B ( HFSNET_754 ) , 
     .S ( ZINV_389_7 ) , .Y ( ins1_ins11_ins4_n1527 ) ) ;
-MUX2x1 ins1_ins11_ins4_U714 ( .A ( gre_d_BUF_183_471 ) , 
+MUXI2x1 ins1_ins11_ins4_U714 ( .A ( gre_d_BUF_183_471 ) , 
     .B ( ins1_ins11_ins4_z_59_ ) , .S ( HFSNET_4754 ) , 
     .Y ( ins1_ins11_ins4_n1526 ) ) ;
-MUX2x1 ins1_ins11_ins4_U713 ( .A ( ins1_ins11_v6_174_ ) , 
+MUXI2x1 ins1_ins11_ins4_U713 ( .A ( ins1_ins11_v6_174_ ) , 
     .B ( ins1_ins11_ins4_z_58_ ) , .S ( ZBUF_545_7 ) , 
     .Y ( ins1_ins11_ins4_n1525 ) ) ;
-MUX2x1 ins1_ins11_ins4_U712 ( .A ( ins1_ins11_v6_169_ ) , 
+MUXI2x1 ins1_ins11_ins4_U712 ( .A ( ins1_ins11_v6_169_ ) , 
     .B ( ins1_ins11_ins4_z_57_ ) , .S ( HFSNET_4754 ) , 
     .Y ( ins1_ins11_ins4_n1524 ) ) ;
-MUX2x1 ins1_ins11_ins4_U711 ( .A ( ins1_ins11_v6_168_ ) , 
+MUXI2x1 ins1_ins11_ins4_U711 ( .A ( ins1_ins11_v6_168_ ) , 
     .B ( ins1_ins11_ins4_z_56_ ) , .S ( ZINV_1096_7 ) , 
     .Y ( ins1_ins11_ins4_n1523 ) ) ;
-MUX2x1 ins1_ins11_ins4_U710 ( .A ( ins1_ins11_v6_163_ ) , 
+MUXI2x1 ins1_ins11_ins4_U710 ( .A ( ins1_ins11_v6_163_ ) , 
     .B ( ins1_ins11_ins4_z_55_ ) , .S ( ZINV_389_7 ) , 
     .Y ( ins1_ins11_ins4_n1522 ) ) ;
-MUX2x1 ins1_ins11_ins4_U709 ( .A ( HFSNET_3768 ) , .B ( ropt_net_64246 ) , 
+MUXI2x1 ins1_ins11_ins4_U709 ( .A ( HFSNET_3768 ) , .B ( ropt_net_64246 ) , 
     .S ( HFSNET_4754 ) , .Y ( ins1_ins11_ins4_n1521 ) ) ;
-MUX2x1 ins1_ins11_ins4_U708 ( .A ( ins1_ins11_v6_157_ ) , 
+MUXI2x1 ins1_ins11_ins4_U708 ( .A ( ins1_ins11_v6_157_ ) , 
     .B ( ins1_ins11_ins4_z_53_ ) , .S ( ZINV_389_7 ) , 
     .Y ( ins1_ins11_ins4_n1520 ) ) ;
-MUX2x1 ins1_ins11_ins4_U707 ( .A ( ins1_ins11_v6_156_ ) , 
+MUXI2x1 ins1_ins11_ins4_U707 ( .A ( ins1_ins11_v6_156_ ) , 
     .B ( ins1_ins11_ins4_z_52_ ) , .S ( HFSNET_4754 ) , 
     .Y ( ins1_ins11_ins4_n1519 ) ) ;
-MUX2x1 ins1_ins11_ins4_U706 ( .A ( ins1_ins11_v6_151_ ) , 
+MUXI2x1 ins1_ins11_ins4_U706 ( .A ( ins1_ins11_v6_151_ ) , 
     .B ( ins1_ins11_ins4_z_51_ ) , .S ( HFSNET_4754 ) , 
     .Y ( ins1_ins11_ins4_n1518 ) ) ;
-MUX2x1 ins1_ins11_ins4_U705 ( .A ( ins1_ins11_v6_150_ ) , 
+MUXI2x1 ins1_ins11_ins4_U705 ( .A ( ins1_ins11_v6_150_ ) , 
     .B ( ins1_ins11_ins4_z_50_ ) , .S ( ZINV_1096_7 ) , 
     .Y ( ins1_ins11_ins4_n1517 ) ) ;
-MUX2x1 ins1_ins11_ins4_U704 ( .A ( ins1_ins11_v6_145_ ) , 
+MUXI2x1 ins1_ins11_ins4_U704 ( .A ( ins1_ins11_v6_145_ ) , 
     .B ( ropt_net_64234 ) , .S ( ZINV_389_7 ) , .Y ( ins1_ins11_ins4_n1516 ) ) ;
-MUX2x1 ins1_ins11_ins4_U703 ( .A ( ins1_ins11_v6_144_ ) , 
+MUXI2x1 ins1_ins11_ins4_U703 ( .A ( ins1_ins11_v6_144_ ) , 
     .B ( gre_d_BUF_36_554 ) , .S ( ZBUF_545_7 ) , 
     .Y ( ins1_ins11_ins4_n1515 ) ) ;
-MUX2x1 ins1_ins11_ins4_U702 ( .A ( ropt_net_64243 ) , 
+MUXI2x1 ins1_ins11_ins4_U702 ( .A ( ropt_net_64243 ) , 
     .B ( ins1_ins11_ins4_z_47_ ) , .S ( ZINV_1096_7 ) , 
     .Y ( ins1_ins11_ins4_n1514 ) ) ;
-MUX2x1 ins1_ins11_ins4_U701 ( .A ( ins1_ins11_v6_138_ ) , 
+MUXI2x1 ins1_ins11_ins4_U701 ( .A ( ins1_ins11_v6_138_ ) , 
     .B ( ins1_ins11_ins4_z_46_ ) , .S ( ZINV_951_7 ) , 
     .Y ( ins1_ins11_ins4_n1513 ) ) ;
-MUX2x1 ins1_ins11_ins4_U700 ( .A ( ins1_ins11_v6_133_ ) , 
+MUXI2x1 ins1_ins11_ins4_U700 ( .A ( ins1_ins11_v6_133_ ) , 
     .B ( ins1_ins11_ins4_z_45_ ) , .S ( ZBUF_545_7 ) , 
     .Y ( ins1_ins11_ins4_n1512 ) ) ;
-MUX2x1 ins1_ins11_ins4_U699 ( .A ( ins1_ins11_v6_132_ ) , 
+MUXI2x1 ins1_ins11_ins4_U699 ( .A ( ins1_ins11_v6_132_ ) , 
     .B ( ins1_ins11_ins4_z_44_ ) , .S ( gre_d_BUF_384_508 ) , 
     .Y ( ins1_ins11_ins4_n1511 ) ) ;
-MUX2x1 ins1_ins11_ins4_U698 ( .A ( ins1_ins11_v6_127_ ) , 
+MUXI2x1 ins1_ins11_ins4_U698 ( .A ( ins1_ins11_v6_127_ ) , 
     .B ( ins1_ins11_ins4_z_43_ ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1510 ) ) ;
-MUX2x1 ins1_ins11_ins4_U697 ( .A ( HFSNET_3748 ) , 
+MUXI2x1 ins1_ins11_ins4_U697 ( .A ( HFSNET_3748 ) , 
     .B ( ins1_ins11_ins4_z_42_ ) , .S ( gre_d_BUF_384_508 ) , 
     .Y ( ins1_ins11_ins4_n1509 ) ) ;
-MUX2x1 ins1_ins11_ins4_U696 ( .A ( ins1_ins11_v6_121_ ) , 
+MUXI2x1 ins1_ins11_ins4_U696 ( .A ( ins1_ins11_v6_121_ ) , 
     .B ( gre_d_BUF_4_548 ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1508 ) ) ;
-MUX2x1 ins1_ins11_ins4_U695 ( .A ( gre_d_BUF_176_407 ) , 
+MUXI2x1 ins1_ins11_ins4_U695 ( .A ( gre_d_BUF_176_407 ) , 
     .B ( ins1_ins11_ins4_z_40_ ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1507 ) ) ;
-MUX2x1 ins1_ins11_ins4_U694 ( .A ( ins1_ins11_v6_115_ ) , 
+MUXI2x1 ins1_ins11_ins4_U694 ( .A ( ins1_ins11_v6_115_ ) , 
     .B ( ropt_net_64266 ) , .S ( gre_d_BUF_384_508 ) , 
     .Y ( ins1_ins11_ins4_n1506 ) ) ;
-MUX2x1 ins1_ins11_ins4_U693 ( .A ( HFSNET_3740 ) , .B ( ropt_net_64230 ) , 
+MUXI2x1 ins1_ins11_ins4_U693 ( .A ( HFSNET_3740 ) , .B ( ropt_net_64230 ) , 
     .S ( gre_d_BUF_384_508 ) , .Y ( ins1_ins11_ins4_n1505 ) ) ;
-MUX2x1 ins1_ins11_ins4_U692 ( .A ( ins1_ins11_v6_109_ ) , 
+MUXI2x1 ins1_ins11_ins4_U692 ( .A ( ins1_ins11_v6_109_ ) , 
     .B ( ins1_ins11_ins4_z_37_ ) , .S ( ZBUF_545_7 ) , 
     .Y ( ins1_ins11_ins4_n1504 ) ) ;
-MUX2x1 ins1_ins11_ins4_U691 ( .A ( ins1_ins11_v6_108_ ) , 
+MUXI2x1 ins1_ins11_ins4_U691 ( .A ( ins1_ins11_v6_108_ ) , 
     .B ( ins1_ins11_ins4_z_36_ ) , .S ( gre_d_BUF_384_508 ) , 
     .Y ( ins1_ins11_ins4_n1503 ) ) ;
-MUX2x1 ins1_ins11_ins4_U690 ( .A ( ins1_ins11_v6_103_ ) , 
+MUXI2x1 ins1_ins11_ins4_U690 ( .A ( ins1_ins11_v6_103_ ) , 
     .B ( ins1_ins11_ins4_z_35_ ) , .S ( ZINV_951_7 ) , 
     .Y ( ins1_ins11_ins4_n1502 ) ) ;
-MUX2x1 ins1_ins11_ins4_U689 ( .A ( ZBUF_27_179 ) , .B ( ins1_ins11_v6_102_ ) , 
+MUXI2x1 ins1_ins11_ins4_U689 ( .A ( ZBUF_27_179 ) , .B ( ins1_ins11_v6_102_ ) , 
     .S ( ZINV_1166_7 ) , .Y ( ins1_ins11_ins4_n1501 ) ) ;
-MUX2x1 ins1_ins11_ins4_U688 ( .A ( gre_d_BUF_200_563 ) , 
+MUXI2x1 ins1_ins11_ins4_U688 ( .A ( gre_d_BUF_200_563 ) , 
     .B ( ropt_net_64361 ) , .S ( ZBUF_473_7 ) , .Y ( ins1_ins11_ins4_n1500 ) ) ;
-MUX2x1 ins1_ins11_ins4_U687 ( .A ( ins1_ins11_v6_96_ ) , .B ( ZBUF_59_283 ) , 
+MUXI2x1 ins1_ins11_ins4_U687 ( .A ( ins1_ins11_v6_96_ ) , .B ( ZBUF_59_283 ) , 
     .S ( gre_d_BUF_384_508 ) , .Y ( ins1_ins11_ins4_n1499 ) ) ;
-MUX2x1 ins1_ins11_ins4_U686 ( .A ( ins1_ins11_v6_91_ ) , 
+MUXI2x1 ins1_ins11_ins4_U686 ( .A ( ins1_ins11_v6_91_ ) , 
     .B ( ins1_ins11_ins4_z_31_ ) , .S ( ZINV_951_7 ) , 
     .Y ( ins1_ins11_ins4_n1498 ) ) ;
-MUX2x1 ins1_ins11_ins4_U685 ( .A ( ins1_ins11_v6_90_ ) , 
+MUXI2x1 ins1_ins11_ins4_U685 ( .A ( ins1_ins11_v6_90_ ) , 
     .B ( ins1_ins11_ins4_z_30_ ) , .S ( ZINV_951_7 ) , 
     .Y ( ins1_ins11_ins4_n1497 ) ) ;
-MUX2x1 ins1_ins11_ins4_U684 ( .A ( ins1_ins11_v6_85_ ) , 
+MUXI2x1 ins1_ins11_ins4_U684 ( .A ( ins1_ins11_v6_85_ ) , 
     .B ( ins1_ins11_ins4_z_29_ ) , .S ( ZBUF_545_7 ) , 
     .Y ( ins1_ins11_ins4_n1496 ) ) ;
-MUX2x1 ins1_ins11_ins4_U683 ( .A ( HFSNET_3726 ) , 
+MUXI2x1 ins1_ins11_ins4_U683 ( .A ( HFSNET_3726 ) , 
     .B ( ins1_ins11_ins4_z_28_ ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1495 ) ) ;
-MUX2x1 ins1_ins11_ins4_U682 ( .A ( ZBUF_60_232 ) , 
+MUXI2x1 ins1_ins11_ins4_U682 ( .A ( ZBUF_60_232 ) , 
     .B ( ins1_ins11_ins4_z_27_ ) , .S ( ZINV_1096_7 ) , 
     .Y ( ins1_ins11_ins4_n1494 ) ) ;
-MUX2x1 ins1_ins11_ins4_U681 ( .A ( ins1_ins11_v6_78_ ) , 
+MUXI2x1 ins1_ins11_ins4_U681 ( .A ( ins1_ins11_v6_78_ ) , 
     .B ( ins1_ins11_ins4_z_26_ ) , .S ( ZBUF_473_7 ) , 
     .Y ( ins1_ins11_ins4_n1493 ) ) ;
-MUX2x1 ins1_ins11_ins4_U680 ( .A ( ins1_ins11_ins4_z_25_ ) , 
+MUXI2x1 ins1_ins11_ins4_U680 ( .A ( ins1_ins11_ins4_z_25_ ) , 
     .B ( ropt_net_64377 ) , .S ( ZINV_1166_7 ) , 
     .Y ( ins1_ins11_ins4_n1492 ) ) ;
-MUX2x1 ins1_ins11_ins4_U679 ( .A ( ins1_ins11_v6_72_ ) , 
+MUXI2x1 ins1_ins11_ins4_U679 ( .A ( ins1_ins11_v6_72_ ) , 
     .B ( ins1_ins11_ins4_z_24_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1491 ) ) ;
-MUX2x1 ins1_ins11_ins4_U678 ( .A ( ins1_ins11_v4_23_ ) , 
+MUXI2x1 ins1_ins11_ins4_U678 ( .A ( ins1_ins11_v4_23_ ) , 
     .B ( ins1_ins11_ins4_z_23_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1490 ) ) ;
-MUX2x1 ins1_ins11_ins4_U677 ( .A ( ZBUF_244_150 ) , 
+MUXI2x1 ins1_ins11_ins4_U677 ( .A ( ZBUF_244_150 ) , 
     .B ( ins1_ins11_ins4_z_22_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1489 ) ) ;
-MUX2x1 ins1_ins11_ins4_U676 ( .A ( ropt_net_64193 ) , 
+MUXI2x1 ins1_ins11_ins4_U676 ( .A ( ropt_net_64193 ) , 
     .B ( ins1_ins11_ins4_z_21_ ) , .S ( gre_d_INV_556_451 ) , 
     .Y ( ins1_ins11_ins4_n1488 ) ) ;
-MUX2x1 ins1_ins11_ins4_U675 ( .A ( ins1_ins11_v4_20_ ) , 
+MUXI2x1 ins1_ins11_ins4_U675 ( .A ( ins1_ins11_v4_20_ ) , 
     .B ( ins1_ins11_ins4_z_20_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1487 ) ) ;
-MUX2x1 ins1_ins11_ins4_U674 ( .A ( ins1_ins11_v4_19_ ) , 
+MUXI2x1 ins1_ins11_ins4_U674 ( .A ( ins1_ins11_v4_19_ ) , 
     .B ( ins1_ins11_ins4_z_19_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1486 ) ) ;
-MUX2x1 ins1_ins11_ins4_U673 ( .A ( ins1_ins11_v4_18_ ) , 
+MUXI2x1 ins1_ins11_ins4_U673 ( .A ( ins1_ins11_v4_18_ ) , 
     .B ( ins1_ins11_ins4_z_18_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1485 ) ) ;
-MUX2x1 ins1_ins11_ins4_U672 ( .A ( ins1_ins11_v4_17_ ) , 
+MUXI2x1 ins1_ins11_ins4_U672 ( .A ( ins1_ins11_v4_17_ ) , 
     .B ( ins1_ins11_ins4_z_17_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1484 ) ) ;
-MUX2x1 ins1_ins11_ins4_U671 ( .A ( ins1_ins11_v4_16_ ) , 
+MUXI2x1 ins1_ins11_ins4_U671 ( .A ( ins1_ins11_v4_16_ ) , 
     .B ( ins1_ins11_ins4_z_16_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1483 ) ) ;
-MUX2x1 ins1_ins11_ins4_U670 ( .A ( ins1_ins11_v4_15_ ) , 
+MUXI2x1 ins1_ins11_ins4_U670 ( .A ( ins1_ins11_v4_15_ ) , 
     .B ( ins1_ins11_ins4_z_15_ ) , .S ( gre_d_INV_556_451 ) , 
     .Y ( ins1_ins11_ins4_n1482 ) ) ;
-MUX2x1 ins1_ins11_ins4_U669 ( .A ( ins1_ins11_v4_14_ ) , 
+MUXI2x1 ins1_ins11_ins4_U669 ( .A ( ins1_ins11_v4_14_ ) , 
     .B ( ins1_ins11_ins4_z_14_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1481 ) ) ;
 BUFx1 HFSBUF_190_16218 ( .A ( ins1_ins11_ins4_ins1_w667_1_ ) , 
     .Y ( HFSNET_2317 ) ) ;
-MUX2x1 ins1_ins11_ins4_U667 ( .A ( ZBUF_133_16 ) , 
+MUXI2x1 ins1_ins11_ins4_U667 ( .A ( ZBUF_133_16 ) , 
     .B ( ins1_ins11_ins4_z_13_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1480 ) ) ;
-MUX2x1 ins1_ins11_ins4_U666 ( .A ( ins1_ins11_v4_12_ ) , 
+MUXI2x1 ins1_ins11_ins4_U666 ( .A ( ins1_ins11_v4_12_ ) , 
     .B ( ins1_ins11_ins4_z_12_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1479 ) ) ;
-MUX2x1 ins1_ins11_ins4_U665 ( .A ( gre_d_BUF_467_486 ) , 
+MUXI2x1 ins1_ins11_ins4_U665 ( .A ( gre_d_BUF_467_486 ) , 
     .B ( ins1_ins11_ins4_z_11_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1478 ) ) ;
-MUX2x1 ins1_ins11_ins4_U664 ( .A ( HFSNET_3699 ) , 
+MUXI2x1 ins1_ins11_ins4_U664 ( .A ( HFSNET_3699 ) , 
     .B ( ins1_ins11_ins4_z_10_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1477 ) ) ;
-MUX2x1 ins1_ins11_ins4_U663 ( .A ( HFSNET_3716 ) , 
+MUXI2x1 ins1_ins11_ins4_U663 ( .A ( HFSNET_3716 ) , 
     .B ( ins1_ins11_ins4_z_9_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1476 ) ) ;
-MUX2x1 ins1_ins11_ins4_U662 ( .A ( gre_d_BUF_376_541 ) , 
+MUXI2x1 ins1_ins11_ins4_U662 ( .A ( gre_d_BUF_376_541 ) , 
     .B ( ins1_ins11_ins4_z_8_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1475 ) ) ;
-MUX2x1 ins1_ins11_ins4_U661 ( .A ( ins1_ins11_v4_7_ ) , 
+MUXI2x1 ins1_ins11_ins4_U661 ( .A ( ins1_ins11_v4_7_ ) , 
     .B ( ins1_ins11_ins4_z_7_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1474 ) ) ;
-MUX2x1 ins1_ins11_ins4_U660 ( .A ( ins1_ins11_v4_6_ ) , 
+MUXI2x1 ins1_ins11_ins4_U660 ( .A ( ins1_ins11_v4_6_ ) , 
     .B ( ins1_ins11_ins4_z_6_ ) , .S ( ZINV_1935_246 ) , 
     .Y ( ins1_ins11_ins4_n1473 ) ) ;
-MUX2x1 ins1_ins11_ins4_U659 ( .A ( ins1_ins11_v4_5_ ) , 
+MUXI2x1 ins1_ins11_ins4_U659 ( .A ( ins1_ins11_v4_5_ ) , 
     .B ( ins1_ins11_ins4_z_5_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1472 ) ) ;
-MUX2x1 ins1_ins11_ins4_U658 ( .A ( HFSNET_3702 ) , 
+MUXI2x1 ins1_ins11_ins4_U658 ( .A ( HFSNET_3702 ) , 
     .B ( ins1_ins11_ins4_z_4_ ) , .S ( ZINV_257_224 ) , 
     .Y ( ins1_ins11_ins4_n1471 ) ) ;
-MUX2x1 ins1_ins11_ins4_U657 ( .A ( ins1_ins11_v4_3_ ) , 
+MUXI2x1 ins1_ins11_ins4_U657 ( .A ( ins1_ins11_v4_3_ ) , 
     .B ( ins1_ins11_ins4_z_3_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1470 ) ) ;
-MUX2x1 ins1_ins11_ins4_U656 ( .A ( ins1_ins11_v4_2_ ) , 
+MUXI2x1 ins1_ins11_ins4_U656 ( .A ( ins1_ins11_v4_2_ ) , 
     .B ( ins1_ins11_ins4_z_2_ ) , .S ( gre_d_INV_504_451 ) , 
     .Y ( ins1_ins11_ins4_n1469 ) ) ;
-MUX2x1 ins1_ins11_ins4_U655 ( .A ( ZBUF_149_95 ) , 
+MUXI2x1 ins1_ins11_ins4_U655 ( .A ( ZBUF_149_95 ) , 
     .B ( ins1_ins11_ins4_z_1_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1468 ) ) ;
-MUX2x1 ins1_ins11_ins4_U654 ( .A ( ins1_ins11_v4_0_ ) , 
+MUXI2x1 ins1_ins11_ins4_U654 ( .A ( ins1_ins11_v4_0_ ) , 
     .B ( ins1_ins11_ins4_z_0_ ) , .S ( HFSNET_4748 ) , 
     .Y ( ins1_ins11_ins4_n1467 ) ) ;
-MUX2x1 ins1_ins11_ins4_U653 ( .A ( ins1_ins11_v3_0_ ) , 
+MUXI2x1 ins1_ins11_ins4_U653 ( .A ( ins1_ins11_v3_0_ ) , 
     .B ( ins1_ins11_ins4_z4_0_ ) , .S ( ZINV_4281_222 ) , 
     .Y ( ins1_ins11_ins4_n1466 ) ) ;
-MUX2x1 ins1_ins11_ins4_U652 ( .A ( ins1_ins11_v3_1_ ) , 
+MUXI2x1 ins1_ins11_ins4_U652 ( .A ( ins1_ins11_v3_1_ ) , 
     .B ( ins1_ins11_ins4_z4_1_ ) , .S ( ZINV_4281_222 ) , 
     .Y ( ins1_ins11_ins4_n1465 ) ) ;
-MUX2x1 ins1_ins11_ins4_U651 ( .A ( ins1_ins11_v3_2_ ) , 
+MUXI2x1 ins1_ins11_ins4_U651 ( .A ( ins1_ins11_v3_2_ ) , 
     .B ( ins1_ins11_ins4_z4_2_ ) , .S ( ZINV_4281_222 ) , 
     .Y ( ins1_ins11_ins4_n1464 ) ) ;
-MUX2x1 ins1_ins11_ins4_U650 ( .A ( ins1_ins11_v3_3_ ) , 
+MUXI2x1 ins1_ins11_ins4_U650 ( .A ( ins1_ins11_v3_3_ ) , 
     .B ( ins1_ins11_ins4_z4_3_ ) , .S ( ZINV_4281_222 ) , 
     .Y ( ins1_ins11_ins4_n1463 ) ) ;
-MUX2x1 ins1_ins11_ins4_U649 ( .A ( ins1_ins11_v3_4_ ) , 
+MUXI2x1 ins1_ins11_ins4_U649 ( .A ( ins1_ins11_v3_4_ ) , 
     .B ( ins1_ins11_ins4_z4_4_ ) , .S ( ZINV_4281_222 ) , 
     .Y ( ins1_ins11_ins4_n1462 ) ) ;
-MUX2x1 ins1_ins11_ins4_U648 ( .A ( ins1_ins11_v3_5_ ) , 
+MUXI2x1 ins1_ins11_ins4_U648 ( .A ( ins1_ins11_v3_5_ ) , 
     .B ( ins1_ins11_ins4_z4_5_ ) , .S ( ZINV_4281_222 ) , 
     .Y ( ins1_ins11_ins4_n1461 ) ) ;
-MUX2x1 ins1_ins11_ins4_U647 ( .A ( ins1_ins11_v3_6_ ) , 
+MUXI2x1 ins1_ins11_ins4_U647 ( .A ( ins1_ins11_v3_6_ ) , 
     .B ( ins1_ins11_ins4_z4_6_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1460 ) ) ;
-MUX2x1 ins1_ins11_ins4_U646 ( .A ( ins1_ins11_v3_7_ ) , 
+MUXI2x1 ins1_ins11_ins4_U646 ( .A ( ins1_ins11_v3_7_ ) , 
     .B ( ins1_ins11_ins4_z4_7_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1459 ) ) ;
-MUX2x1 ins1_ins11_ins4_U645 ( .A ( ins1_ins11_v3_8_ ) , 
+MUXI2x1 ins1_ins11_ins4_U645 ( .A ( ins1_ins11_v3_8_ ) , 
     .B ( ins1_ins11_ins4_z4_8_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1458 ) ) ;
-MUX2x1 ins1_ins11_ins4_U644 ( .A ( ins1_ins11_v3_9_ ) , 
+MUXI2x1 ins1_ins11_ins4_U644 ( .A ( ins1_ins11_v3_9_ ) , 
     .B ( ins1_ins11_ins4_z4_9_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1457 ) ) ;
-MUX2x1 ins1_ins11_ins4_U643 ( .A ( ins1_ins11_v3_10_ ) , 
+MUXI2x1 ins1_ins11_ins4_U643 ( .A ( ins1_ins11_v3_10_ ) , 
     .B ( ins1_ins11_ins4_z4_10_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1456 ) ) ;
-MUX2x1 ins1_ins11_ins4_U642 ( .A ( ropt_net_64914 ) , 
+MUXI2x1 ins1_ins11_ins4_U642 ( .A ( ropt_net_64914 ) , 
     .B ( ins1_ins11_ins4_z4_11_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1455 ) ) ;
-MUX2x1 ins1_ins11_ins4_U641 ( .A ( ins1_ins11_v3_12_ ) , 
+MUXI2x1 ins1_ins11_ins4_U641 ( .A ( ins1_ins11_v3_12_ ) , 
     .B ( ins1_ins11_ins4_z4_12_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1454 ) ) ;
-MUX2x1 ins1_ins11_ins4_U640 ( .A ( ins1_ins11_v3_13_ ) , 
+MUXI2x1 ins1_ins11_ins4_U640 ( .A ( ins1_ins11_v3_13_ ) , 
     .B ( ins1_ins11_ins4_z4_13_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1453 ) ) ;
-MUX2x1 ins1_ins11_ins4_U639 ( .A ( ins1_ins11_v3_14_ ) , 
+MUXI2x1 ins1_ins11_ins4_U639 ( .A ( ins1_ins11_v3_14_ ) , 
     .B ( ins1_ins11_ins4_z4_14_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1452 ) ) ;
-MUX2x1 ins1_ins11_ins4_U638 ( .A ( ins1_ins11_v3_15_ ) , 
+MUXI2x1 ins1_ins11_ins4_U638 ( .A ( ins1_ins11_v3_15_ ) , 
     .B ( ins1_ins11_ins4_z4_15_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1451 ) ) ;
-MUX2x1 ins1_ins11_ins4_U637 ( .A ( ins1_ins11_v3_16_ ) , 
+MUXI2x1 ins1_ins11_ins4_U637 ( .A ( ins1_ins11_v3_16_ ) , 
     .B ( ins1_ins11_ins4_z4_16_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1450 ) ) ;
-MUX2x1 ins1_ins11_ins4_U636 ( .A ( ins1_ins11_v3_17_ ) , 
+MUXI2x1 ins1_ins11_ins4_U636 ( .A ( ins1_ins11_v3_17_ ) , 
     .B ( ins1_ins11_ins4_z4_17_ ) , .S ( HFSNET_5951 ) , 
     .Y ( ins1_ins11_ins4_n1449 ) ) ;
-MUX2x1 ins1_ins11_ins4_U635 ( .A ( ins1_ins11_v3_18_ ) , 
+MUXI2x1 ins1_ins11_ins4_U635 ( .A ( ins1_ins11_v3_18_ ) , 
     .B ( ins1_ins11_ins4_z4_18_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1448 ) ) ;
-MUX2x1 ins1_ins11_ins4_U634 ( .A ( copt_net_62382 ) , 
+MUXI2x1 ins1_ins11_ins4_U634 ( .A ( copt_net_62382 ) , 
     .B ( ins1_ins11_ins4_z4_19_ ) , .S ( ZINV_586_18 ) , 
     .Y ( ins1_ins11_ins4_n1447 ) ) ;
-MUX2x1 ins1_ins11_ins4_U633 ( .A ( ins1_ins11_v3_20_ ) , 
+MUXI2x1 ins1_ins11_ins4_U633 ( .A ( ins1_ins11_v3_20_ ) , 
     .B ( ins1_ins11_ins4_z4_20_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1446 ) ) ;
-MUX2x1 ins1_ins11_ins4_U632 ( .A ( ins1_ins11_v3_21_ ) , 
+MUXI2x1 ins1_ins11_ins4_U632 ( .A ( ins1_ins11_v3_21_ ) , 
     .B ( ins1_ins11_ins4_z4_21_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1445 ) ) ;
-MUX2x1 ins1_ins11_ins4_U631 ( .A ( ins1_ins11_v3_22_ ) , 
+MUXI2x1 ins1_ins11_ins4_U631 ( .A ( ins1_ins11_v3_22_ ) , 
     .B ( ins1_ins11_ins4_z4_22_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1444 ) ) ;
-MUX2x1 ins1_ins11_ins4_U630 ( .A ( ins1_ins11_v3_23_ ) , 
+MUXI2x1 ins1_ins11_ins4_U630 ( .A ( ins1_ins11_v3_23_ ) , 
     .B ( ins1_ins11_ins4_z4_23_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1443 ) ) ;
-MUX2x1 ins1_ins11_ins4_U629 ( .A ( ins1_ins11_v3_24_ ) , 
+MUXI2x1 ins1_ins11_ins4_U629 ( .A ( ins1_ins11_v3_24_ ) , 
     .B ( ins1_ins11_ins4_z4_24_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1442 ) ) ;
-MUX2x1 ins1_ins11_ins4_U628 ( .A ( ins1_ins11_v3_25_ ) , 
+MUXI2x1 ins1_ins11_ins4_U628 ( .A ( ins1_ins11_v3_25_ ) , 
     .B ( ins1_ins11_ins4_z4_25_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1441 ) ) ;
-MUX2x1 ins1_ins11_ins4_U627 ( .A ( ins1_ins11_v3_26_ ) , 
+MUXI2x1 ins1_ins11_ins4_U627 ( .A ( ins1_ins11_v3_26_ ) , 
     .B ( ins1_ins11_ins4_z4_26_ ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1440 ) ) ;
-MUX2x1 ins1_ins11_ins4_U626 ( .A ( ins1_ins11_v3_27_ ) , 
+MUXI2x1 ins1_ins11_ins4_U626 ( .A ( ins1_ins11_v3_27_ ) , 
     .B ( ins1_ins11_ins4_z4_27_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1439 ) ) ;
-MUX2x1 ins1_ins11_ins4_U625 ( .A ( ins1_ins11_ins4_z4_28_ ) , 
+MUXI2x1 ins1_ins11_ins4_U625 ( .A ( ins1_ins11_ins4_z4_28_ ) , 
     .B ( ins1_ins11_v3_28_ ) , .S ( ZINV_700_18 ) , 
     .Y ( ins1_ins11_ins4_n1438 ) ) ;
-MUX2x1 ins1_ins11_ins4_U624 ( .A ( ins1_ins11_v3_29_ ) , 
+MUXI2x1 ins1_ins11_ins4_U624 ( .A ( ins1_ins11_v3_29_ ) , 
     .B ( ins1_ins11_ins4_z4_29_ ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1437 ) ) ;
-MUX2x1 ins1_ins11_ins4_U623 ( .A ( ins1_ins11_v3_30_ ) , 
+MUXI2x1 ins1_ins11_ins4_U623 ( .A ( ins1_ins11_v3_30_ ) , 
     .B ( ins1_ins11_ins4_z4_30_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1436 ) ) ;
-MUX2x1 ins1_ins11_ins4_U622 ( .A ( ins1_ins11_v3_31_ ) , 
+MUXI2x1 ins1_ins11_ins4_U622 ( .A ( ins1_ins11_v3_31_ ) , 
     .B ( ins1_ins11_ins4_z4_31_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1435 ) ) ;
-MUX2x1 ins1_ins11_ins4_U621 ( .A ( ins1_ins11_v3_32_ ) , 
+MUXI2x1 ins1_ins11_ins4_U621 ( .A ( ins1_ins11_v3_32_ ) , 
     .B ( ins1_ins11_ins4_z4_32_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1434 ) ) ;
-MUX2x1 ins1_ins11_ins4_U620 ( .A ( ins1_ins11_v3_33_ ) , 
+MUXI2x1 ins1_ins11_ins4_U620 ( .A ( ins1_ins11_v3_33_ ) , 
     .B ( ins1_ins11_ins4_z4_33_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1433 ) ) ;
-MUX2x1 ins1_ins11_ins4_U619 ( .A ( ins1_ins11_v3_34_ ) , 
+MUXI2x1 ins1_ins11_ins4_U619 ( .A ( ins1_ins11_v3_34_ ) , 
     .B ( ins1_ins11_ins4_z4_34_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1432 ) ) ;
-MUX2x1 ins1_ins11_ins4_U618 ( .A ( ins1_ins11_v3_35_ ) , 
+MUXI2x1 ins1_ins11_ins4_U618 ( .A ( ins1_ins11_v3_35_ ) , 
     .B ( ropt_net_64987 ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1431 ) ) ;
-MUX2x1 ins1_ins11_ins4_U617 ( .A ( ins1_ins11_v3_36_ ) , 
+MUXI2x1 ins1_ins11_ins4_U617 ( .A ( ins1_ins11_v3_36_ ) , 
     .B ( copt_net_62459 ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1430 ) ) ;
-MUX2x1 ins1_ins11_ins4_U616 ( .A ( ins1_ins11_v3_37_ ) , 
+MUXI2x1 ins1_ins11_ins4_U616 ( .A ( ins1_ins11_v3_37_ ) , 
     .B ( copt_net_62478 ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1429 ) ) ;
-MUX2x1 ins1_ins11_ins4_U615 ( .A ( ins1_ins11_v3_38_ ) , 
+MUXI2x1 ins1_ins11_ins4_U615 ( .A ( ins1_ins11_v3_38_ ) , 
     .B ( ropt_net_64980 ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1428 ) ) ;
-MUX2x1 ins1_ins11_ins4_U614 ( .A ( ins1_ins11_v3_39_ ) , 
+MUXI2x1 ins1_ins11_ins4_U614 ( .A ( ins1_ins11_v3_39_ ) , 
     .B ( ins1_ins11_ins4_z4_39_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1427 ) ) ;
-MUX2x1 ins1_ins11_ins4_U613 ( .A ( ins1_ins11_v3_40_ ) , 
+MUXI2x1 ins1_ins11_ins4_U613 ( .A ( ins1_ins11_v3_40_ ) , 
     .B ( ins1_ins11_ins4_z4_40_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1426 ) ) ;
-MUX2x1 ins1_ins11_ins4_U612 ( .A ( ins1_ins11_v3_41_ ) , 
+MUXI2x1 ins1_ins11_ins4_U612 ( .A ( ins1_ins11_v3_41_ ) , 
     .B ( ins1_ins11_ins4_z4_41_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1425 ) ) ;
-MUX2x1 ins1_ins11_ins4_U611 ( .A ( ins1_ins11_v3_42_ ) , 
+MUXI2x1 ins1_ins11_ins4_U611 ( .A ( ins1_ins11_v3_42_ ) , 
     .B ( ins1_ins11_ins4_z4_42_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1424 ) ) ;
-MUX2x1 ins1_ins11_ins4_U610 ( .A ( ins1_ins11_v3_43_ ) , 
+MUXI2x1 ins1_ins11_ins4_U610 ( .A ( ins1_ins11_v3_43_ ) , 
     .B ( ins1_ins11_ins4_z4_43_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1423 ) ) ;
-MUX2x1 ins1_ins11_ins4_U609 ( .A ( ins1_ins11_v3_44_ ) , 
+MUXI2x1 ins1_ins11_ins4_U609 ( .A ( ins1_ins11_v3_44_ ) , 
     .B ( ins1_ins11_ins4_z4_44_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1422 ) ) ;
-MUX2x1 ins1_ins11_ins4_U608 ( .A ( ins1_ins11_v3_45_ ) , 
+MUXI2x1 ins1_ins11_ins4_U608 ( .A ( ins1_ins11_v3_45_ ) , 
     .B ( ins1_ins11_ins4_z4_45_ ) , .S ( HFSNET_5952 ) , 
     .Y ( ins1_ins11_ins4_n1421 ) ) ;
-MUX2x1 ins1_ins11_ins4_U607 ( .A ( ins1_ins11_v3_46_ ) , 
+MUXI2x1 ins1_ins11_ins4_U607 ( .A ( ins1_ins11_v3_46_ ) , 
     .B ( ins1_ins11_ins4_z4_46_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1420 ) ) ;
-MUX2x1 ins1_ins11_ins4_U606 ( .A ( ins1_ins11_v3_47_ ) , 
+MUXI2x1 ins1_ins11_ins4_U606 ( .A ( ins1_ins11_v3_47_ ) , 
     .B ( ins1_ins11_ins4_z4_47_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1419 ) ) ;
-MUX2x1 ins1_ins11_ins4_U605 ( .A ( ins1_ins11_v3_48_ ) , 
+MUXI2x1 ins1_ins11_ins4_U605 ( .A ( ins1_ins11_v3_48_ ) , 
     .B ( ins1_ins11_ins4_z4_48_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1418 ) ) ;
-MUX2x1 ins1_ins11_ins4_U604 ( .A ( ins1_ins11_v3_49_ ) , 
+MUXI2x1 ins1_ins11_ins4_U604 ( .A ( ins1_ins11_v3_49_ ) , 
     .B ( ins1_ins11_ins4_z4_49_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1417 ) ) ;
-MUX2x1 ins1_ins11_ins4_U603 ( .A ( ins1_ins11_v3_50_ ) , 
+MUXI2x1 ins1_ins11_ins4_U603 ( .A ( ins1_ins11_v3_50_ ) , 
     .B ( ins1_ins11_ins4_z4_50_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1416 ) ) ;
-MUX2x1 ins1_ins11_ins4_U602 ( .A ( ins1_ins11_v3_51_ ) , 
+MUXI2x1 ins1_ins11_ins4_U602 ( .A ( ins1_ins11_v3_51_ ) , 
     .B ( ins1_ins11_ins4_z4_51_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1415 ) ) ;
-MUX2x1 ins1_ins11_ins4_U601 ( .A ( ins1_ins11_v3_52_ ) , 
+MUXI2x1 ins1_ins11_ins4_U601 ( .A ( ins1_ins11_v3_52_ ) , 
     .B ( ins1_ins11_ins4_z4_52_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1414 ) ) ;
-MUX2x1 ins1_ins11_ins4_U600 ( .A ( ins1_ins11_v3_53_ ) , 
+MUXI2x1 ins1_ins11_ins4_U600 ( .A ( ins1_ins11_v3_53_ ) , 
     .B ( ins1_ins11_ins4_z4_53_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1413 ) ) ;
-MUX2x1 ins1_ins11_ins4_U599 ( .A ( ins1_ins11_v3_54_ ) , 
+MUXI2x1 ins1_ins11_ins4_U599 ( .A ( ins1_ins11_v3_54_ ) , 
     .B ( ins1_ins11_ins4_z4_54_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1412 ) ) ;
-MUX2x1 ins1_ins11_ins4_U598 ( .A ( ins1_ins11_v3_55_ ) , 
+MUXI2x1 ins1_ins11_ins4_U598 ( .A ( ins1_ins11_v3_55_ ) , 
     .B ( ins1_ins11_ins4_z4_55_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1411 ) ) ;
-MUX2x1 ins1_ins11_ins4_U597 ( .A ( ins1_ins11_v3_56_ ) , 
+MUXI2x1 ins1_ins11_ins4_U597 ( .A ( ins1_ins11_v3_56_ ) , 
     .B ( ins1_ins11_ins4_z4_56_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1410 ) ) ;
-MUX2x1 ins1_ins11_ins4_U596 ( .A ( ins1_ins11_v3_57_ ) , 
+MUXI2x1 ins1_ins11_ins4_U596 ( .A ( ins1_ins11_v3_57_ ) , 
     .B ( ins1_ins11_ins4_z4_57_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1409 ) ) ;
-MUX2x1 ins1_ins11_ins4_U595 ( .A ( ins1_ins11_v3_58_ ) , 
+MUXI2x1 ins1_ins11_ins4_U595 ( .A ( ins1_ins11_v3_58_ ) , 
     .B ( ins1_ins11_ins4_z4_58_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1408 ) ) ;
-MUX2x1 ins1_ins11_ins4_U594 ( .A ( ins1_ins11_v3_59_ ) , 
+MUXI2x1 ins1_ins11_ins4_U594 ( .A ( ins1_ins11_v3_59_ ) , 
     .B ( ins1_ins11_ins4_z4_59_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1407 ) ) ;
-MUX2x1 ins1_ins11_ins4_U593 ( .A ( ins1_ins11_v3_60_ ) , 
+MUXI2x1 ins1_ins11_ins4_U593 ( .A ( ins1_ins11_v3_60_ ) , 
     .B ( ins1_ins11_ins4_z4_60_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1406 ) ) ;
-MUX2x1 ins1_ins11_ins4_U592 ( .A ( ins1_ins11_v3_61_ ) , 
+MUXI2x1 ins1_ins11_ins4_U592 ( .A ( ins1_ins11_v3_61_ ) , 
     .B ( ins1_ins11_ins4_z4_61_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1405 ) ) ;
-MUX2x1 ins1_ins11_ins4_U591 ( .A ( ins1_ins11_v3_62_ ) , 
+MUXI2x1 ins1_ins11_ins4_U591 ( .A ( ins1_ins11_v3_62_ ) , 
     .B ( ins1_ins11_ins4_z4_62_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1404 ) ) ;
-MUX2x1 ins1_ins11_ins4_U590 ( .A ( ins1_ins11_v3_63_ ) , 
+MUXI2x1 ins1_ins11_ins4_U590 ( .A ( ins1_ins11_v3_63_ ) , 
     .B ( ins1_ins11_ins4_z4_63_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1403 ) ) ;
-MUX2x1 ins1_ins11_ins4_U589 ( .A ( ins1_ins11_v3_64_ ) , 
+MUXI2x1 ins1_ins11_ins4_U589 ( .A ( ins1_ins11_v3_64_ ) , 
     .B ( ins1_ins11_ins4_z4_64_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1402 ) ) ;
-MUX2x1 ins1_ins11_ins4_U588 ( .A ( ins1_ins11_v3_65_ ) , 
+MUXI2x1 ins1_ins11_ins4_U588 ( .A ( ins1_ins11_v3_65_ ) , 
     .B ( ins1_ins11_ins4_z4_65_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1401 ) ) ;
-MUX2x1 ins1_ins11_ins4_U587 ( .A ( ins1_ins11_v3_66_ ) , 
+MUXI2x1 ins1_ins11_ins4_U587 ( .A ( ins1_ins11_v3_66_ ) , 
     .B ( ins1_ins11_ins4_z4_66_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1400 ) ) ;
-MUX2x1 ins1_ins11_ins4_U586 ( .A ( ins1_ins11_v3_67_ ) , 
+MUXI2x1 ins1_ins11_ins4_U586 ( .A ( ins1_ins11_v3_67_ ) , 
     .B ( ins1_ins11_ins4_z4_67_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1399 ) ) ;
-MUX2x1 ins1_ins11_ins4_U585 ( .A ( ins1_ins11_v3_68_ ) , 
+MUXI2x1 ins1_ins11_ins4_U585 ( .A ( ins1_ins11_v3_68_ ) , 
     .B ( ins1_ins11_ins4_z4_68_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1398 ) ) ;
-MUX2x1 ins1_ins11_ins4_U584 ( .A ( ins1_ins11_v3_69_ ) , 
+MUXI2x1 ins1_ins11_ins4_U584 ( .A ( ins1_ins11_v3_69_ ) , 
     .B ( ins1_ins11_ins4_z4_69_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1397 ) ) ;
-MUX2x1 ins1_ins11_ins4_U583 ( .A ( ins1_ins11_v3_70_ ) , 
+MUXI2x1 ins1_ins11_ins4_U583 ( .A ( ins1_ins11_v3_70_ ) , 
     .B ( copt_net_62517 ) , .S ( ZBUF_30_27 ) , .Y ( ins1_ins11_ins4_n1396 ) ) ;
-MUX2x1 ins1_ins11_ins4_U582 ( .A ( ins1_ins11_v3_71_ ) , 
+MUXI2x1 ins1_ins11_ins4_U582 ( .A ( ins1_ins11_v3_71_ ) , 
     .B ( ropt_net_64795 ) , .S ( ZBUF_30_27 ) , .Y ( ins1_ins11_ins4_n1395 ) ) ;
-MUX2x1 ins1_ins11_ins4_U581 ( .A ( ins1_ins11_v3_72_ ) , 
+MUXI2x1 ins1_ins11_ins4_U581 ( .A ( ins1_ins11_v3_72_ ) , 
     .B ( ropt_net_64797 ) , .S ( ZBUF_30_27 ) , .Y ( ins1_ins11_ins4_n1394 ) ) ;
-MUX2x1 ins1_ins11_ins4_U580 ( .A ( ins1_ins11_v3_73_ ) , 
+MUXI2x1 ins1_ins11_ins4_U580 ( .A ( ins1_ins11_v3_73_ ) , 
     .B ( copt_net_62505 ) , .S ( ZBUF_30_27 ) , .Y ( ins1_ins11_ins4_n1393 ) ) ;
-MUX2x1 ins1_ins11_ins4_U579 ( .A ( ins1_ins11_v3_74_ ) , 
+MUXI2x1 ins1_ins11_ins4_U579 ( .A ( ins1_ins11_v3_74_ ) , 
     .B ( ins1_ins11_ins4_z4_74_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1392 ) ) ;
-MUX2x1 ins1_ins11_ins4_U578 ( .A ( ins1_ins11_v3_75_ ) , 
+MUXI2x1 ins1_ins11_ins4_U578 ( .A ( ins1_ins11_v3_75_ ) , 
     .B ( copt_net_62386 ) , .S ( ZBUF_30_27 ) , .Y ( ins1_ins11_ins4_n1391 ) ) ;
 BUFx1 HFSBUF_200_16220 ( .A ( ins1_ins11_ins4_ins1_w677_1_ ) , 
     .Y ( HFSNET_2319 ) ) ;
-MUX2x1 ins1_ins11_ins4_U576 ( .A ( ins1_ins11_v3_76_ ) , 
+MUXI2x1 ins1_ins11_ins4_U576 ( .A ( ins1_ins11_v3_76_ ) , 
     .B ( ins1_ins11_ins4_z4_76_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1390 ) ) ;
-MUX2x1 ins1_ins11_ins4_U575 ( .A ( ins1_ins11_v3_77_ ) , 
+MUXI2x1 ins1_ins11_ins4_U575 ( .A ( ins1_ins11_v3_77_ ) , 
     .B ( ins1_ins11_ins4_z4_77_ ) , .S ( ZBUF_30_27 ) , 
     .Y ( ins1_ins11_ins4_n1389 ) ) ;
-MUX2x1 ins1_ins11_ins4_U574 ( .A ( ins1_ins11_v3_78_ ) , 
+MUXI2x1 ins1_ins11_ins4_U574 ( .A ( ins1_ins11_v3_78_ ) , 
     .B ( ins1_ins11_ins4_z4_78_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1388 ) ) ;
-MUX2x1 ins1_ins11_ins4_U573 ( .A ( ins1_ins11_v3_79_ ) , 
+MUXI2x1 ins1_ins11_ins4_U573 ( .A ( ins1_ins11_v3_79_ ) , 
     .B ( ins1_ins11_ins4_z4_79_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1387 ) ) ;
-MUX2x1 ins1_ins11_ins4_U572 ( .A ( ins1_ins11_v3_80_ ) , 
+MUXI2x1 ins1_ins11_ins4_U572 ( .A ( ins1_ins11_v3_80_ ) , 
     .B ( ins1_ins11_ins4_z4_80_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1386 ) ) ;
-MUX2x1 ins1_ins11_ins4_U571 ( .A ( ins1_ins11_v3_81_ ) , 
+MUXI2x1 ins1_ins11_ins4_U571 ( .A ( ins1_ins11_v3_81_ ) , 
     .B ( ins1_ins11_ins4_z4_81_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1385 ) ) ;
-MUX2x1 ins1_ins11_ins4_U570 ( .A ( ins1_ins11_v3_82_ ) , 
+MUXI2x1 ins1_ins11_ins4_U570 ( .A ( ins1_ins11_v3_82_ ) , 
     .B ( ins1_ins11_ins4_z4_82_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1384 ) ) ;
-MUX2x1 ins1_ins11_ins4_U569 ( .A ( ins1_ins11_v3_83_ ) , 
+MUXI2x1 ins1_ins11_ins4_U569 ( .A ( ins1_ins11_v3_83_ ) , 
     .B ( ins1_ins11_ins4_z4_83_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1383 ) ) ;
-MUX2x1 ins1_ins11_ins4_U568 ( .A ( ins1_ins11_v3_84_ ) , 
+MUXI2x1 ins1_ins11_ins4_U568 ( .A ( ins1_ins11_v3_84_ ) , 
     .B ( ins1_ins11_ins4_z4_84_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1382 ) ) ;
-MUX2x1 ins1_ins11_ins4_U567 ( .A ( ins1_ins11_v3_85_ ) , 
+MUXI2x1 ins1_ins11_ins4_U567 ( .A ( ins1_ins11_v3_85_ ) , 
     .B ( ins1_ins11_ins4_z4_85_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1381 ) ) ;
-MUX2x1 ins1_ins11_ins4_U566 ( .A ( ins1_ins11_v3_86_ ) , 
+MUXI2x1 ins1_ins11_ins4_U566 ( .A ( ins1_ins11_v3_86_ ) , 
     .B ( ins1_ins11_ins4_z4_86_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1380 ) ) ;
 BUFx1 HFSBUF_181_16222 ( .A ( ins1_ins11_ins4_ins1_w687_1_ ) , 
     .Y ( HFSNET_2321 ) ) ;
-MUX2x1 ins1_ins11_ins4_U564 ( .A ( ins1_ins11_v3_87_ ) , 
+MUXI2x1 ins1_ins11_ins4_U564 ( .A ( ins1_ins11_v3_87_ ) , 
     .B ( ins1_ins11_ins4_z4_87_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1379 ) ) ;
-MUX2x1 ins1_ins11_ins4_U563 ( .A ( ins1_ins11_v3_88_ ) , 
+MUXI2x1 ins1_ins11_ins4_U563 ( .A ( ins1_ins11_v3_88_ ) , 
     .B ( ins1_ins11_ins4_z4_88_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1378 ) ) ;
-MUX2x1 ins1_ins11_ins4_U562 ( .A ( ins1_ins11_v3_89_ ) , 
+MUXI2x1 ins1_ins11_ins4_U562 ( .A ( ins1_ins11_v3_89_ ) , 
     .B ( ins1_ins11_ins4_z4_89_ ) , .S ( HFSNET_5961 ) , 
     .Y ( ins1_ins11_ins4_n1377 ) ) ;
-MUX2x1 ins1_ins11_ins4_U561 ( .A ( ins1_ins11_v3_90_ ) , 
+MUXI2x1 ins1_ins11_ins4_U561 ( .A ( ins1_ins11_v3_90_ ) , 
     .B ( ins1_ins11_ins4_z4_90_ ) , .S ( ZBUF_190_9 ) , 
     .Y ( ins1_ins11_ins4_n1376 ) ) ;
-MUX2x1 ins1_ins11_ins4_U560 ( .A ( ins1_ins11_v3_91_ ) , 
+MUXI2x1 ins1_ins11_ins4_U560 ( .A ( ins1_ins11_v3_91_ ) , 
     .B ( ins1_ins11_ins4_z4_91_ ) , .S ( ZBUF_190_9 ) , 
     .Y ( ins1_ins11_ins4_n1375 ) ) ;
-MUX2x1 ins1_ins11_ins4_U559 ( .A ( ins1_ins11_v3_92_ ) , 
+MUXI2x1 ins1_ins11_ins4_U559 ( .A ( ins1_ins11_v3_92_ ) , 
     .B ( ins1_ins11_ins4_z4_92_ ) , .S ( HFSNET_5956 ) , 
     .Y ( ins1_ins11_ins4_n1374 ) ) ;
-MUX2x1 ins1_ins11_ins4_U558 ( .A ( ins1_ins11_v3_93_ ) , 
+MUXI2x1 ins1_ins11_ins4_U558 ( .A ( ins1_ins11_v3_93_ ) , 
     .B ( copt_gre_net_63618 ) , .S ( HFSNET_5956 ) , 
     .Y ( ins1_ins11_ins4_n1373 ) ) ;
-MUX2x1 ins1_ins11_ins4_U557 ( .A ( ins1_ins11_v3_94_ ) , 
+MUXI2x1 ins1_ins11_ins4_U557 ( .A ( ins1_ins11_v3_94_ ) , 
     .B ( ins1_ins11_ins4_z4_94_ ) , .S ( ZBUF_190_9 ) , 
     .Y ( ins1_ins11_ins4_n1372 ) ) ;
-MUX2x1 ins1_ins11_ins4_U556 ( .A ( ins1_ins11_v3_95_ ) , 
+MUXI2x1 ins1_ins11_ins4_U556 ( .A ( ins1_ins11_v3_95_ ) , 
     .B ( ins1_ins11_ins4_z4_95_ ) , .S ( ZBUF_190_9 ) , 
     .Y ( ins1_ins11_ins4_n1371 ) ) ;
-MUX2x1 ins1_ins11_ins4_U555 ( .A ( ins1_ins11_v3_96_ ) , 
+MUXI2x1 ins1_ins11_ins4_U555 ( .A ( ins1_ins11_v3_96_ ) , 
     .B ( copt_gre_net_63584 ) , .S ( ZBUF_190_9 ) , 
     .Y ( ins1_ins11_ins4_n1370 ) ) ;
-MUX2x1 ins1_ins11_ins4_U554 ( .A ( ins1_ins11_v3_97_ ) , 
+MUXI2x1 ins1_ins11_ins4_U554 ( .A ( ins1_ins11_v3_97_ ) , 
     .B ( copt_gre_net_63561 ) , .S ( ZBUF_190_9 ) , 
     .Y ( ins1_ins11_ins4_n1369 ) ) ;
-MUX2x1 ins1_ins11_ins4_U553 ( .A ( ins1_ins11_v3_98_ ) , 
+MUXI2x1 ins1_ins11_ins4_U553 ( .A ( ins1_ins11_v3_98_ ) , 
     .B ( ins1_ins11_ins4_z4_98_ ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1368 ) ) ;
 BUFx1 HFSBUF_200_16224 ( .A ( ins1_ins11_ins4_ins1_w697_1_ ) , 
     .Y ( HFSNET_2323 ) ) ;
 BUFx1 copt_gre_h_inst_125543 ( .A ( ins1_n1636 ) , .Y ( copt_gre_net_63407 ) ) ;
-MUX2x1 ins1_ins11_ins4_U550 ( .A ( ins1_ins11_v3_99_ ) , 
+MUXI2x1 ins1_ins11_ins4_U550 ( .A ( ins1_ins11_v3_99_ ) , 
     .B ( ins1_ins11_ins4_z4_99_ ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1367 ) ) ;
-MUX2x1 ins1_ins11_ins4_U549 ( .A ( ins1_ins11_v3_100_ ) , 
+MUXI2x1 ins1_ins11_ins4_U549 ( .A ( ins1_ins11_v3_100_ ) , 
     .B ( copt_gre_net_63597 ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1366 ) ) ;
-MUX2x1 ins1_ins11_ins4_U548 ( .A ( ins1_ins11_v3_101_ ) , 
+MUXI2x1 ins1_ins11_ins4_U548 ( .A ( ins1_ins11_v3_101_ ) , 
     .B ( copt_gre_net_63673 ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1365 ) ) ;
-MUX2x1 ins1_ins11_ins4_U547 ( .A ( ins1_ins11_v3_102_ ) , 
+MUXI2x1 ins1_ins11_ins4_U547 ( .A ( ins1_ins11_v3_102_ ) , 
     .B ( ins1_ins11_ins4_z4_102_ ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1364 ) ) ;
-MUX2x1 ins1_ins11_ins4_U546 ( .A ( ins1_ins11_v3_103_ ) , 
+MUXI2x1 ins1_ins11_ins4_U546 ( .A ( ins1_ins11_v3_103_ ) , 
     .B ( ins1_ins11_ins4_z4_103_ ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1363 ) ) ;
-MUX2x1 ins1_ins11_ins4_U545 ( .A ( ins1_ins11_v3_104_ ) , 
+MUXI2x1 ins1_ins11_ins4_U545 ( .A ( ins1_ins11_v3_104_ ) , 
     .B ( ins1_ins11_ins4_z4_104_ ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1362 ) ) ;
-MUX2x1 ins1_ins11_ins4_U544 ( .A ( ins1_ins11_v3_105_ ) , 
+MUXI2x1 ins1_ins11_ins4_U544 ( .A ( ins1_ins11_v3_105_ ) , 
     .B ( ins1_ins11_ins4_z4_105_ ) , .S ( ZINV_460_9 ) , 
     .Y ( ins1_ins11_ins4_n1361 ) ) ;
-MUX2x1 ins1_ins11_ins4_U543 ( .A ( ins1_ins11_ins4_z4_106_ ) , 
+MUXI2x1 ins1_ins11_ins4_U543 ( .A ( ins1_ins11_ins4_z4_106_ ) , 
     .B ( ins1_ins11_v3_106_ ) , .S ( ZINV_924_9 ) , 
     .Y ( ins1_ins11_ins4_n1360 ) ) ;
-MUX2x1 ins1_ins11_ins4_U542 ( .A ( ins1_ins11_v3_107_ ) , 
+MUXI2x1 ins1_ins11_ins4_U542 ( .A ( ins1_ins11_v3_107_ ) , 
     .B ( ins1_ins11_ins4_z4_107_ ) , .S ( ZINV_764_9 ) , 
     .Y ( ins1_ins11_ins4_n1359 ) ) ;
-MUX2x1 ins1_ins11_ins4_U541 ( .A ( ins1_ins11_v3_108_ ) , 
+MUXI2x1 ins1_ins11_ins4_U541 ( .A ( ins1_ins11_v3_108_ ) , 
     .B ( ins1_ins11_ins4_z4_108_ ) , .S ( ZINV_460_9 ) , 
     .Y ( ins1_ins11_ins4_n1358 ) ) ;
-MUX2x1 ins1_ins11_ins4_U540 ( .A ( ins1_ins11_v3_109_ ) , 
+MUXI2x1 ins1_ins11_ins4_U540 ( .A ( ins1_ins11_v3_109_ ) , 
     .B ( ins1_ins11_ins4_z4_109_ ) , .S ( ZINV_460_9 ) , 
     .Y ( ins1_ins11_ins4_n1357 ) ) ;
-MUX2x1 ins1_ins11_ins4_U539 ( .A ( ins1_ins11_v3_110_ ) , 
+MUXI2x1 ins1_ins11_ins4_U539 ( .A ( ins1_ins11_v3_110_ ) , 
     .B ( ins1_ins11_ins4_z4_110_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1356 ) ) ;
-MUX2x1 ins1_ins11_ins4_U538 ( .A ( ins1_ins11_v3_111_ ) , 
+MUXI2x1 ins1_ins11_ins4_U538 ( .A ( ins1_ins11_v3_111_ ) , 
     .B ( ins1_ins11_ins4_z4_111_ ) , .S ( ZINV_460_9 ) , 
     .Y ( ins1_ins11_ins4_n1355 ) ) ;
-MUX2x1 ins1_ins11_ins4_U537 ( .A ( ins1_ins11_v3_112_ ) , 
+MUXI2x1 ins1_ins11_ins4_U537 ( .A ( ins1_ins11_v3_112_ ) , 
     .B ( ins1_ins11_ins4_z4_112_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1354 ) ) ;
-MUX2x1 ins1_ins11_ins4_U536 ( .A ( ins1_ins11_v3_113_ ) , 
+MUXI2x1 ins1_ins11_ins4_U536 ( .A ( ins1_ins11_v3_113_ ) , 
     .B ( ins1_ins11_ins4_z4_113_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1353 ) ) ;
-MUX2x1 ins1_ins11_ins4_U535 ( .A ( ins1_ins11_v3_114_ ) , 
+MUXI2x1 ins1_ins11_ins4_U535 ( .A ( ins1_ins11_v3_114_ ) , 
     .B ( ropt_net_64738 ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1352 ) ) ;
-MUX2x1 ins1_ins11_ins4_U534 ( .A ( ins1_ins11_v3_115_ ) , 
+MUXI2x1 ins1_ins11_ins4_U534 ( .A ( ins1_ins11_v3_115_ ) , 
     .B ( ropt_net_64720 ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1351 ) ) ;
-MUX2x1 ins1_ins11_ins4_U533 ( .A ( ins1_ins11_v3_116_ ) , 
+MUXI2x1 ins1_ins11_ins4_U533 ( .A ( ins1_ins11_v3_116_ ) , 
     .B ( ins1_ins11_ins4_z4_116_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1350 ) ) ;
-MUX2x1 ins1_ins11_ins4_U532 ( .A ( ins1_ins11_v3_117_ ) , 
+MUXI2x1 ins1_ins11_ins4_U532 ( .A ( ins1_ins11_v3_117_ ) , 
     .B ( ropt_net_64828 ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1349 ) ) ;
-MUX2x1 ins1_ins11_ins4_U531 ( .A ( ins1_ins11_v3_118_ ) , 
+MUXI2x1 ins1_ins11_ins4_U531 ( .A ( ins1_ins11_v3_118_ ) , 
     .B ( copt_net_62372 ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1348 ) ) ;
-MUX2x1 ins1_ins11_ins4_U530 ( .A ( ins1_ins11_v3_119_ ) , 
+MUXI2x1 ins1_ins11_ins4_U530 ( .A ( ins1_ins11_v3_119_ ) , 
     .B ( copt_net_62389 ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1347 ) ) ;
-MUX2x1 ins1_ins11_ins4_U529 ( .A ( ins1_ins11_v3_120_ ) , 
+MUXI2x1 ins1_ins11_ins4_U529 ( .A ( ins1_ins11_v3_120_ ) , 
     .B ( ins1_ins11_ins4_z4_120_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1346 ) ) ;
-MUX2x1 ins1_ins11_ins4_U528 ( .A ( ins1_ins11_v3_121_ ) , 
+MUXI2x1 ins1_ins11_ins4_U528 ( .A ( ins1_ins11_v3_121_ ) , 
     .B ( ins1_ins11_ins4_z4_121_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1345 ) ) ;
-MUX2x1 ins1_ins11_ins4_U527 ( .A ( ins1_ins11_v3_122_ ) , 
+MUXI2x1 ins1_ins11_ins4_U527 ( .A ( ins1_ins11_v3_122_ ) , 
     .B ( ins1_ins11_ins4_z4_122_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1344 ) ) ;
-MUX2x1 ins1_ins11_ins4_U526 ( .A ( ins1_ins11_v3_123_ ) , 
+MUXI2x1 ins1_ins11_ins4_U526 ( .A ( ins1_ins11_v3_123_ ) , 
     .B ( ins1_ins11_ins4_z4_123_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1343 ) ) ;
-MUX2x1 ins1_ins11_ins4_U525 ( .A ( ins1_ins11_v3_124_ ) , 
+MUXI2x1 ins1_ins11_ins4_U525 ( .A ( ins1_ins11_v3_124_ ) , 
     .B ( ins1_ins11_ins4_z4_124_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1342 ) ) ;
-MUX2x1 ins1_ins11_ins4_U524 ( .A ( ins1_ins11_v3_125_ ) , 
+MUXI2x1 ins1_ins11_ins4_U524 ( .A ( ins1_ins11_v3_125_ ) , 
     .B ( ins1_ins11_ins4_z4_125_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1341 ) ) ;
-MUX2x1 ins1_ins11_ins4_U523 ( .A ( ins1_ins11_v3_126_ ) , 
+MUXI2x1 ins1_ins11_ins4_U523 ( .A ( ins1_ins11_v3_126_ ) , 
     .B ( ins1_ins11_ins4_z4_126_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1340 ) ) ;
-MUX2x1 ins1_ins11_ins4_U522 ( .A ( ins1_ins11_v3_127_ ) , 
+MUXI2x1 ins1_ins11_ins4_U522 ( .A ( ins1_ins11_v3_127_ ) , 
     .B ( ins1_ins11_ins4_z4_127_ ) , .S ( HFSNET_5955 ) , 
     .Y ( ins1_ins11_ins4_n1339 ) ) ;
-MUX2x1 ins1_ins11_ins4_U521 ( .A ( ins1_ins11_v3_128_ ) , 
+MUXI2x1 ins1_ins11_ins4_U521 ( .A ( ins1_ins11_v3_128_ ) , 
     .B ( ins1_ins11_ins4_z4_128_ ) , .S ( ZBUF_221_9 ) , 
     .Y ( ins1_ins11_ins4_n1338 ) ) ;
-MUX2x1 ins1_ins11_ins4_U520 ( .A ( ins1_ins11_v3_129_ ) , 
+MUXI2x1 ins1_ins11_ins4_U520 ( .A ( ins1_ins11_v3_129_ ) , 
     .B ( ins1_ins11_ins4_z4_129_ ) , .S ( ZBUF_221_9 ) , 
     .Y ( ins1_ins11_ins4_n1337 ) ) ;
-MUX2x1 ins1_ins11_ins4_U519 ( .A ( ins1_ins11_v3_130_ ) , 
+MUXI2x1 ins1_ins11_ins4_U519 ( .A ( ins1_ins11_v3_130_ ) , 
     .B ( ins1_ins11_ins4_z4_130_ ) , .S ( ZBUF_221_9 ) , 
     .Y ( ins1_ins11_ins4_n1336 ) ) ;
-MUX2x1 ins1_ins11_ins4_U518 ( .A ( ins1_ins11_v3_131_ ) , 
+MUXI2x1 ins1_ins11_ins4_U518 ( .A ( ins1_ins11_v3_131_ ) , 
     .B ( ins1_ins11_ins4_z4_131_ ) , .S ( ZBUF_221_9 ) , 
     .Y ( ins1_ins11_ins4_n1335 ) ) ;
-MUX2x1 ins1_ins11_ins4_U517 ( .A ( ins1_ins11_v3_132_ ) , 
+MUXI2x1 ins1_ins11_ins4_U517 ( .A ( ins1_ins11_v3_132_ ) , 
     .B ( ins1_ins11_ins4_z4_132_ ) , .S ( ZBUF_221_9 ) , 
     .Y ( ins1_ins11_ins4_n1334 ) ) ;
-MUX2x1 ins1_ins11_ins4_U516 ( .A ( ins1_ins11_v3_133_ ) , 
+MUXI2x1 ins1_ins11_ins4_U516 ( .A ( ins1_ins11_v3_133_ ) , 
     .B ( ins1_ins11_ins4_z4_133_ ) , .S ( ZBUF_221_9 ) , 
     .Y ( ins1_ins11_ins4_n1333 ) ) ;
-MUX2x1 ins1_ins11_ins4_U515 ( .A ( ins1_ins11_v3_134_ ) , 
+MUXI2x1 ins1_ins11_ins4_U515 ( .A ( ins1_ins11_v3_134_ ) , 
     .B ( ins1_ins11_ins4_z4_134_ ) , .S ( ZBUF_100_9 ) , 
     .Y ( ins1_ins11_ins4_n1332 ) ) ;
-MUX2x1 ins1_ins11_ins4_U514 ( .A ( ins1_ins11_v3_135_ ) , 
+MUXI2x1 ins1_ins11_ins4_U514 ( .A ( ins1_ins11_v3_135_ ) , 
     .B ( copt_net_62428 ) , .S ( ZBUF_100_9 ) , .Y ( ins1_ins11_ins4_n1331 ) ) ;
-MUX2x1 ins1_ins11_ins4_U513 ( .A ( ins1_ins11_v3_136_ ) , 
+MUXI2x1 ins1_ins11_ins4_U513 ( .A ( ins1_ins11_v3_136_ ) , 
     .B ( copt_gre_net_63519 ) , .S ( ZBUF_100_9 ) , 
     .Y ( ins1_ins11_ins4_n1330 ) ) ;
-MUX2x1 ins1_ins11_ins4_U512 ( .A ( ins1_ins11_v3_137_ ) , 
+MUXI2x1 ins1_ins11_ins4_U512 ( .A ( ins1_ins11_v3_137_ ) , 
     .B ( ins1_ins11_ins4_z4_137_ ) , .S ( ZBUF_100_9 ) , 
     .Y ( ins1_ins11_ins4_n1329 ) ) ;
-MUX2x1 ins1_ins11_ins4_U511 ( .A ( ins1_ins11_v3_138_ ) , 
+MUXI2x1 ins1_ins11_ins4_U511 ( .A ( ins1_ins11_v3_138_ ) , 
     .B ( ins1_ins11_ins4_z4_138_ ) , .S ( ZBUF_100_9 ) , 
     .Y ( ins1_ins11_ins4_n1328 ) ) ;
-MUX2x1 ins1_ins11_ins4_U510 ( .A ( ins1_ins11_v3_139_ ) , 
+MUXI2x1 ins1_ins11_ins4_U510 ( .A ( ins1_ins11_v3_139_ ) , 
     .B ( ins1_ins11_ins4_z4_139_ ) , .S ( ZBUF_100_9 ) , 
     .Y ( ins1_ins11_ins4_n1327 ) ) ;
-MUX2x1 ins1_ins11_ins4_U509 ( .A ( ins1_ins11_v3_140_ ) , 
+MUXI2x1 ins1_ins11_ins4_U509 ( .A ( ins1_ins11_v3_140_ ) , 
     .B ( ins1_ins11_ins4_z4_140_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1326 ) ) ;
-MUX2x1 ins1_ins11_ins4_U508 ( .A ( ins1_ins11_v3_141_ ) , 
+MUXI2x1 ins1_ins11_ins4_U508 ( .A ( ins1_ins11_v3_141_ ) , 
     .B ( ins1_ins11_ins4_z4_141_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1325 ) ) ;
-MUX2x1 ins1_ins11_ins4_U507 ( .A ( ins1_ins11_v3_142_ ) , 
+MUXI2x1 ins1_ins11_ins4_U507 ( .A ( ins1_ins11_v3_142_ ) , 
     .B ( copt_net_61684 ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1324 ) ) ;
-MUX2x1 ins1_ins11_ins4_U506 ( .A ( ins1_ins11_v3_143_ ) , 
+MUXI2x1 ins1_ins11_ins4_U506 ( .A ( ins1_ins11_v3_143_ ) , 
     .B ( ins1_ins11_ins4_z4_143_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1323 ) ) ;
-MUX2x1 ins1_ins11_ins4_U505 ( .A ( ins1_ins11_v3_144_ ) , 
+MUXI2x1 ins1_ins11_ins4_U505 ( .A ( ins1_ins11_v3_144_ ) , 
     .B ( ins1_ins11_ins4_z4_144_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1322 ) ) ;
-MUX2x1 ins1_ins11_ins4_U504 ( .A ( ins1_ins11_v3_145_ ) , 
+MUXI2x1 ins1_ins11_ins4_U504 ( .A ( ins1_ins11_v3_145_ ) , 
     .B ( ropt_net_64909 ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1321 ) ) ;
-MUX2x1 ins1_ins11_ins4_U503 ( .A ( ropt_net_65092 ) , .B ( ropt_net_64742 ) , 
+MUXI2x1 ins1_ins11_ins4_U503 ( .A ( ropt_net_65092 ) , .B ( ropt_net_64742 ) , 
     .S ( HFSNET_5963 ) , .Y ( ins1_ins11_ins4_n1320 ) ) ;
 BUFx1 HFSBUF_179_16228 ( .A ( ins1_ins11_ins4_ins1_w717_1_ ) , 
     .Y ( HFSNET_2327 ) ) ;
-MUX2x1 ins1_ins11_ins4_U501 ( .A ( ins1_ins11_v3_147_ ) , 
+MUXI2x1 ins1_ins11_ins4_U501 ( .A ( ins1_ins11_v3_147_ ) , 
     .B ( ins1_ins11_ins4_z4_147_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1319 ) ) ;
-MUX2x1 ins1_ins11_ins4_U500 ( .A ( ins1_ins11_v3_148_ ) , 
+MUXI2x1 ins1_ins11_ins4_U500 ( .A ( ins1_ins11_v3_148_ ) , 
     .B ( ins1_ins11_ins4_z4_148_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1318 ) ) ;
-MUX2x1 ins1_ins11_ins4_U499 ( .A ( ropt_net_64808 ) , .B ( copt_net_62777 ) , 
+MUXI2x1 ins1_ins11_ins4_U499 ( .A ( ropt_net_64808 ) , .B ( copt_net_62777 ) , 
     .S ( HFSNET_5963 ) , .Y ( ins1_ins11_ins4_n1317 ) ) ;
-MUX2x1 ins1_ins11_ins4_U498 ( .A ( ins1_ins11_v3_150_ ) , 
+MUXI2x1 ins1_ins11_ins4_U498 ( .A ( ins1_ins11_v3_150_ ) , 
     .B ( ins1_ins11_ins4_z4_150_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1316 ) ) ;
-MUX2x1 ins1_ins11_ins4_U497 ( .A ( ins1_ins11_v3_151_ ) , 
+MUXI2x1 ins1_ins11_ins4_U497 ( .A ( ins1_ins11_v3_151_ ) , 
     .B ( ins1_ins11_ins4_z4_151_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1315 ) ) ;
-MUX2x1 ins1_ins11_ins4_U496 ( .A ( ins1_ins11_v3_152_ ) , 
+MUXI2x1 ins1_ins11_ins4_U496 ( .A ( ins1_ins11_v3_152_ ) , 
     .B ( ins1_ins11_ins4_z4_152_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1314 ) ) ;
-MUX2x1 ins1_ins11_ins4_U495 ( .A ( ropt_net_64669 ) , 
+MUXI2x1 ins1_ins11_ins4_U495 ( .A ( ropt_net_64669 ) , 
     .B ( ins1_ins11_ins4_z4_153_ ) , .S ( HFSNET_5963 ) , 
     .Y ( ins1_ins11_ins4_n1313 ) ) ;
-MUX2x1 ins1_ins11_ins4_U494 ( .A ( ins1_ins11_v3_154_ ) , 
+MUXI2x1 ins1_ins11_ins4_U494 ( .A ( ins1_ins11_v3_154_ ) , 
     .B ( ins1_ins11_ins4_z4_154_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1312 ) ) ;
-MUX2x1 ins1_ins11_ins4_U493 ( .A ( ins1_ins11_v3_155_ ) , 
+MUXI2x1 ins1_ins11_ins4_U493 ( .A ( ins1_ins11_v3_155_ ) , 
     .B ( ins1_ins11_ins4_z4_155_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1311 ) ) ;
-MUX2x1 ins1_ins11_ins4_U492 ( .A ( ins1_ins11_v3_156_ ) , 
+MUXI2x1 ins1_ins11_ins4_U492 ( .A ( ins1_ins11_v3_156_ ) , 
     .B ( ins1_ins11_ins4_z4_156_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1310 ) ) ;
-MUX2x1 ins1_ins11_ins4_U491 ( .A ( ins1_ins11_v3_157_ ) , 
+MUXI2x1 ins1_ins11_ins4_U491 ( .A ( ins1_ins11_v3_157_ ) , 
     .B ( ins1_ins11_ins4_z4_157_ ) , .S ( HFSNET_5962 ) , 
     .Y ( ins1_ins11_ins4_n1309 ) ) ;
-MUX2x1 ins1_ins11_ins4_U490 ( .A ( ins1_ins11_v3_158_ ) , 
+MUXI2x1 ins1_ins11_ins4_U490 ( .A ( ins1_ins11_v3_158_ ) , 
     .B ( ins1_ins11_ins4_z4_158_ ) , .S ( ZBUF_263_27 ) , 
     .Y ( ins1_ins11_ins4_n1308 ) ) ;
-MUX2x1 ins1_ins11_ins4_U489 ( .A ( ins1_ins11_v3_159_ ) , 
+MUXI2x1 ins1_ins11_ins4_U489 ( .A ( ins1_ins11_v3_159_ ) , 
     .B ( ins1_ins11_ins4_z4_159_ ) , .S ( ZBUF_263_27 ) , 
     .Y ( ins1_ins11_ins4_n1307 ) ) ;
-MUX2x1 ins1_ins11_ins4_U488 ( .A ( ins1_ins11_v3_160_ ) , 
+MUXI2x1 ins1_ins11_ins4_U488 ( .A ( ins1_ins11_v3_160_ ) , 
     .B ( ins1_ins11_ins4_z4_160_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1306 ) ) ;
-MUX2x1 ins1_ins11_ins4_U487 ( .A ( ins1_ins11_v3_161_ ) , 
+MUXI2x1 ins1_ins11_ins4_U487 ( .A ( ins1_ins11_v3_161_ ) , 
     .B ( ins1_ins11_ins4_z4_161_ ) , .S ( ZBUF_263_27 ) , 
     .Y ( ins1_ins11_ins4_n1305 ) ) ;
-MUX2x1 ins1_ins11_ins4_U486 ( .A ( ins1_ins11_v3_162_ ) , 
+MUXI2x1 ins1_ins11_ins4_U486 ( .A ( ins1_ins11_v3_162_ ) , 
     .B ( ins1_ins11_ins4_z4_162_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1304 ) ) ;
-MUX2x1 ins1_ins11_ins4_U485 ( .A ( ins1_ins11_v3_163_ ) , 
+MUXI2x1 ins1_ins11_ins4_U485 ( .A ( ins1_ins11_v3_163_ ) , 
     .B ( ins1_ins11_ins4_z4_163_ ) , .S ( ZBUF_263_27 ) , 
     .Y ( ins1_ins11_ins4_n1303 ) ) ;
-MUX2x1 ins1_ins11_ins4_U484 ( .A ( ins1_ins11_v3_164_ ) , 
+MUXI2x1 ins1_ins11_ins4_U484 ( .A ( ins1_ins11_v3_164_ ) , 
     .B ( ins1_ins11_ins4_z4_164_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1302 ) ) ;
-MUX2x1 ins1_ins11_ins4_U483 ( .A ( ins1_ins11_v3_165_ ) , 
+MUXI2x1 ins1_ins11_ins4_U483 ( .A ( ins1_ins11_v3_165_ ) , 
     .B ( ins1_ins11_ins4_z4_165_ ) , .S ( ZBUF_574_27 ) , 
     .Y ( ins1_ins11_ins4_n1301 ) ) ;
-MUX2x1 ins1_ins11_ins4_U482 ( .A ( ins1_ins11_v3_166_ ) , 
+MUXI2x1 ins1_ins11_ins4_U482 ( .A ( ins1_ins11_v3_166_ ) , 
     .B ( ins1_ins11_ins4_z4_166_ ) , .S ( HFSNET_5962 ) , 
     .Y ( ins1_ins11_ins4_n1300 ) ) ;
-MUX2x1 ins1_ins11_ins4_U481 ( .A ( ins1_ins11_v3_167_ ) , 
+MUXI2x1 ins1_ins11_ins4_U481 ( .A ( ins1_ins11_v3_167_ ) , 
     .B ( ins1_ins11_ins4_z4_167_ ) , .S ( HFSNET_5962 ) , 
     .Y ( ins1_ins11_ins4_n1299 ) ) ;
-MUX2x1 ins1_ins11_ins4_U480 ( .A ( ins1_ins11_v3_168_ ) , 
+MUXI2x1 ins1_ins11_ins4_U480 ( .A ( ins1_ins11_v3_168_ ) , 
     .B ( ropt_net_64677 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1298 ) ) ;
-MUX2x1 ins1_ins11_ins4_U479 ( .A ( ins1_ins11_v3_169_ ) , 
+MUXI2x1 ins1_ins11_ins4_U479 ( .A ( ins1_ins11_v3_169_ ) , 
     .B ( ropt_net_64624 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1297 ) ) ;
-MUX2x1 ins1_ins11_ins4_U478 ( .A ( ins1_ins11_v3_170_ ) , 
+MUXI2x1 ins1_ins11_ins4_U478 ( .A ( ins1_ins11_v3_170_ ) , 
     .B ( ropt_net_64581 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1296 ) ) ;
-MUX2x1 ins1_ins11_ins4_U477 ( .A ( ins1_ins11_v3_171_ ) , 
+MUXI2x1 ins1_ins11_ins4_U477 ( .A ( ins1_ins11_v3_171_ ) , 
     .B ( ropt_net_64585 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1295 ) ) ;
-MUX2x1 ins1_ins11_ins4_U476 ( .A ( ins1_ins11_v3_172_ ) , 
+MUXI2x1 ins1_ins11_ins4_U476 ( .A ( ins1_ins11_v3_172_ ) , 
     .B ( ropt_net_64692 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1294 ) ) ;
-MUX2x1 ins1_ins11_ins4_U475 ( .A ( ropt_net_65098 ) , .B ( ropt_net_64847 ) , 
+MUXI2x1 ins1_ins11_ins4_U475 ( .A ( ropt_net_65098 ) , .B ( ropt_net_64847 ) , 
     .S ( HFSNET_5953 ) , .Y ( ins1_ins11_ins4_n1293 ) ) ;
-MUX2x1 ins1_ins11_ins4_U474 ( .A ( ins1_ins11_v3_174_ ) , 
+MUXI2x1 ins1_ins11_ins4_U474 ( .A ( ins1_ins11_v3_174_ ) , 
     .B ( ropt_net_64814 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1292 ) ) ;
-MUX2x1 ins1_ins11_ins4_U473 ( .A ( ins1_ins11_v3_175_ ) , 
+MUXI2x1 ins1_ins11_ins4_U473 ( .A ( ins1_ins11_v3_175_ ) , 
     .B ( ins1_ins11_ins4_z4_175_ ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1291 ) ) ;
-MUX2x1 ins1_ins11_ins4_U472 ( .A ( ins1_ins11_v3_176_ ) , 
+MUXI2x1 ins1_ins11_ins4_U472 ( .A ( ins1_ins11_v3_176_ ) , 
     .B ( ins1_ins11_ins4_z4_176_ ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1290 ) ) ;
 BUFx1 copt_gre_h_inst_125544 ( .A ( copt_gre_net_63409 ) , 
     .Y ( copt_gre_net_63408 ) ) ;
-MUX2x1 ins1_ins11_ins4_U470 ( .A ( ins1_ins11_v3_177_ ) , 
+MUXI2x1 ins1_ins11_ins4_U470 ( .A ( ins1_ins11_v3_177_ ) , 
     .B ( ins1_ins11_ins4_z4_177_ ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1289 ) ) ;
-MUX2x1 ins1_ins11_ins4_U469 ( .A ( ins1_ins11_v3_178_ ) , 
+MUXI2x1 ins1_ins11_ins4_U469 ( .A ( ins1_ins11_v3_178_ ) , 
     .B ( ropt_net_64981 ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1288 ) ) ;
-MUX2x1 ins1_ins11_ins4_U468 ( .A ( ins1_ins11_v3_179_ ) , 
+MUXI2x1 ins1_ins11_ins4_U468 ( .A ( ins1_ins11_v3_179_ ) , 
     .B ( ins1_ins11_ins4_z4_179_ ) , .S ( HFSNET_5953 ) , 
     .Y ( ins1_ins11_ins4_n1287 ) ) ;
-MUX2x1 ins1_ins11_ins4_U467 ( .A ( ins1_ins11_v3_180_ ) , 
+MUXI2x1 ins1_ins11_ins4_U467 ( .A ( ins1_ins11_v3_180_ ) , 
     .B ( copt_gre_net_63641 ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1286 ) ) ;
-MUX2x1 ins1_ins11_ins4_U466 ( .A ( ins1_ins11_v3_181_ ) , 
+MUXI2x1 ins1_ins11_ins4_U466 ( .A ( ins1_ins11_v3_181_ ) , 
     .B ( ropt_net_64703 ) , .S ( ZINV_574_18 ) , 
     .Y ( ins1_ins11_ins4_n1285 ) ) ;
-MUX2x1 ins1_ins11_ins4_U465 ( .A ( ins1_ins11_v3_182_ ) , 
+MUXI2x1 ins1_ins11_ins4_U465 ( .A ( ins1_ins11_v3_182_ ) , 
     .B ( ins1_ins11_ins4_z4_182_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1284 ) ) ;
-MUX2x1 ins1_ins11_ins4_U464 ( .A ( ins1_ins11_v3_183_ ) , 
+MUXI2x1 ins1_ins11_ins4_U464 ( .A ( ins1_ins11_v3_183_ ) , 
     .B ( ins1_ins11_ins4_z4_183_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1283 ) ) ;
-MUX2x1 ins1_ins11_ins4_U463 ( .A ( ins1_ins11_v3_184_ ) , 
+MUXI2x1 ins1_ins11_ins4_U463 ( .A ( ins1_ins11_v3_184_ ) , 
     .B ( ins1_ins11_ins4_z4_184_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1282 ) ) ;
-MUX2x1 ins1_ins11_ins4_U462 ( .A ( copt_gre_net_63830 ) , 
+MUXI2x1 ins1_ins11_ins4_U462 ( .A ( copt_gre_net_63830 ) , 
     .B ( ropt_net_64839 ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1281 ) ) ;
-MUX2x1 ins1_ins11_ins4_U461 ( .A ( ins1_ins11_v3_186_ ) , 
+MUXI2x1 ins1_ins11_ins4_U461 ( .A ( ins1_ins11_v3_186_ ) , 
     .B ( ins1_ins11_ins4_z4_186_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1280 ) ) ;
-MUX2x1 ins1_ins11_ins4_U460 ( .A ( ins1_ins11_v3_187_ ) , 
+MUXI2x1 ins1_ins11_ins4_U460 ( .A ( ins1_ins11_v3_187_ ) , 
     .B ( ins1_ins11_ins4_z4_187_ ) , .S ( HFSNET_5954 ) , 
     .Y ( ins1_ins11_ins4_n1279 ) ) ;
-MUX2x1 ins1_ins11_ins4_U459 ( .A ( ins1_ins11_v2_193_ ) , 
+MUXI2x1 ins1_ins11_ins4_U459 ( .A ( ins1_ins11_v2_193_ ) , 
     .B ( ins1_ins11_ins4_z3_193_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1278 ) ) ;
 BUFx1 HFSBUF_196_16232 ( .A ( ins1_ins11_ins4_ins1_w71_1_ ) , 
     .Y ( HFSNET_2331 ) ) ;
-MUX2x1 ins1_ins11_ins4_U457 ( .A ( ins1_ins11_v2_192_ ) , 
+MUXI2x1 ins1_ins11_ins4_U457 ( .A ( ins1_ins11_v2_192_ ) , 
     .B ( ropt_net_65483 ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1277 ) ) ;
 INVx1 ctmTdsLR_4_75267 ( .A ( ZBUF_534_24 ) , .Y ( tmp_net43267 ) ) ;
-MUX2x1 ins1_ins11_ins4_U455 ( .A ( ins1_ins11_v2_190_ ) , 
+MUXI2x1 ins1_ins11_ins4_U455 ( .A ( ins1_ins11_v2_190_ ) , 
     .B ( ropt_net_65496 ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1275 ) ) ;
-MUX2x1 ctmTdsLR_1_116251 ( .A ( tmp_net28588 ) , .B ( HFSNET_3594 ) , 
+MUXI2x1 ctmTdsLR_1_116251 ( .A ( tmp_net28588 ) , .B ( HFSNET_3594 ) , 
     .S ( ins1_ins10_ins2_ins1_w141_1_ ) , .Y ( tmp_net21066 ) ) ;
-MUX2x1 ins1_ins11_ins4_U453 ( .A ( ins1_ins11_v2_188_ ) , 
+MUXI2x1 ins1_ins11_ins4_U453 ( .A ( ins1_ins11_v2_188_ ) , 
     .B ( copt_gre_net_63458 ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1273 ) ) ;
-MUX2x1 ins1_ins11_ins4_U452 ( .A ( ins1_ins11_v2_187_ ) , 
+MUXI2x1 ins1_ins11_ins4_U452 ( .A ( ins1_ins11_v2_187_ ) , 
     .B ( ZBUF_457_183 ) , .S ( HFSNET_5974 ) , .Y ( ins1_ins11_ins4_n1272 ) ) ;
-MUX2x1 ins1_ins11_ins4_U451 ( .A ( ins1_ins11_v2_186_ ) , 
+MUXI2x1 ins1_ins11_ins4_U451 ( .A ( ins1_ins11_v2_186_ ) , 
     .B ( ins1_ins11_ins4_z3_186_ ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1271 ) ) ;
 INVx2 ctmTdsLR_4_70020 ( .A ( tmp_net39864 ) , .Y ( n2188 ) ) ;
-MUX2x1 ins1_ins11_ins4_U449 ( .A ( ins1_ins11_v2_184_ ) , 
+MUXI2x1 ins1_ins11_ins4_U449 ( .A ( ins1_ins11_v2_184_ ) , 
     .B ( ins1_ins11_ins4_z3_184_ ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1269 ) ) ;
 OAI31x1 ctmTdsLR_2_117923 ( .A ( ZBUF_994_2 ) , .B ( net_aps_8423 ) , 
     .C ( ins1_ins11_ins5_z3_157_ ) , .D ( ZBUF_53_621 ) , 
     .Y ( tmp_net59679 ) ) ;
-MUX2x1 ins1_ins11_ins4_U447 ( .A ( ins1_ins11_v2_182_ ) , 
+MUXI2x1 ins1_ins11_ins4_U447 ( .A ( ins1_ins11_v2_182_ ) , 
     .B ( ins1_ins11_ins4_z3_182_ ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1267 ) ) ;
-MUX2x1 ins1_ins11_ins4_U446 ( .A ( ins1_ins11_v2_181_ ) , .B ( ZBUF_222_91 ) , 
+MUXI2x1 ins1_ins11_ins4_U446 ( .A ( ins1_ins11_v2_181_ ) , .B ( ZBUF_222_91 ) , 
     .S ( HFSNET_5974 ) , .Y ( ins1_ins11_ins4_n1266 ) ) ;
-MUX2x1 ins1_ins11_ins4_U445 ( .A ( ins1_ins11_v2_180_ ) , 
+MUXI2x1 ins1_ins11_ins4_U445 ( .A ( ins1_ins11_v2_180_ ) , 
     .B ( ins1_ins11_ins4_z3_180_ ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1265 ) ) ;
-MUX2x1 ins1_ins11_ins4_U444 ( .A ( ins1_ins11_v2_179_ ) , 
+MUXI2x1 ins1_ins11_ins4_U444 ( .A ( ins1_ins11_v2_179_ ) , 
     .B ( ins1_ins11_ins4_z3_179_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1264 ) ) ;
-MUX2x1 ins1_ins11_ins4_U443 ( .A ( ins1_ins11_v2_178_ ) , 
+MUXI2x1 ins1_ins11_ins4_U443 ( .A ( ins1_ins11_v2_178_ ) , 
     .B ( ins1_ins11_ins4_z3_178_ ) , .S ( ZBUF_1474_222 ) , 
     .Y ( ins1_ins11_ins4_n1263 ) ) ;
 NOR3x1 ctmTdsLR_1_119754 ( .A ( tmp_net60563 ) , .B ( net_aps_10453 ) , 
     .C ( tmp_net25934 ) , .Y ( tmp_net25937 ) ) ;
-MUX2x1 ins1_ins11_ins4_U441 ( .A ( ins1_ins11_v2_176_ ) , 
+MUXI2x1 ins1_ins11_ins4_U441 ( .A ( ins1_ins11_v2_176_ ) , 
     .B ( ins1_ins11_ins4_z3_176_ ) , .S ( HFSNET_5975 ) , 
     .Y ( ins1_ins11_ins4_n1261 ) ) ;
-MUX2x1 ins1_ins11_ins4_U440 ( .A ( ins1_ins11_v2_175_ ) , 
+MUXI2x1 ins1_ins11_ins4_U440 ( .A ( ins1_ins11_v2_175_ ) , 
     .B ( ZBUF_360_134 ) , .S ( ZBUF_1474_222 ) , 
     .Y ( ins1_ins11_ins4_n1260 ) ) ;
-MUX2x1 ins1_ins11_ins4_U439 ( .A ( ins1_ins11_v2_174_ ) , 
+MUXI2x1 ins1_ins11_ins4_U439 ( .A ( ins1_ins11_v2_174_ ) , 
     .B ( ins1_ins11_ins4_z3_174_ ) , .S ( HFSNET_5974 ) , 
     .Y ( ins1_ins11_ins4_n1259 ) ) ;
-MUX2x1 ins1_ins11_ins4_U438 ( .A ( ins1_ins11_v2_173_ ) , .B ( ZBUF_246_63 ) , 
+MUXI2x1 ins1_ins11_ins4_U438 ( .A ( ins1_ins11_v2_173_ ) , .B ( ZBUF_246_63 ) , 
     .S ( HFSNET_5975 ) , .Y ( ins1_ins11_ins4_n1258 ) ) ;
-MUX2x1 ins1_ins11_ins4_U437 ( .A ( ins1_ins11_v2_172_ ) , 
+MUXI2x1 ins1_ins11_ins4_U437 ( .A ( ins1_ins11_v2_172_ ) , 
     .B ( ins1_ins11_ins4_z3_172_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1257 ) ) ;
-MUX2x1 ins1_ins11_ins4_U436 ( .A ( ins1_ins11_v2_171_ ) , 
+MUXI2x1 ins1_ins11_ins4_U436 ( .A ( ins1_ins11_v2_171_ ) , 
     .B ( ZBUF_142_107 ) , .S ( HFSNET_5975 ) , .Y ( ins1_ins11_ins4_n1256 ) ) ;
 AOI21x1 ctmTdsLR_1_119029 ( .A ( tmp_net59484 ) , .B ( tmp_net60037 ) , 
     .C ( tmp_net48129 ) , .Y ( net_aps_10749 ) ) ;
-MUX2x1 ins1_ins11_ins4_U434 ( .A ( ins1_ins11_v2_169_ ) , .B ( ZBUF_175_97 ) , 
+MUXI2x1 ins1_ins11_ins4_U434 ( .A ( ins1_ins11_v2_169_ ) , .B ( ZBUF_175_97 ) , 
     .S ( HFSNET_5975 ) , .Y ( ins1_ins11_ins4_n1254 ) ) ;
-MUX2x1 ins1_ins11_ins4_U433 ( .A ( ins1_ins11_v2_168_ ) , 
+MUXI2x1 ins1_ins11_ins4_U433 ( .A ( ins1_ins11_v2_168_ ) , 
     .B ( ins1_ins11_ins4_z3_168_ ) , .S ( HFSNET_5975 ) , 
     .Y ( ins1_ins11_ins4_n1253 ) ) ;
-MUX2x1 ins1_ins11_ins4_U432 ( .A ( ins1_ins11_v2_167_ ) , 
+MUXI2x1 ins1_ins11_ins4_U432 ( .A ( ins1_ins11_v2_167_ ) , 
     .B ( ZBUF_391_109 ) , .S ( HFSNET_5975 ) , .Y ( ins1_ins11_ins4_n1252 ) ) ;
-MUX2x1 ins1_ins11_ins4_U431 ( .A ( ins1_ins11_v2_166_ ) , 
+MUXI2x1 ins1_ins11_ins4_U431 ( .A ( ins1_ins11_v2_166_ ) , 
     .B ( ins1_ins11_ins4_z3_166_ ) , .S ( HFSNET_5975 ) , 
     .Y ( ins1_ins11_ins4_n1251 ) ) ;
-MUX2x1 ins1_ins11_ins4_U430 ( .A ( ins1_ins11_v2_165_ ) , 
+MUXI2x1 ins1_ins11_ins4_U430 ( .A ( ins1_ins11_v2_165_ ) , 
     .B ( ZBUF_572_129 ) , .S ( ZBUF_735_298 ) , .Y ( ins1_ins11_ins4_n1250 ) ) ;
-MUX2x1 ins1_ins11_ins4_U429 ( .A ( ins1_ins11_v2_164_ ) , 
+MUXI2x1 ins1_ins11_ins4_U429 ( .A ( ins1_ins11_v2_164_ ) , 
     .B ( ins1_ins11_ins4_z3_164_ ) , .S ( HFSNET_5975 ) , 
     .Y ( ins1_ins11_ins4_n1249 ) ) ;
-MUX2x1 ins1_ins11_ins4_U428 ( .A ( ins1_ins11_v2_163_ ) , .B ( ZBUF_266_12 ) , 
+MUXI2x1 ins1_ins11_ins4_U428 ( .A ( ins1_ins11_v2_163_ ) , .B ( ZBUF_266_12 ) , 
     .S ( ZBUF_818_298 ) , .Y ( ins1_ins11_ins4_n1248 ) ) ;
-MUX2x1 ins1_ins11_ins4_U427 ( .A ( ins1_ins11_v2_162_ ) , 
+MUXI2x1 ins1_ins11_ins4_U427 ( .A ( ins1_ins11_v2_162_ ) , 
     .B ( ins1_ins11_ins4_z3_162_ ) , .S ( HFSNET_5975 ) , 
     .Y ( ins1_ins11_ins4_n1247 ) ) ;
-MUX2x1 ins1_ins11_ins4_U426 ( .A ( ins1_ins11_v2_161_ ) , 
+MUXI2x1 ins1_ins11_ins4_U426 ( .A ( ins1_ins11_v2_161_ ) , 
     .B ( ins1_ins11_ins4_z3_161_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1246 ) ) ;
-MUX2x1 ins1_ins11_ins4_U425 ( .A ( ins1_ins11_v2_160_ ) , 
+MUXI2x1 ins1_ins11_ins4_U425 ( .A ( ins1_ins11_v2_160_ ) , 
     .B ( ins1_ins11_ins4_z3_160_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1245 ) ) ;
-MUX2x1 ins1_ins11_ins4_U424 ( .A ( ins1_ins11_v2_159_ ) , 
+MUXI2x1 ins1_ins11_ins4_U424 ( .A ( ins1_ins11_v2_159_ ) , 
     .B ( ins1_ins11_ins4_z3_159_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1244 ) ) ;
-MUX2x1 ins1_ins11_ins4_U423 ( .A ( ins1_ins11_v2_158_ ) , 
+MUXI2x1 ins1_ins11_ins4_U423 ( .A ( ins1_ins11_v2_158_ ) , 
     .B ( ins1_ins11_ins4_z3_158_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1243 ) ) ;
-MUX2x1 ins1_ins11_ins4_U422 ( .A ( ins1_ins11_v2_157_ ) , 
+MUXI2x1 ins1_ins11_ins4_U422 ( .A ( ins1_ins11_v2_157_ ) , 
     .B ( ZBUF_575_108 ) , .S ( ZBUF_818_298 ) , .Y ( ins1_ins11_ins4_n1242 ) ) ;
-MUX2x1 ins1_ins11_ins4_U421 ( .A ( ins1_ins11_v2_156_ ) , 
+MUXI2x1 ins1_ins11_ins4_U421 ( .A ( ins1_ins11_v2_156_ ) , 
     .B ( ins1_ins11_ins4_z3_156_ ) , .S ( ZINV_2020_222 ) , 
     .Y ( ins1_ins11_ins4_n1241 ) ) ;
-MUX2x1 ins1_ins11_ins4_U420 ( .A ( ins1_ins11_v2_155_ ) , 
+MUXI2x1 ins1_ins11_ins4_U420 ( .A ( ins1_ins11_v2_155_ ) , 
     .B ( ins1_ins11_ins4_z3_155_ ) , .S ( HFSNET_5976 ) , 
     .Y ( ins1_ins11_ins4_n1240 ) ) ;
-MUX2x1 ins1_ins11_ins4_U419 ( .A ( ins1_ins11_v2_154_ ) , 
+MUXI2x1 ins1_ins11_ins4_U419 ( .A ( ins1_ins11_v2_154_ ) , 
     .B ( ins1_ins11_ins4_z3_154_ ) , .S ( HFSNET_5976 ) , 
     .Y ( ins1_ins11_ins4_n1239 ) ) ;
 AND3x1 ctmTdsLR_2_64763 ( .A ( tmp_net36429 ) , 
@@ -156206,72 +156206,72 @@ AND3x1 ctmTdsLR_2_64763 ( .A ( tmp_net36429 ) ,
     .Y ( ins1_ins10_ins1_V1_119_ ) ) ;
 NAND2x1 ctmTdsLR_3_110540 ( .A ( HFSNET_4441 ) , .B ( net_aps_1307 ) , 
     .Y ( copt_net_56557 ) ) ;
-MUX2x1 ins1_ins11_ins4_U416 ( .A ( ins1_ins11_v2_151_ ) , 
+MUXI2x1 ins1_ins11_ins4_U416 ( .A ( ins1_ins11_v2_151_ ) , 
     .B ( ZBUF_521_109 ) , .S ( HFSNET_5976 ) , .Y ( ins1_ins11_ins4_n1236 ) ) ;
-MUX2x1 ins1_ins11_ins4_U415 ( .A ( ins1_ins11_v2_150_ ) , 
+MUXI2x1 ins1_ins11_ins4_U415 ( .A ( ins1_ins11_v2_150_ ) , 
     .B ( ins1_ins11_ins4_z3_150_ ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1235 ) ) ;
-MUX2x1 ins1_ins11_ins4_U414 ( .A ( ins1_ins11_v2_149_ ) , 
+MUXI2x1 ins1_ins11_ins4_U414 ( .A ( ins1_ins11_v2_149_ ) , 
     .B ( ins1_ins11_ins4_z3_149_ ) , .S ( HFSNET_5976 ) , 
     .Y ( ins1_ins11_ins4_n1234 ) ) ;
-MUX2x1 ins1_ins11_ins4_U413 ( .A ( ins1_ins11_v2_148_ ) , 
+MUXI2x1 ins1_ins11_ins4_U413 ( .A ( ins1_ins11_v2_148_ ) , 
     .B ( ins1_ins11_ins4_z3_148_ ) , .S ( HFSNET_5976 ) , 
     .Y ( ins1_ins11_ins4_n1233 ) ) ;
-MUX2x1 ins1_ins11_ins4_U412 ( .A ( ins1_ins11_v2_147_ ) , 
+MUXI2x1 ins1_ins11_ins4_U412 ( .A ( ins1_ins11_v2_147_ ) , 
     .B ( ins1_ins11_ins4_z3_147_ ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1232 ) ) ;
-MUX2x1 ins1_ins11_ins4_U411 ( .A ( ins1_ins11_v2_146_ ) , 
+MUXI2x1 ins1_ins11_ins4_U411 ( .A ( ins1_ins11_v2_146_ ) , 
     .B ( ins1_ins11_ins4_z3_146_ ) , .S ( HFSNET_5976 ) , 
     .Y ( ins1_ins11_ins4_n1231 ) ) ;
-MUX2x1 ins1_ins11_ins4_U410 ( .A ( ins1_ins11_v2_145_ ) , 
+MUXI2x1 ins1_ins11_ins4_U410 ( .A ( ins1_ins11_v2_145_ ) , 
     .B ( ins1_ins11_ins4_z3_145_ ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1230 ) ) ;
-MUX2x1 ins1_ins11_ins4_U409 ( .A ( ins1_ins11_v2_144_ ) , 
+MUXI2x1 ins1_ins11_ins4_U409 ( .A ( ins1_ins11_v2_144_ ) , 
     .B ( ins1_ins11_ins4_z3_144_ ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1229 ) ) ;
-MUX2x1 ins1_ins11_ins4_U408 ( .A ( ins1_ins11_v2_143_ ) , 
+MUXI2x1 ins1_ins11_ins4_U408 ( .A ( ins1_ins11_v2_143_ ) , 
     .B ( ZBUF_333_134 ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1228 ) ) ;
-MUX2x1 ins1_ins11_ins4_U407 ( .A ( ins1_ins11_v2_142_ ) , 
+MUXI2x1 ins1_ins11_ins4_U407 ( .A ( ins1_ins11_v2_142_ ) , 
     .B ( ins1_ins11_ins4_z3_142_ ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1227 ) ) ;
-MUX2x1 ins1_ins11_ins4_U406 ( .A ( ins1_ins11_v2_141_ ) , 
+MUXI2x1 ins1_ins11_ins4_U406 ( .A ( ins1_ins11_v2_141_ ) , 
     .B ( ins1_ins11_ins4_z3_141_ ) , .S ( gre_d_BUF_925_469 ) , 
     .Y ( ins1_ins11_ins4_n1226 ) ) ;
-MUX2x1 ins1_ins11_ins4_U405 ( .A ( ins1_ins11_v2_140_ ) , 
+MUXI2x1 ins1_ins11_ins4_U405 ( .A ( ins1_ins11_v2_140_ ) , 
     .B ( copt_gre_net_63291 ) , .S ( HFSNET_5966 ) , 
     .Y ( ins1_ins11_ins4_n1225 ) ) ;
 INVx2 ctmTdsLR_1_105319 ( .A ( ins1_ins10_v3_173_ ) , .Y ( net_aps_4418 ) ) ;
-MUX2x1 ins1_ins11_ins4_U403 ( .A ( gre_d_BUF_4_545 ) , 
+MUXI2x1 ins1_ins11_ins4_U403 ( .A ( gre_d_BUF_4_545 ) , 
     .B ( copt_gre_net_63265 ) , .S ( HFSNET_5966 ) , 
     .Y ( ins1_ins11_ins4_n1223 ) ) ;
-MUX2x1 ins1_ins11_ins4_U402 ( .A ( ropt_net_64229 ) , .B ( ropt_net_64904 ) , 
+MUXI2x1 ins1_ins11_ins4_U402 ( .A ( ropt_net_64229 ) , .B ( ropt_net_64904 ) , 
     .S ( HFSNET_5966 ) , .Y ( ins1_ins11_ins4_n1222 ) ) ;
-MUX2x1 ins1_ins11_ins4_U401 ( .A ( ins1_ins11_v2_136_ ) , 
+MUXI2x1 ins1_ins11_ins4_U401 ( .A ( ins1_ins11_v2_136_ ) , 
     .B ( ins1_ins11_ins4_z3_136_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1221 ) ) ;
-MUX2x1 ins1_ins11_ins4_U400 ( .A ( ins1_ins11_v2_135_ ) , 
+MUXI2x1 ins1_ins11_ins4_U400 ( .A ( ins1_ins11_v2_135_ ) , 
     .B ( ZBUF_183_129 ) , .S ( HFSNET_5966 ) , .Y ( ins1_ins11_ins4_n1220 ) ) ;
-MUX2x1 ins1_ins11_ins4_U399 ( .A ( ins1_ins11_v2_134_ ) , 
+MUXI2x1 ins1_ins11_ins4_U399 ( .A ( ins1_ins11_v2_134_ ) , 
     .B ( ins1_ins11_ins4_z3_134_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1219 ) ) ;
-MUX2x1 ins1_ins11_ins4_U398 ( .A ( ins1_ins11_v2_133_ ) , 
+MUXI2x1 ins1_ins11_ins4_U398 ( .A ( ins1_ins11_v2_133_ ) , 
     .B ( ins1_ins11_ins4_z3_133_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1218 ) ) ;
 NAND2x1 ctmTdsLR_2_48869 ( .A ( ins1_ins11_ins10_aa_32__aa_m1_n8 ) , 
     .B ( tmp_net26126 ) , .Y ( tmp_net19674 ) ) ;
-MUX2x1 ins1_ins11_ins4_U396 ( .A ( ins1_ins11_v2_131_ ) , 
+MUXI2x1 ins1_ins11_ins4_U396 ( .A ( ins1_ins11_v2_131_ ) , 
     .B ( ZBUF_450_136 ) , .S ( HFSNET_5972 ) , .Y ( ins1_ins11_ins4_n1216 ) ) ;
-MUX2x1 ins1_ins11_ins4_U395 ( .A ( ins1_ins11_v2_130_ ) , 
+MUXI2x1 ins1_ins11_ins4_U395 ( .A ( ins1_ins11_v2_130_ ) , 
     .B ( ins1_ins11_ins4_z3_130_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1215 ) ) ;
-MUX2x1 ins1_ins11_ins4_U394 ( .A ( ins1_ins11_v2_129_ ) , 
+MUXI2x1 ins1_ins11_ins4_U394 ( .A ( ins1_ins11_v2_129_ ) , 
     .B ( ins1_ins11_ins4_z3_129_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1214 ) ) ;
-MUX2x1 ins1_ins11_ins4_U393 ( .A ( ins1_ins11_v2_128_ ) , 
+MUXI2x1 ins1_ins11_ins4_U393 ( .A ( ins1_ins11_v2_128_ ) , 
     .B ( ins1_ins11_ins4_z3_128_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1213 ) ) ;
-MUX2x1 ins1_ins11_ins4_U392 ( .A ( ins1_ins11_v2_127_ ) , 
+MUXI2x1 ins1_ins11_ins4_U392 ( .A ( ins1_ins11_v2_127_ ) , 
     .B ( ins1_ins11_ins4_z3_127_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1212 ) ) ;
 INVx1 ctmTdsLR_1_53877 ( .A ( tmp_net18374 ) , .Y ( tmp_net29320 ) ) ;
@@ -156279,78 +156279,78 @@ OAI21x1 ctmTdsLR_2_57932 ( .A ( tmp_net31961 ) , .B ( gre_BUF_315_375 ) ,
     .C ( ZBUF_1336_13 ) , .Y ( tmp_net22984 ) ) ;
 OAI21x1 ctmTdsLR_1_110541 ( .A ( HFSNET_6084 ) , .B ( copt_net_56558 ) , 
     .C ( copt_net_56560 ) , .Y ( ins1_ins10_n282 ) ) ;
-MUX2x1 ins1_ins11_ins4_U388 ( .A ( ins1_ins11_v2_123_ ) , 
+MUXI2x1 ins1_ins11_ins4_U388 ( .A ( ins1_ins11_v2_123_ ) , 
     .B ( ZBUF_535_175 ) , .S ( HFSNET_5972 ) , .Y ( ins1_ins11_ins4_n1208 ) ) ;
-MUX2x1 ins1_ins11_ins4_U387 ( .A ( ins1_ins11_v2_122_ ) , 
+MUXI2x1 ins1_ins11_ins4_U387 ( .A ( ins1_ins11_v2_122_ ) , 
     .B ( ins1_ins11_ins4_z3_122_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1207 ) ) ;
 NOR3x1 ctmTdsLR_4_63414 ( .A ( tmp_net35554 ) , .B ( tmp_net35555 ) , 
     .C ( tmp_net35199 ) , .Y ( ins1_ins10_ins1_V1_5_ ) ) ;
-MUX2x1 ins1_ins11_ins4_U385 ( .A ( ins1_ins11_v2_120_ ) , 
+MUXI2x1 ins1_ins11_ins4_U385 ( .A ( ins1_ins11_v2_120_ ) , 
     .B ( ins1_ins11_ins4_z3_120_ ) , .S ( HFSNET_5944 ) , 
     .Y ( ins1_ins11_ins4_n1205 ) ) ;
 NOR2x2 ctmTdsLR_3_62130 ( .A ( tmp_net34715 ) , .B ( tmp_net34716 ) , 
     .Y ( ins1_ins10_ins1_ins2_t_180_ ) ) ;
 INVx1 ctmTdsLR_1_62984 ( .A ( ins1_ins11_ins2_aa_53__aa_m1_n8 ) , 
     .Y ( tmp_net35276 ) ) ;
-MUX2x1 ins1_ins11_ins4_U382 ( .A ( ins1_ins11_v2_117_ ) , 
+MUXI2x1 ins1_ins11_ins4_U382 ( .A ( ins1_ins11_v2_117_ ) , 
     .B ( ins1_ins11_ins4_z3_117_ ) , .S ( HFSNET_5945 ) , 
     .Y ( ins1_ins11_ins4_n1202 ) ) ;
-MUX2x1 ins1_ins11_ins4_U381 ( .A ( ins1_ins11_v2_116_ ) , .B ( ZBUF_9_184 ) , 
+MUXI2x1 ins1_ins11_ins4_U381 ( .A ( ins1_ins11_v2_116_ ) , .B ( ZBUF_9_184 ) , 
     .S ( HFSNET_5944 ) , .Y ( ins1_ins11_ins4_n1201 ) ) ;
-MUX2x1 ins1_ins11_ins4_U380 ( .A ( ins1_ins11_v2_115_ ) , 
+MUXI2x1 ins1_ins11_ins4_U380 ( .A ( ins1_ins11_v2_115_ ) , 
     .B ( copt_gre_net_63455 ) , .S ( HFSNET_5941 ) , 
     .Y ( ins1_ins11_ins4_n1200 ) ) ;
-MUX2x1 ins1_ins11_ins4_U379 ( .A ( ins1_ins11_v2_114_ ) , 
+MUXI2x1 ins1_ins11_ins4_U379 ( .A ( ins1_ins11_v2_114_ ) , 
     .B ( ins1_ins11_ins4_z3_114_ ) , .S ( HFSNET_5941 ) , 
     .Y ( ins1_ins11_ins4_n1199 ) ) ;
 AND2x1 ctmTdsLR_3_81216 ( .A ( tmp_net46667 ) , .B ( tmp_net46668 ) , 
     .Y ( ins1_ins10_ins2_ins1_w697_1_ ) ) ;
-MUX2x1 ins1_ins11_ins4_U377 ( .A ( ropt_net_65225 ) , 
+MUXI2x1 ins1_ins11_ins4_U377 ( .A ( ropt_net_65225 ) , 
     .B ( ins1_ins11_ins4_z3_112_ ) , .S ( HFSNET_5941 ) , 
     .Y ( ins1_ins11_ins4_n1197 ) ) ;
-MUX2x1 ins1_ins11_ins4_U376 ( .A ( ins1_ins11_v2_111_ ) , .B ( ZBUF_333_8 ) , 
+MUXI2x1 ins1_ins11_ins4_U376 ( .A ( ins1_ins11_v2_111_ ) , .B ( ZBUF_333_8 ) , 
     .S ( HFSNET_5941 ) , .Y ( ins1_ins11_ins4_n1196 ) ) ;
-MUX2x1 ins1_ins11_ins4_U375 ( .A ( ins1_ins11_v2_110_ ) , 
+MUXI2x1 ins1_ins11_ins4_U375 ( .A ( ins1_ins11_v2_110_ ) , 
     .B ( ins1_ins11_ins4_z3_110_ ) , .S ( HFSNET_5941 ) , 
     .Y ( ins1_ins11_ins4_n1195 ) ) ;
 BUFx1 copt_gre_h_inst_125545 ( .A ( copt_gre_net_63410 ) , 
     .Y ( copt_gre_net_63409 ) ) ;
-MUX2x1 ins1_ins11_ins4_U373 ( .A ( ins1_ins11_v2_109_ ) , .B ( ZBUF_194_87 ) , 
+MUXI2x1 ins1_ins11_ins4_U373 ( .A ( ins1_ins11_v2_109_ ) , .B ( ZBUF_194_87 ) , 
     .S ( HFSNET_5941 ) , .Y ( ins1_ins11_ins4_n1194 ) ) ;
-MUX2x1 ins1_ins11_ins4_U372 ( .A ( ins1_ins11_v2_108_ ) , 
+MUXI2x1 ins1_ins11_ins4_U372 ( .A ( ins1_ins11_v2_108_ ) , 
     .B ( ins1_ins11_ins4_z3_108_ ) , .S ( HFSNET_5941 ) , 
     .Y ( ins1_ins11_ins4_n1193 ) ) ;
 INVx1 ctmTdsLR_1_61855 ( .A ( HFSNET_6047 ) , .Y ( tmp_net34531 ) ) ;
-MUX2x1 ins1_ins11_ins4_U370 ( .A ( ins1_ins11_ins4_z3_106_ ) , 
+MUXI2x1 ins1_ins11_ins4_U370 ( .A ( ins1_ins11_ins4_z3_106_ ) , 
     .B ( ins1_ins11_v2_106_ ) , .S ( tmp_net33974 ) , 
     .Y ( ins1_ins11_ins4_n1191 ) ) ;
-MUX2x1 ins1_ins11_ins4_U369 ( .A ( ins1_ins11_v2_105_ ) , 
+MUXI2x1 ins1_ins11_ins4_U369 ( .A ( ins1_ins11_v2_105_ ) , 
     .B ( ins1_ins11_ins4_z3_105_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1190 ) ) ;
-MUX2x1 ins1_ins11_ins4_U368 ( .A ( ins1_ins11_v2_104_ ) , 
+MUXI2x1 ins1_ins11_ins4_U368 ( .A ( ins1_ins11_v2_104_ ) , 
     .B ( ins1_ins11_ins4_z3_104_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1189 ) ) ;
-MUX2x1 ins1_ins11_ins4_U367 ( .A ( ins1_ins11_v2_103_ ) , 
+MUXI2x1 ins1_ins11_ins4_U367 ( .A ( ins1_ins11_v2_103_ ) , 
     .B ( ins1_ins11_ins4_z3_103_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1188 ) ) ;
-MUX2x1 ins1_ins11_ins4_U366 ( .A ( ins1_ins11_v2_102_ ) , 
+MUXI2x1 ins1_ins11_ins4_U366 ( .A ( ins1_ins11_v2_102_ ) , 
     .B ( ins1_ins11_ins4_z3_102_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1187 ) ) ;
 INVx1 ctmTdsLR_1_61701 ( .A ( ZINV_253_215 ) , .Y ( tmp_net34432 ) ) ;
-MUX2x1 ins1_ins11_ins4_U364 ( .A ( ins1_ins11_v2_100_ ) , 
+MUXI2x1 ins1_ins11_ins4_U364 ( .A ( ins1_ins11_v2_100_ ) , 
     .B ( ins1_ins11_ins4_z3_100_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1185 ) ) ;
-MUX2x1 ins1_ins11_ins4_U363 ( .A ( ins1_ins11_v2_99_ ) , .B ( ZBUF_246_67 ) , 
+MUXI2x1 ins1_ins11_ins4_U363 ( .A ( ins1_ins11_v2_99_ ) , .B ( ZBUF_246_67 ) , 
     .S ( HFSNET_5940 ) , .Y ( ins1_ins11_ins4_n1184 ) ) ;
-MUX2x1 ins1_ins11_ins4_U362 ( .A ( ins1_ins11_v2_98_ ) , 
+MUXI2x1 ins1_ins11_ins4_U362 ( .A ( ins1_ins11_v2_98_ ) , 
     .B ( ins1_ins11_ins4_z3_98_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1183 ) ) ;
 BUFx1 HFSBUF_167_16236 ( .A ( ins1_ins11_ins4_ins1_w757_1_ ) , 
     .Y ( HFSNET_2335 ) ) ;
 NAND2x1 ctmTdsLR_3_103293 ( .A ( ins2_reg1 ) , .B ( tmp_net15494 ) , 
     .Y ( copt_net_54226 ) ) ;
-MUX2x1 ins1_ins11_ins4_U359 ( .A ( ins1_ins11_v2_96_ ) , 
+MUXI2x1 ins1_ins11_ins4_U359 ( .A ( ins1_ins11_v2_96_ ) , 
     .B ( ropt_net_64699 ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1181 ) ) ;
 AOI21x1 ctmTdsLR_2_61702 ( .A ( net_aps_2724 ) , 
@@ -156360,27 +156360,27 @@ OAI221x1 ctmTdsLR_3_52686 ( .A ( HFSNET_3920 ) ,
     .B ( ins1_ins11_ins7_aa_39__aa_n8 ) , .C ( net_aps_213 ) , 
     .D ( HFSNET_3919 ) , .E ( tmp_net28541 ) , 
     .Y ( ins1_ins11_ins7_aa_39__aa_n10 ) ) ;
-MUX2x1 ins1_ins11_ins4_U356 ( .A ( ins1_ins11_v2_93_ ) , 
+MUXI2x1 ins1_ins11_ins4_U356 ( .A ( ins1_ins11_v2_93_ ) , 
     .B ( ins1_ins11_ins4_z3_93_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1178 ) ) ;
-MUX2x1 ins1_ins11_ins4_U355 ( .A ( ins1_ins11_v2_92_ ) , 
+MUXI2x1 ins1_ins11_ins4_U355 ( .A ( ins1_ins11_v2_92_ ) , 
     .B ( ins1_ins11_ins4_z3_92_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1177 ) ) ;
-MUX2x1 ins1_ins11_ins4_U354 ( .A ( copt_gre_net_64027 ) , 
+MUXI2x1 ins1_ins11_ins4_U354 ( .A ( copt_gre_net_64027 ) , 
     .B ( ins1_ins11_ins4_z3_91_ ) , .S ( HFSNET_5933 ) , 
     .Y ( ins1_ins11_ins4_n1176 ) ) ;
-MUX2x1 ins1_ins11_ins4_U353 ( .A ( ins1_ins11_v2_90_ ) , 
+MUXI2x1 ins1_ins11_ins4_U353 ( .A ( ins1_ins11_v2_90_ ) , 
     .B ( ins1_ins11_ins4_z3_90_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1175 ) ) ;
 AOI22x1 ctmTdsLR_3_55567 ( .A ( ZBUF_323_134 ) , .B ( ins1_x3b_103_ ) , 
     .C ( ins1_x3c_103_ ) , .D ( HFSNET_4832 ) , .Y ( tmp_net30421 ) ) ;
-MUX2x1 ins1_ins11_ins4_U351 ( .A ( ins1_ins11_v2_88_ ) , 
+MUXI2x1 ins1_ins11_ins4_U351 ( .A ( ins1_ins11_v2_88_ ) , 
     .B ( copt_net_61465 ) , .S ( HFSNET_5933 ) , 
     .Y ( ins1_ins11_ins4_n1173 ) ) ;
-MUX2x1 ins1_ins11_ins4_U350 ( .A ( ins1_ins11_v2_87_ ) , 
+MUXI2x1 ins1_ins11_ins4_U350 ( .A ( ins1_ins11_v2_87_ ) , 
     .B ( ins1_ins11_ins4_z3_87_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1172 ) ) ;
-MUX2x1 ins1_ins11_ins4_U349 ( .A ( ins1_ins11_v2_86_ ) , 
+MUXI2x1 ins1_ins11_ins4_U349 ( .A ( ins1_ins11_v2_86_ ) , 
     .B ( ins1_ins11_ins4_z3_86_ ) , .S ( HFSNET_5940 ) , 
     .Y ( ins1_ins11_ins4_n1171 ) ) ;
 BUFx1 copt_gre_h_inst_125546 ( .A ( ins1_ins11_ins5_z3_75_ ) , 
@@ -156388,140 +156388,140 @@ BUFx1 copt_gre_h_inst_125546 ( .A ( ins1_ins11_ins5_z3_75_ ) ,
 AOI31x1 ctmTdsLR_1_110967 ( .A ( ins1_ins11_ins3_ins2_label_70__s1_m1_n8 ) , 
     .B ( ins1_ins11_ins3_ins2_label_70__s1_m1_n4 ) , .C ( copt_net_56722 ) , 
     .D ( copt_net_56723 ) , .Y ( ins1_ins11_ins3_n1034 ) ) ;
-MUX2x1 ins1_ins11_ins4_U346 ( .A ( ins1_ins11_v2_85_ ) , 
+MUXI2x1 ins1_ins11_ins4_U346 ( .A ( ins1_ins11_v2_85_ ) , 
     .B ( ropt_net_64097 ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1170 ) ) ;
-MUX2x1 ins1_ins11_ins4_U345 ( .A ( ropt_net_64194 ) , 
+MUXI2x1 ins1_ins11_ins4_U345 ( .A ( ropt_net_64194 ) , 
     .B ( ins1_ins11_ins4_z3_84_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1169 ) ) ;
-MUX2x1 ins1_ins11_ins4_U344 ( .A ( ins1_ins11_v2_83_ ) , 
+MUXI2x1 ins1_ins11_ins4_U344 ( .A ( ins1_ins11_v2_83_ ) , 
     .B ( gre_BUF_862_534 ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1168 ) ) ;
-MUX2x1 ins1_ins11_ins4_U343 ( .A ( ins1_ins11_v2_82_ ) , 
+MUXI2x1 ins1_ins11_ins4_U343 ( .A ( ins1_ins11_v2_82_ ) , 
     .B ( ins1_ins11_ins4_z3_82_ ) , .S ( HFSNET_5933 ) , 
     .Y ( ins1_ins11_ins4_n1167 ) ) ;
 OR2x1 ctmTdsLR_1_61703 ( .A ( ins1_ins10_ins1_ins2_f_label_30__m_n6 ) , 
     .B ( HFSNET_6481 ) , .Y ( tmp_net34433 ) ) ;
-MUX2x1 ins1_ins11_ins4_U341 ( .A ( ins1_ins11_v2_80_ ) , 
+MUXI2x1 ins1_ins11_ins4_U341 ( .A ( ins1_ins11_v2_80_ ) , 
     .B ( ins1_ins11_ins4_z3_80_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1165 ) ) ;
 OAI21x1 ctmTdsLR_2_62807 ( .A ( ins1_ins10_ins1_ins2_f_label_106__m_n6 ) , 
     .B ( HFSNET_6563 ) , .C ( HFSNET_6480 ) , .Y ( tmp_net35162 ) ) ;
-MUX2x1 ins1_ins11_ins4_U339 ( .A ( ins1_ins11_v2_78_ ) , 
+MUXI2x1 ins1_ins11_ins4_U339 ( .A ( ins1_ins11_v2_78_ ) , 
     .B ( ins1_ins11_ins4_z3_78_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1163 ) ) ;
 INVx1 ctmTdsLR_1_60469 ( .A ( tmp_net33622 ) , .Y ( ins1_ins10_ins1_n977 ) ) ;
-MUX2x1 ins1_ins11_ins4_U337 ( .A ( ins1_ins11_v2_76_ ) , 
+MUXI2x1 ins1_ins11_ins4_U337 ( .A ( ins1_ins11_v2_76_ ) , 
     .B ( ins1_ins11_ins4_z3_76_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1161 ) ) ;
-MUX2x1 ins1_ins11_ins4_U336 ( .A ( ins1_ins11_v2_75_ ) , .B ( ZBUF_519_140 ) , 
+MUXI2x1 ins1_ins11_ins4_U336 ( .A ( ins1_ins11_v2_75_ ) , .B ( ZBUF_519_140 ) , 
     .S ( HFSNET_5936 ) , .Y ( ins1_ins11_ins4_n1160 ) ) ;
-MUX2x1 ins1_ins11_ins4_U335 ( .A ( gre_BUF_4_377 ) , 
+MUXI2x1 ins1_ins11_ins4_U335 ( .A ( gre_BUF_4_377 ) , 
     .B ( ins1_ins11_ins4_z3_74_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1159 ) ) ;
-MUX2x1 ins1_ins11_ins4_U334 ( .A ( ins1_ins11_v2_73_ ) , 
+MUXI2x1 ins1_ins11_ins4_U334 ( .A ( ins1_ins11_v2_73_ ) , 
     .B ( ins1_ins11_ins4_z3_73_ ) , .S ( HFSNET_5937 ) , 
     .Y ( ins1_ins11_ins4_n1158 ) ) ;
-MUX2x1 ins1_ins11_ins4_U333 ( .A ( ins1_ins11_v2_72_ ) , 
+MUXI2x1 ins1_ins11_ins4_U333 ( .A ( ins1_ins11_v2_72_ ) , 
     .B ( ropt_net_64295 ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1157 ) ) ;
-MUX2x1 ins1_ins11_ins4_U332 ( .A ( copt_gre_net_63846 ) , 
+MUXI2x1 ins1_ins11_ins4_U332 ( .A ( copt_gre_net_63846 ) , 
     .B ( ins1_ins11_ins4_z3_71_ ) , .S ( HFSNET_5937 ) , 
     .Y ( ins1_ins11_ins4_n1156 ) ) ;
-MUX2x1 ins1_ins11_ins4_U331 ( .A ( ins1_ins11_v2_70_ ) , 
+MUXI2x1 ins1_ins11_ins4_U331 ( .A ( ins1_ins11_v2_70_ ) , 
     .B ( ins1_ins11_ins4_z3_70_ ) , .S ( HFSNET_5936 ) , 
     .Y ( ins1_ins11_ins4_n1155 ) ) ;
-MUX2x1 ins1_ins11_ins4_U330 ( .A ( ins1_ins11_v2_69_ ) , .B ( ZBUF_472_110 ) , 
+MUXI2x1 ins1_ins11_ins4_U330 ( .A ( ins1_ins11_v2_69_ ) , .B ( ZBUF_472_110 ) , 
     .S ( HFSNET_5937 ) , .Y ( ins1_ins11_ins4_n1154 ) ) ;
-MUX2x1 ins1_ins11_ins4_U329 ( .A ( ins1_ins11_v2_68_ ) , 
+MUXI2x1 ins1_ins11_ins4_U329 ( .A ( ins1_ins11_v2_68_ ) , 
     .B ( ins1_ins11_ins4_z3_68_ ) , .S ( HFSNET_5937 ) , 
     .Y ( ins1_ins11_ins4_n1153 ) ) ;
 AOI21x1 ctmTdsLR_2_62985 ( .A ( ins1_ins11_ins2_aa_53__aa_m1_n3 ) , 
     .B ( HFSNET_4488 ) , .C ( tmp_net35276 ) , .Y ( tmp_net34607 ) ) ;
-MUX2x1 ins1_ins11_ins4_U327 ( .A ( ins1_ins11_v2_66_ ) , 
+MUXI2x1 ins1_ins11_ins4_U327 ( .A ( ins1_ins11_v2_66_ ) , 
     .B ( ins1_ins11_ins4_z3_66_ ) , .S ( HFSNET_5937 ) , 
     .Y ( ins1_ins11_ins4_n1151 ) ) ;
-MUX2x1 ins1_ins11_ins4_U326 ( .A ( ins1_ins11_v2_65_ ) , .B ( ZBUF_403_19 ) , 
+MUXI2x1 ins1_ins11_ins4_U326 ( .A ( ins1_ins11_v2_65_ ) , .B ( ZBUF_403_19 ) , 
     .S ( HFSNET_5937 ) , .Y ( ins1_ins11_ins4_n1150 ) ) ;
-MUX2x1 ins1_ins11_ins4_U325 ( .A ( ins1_ins11_v2_64_ ) , 
+MUXI2x1 ins1_ins11_ins4_U325 ( .A ( ins1_ins11_v2_64_ ) , 
     .B ( ins1_ins11_ins4_z3_64_ ) , .S ( HFSNET_5937 ) , 
     .Y ( ins1_ins11_ins4_n1149 ) ) ;
-MUX2x1 ins1_ins11_ins4_U324 ( .A ( ins1_ins11_v2_63_ ) , 
+MUXI2x1 ins1_ins11_ins4_U324 ( .A ( ins1_ins11_v2_63_ ) , 
     .B ( ins1_ins11_ins4_z3_63_ ) , .S ( HFSNET_5939 ) , 
     .Y ( ins1_ins11_ins4_n1148 ) ) ;
-MUX2x1 ins1_ins11_ins4_U323 ( .A ( ins1_ins11_v2_62_ ) , 
+MUXI2x1 ins1_ins11_ins4_U323 ( .A ( ins1_ins11_v2_62_ ) , 
     .B ( ins1_ins11_ins4_z3_62_ ) , .S ( HFSNET_5939 ) , 
     .Y ( ins1_ins11_ins4_n1147 ) ) ;
-MUX2x1 ins1_ins11_ins4_U322 ( .A ( ins1_ins11_v2_61_ ) , .B ( ZBUF_246_62 ) , 
+MUXI2x1 ins1_ins11_ins4_U322 ( .A ( ins1_ins11_v2_61_ ) , .B ( ZBUF_246_62 ) , 
     .S ( HFSNET_5939 ) , .Y ( ins1_ins11_ins4_n1146 ) ) ;
-MUX2x1 ins1_ins11_ins4_U321 ( .A ( ins1_ins11_v2_60_ ) , 
+MUXI2x1 ins1_ins11_ins4_U321 ( .A ( ins1_ins11_v2_60_ ) , 
     .B ( ins1_ins11_ins4_z3_60_ ) , .S ( HFSNET_5939 ) , 
     .Y ( ins1_ins11_ins4_n1145 ) ) ;
-MUX2x1 ins1_ins11_ins4_U320 ( .A ( ins1_ins11_v2_59_ ) , 
+MUXI2x1 ins1_ins11_ins4_U320 ( .A ( ins1_ins11_v2_59_ ) , 
     .B ( ins1_ins11_ins4_z3_59_ ) , .S ( HFSNET_5939 ) , 
     .Y ( ins1_ins11_ins4_n1144 ) ) ;
-MUX2x1 ins1_ins11_ins4_U319 ( .A ( ins1_ins11_v2_58_ ) , 
+MUXI2x1 ins1_ins11_ins4_U319 ( .A ( ins1_ins11_v2_58_ ) , 
     .B ( ins1_ins11_ins4_z3_58_ ) , .S ( HFSNET_5939 ) , 
     .Y ( ins1_ins11_ins4_n1143 ) ) ;
-MUX2x1 ins1_ins11_ins4_U318 ( .A ( ins1_ins11_v2_57_ ) , .B ( ZBUF_327_26 ) , 
+MUXI2x1 ins1_ins11_ins4_U318 ( .A ( ins1_ins11_v2_57_ ) , .B ( ZBUF_327_26 ) , 
     .S ( HFSNET_5939 ) , .Y ( ins1_ins11_ins4_n1142 ) ) ;
-MUX2x1 ins1_ins11_ins4_U317 ( .A ( ins1_ins11_v2_56_ ) , 
+MUXI2x1 ins1_ins11_ins4_U317 ( .A ( ins1_ins11_v2_56_ ) , 
     .B ( ropt_net_64133 ) , .S ( HFSNET_5939 ) , 
     .Y ( ins1_ins11_ins4_n1141 ) ) ;
-MUX2x1 ins1_ins11_ins4_U316 ( .A ( ins1_ins11_v2_55_ ) , 
+MUXI2x1 ins1_ins11_ins4_U316 ( .A ( ins1_ins11_v2_55_ ) , 
     .B ( ins1_ins11_ins4_z3_55_ ) , .S ( HFSNET_5942 ) , 
     .Y ( ins1_ins11_ins4_n1140 ) ) ;
-MUX2x1 ins1_ins11_ins4_U315 ( .A ( ins1_ins11_v2_54_ ) , 
+MUXI2x1 ins1_ins11_ins4_U315 ( .A ( ins1_ins11_v2_54_ ) , 
     .B ( ins1_ins11_ins4_z3_54_ ) , .S ( HFSNET_5942 ) , 
     .Y ( ins1_ins11_ins4_n1139 ) ) ;
-MUX2x1 ins1_ins11_ins4_U314 ( .A ( ropt_net_65548 ) , 
+MUXI2x1 ins1_ins11_ins4_U314 ( .A ( ropt_net_65548 ) , 
     .B ( ins1_ins11_ins4_z3_53_ ) , .S ( HFSNET_5942 ) , 
     .Y ( ins1_ins11_ins4_n1138 ) ) ;
 INVx1 ctmTdsLR_1_52687 ( .A ( tmp_net21902 ) , .Y ( tmp_net28542 ) ) ;
-MUX2x1 ins1_ins11_ins4_U312 ( .A ( ins1_ins11_v2_51_ ) , .B ( ZBUF_286_85 ) , 
+MUXI2x1 ins1_ins11_ins4_U312 ( .A ( ins1_ins11_v2_51_ ) , .B ( ZBUF_286_85 ) , 
     .S ( HFSNET_5942 ) , .Y ( ins1_ins11_ins4_n1136 ) ) ;
-MUX2x1 ins1_ins11_ins4_U311 ( .A ( ins1_ins11_v2_50_ ) , 
+MUXI2x1 ins1_ins11_ins4_U311 ( .A ( ins1_ins11_v2_50_ ) , 
     .B ( ins1_ins11_ins4_z3_50_ ) , .S ( HFSNET_5942 ) , 
     .Y ( ins1_ins11_ins4_n1135 ) ) ;
-MUX2x1 ins1_ins11_ins4_U310 ( .A ( ins1_ins11_v2_49_ ) , 
+MUXI2x1 ins1_ins11_ins4_U310 ( .A ( ins1_ins11_v2_49_ ) , 
     .B ( ins1_ins11_ins4_z3_49_ ) , .S ( HFSNET_5942 ) , 
     .Y ( ins1_ins11_ins4_n1134 ) ) ;
-MUX2x1 ins1_ins11_ins4_U309 ( .A ( ins1_ins11_v2_48_ ) , 
+MUXI2x1 ins1_ins11_ins4_U309 ( .A ( ins1_ins11_v2_48_ ) , 
     .B ( ins1_ins11_ins4_z3_48_ ) , .S ( HFSNET_5942 ) , 
     .Y ( ins1_ins11_ins4_n1133 ) ) ;
 NOR2x1 ctmTdsLR_2_110968 ( .A ( copt_net_56721 ) , .B ( tmp_net42276 ) , 
     .Y ( copt_net_56722 ) ) ;
 NAND2x1 ctmTdsLR_2_116785 ( .A ( HFSNET_4997 ) , .B ( x6_130_ ) , 
     .Y ( tmp_net59182 ) ) ;
-MUX2x1 ins1_ins11_ins4_U306 ( .A ( gre_d_BUF_4_430 ) , .B ( ropt_net_64726 ) , 
+MUXI2x1 ins1_ins11_ins4_U306 ( .A ( gre_d_BUF_4_430 ) , .B ( ropt_net_64726 ) , 
     .S ( HFSNET_5945 ) , .Y ( ins1_ins11_ins4_n1130 ) ) ;
-MUX2x1 ins1_ins11_ins4_U305 ( .A ( ins1_ins11_v2_44_ ) , 
+MUXI2x1 ins1_ins11_ins4_U305 ( .A ( ins1_ins11_v2_44_ ) , 
     .B ( copt_gre_net_63227 ) , .S ( HFSNET_5945 ) , 
     .Y ( ins1_ins11_ins4_n1129 ) ) ;
-MUX2x1 ins1_ins11_ins4_U304 ( .A ( ins1_ins11_v2_43_ ) , 
+MUXI2x1 ins1_ins11_ins4_U304 ( .A ( ins1_ins11_v2_43_ ) , 
     .B ( ropt_net_64595 ) , .S ( HFSNET_5945 ) , 
     .Y ( ins1_ins11_ins4_n1128 ) ) ;
-MUX2x1 ins1_ins11_ins4_U303 ( .A ( ins1_ins11_v2_42_ ) , 
+MUXI2x1 ins1_ins11_ins4_U303 ( .A ( ins1_ins11_v2_42_ ) , 
     .B ( ropt_net_64705 ) , .S ( HFSNET_5945 ) , 
     .Y ( ins1_ins11_ins4_n1127 ) ) ;
-MUX2x1 ins1_ins11_ins4_U302 ( .A ( ins1_ins11_v2_41_ ) , 
+MUXI2x1 ins1_ins11_ins4_U302 ( .A ( ins1_ins11_v2_41_ ) , 
     .B ( ropt_net_65157 ) , .S ( ropt_net_64355 ) , 
     .Y ( ins1_ins11_ins4_n1126 ) ) ;
 INVx1 ctmTdsLR_2_119755 ( .A ( ropt_net_64322 ) , .Y ( tmp_net60563 ) ) ;
-MUX2x1 ins1_ins11_ins4_U300 ( .A ( ins1_ins11_v2_39_ ) , .B ( ZBUF_309_107 ) , 
+MUXI2x1 ins1_ins11_ins4_U300 ( .A ( ins1_ins11_v2_39_ ) , .B ( ZBUF_309_107 ) , 
     .S ( ropt_net_64355 ) , .Y ( ins1_ins11_ins4_n1124 ) ) ;
-MUX2x1 ins1_ins11_ins4_U299 ( .A ( ins1_ins11_v2_38_ ) , 
+MUXI2x1 ins1_ins11_ins4_U299 ( .A ( ins1_ins11_v2_38_ ) , 
     .B ( ins1_ins11_ins4_z3_38_ ) , .S ( ropt_net_64355 ) , 
     .Y ( ins1_ins11_ins4_n1123 ) ) ;
-MUX2x1 ins1_ins11_ins4_U298 ( .A ( ins1_ins11_v2_37_ ) , 
+MUXI2x1 ins1_ins11_ins4_U298 ( .A ( ins1_ins11_v2_37_ ) , 
     .B ( ins1_ins11_ins4_z3_37_ ) , .S ( ropt_net_64355 ) , 
     .Y ( ins1_ins11_ins4_n1122 ) ) ;
-MUX2x1 ins1_ins11_ins4_U297 ( .A ( ins1_ins11_v2_36_ ) , 
+MUXI2x1 ins1_ins11_ins4_U297 ( .A ( ins1_ins11_v2_36_ ) , 
     .B ( copt_gre_net_63385 ) , .S ( HFSNET_5946 ) , 
     .Y ( ins1_ins11_ins4_n1121 ) ) ;
 OAI31x1 ctmTdsLR_2_60470 ( .A ( tmp_net32994 ) , .B ( tmp_net32995 ) , 
     .C ( tmp_net33620 ) , .D ( tmp_net33621 ) , .Y ( tmp_net33622 ) ) ;
-MUX2x1 ins1_ins11_ins4_U295 ( .A ( ins1_ins11_v2_34_ ) , 
+MUXI2x1 ins1_ins11_ins4_U295 ( .A ( ins1_ins11_v2_34_ ) , 
     .B ( ropt_net_64728 ) , .S ( HFSNET_5946 ) , 
     .Y ( ins1_ins11_ins4_n1119 ) ) ;
 NAND2x1 ctmTdsLR_3_106851 ( .A ( HFSNET_6725 ) , .B ( ZBUF_176_132 ) , 
@@ -156534,87 +156534,87 @@ AOI21x1 ctmTdsLR_4_73263 ( .A ( ins1_ins10_ins1_S2_108_ ) ,
     .B ( HFSNET_6208 ) , .C ( tmp_net41906 ) , .Y ( ins1_ins10_ins1_n1192 ) ) ;
 AOI21x1 ctmTdsLR_2_82567 ( .A ( copt_net_57823 ) , .B ( net_aps_4421 ) , 
     .C ( ZINV_245_264 ) , .Y ( tmp_net47295 ) ) ;
-MUX2x1 ins1_ins11_ins4_U289 ( .A ( ins1_ins11_v2_28_ ) , 
+MUXI2x1 ins1_ins11_ins4_U289 ( .A ( ins1_ins11_v2_28_ ) , 
     .B ( ins1_ins11_ins4_z3_28_ ) , .S ( HFSNET_5946 ) , 
     .Y ( ins1_ins11_ins4_n1113 ) ) ;
-MUX2x1 ins1_ins11_ins4_U288 ( .A ( ins1_ins11_v2_27_ ) , 
+MUXI2x1 ins1_ins11_ins4_U288 ( .A ( ins1_ins11_v2_27_ ) , 
     .B ( ins1_ins11_ins4_z3_27_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1112 ) ) ;
-MUX2x1 ins1_ins11_ins4_U287 ( .A ( ropt_net_64348 ) , 
+MUXI2x1 ins1_ins11_ins4_U287 ( .A ( ropt_net_64348 ) , 
     .B ( ins1_ins11_v2_26_ ) , .S ( tmp_net50513 ) , 
     .Y ( ins1_ins11_ins4_n1111 ) ) ;
-MUX2x1 ins1_ins11_ins4_U286 ( .A ( ins1_ins11_v2_25_ ) , 
+MUXI2x1 ins1_ins11_ins4_U286 ( .A ( ins1_ins11_v2_25_ ) , 
     .B ( ins1_ins11_ins4_z3_25_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1110 ) ) ;
-MUX2x1 ins1_ins11_ins4_U285 ( .A ( ins1_ins11_v2_24_ ) , 
+MUXI2x1 ins1_ins11_ins4_U285 ( .A ( ins1_ins11_v2_24_ ) , 
     .B ( gre_BUF_4_378 ) , .S ( HFSNET_5944 ) , .Y ( ins1_ins11_ins4_n1109 ) ) ;
-MUX2x1 ins1_ins11_ins4_U284 ( .A ( ins1_ins11_v2_23_ ) , .B ( ZBUF_242_63 ) , 
+MUXI2x1 ins1_ins11_ins4_U284 ( .A ( ins1_ins11_v2_23_ ) , .B ( ZBUF_242_63 ) , 
     .S ( HFSNET_5972 ) , .Y ( ins1_ins11_ins4_n1108 ) ) ;
-MUX2x1 ins1_ins11_ins4_U283 ( .A ( ins1_ins11_v2_22_ ) , 
+MUXI2x1 ins1_ins11_ins4_U283 ( .A ( ins1_ins11_v2_22_ ) , 
     .B ( ins1_ins11_ins4_z3_22_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1107 ) ) ;
-MUX2x1 ins1_ins11_ins4_U282 ( .A ( ins1_ins11_v2_21_ ) , .B ( ZBUF_281_170 ) , 
+MUXI2x1 ins1_ins11_ins4_U282 ( .A ( ins1_ins11_v2_21_ ) , .B ( ZBUF_281_170 ) , 
     .S ( HFSNET_5968 ) , .Y ( ins1_ins11_ins4_n1106 ) ) ;
 NOR2x2 ctmTdsLR_1_99245 ( .A ( tmp_net59458 ) , .B ( tmp_net59459 ) , 
     .Y ( ins1_ins11_ins6_w11_0_ ) ) ;
-MUX2x1 ins1_ins11_ins4_U280 ( .A ( ins1_ins11_v2_19_ ) , .B ( ZBUF_253_154 ) , 
+MUXI2x1 ins1_ins11_ins4_U280 ( .A ( ins1_ins11_v2_19_ ) , .B ( ZBUF_253_154 ) , 
     .S ( HFSNET_5969 ) , .Y ( ins1_ins11_ins4_n1104 ) ) ;
-MUX2x1 ins1_ins11_ins4_U279 ( .A ( ins1_ins11_v2_18_ ) , 
+MUXI2x1 ins1_ins11_ins4_U279 ( .A ( ins1_ins11_v2_18_ ) , 
     .B ( ins1_ins11_ins4_z3_18_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1103 ) ) ;
 BUFx1 copt_gre_h_inst_125547 ( .A ( copt_gre_net_63409 ) , 
     .Y ( copt_gre_net_63411 ) ) ;
-MUX2x1 ins1_ins11_ins4_U277 ( .A ( ins1_ins11_v2_17_ ) , 
+MUXI2x1 ins1_ins11_ins4_U277 ( .A ( ins1_ins11_v2_17_ ) , 
     .B ( ins1_ins11_ins4_z3_17_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1102 ) ) ;
-MUX2x1 ins1_ins11_ins4_U276 ( .A ( ins1_ins11_v2_16_ ) , 
+MUXI2x1 ins1_ins11_ins4_U276 ( .A ( ins1_ins11_v2_16_ ) , 
     .B ( ins1_ins11_ins4_z3_16_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1101 ) ) ;
-MUX2x1 ins1_ins11_ins4_U275 ( .A ( ins1_ins11_v2_15_ ) , 
+MUXI2x1 ins1_ins11_ins4_U275 ( .A ( ins1_ins11_v2_15_ ) , 
     .B ( ins1_ins11_ins4_z3_15_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1100 ) ) ;
-MUX2x1 ins1_ins11_ins4_U274 ( .A ( ins1_ins11_v2_14_ ) , 
+MUXI2x1 ins1_ins11_ins4_U274 ( .A ( ins1_ins11_v2_14_ ) , 
     .B ( ins1_ins11_ins4_z3_14_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1099 ) ) ;
 AOI21x1 ctmTdsLR_4_63901 ( .A ( ins1_ins11_ins3_ins1_f_label_128__m_n2 ) , 
     .B ( ZBUF_2358_25 ) , .C ( tmp_net35863 ) , 
     .Y ( ins1_ins11_ins3_ins1_t_128_ ) ) ;
-MUX2x1 ins1_ins11_ins4_U272 ( .A ( ins1_ins11_v2_12_ ) , 
+MUXI2x1 ins1_ins11_ins4_U272 ( .A ( ins1_ins11_v2_12_ ) , 
     .B ( ins1_ins11_ins4_z3_12_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1097 ) ) ;
-MUX2x1 ins1_ins11_ins4_U271 ( .A ( gre_d_BUF_4_435 ) , 
+MUXI2x1 ins1_ins11_ins4_U271 ( .A ( gre_d_BUF_4_435 ) , 
     .B ( ins1_ins11_ins4_z3_11_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1096 ) ) ;
-MUX2x1 ins1_ins11_ins4_U270 ( .A ( ins1_ins11_v2_10_ ) , 
+MUXI2x1 ins1_ins11_ins4_U270 ( .A ( ins1_ins11_v2_10_ ) , 
     .B ( ins1_ins11_ins4_z3_10_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1095 ) ) ;
-MUX2x1 ins1_ins11_ins4_U269 ( .A ( ins1_ins11_v2_9_ ) , 
+MUXI2x1 ins1_ins11_ins4_U269 ( .A ( ins1_ins11_v2_9_ ) , 
     .B ( ins1_ins11_ins4_z3_9_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1094 ) ) ;
-MUX2x1 ins1_ins11_ins4_U268 ( .A ( ins1_ins11_v2_8_ ) , 
+MUXI2x1 ins1_ins11_ins4_U268 ( .A ( ins1_ins11_v2_8_ ) , 
     .B ( ins1_ins11_ins4_z3_8_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1093 ) ) ;
 INVx1 ctmTdsLR_1_81855 ( .A ( net_aps_7873 ) , .Y ( tmp_net46941 ) ) ;
-MUX2x1 ins1_ins11_ins4_U266 ( .A ( ins1_ins11_v2_6_ ) , 
+MUXI2x1 ins1_ins11_ins4_U266 ( .A ( ins1_ins11_v2_6_ ) , 
     .B ( ins1_ins11_ins4_z3_6_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1091 ) ) ;
 BUFx1 copt_gre_h_inst_125548 ( .A ( copt_gre_net_63409 ) , 
     .Y ( copt_gre_net_63412 ) ) ;
-MUX2x1 ins1_ins11_ins4_U264 ( .A ( ins1_ins11_v2_5_ ) , .B ( ZBUF_309_76 ) , 
+MUXI2x1 ins1_ins11_ins4_U264 ( .A ( ins1_ins11_v2_5_ ) , .B ( ZBUF_309_76 ) , 
     .S ( HFSNET_5972 ) , .Y ( ins1_ins11_ins4_n1090 ) ) ;
-MUX2x1 ins1_ins11_ins4_U263 ( .A ( ins1_ins11_v2_4_ ) , 
+MUXI2x1 ins1_ins11_ins4_U263 ( .A ( ins1_ins11_v2_4_ ) , 
     .B ( ins1_ins11_ins4_z3_4_ ) , .S ( HFSNET_5972 ) , 
     .Y ( ins1_ins11_ins4_n1089 ) ) ;
-MUX2x1 ins1_ins11_ins4_U262 ( .A ( ins1_ins11_v2_3_ ) , 
+MUXI2x1 ins1_ins11_ins4_U262 ( .A ( ins1_ins11_v2_3_ ) , 
     .B ( ropt_net_64132 ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1088 ) ) ;
-MUX2x1 ins1_ins11_ins4_U261 ( .A ( ins1_ins11_v2_2_ ) , 
+MUXI2x1 ins1_ins11_ins4_U261 ( .A ( ins1_ins11_v2_2_ ) , 
     .B ( ins1_ins11_ins4_z3_2_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1087 ) ) ;
-MUX2x1 ins1_ins11_ins4_U260 ( .A ( ins1_ins11_v2_1_ ) , 
+MUXI2x1 ins1_ins11_ins4_U260 ( .A ( ins1_ins11_v2_1_ ) , 
     .B ( ins1_ins11_ins4_z3_1_ ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1086 ) ) ;
-MUX2x1 ins1_ins11_ins4_U259 ( .A ( ins1_ins11_v2_0_ ) , 
+MUXI2x1 ins1_ins11_ins4_U259 ( .A ( ins1_ins11_v2_0_ ) , 
     .B ( gre_INV_1134_512 ) , .S ( HFSNET_5969 ) , 
     .Y ( ins1_ins11_ins4_n1085 ) ) ;
 OAI21x1 ins1_ins11_ins4_U258 ( .A ( ZINV_810_257 ) , .B ( ins1_ins11_done2 ) , 
@@ -156723,7 +156723,7 @@ NOR2x1 ctmTdsLR_3_37703 ( .A ( tmp_net20851 ) , .B ( tmp_net20852 ) ,
     .Y ( ins1_ins11_ins5_z1_9_ ) ) ;
 BUFx1 copt_gre_h_inst_125551 ( .A ( copt_net_61631 ) , 
     .Y ( copt_gre_net_63415 ) ) ;
-MUX2x1 ctmTdsLR_3_40964 ( .A ( net_aps_1303 ) , .B ( ZBUF_57_55 ) , 
+MUXI2x1 ctmTdsLR_3_40964 ( .A ( net_aps_1303 ) , .B ( ZBUF_57_55 ) , 
     .S ( ins1_ins10_ins3_a29_n8 ) , .Y ( tmp_net23075 ) ) ;
 NOR2x1 ctmTdsLR_1_74506 ( .A ( tmp_net42758 ) , .B ( tmp_net42761 ) , 
     .Y ( ins1_ins11_ins3_n707 ) ) ;
@@ -156776,7 +156776,7 @@ BUFx1 HFSBUF_159_16264 ( .A ( ins1_ins11_ins4_ins1_w947_1_ ) ,
     .Y ( HFSNET_2363 ) ) ;
 OR2x1 ctmTdsLR_3_35633_roptpi_121474 ( .A ( tmp_net19540 ) , 
     .B ( ZBUF_3_218 ) , .Y ( tmp_net19541 ) ) ;
-MUX2x1 ctmTdsLR_3_40968 ( .A ( net_aps_1295 ) , .B ( ropt_net_64115 ) , 
+MUXI2x1 ctmTdsLR_3_40968 ( .A ( net_aps_1295 ) , .B ( ropt_net_64115 ) , 
     .S ( ins1_ins10_ins3_a41_n8 ) , .Y ( tmp_net23078 ) ) ;
 NOR2x1 ctmTdsLR_1_55858 ( .A ( ZBUF_106_235 ) , .B ( HFSNET_4257 ) , 
     .Y ( tmp_net30607 ) ) ;
@@ -157016,7 +157016,7 @@ NOR2x1 ctmTdsLR_3_37718 ( .A ( tmp_net20861 ) , .B ( tmp_net20862 ) ,
 OAI22x1 ctmTdsLR_1_116253 ( .A ( tmp_net15398 ) , .B ( net_aps_3069 ) , 
     .C ( HFSNET_2772 ) , .D ( ins1_ins10_ins2_ins1_w193_1_ ) , 
     .Y ( tmp_net16080 ) ) ;
-MUX2x1 ctmTdsLR_2_79182 ( .A ( HFSNET_3454 ) , .B ( tmp_net49442 ) , 
+MUXI2x1 ctmTdsLR_2_79182 ( .A ( HFSNET_3454 ) , .B ( tmp_net49442 ) , 
     .S ( tmp_net45746 ) , .Y ( tmp_net41107 ) ) ;
 AOI21x1 ctmTdsLR_2_37179 ( .A ( tmp_net20559 ) , 
     .B ( ins1_ins11_ins6_w7_1_ ) , .C ( tmp_net20560 ) , .Y ( tmp_net20561 ) ) ;
@@ -157105,7 +157105,7 @@ OAI21x1 ctmTdsLR_2_100217 ( .A ( net_aps_1284 ) , .B ( gre_BUF_542_532 ) ,
     .C ( copt_net_52959 ) , .Y ( copt_net_52960 ) ) ;
 XNOR2x1 ctmTdsLR_1_94074 ( .A ( HFSNET_3878 ) , .B ( copt_net_62674 ) , 
     .Y ( tmp_net51425 ) ) ;
-MUX2x1 ctmTdsLR_1_40978 ( .A ( tmp_net23084 ) , .B ( tmp_net23085 ) , 
+MUXI2x1 ctmTdsLR_1_40978 ( .A ( tmp_net23084 ) , .B ( tmp_net23085 ) , 
     .S ( ropt_net_65326 ) , .Y ( ins1_ins11_ins1_aa_28__aa_m1_n8 ) ) ;
 XNOR2x1 ctmTdsLR_2_40979 ( .A ( gre_d_BUF_574_451 ) , .B ( tmp_net19389 ) , 
     .Y ( tmp_net23084 ) ) ;
@@ -159042,7 +159042,7 @@ AOI22x1 ctmTdsLR_1_117930 ( .A ( ins1_ins10_ins2_ins1_m382_n2 ) ,
 OAI221x1 ctmTdsLR_1_120696 ( .A ( net_aps_299 ) , .B ( ZBUF_19_54 ) , 
     .C ( net_aps_331 ) , .D ( ZINV_323_62 ) , .E ( tmp_net60964 ) , 
     .Y ( tmp_net48295 ) ) ;
-MUX2x1 ctmTdsLR_1_93963 ( .A ( tmp_net51349 ) , 
+MUXI2x1 ctmTdsLR_1_93963 ( .A ( tmp_net51349 ) , 
     .B ( ins1_ins11_ins4_ins1_w529_0_ ) , 
     .S ( ins1_ins11_ins4_ins1_w527_1_ ) , .Y ( tmp_net14640 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_a20_U9 ( .A ( HFSNET_3194 ) , 
@@ -159053,7 +159053,7 @@ XNOR2x1 ins1_ins11_ins4_ins1_a20_U7 ( .A ( ins1_ins11_ins4_ins1_w17_0_ ) ,
 NAND2x1 ctmTdsLR_5_84849 ( .A ( tmp_net48302 ) , .B ( tmp_net17967 ) , 
     .Y ( tmp_net48303 ) ) ;
 BUFx1 ZBUF_34_inst_45011 ( .A ( HFSNET_4656 ) , .Y ( ZBUF_34_287 ) ) ;
-MUX2x1 ctmTdsLR_4_67470 ( .A ( ins1_ins11_ins3_V_179_ ) , .B ( HFSNET_1090 ) , 
+MUXI2x1 ctmTdsLR_4_67470 ( .A ( ins1_ins11_ins3_V_179_ ) , .B ( HFSNET_1090 ) , 
     .S ( HFSNET_3116 ) , .Y ( tmp_net19020 ) ) ;
 BUFx1 copt_h_inst_121983 ( .A ( x6_2_ ) , .Y ( copt_net_61719 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins1_a20_U1 ( .A ( ins1_ins11_ins4_ins1_w17_0_ ) , 
@@ -159106,7 +159106,7 @@ OR3x1 ins1_ins11_ins4_ins1_m26_U7 ( .A ( net_aps_6785 ) ,
     .Y ( ins1_ins11_ins4_ins1_m26_n2 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m26_U6 ( .A ( ins1_ins11_ins4_z3_9_ ) , 
     .B ( net_aps_6785 ) , .Y ( ins1_ins11_ins4_ins1_m26_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_79184 ( .A ( tmp_net30412 ) , .B ( HFSNET_1485 ) , 
+MUXI2x1 ctmTdsLR_1_79184 ( .A ( tmp_net30412 ) , .B ( HFSNET_1485 ) , 
     .S ( ins1_ins11_v8_108_ ) , .Y ( tmp_net45747 ) ) ;
 NAND3x1 ctmTdsLR_1_83132 ( .A ( ropt_net_64378 ) , .B ( ZINV_1302_603 ) , 
     .C ( ZINV_593_232 ) , .Y ( tmp_net47574 ) ) ;
@@ -159417,7 +159417,7 @@ OR2x1 ctmTdsLR_1_83767 ( .A ( HFSNET_3633 ) ,
 AOI221x1 ctmTdsLR_2_82579 ( .A ( tmp_net30777 ) , .B ( tmp_net30778 ) , 
     .C ( ins1_ins11_ins1_aa_13__aa_m1_n3 ) , .D ( HFSNET_4247 ) , 
     .E ( tmp_net47302 ) , .Y ( ins1_ins11_v1_27_ ) ) ;
-MUX2x1 ctmTdsLR_1_103301 ( .A ( ropt_net_64376 ) , .B ( y2_162_ ) , 
+MUXI2x1 ctmTdsLR_1_103301 ( .A ( ropt_net_64376 ) , .B ( y2_162_ ) , 
     .S ( copt_net_54228 ) , .Y ( n1892 ) ) ;
 AOI21x1 ctmTdsLR_2_79976 ( .A ( ins1_ins11_ins3_ins1_t_148_ ) , 
     .B ( tmp_net14304 ) , .C ( tmp_net46165 ) , .Y ( net_aps_6060 ) ) ;
@@ -159521,7 +159521,7 @@ BUFx1 copt_gre_h_inst_125589 ( .A ( ins1_ins11_ins5_z3_95_ ) ,
     .Y ( copt_gre_net_63453 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m62_U6 ( .A ( net_aps_6780 ) , 
     .B ( ZBUF_253_154 ) , .Y ( ins1_ins11_ins4_ins1_m62_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_83142 ( .A ( net_aps_311 ) , .B ( HFSNET_4517 ) , 
+MUXI2x1 ctmTdsLR_1_83142 ( .A ( net_aps_311 ) , .B ( HFSNET_4517 ) , 
     .S ( ins1_ins11_ins2_aa_86__aa_m1_n8 ) , .Y ( tmp_net47578 ) ) ;
 INVx1 gre_INV_34_inst_123573 ( .A ( gre_INV_719_369 ) , 
     .Y ( gre_INV_34_369 ) ) ;
@@ -159571,7 +159571,7 @@ BUFx1 copt_h_inst_122010 ( .A ( ins1_ins10_ins2_z3_178_ ) ,
 BUFx1 copt_h_inst_122011 ( .A ( copt_net_61746 ) , .Y ( copt_net_61747 ) ) ;
 BUFx1 copt_h_inst_122012 ( .A ( copt_net_61747 ) , .Y ( copt_net_61748 ) ) ;
 BUFx1 HFSBUF_182_17577 ( .A ( ins1_ins11_ins4_z_61_ ) , .Y ( HFSNET_3676 ) ) ;
-MUX2x1 ctmTdsLR_4_100219 ( .A ( net_aps_1293 ) , .B ( ZBUF_468_294 ) , 
+MUXI2x1 ctmTdsLR_4_100219 ( .A ( net_aps_1293 ) , .B ( ZBUF_468_294 ) , 
     .S ( ins1_ins10_ins3_a44_n8 ) , .Y ( copt_net_52961 ) ) ;
 NAND2x1 ctmTdsLR_2_23686 ( .A ( ZBUF_848_65 ) , .B ( tmp_net12385 ) , 
     .Y ( tmp_net12386 ) ) ;
@@ -159592,7 +159592,7 @@ BUFx1 ZBUF_119_inst_96226 ( .A ( ins1_ins11_v4_130_ ) , .Y ( ZBUF_119_280 ) ) ;
 BUFx1 ZBUF_2_inst_97193 ( .A ( ZBUF_39_47 ) , .Y ( ZBUF_2_47 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins1_a68_U1 ( .A ( ins1_ins11_ins4_ins1_w61_0_ ) , 
     .B ( ins1_ins11_ins4_ins1_w61_1_ ) , .Y ( ins1_ins11_ins4_ins1_a68_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_23236 ( .A ( ZINV_246_497 ) , .B ( ins1_ins10_v1_191_ ) , 
+MUXI2x1 ctmTdsLR_3_23236 ( .A ( ZINV_246_497 ) , .B ( ins1_ins10_v1_191_ ) , 
     .S ( ins1_ins10_ins3_a14_n8 ) , .Y ( tmp_net12115 ) ) ;
 NOR2x2 ctmTdsLR_4_23237 ( .A ( tmp_net12115 ) , .B ( tmp_net12114 ) , 
     .Y ( ins1_ins10_ins3_w14_0_ ) ) ;
@@ -159719,7 +159719,7 @@ NOR2x1 ins1_ins11_ins4_ins1_a80_U1 ( .A ( ZBUF_46_14 ) ,
 INVx1 ctmTdsLR_2_48680 ( .A ( ZBUF_1551_260 ) , .Y ( tmp_net26006 ) ) ;
 OR3x1 ins1_ins11_ins4_ins1_m82_U8 ( .A ( net_aps_6780 ) , .B ( HFSNET_5175 ) , 
     .C ( ZBUF_253_154 ) , .Y ( ins1_ins11_ins4_ins1_m82_n5 ) ) ;
-MUX2x1 ctmTdsLR_1_23238 ( .A ( net_aps_1186 ) , .B ( ins1_ins10_v1_193_ ) , 
+MUXI2x1 ctmTdsLR_1_23238 ( .A ( net_aps_1186 ) , .B ( ins1_ins10_v1_193_ ) , 
     .S ( ins1_ins10_ins3_a15_n8 ) , .Y ( tmp_net12117 ) ) ;
 BUFx1 copt_gre_h_inst_125592 ( .A ( copt_net_62535 ) , 
     .Y ( copt_gre_net_63456 ) ) ;
@@ -159758,7 +159758,7 @@ BUFx1 copt_h_inst_122020 ( .A ( copt_net_61755 ) , .Y ( copt_net_61756 ) ) ;
 AOI22x1 ctmTdsLR_1_79188 ( .A ( HFSNET_4567 ) , .B ( ropt_net_64376 ) , 
     .C ( HFSNET_4388 ) , .D ( y6_163_ ) , .Y ( tmp_net45748 ) ) ;
 BUFx2 ZBUF_332_inst_96236 ( .A ( ins1_ins11_v4_105_ ) , .Y ( ZBUF_332_281 ) ) ;
-MUX2x1 ctmTdsLR_2_114326 ( .A ( y2_67_ ) , .B ( gre_d_BUF_607_544 ) , 
+MUXI2x1 ctmTdsLR_2_114326 ( .A ( y2_67_ ) , .B ( gre_d_BUF_607_544 ) , 
     .S ( ZBUF_57_23 ) , .Y ( copt_net_58125 ) ) ;
 INVx1 HFSINV_168_17653 ( .A ( ins1_ins11_v6_132_ ) , .Y ( HFSNET_3752 ) ) ;
 INVx1 ctmTdsLR_3_23687 ( .A ( ins1_ins10_ins1_ins2_f_label_154__m_n6 ) , 
@@ -160285,7 +160285,7 @@ NAND2x1 ctmTdsLR_1_25979 ( .A ( ZBUF_282_621 ) , .B ( gre_BUF_550_362 ) ,
     .Y ( tmp_net13942 ) ) ;
 NOR2x2 ctmTdsLR_3_37730 ( .A ( tmp_net20869 ) , .B ( tmp_net20870 ) , 
     .Y ( ins1_ins11_ins5_z1_143_ ) ) ;
-MUX2x1 ctmTdsLR_1_118587 ( .A ( net_aps_217 ) , .B ( ZINV_490_232 ) , 
+MUXI2x1 ctmTdsLR_1_118587 ( .A ( net_aps_217 ) , .B ( ZINV_490_232 ) , 
     .S ( tmp_net60010 ) , .Y ( tmp_net49238 ) ) ;
 INVx2 ZINV_268_inst_47508 ( .A ( ins1_ins10_v1_112_ ) , .Y ( ZINV_268_568 ) ) ;
 INVx1 ZINV_29_inst_47557 ( .A ( ZINV_1621_221 ) , .Y ( ZINV_29_590 ) ) ;
@@ -160799,7 +160799,7 @@ BUFx3 HFSBUF_758_18101 ( .A ( ZBUF_59_57 ) , .Y ( HFSNET_4200 ) ) ;
 NAND2x1 ctmTdsLR_2_92203 ( .A ( ZBUF_432_232 ) , .B ( HFSNET_5858 ) , 
     .Y ( tmp_net50247 ) ) ;
 BUFx2 HFSBUF_694_18103 ( .A ( n1969 ) , .Y ( HFSNET_4202 ) ) ;
-MUX2x1 ctmTdsLR_1_35258 ( .A ( HFSNET_4327 ) , .B ( y6_11_ ) , 
+MUXI2x1 ctmTdsLR_1_35258 ( .A ( HFSNET_4327 ) , .B ( y6_11_ ) , 
     .S ( ins1_ins11_ins8_aa_5__aa_n8 ) , .Y ( tmp_net19291 ) ) ;
 INVx1 ctmTdsLR_2_98637 ( .A ( ZINV_1394_229 ) , .Y ( copt_net_52258 ) ) ;
 BUFx1 copt_h_inst_122059 ( .A ( copt_net_61794 ) , .Y ( copt_net_61795 ) ) ;
@@ -161310,7 +161310,7 @@ XNOR2x1 ins1_ins11_ins4_ins1_a236_U7 ( .A ( ins1_ins11_ins4_ins1_w233_0_ ) ,
     .B ( ins1_ins11_ins4_ins1_w231_0_ ) , 
     .Y ( ins1_ins11_ins4_ins1_a236_n8 ) ) ;
 BUFx1 copt_h_inst_122072 ( .A ( ropt_net_64946 ) , .Y ( copt_net_61808 ) ) ;
-MUX2x1 ctmTdsLR_3_25981 ( .A ( gre_INV_207_515 ) , .B ( gre_d_BUF_417_386 ) , 
+MUXI2x1 ctmTdsLR_3_25981 ( .A ( gre_INV_207_515 ) , .B ( gre_d_BUF_417_386 ) , 
     .S ( ins1_ins11_ins6_a6_n8 ) , .Y ( tmp_net13944 ) ) ;
 INVx1 ctmTdsLR_3_51068 ( .A ( tmp_net15744 ) , .Y ( tmp_net27520 ) ) ;
 BUFx1 copt_h_inst_122073 ( .A ( ins1_ins10_ins2_z3_176_ ) , 
@@ -161376,7 +161376,7 @@ INVx1 ZINV_2129_inst_45143 ( .A ( ZBUF_64_208 ) , .Y ( ZINV_2129_292 ) ) ;
 AOI221x1 ctmTdsLR_4_79715 ( .A ( tmp_net29543 ) , .B ( tmp_net46029 ) , 
     .C ( HFSNET_3760 ) , .D ( ins1_ins11_ins10_aa_72__aa_m1_n3 ) , 
     .E ( tmp_net46030 ) , .Y ( ins1_ins11_v10_145_ ) ) ;
-MUX2x1 ctmTdsLR_1_116471 ( .A ( gre_BUF_645_376 ) , .B ( copt_net_56725 ) , 
+MUXI2x1 ctmTdsLR_1_116471 ( .A ( gre_BUF_645_376 ) , .B ( copt_net_56725 ) , 
     .S ( ZBUF_549_6 ) , .Y ( ins1_ins10_ins1_n518 ) ) ;
 BUFx1 copt_gre_h_inst_125622 ( .A ( copt_gre_net_63487 ) , 
     .Y ( copt_gre_net_63486 ) ) ;
@@ -161408,7 +161408,7 @@ XNOR2x1 ins1_ins11_ins4_ins1_a246_U7 ( .A ( ins1_ins11_ins4_ins1_w243_0_ ) ,
     .Y ( ins1_ins11_ins4_ins1_a246_n8 ) ) ;
 NAND2x1 ctmTdsLR_1_92453 ( .A ( tmp_net16975 ) , .B ( tmp_net16976 ) , 
     .Y ( tmp_net50411 ) ) ;
-MUX2x1 ctmTdsLR_2_81871 ( .A ( tmp_net46947 ) , .B ( ins1_ins11_ins5_z_78_ ) , 
+MUXI2x1 ctmTdsLR_2_81871 ( .A ( tmp_net46947 ) , .B ( ins1_ins11_ins5_z_78_ ) , 
     .S ( ins1_ins11_ins5_z1_79_ ) , .Y ( tmp_net20114 ) ) ;
 INVx2 HFSINV_492_18359 ( .A ( HFSNET_4459 ) , .Y ( HFSNET_4458 ) ) ;
 INVx1 HFSINV_540_18360 ( .A ( n1913 ) , .Y ( HFSNET_4459 ) ) ;
@@ -161642,7 +161642,7 @@ NOR2x2 ctmTdsLR_1_104319 ( .A ( tmp_net44193 ) , .B ( tmp_net18234 ) ,
     .Y ( tmp_net44194 ) ) ;
 BUFx1 copt_gre_h_inst_125623 ( .A ( y6_76_ ) , .Y ( copt_gre_net_63487 ) ) ;
 INVx1 ctmTdsLR_4_47032 ( .A ( HFSNET_3395 ) , .Y ( tmp_net25211 ) ) ;
-MUX2x1 ctmTdsLR_1_107583 ( .A ( y2_81_ ) , .B ( gre_d_BUF_1030_431 ) , 
+MUXI2x1 ctmTdsLR_1_107583 ( .A ( y2_81_ ) , .B ( gre_d_BUF_1030_431 ) , 
     .S ( HFSNET_4999 ) , .Y ( n1795 ) ) ;
 AOI21x1 ctmTdsLR_1_120770 ( .A ( copt_net_54700 ) , .B ( copt_net_54699 ) , 
     .C ( tmp_net60984 ) , .Y ( ins1_ins10_v6_66_ ) ) ;
@@ -162084,7 +162084,7 @@ BUFx3 ZBUF_1356_inst_43896 ( .A ( ins1_ins10_ins1_q1_n14 ) ,
     .Y ( ZBUF_1356_228 ) ) ;
 NAND2x1 ctmTdsLR_7_85561 ( .A ( tmp_net48804 ) , .B ( tmp_net48805 ) , 
     .Y ( ins1_ins11_n247 ) ) ;
-MUX2x1 ctmTdsLR_2_113713 ( .A ( y6_176_ ) , .B ( y2_176_ ) , 
+MUXI2x1 ctmTdsLR_2_113713 ( .A ( y6_176_ ) , .B ( y2_176_ ) , 
     .S ( copt_net_57822 ) , .Y ( copt_net_57823 ) ) ;
 INVx1 ctmTdsLR_2_23298 ( .A ( ins1_ins11_ins4_ins1_w649_1_ ) , 
     .Y ( tmp_net12160 ) ) ;
@@ -162168,7 +162168,7 @@ NOR3x1 ctmTdsLR_1_117438 ( .A ( tmp_net59462 ) , .B ( ZBUF_51_12 ) ,
     .C ( HFSNET_3822 ) , .Y ( tmp_net50911 ) ) ;
 NOR3x1 ctmTdsLR_1_82595 ( .A ( tmp_net33412 ) , .B ( tmp_net33410 ) , 
     .C ( tmp_net46984 ) , .Y ( ins1_ins10_v4_32_ ) ) ;
-MUX2x1 ctmTdsLR_1_82596 ( .A ( net_aps_225 ) , .B ( HFSNET_4220 ) , 
+MUXI2x1 ctmTdsLR_1_82596 ( .A ( net_aps_225 ) , .B ( HFSNET_4220 ) , 
     .S ( ins1_ins11_ins1_aa_33__aa_m1_n8 ) , .Y ( tmp_net47310 ) ) ;
 INVx1 ctmTdsLR_1_31899 ( .A ( ZBUF_300_25 ) , .Y ( ZBUF_86_60 ) ) ;
 AOI21x1 ctmTdsLR_3_100233 ( .A ( ZBUF_332_237 ) , .B ( ZBUF_296_246 ) , 
@@ -162363,7 +162363,7 @@ OR3x1 ins1_ins11_ins4_ins1_m330_U7 ( .A ( net_aps_6752 ) ,
     .Y ( ins1_ins11_ins4_ins1_m330_n2 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m330_U6 ( .A ( net_aps_6752 ) , 
     .B ( ZBUF_472_110 ) , .Y ( ins1_ins11_ins4_ins1_m330_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_109080 ( .A ( x6_171_ ) , .B ( x2_171_ ) , 
+MUXI2x1 ctmTdsLR_1_109080 ( .A ( x6_171_ ) , .B ( x2_171_ ) , 
     .S ( copt_net_55907 ) , .Y ( n2151 ) ) ;
 INVx2 HFSINV_2443_18657 ( .A ( ZINV_257_224 ) , .Y ( HFSNET_4756 ) ) ;
 NOR2x1 ctmTdsLR_4_100234 ( .A ( net_aps_1268 ) , .B ( ins1_ins10_v1_94_ ) , 
@@ -162536,7 +162536,7 @@ XNOR2x1 ins1_ins11_ins4_ins1_a346_U7 ( .A ( ins1_ins11_ins4_ins1_w343_0_ ) ,
 BUFx5 HFSBUF_3168_18696 ( .A ( ZINV_372_272 ) , .Y ( HFSNET_4795 ) ) ;
 AOI21x1 ctmTdsLR_2_27890 ( .A ( net_aps_4304 ) , .B ( ZINV_1320_229 ) , 
     .C ( HFSNET_4164 ) , .Y ( tmp_net15250 ) ) ;
-MUX2x1 ctmTdsLR_1_116481 ( .A ( tmp_net12470 ) , .B ( tmp_net12471 ) , 
+MUXI2x1 ctmTdsLR_1_116481 ( .A ( tmp_net12470 ) , .B ( tmp_net12471 ) , 
     .S ( ZINV_1061_292 ) , .Y ( ZBUF_41_13 ) ) ;
 OAI21x1 ctmTdsLR_2_81229 ( .A ( ins1_ins10_ins2_ins1_m62_n6 ) , 
     .B ( ZINV_1863_218 ) , .C ( HFSNET_5230 ) , .Y ( tmp_net46674 ) ) ;
@@ -162629,7 +162629,7 @@ INVx1 ctmTdsLR_1_27892 ( .A ( gre_d_BUF_36_394 ) , .Y ( tmp_net15251 ) ) ;
 INVx1 ctmTdsLR_4_110544 ( .A ( HFSNET_6084 ) , .Y ( copt_net_56559 ) ) ;
 AND2x1 ctmTdsLR_1_120703 ( .A ( tmp_net33733 ) , .B ( tmp_net33734 ) , 
     .Y ( tmp_net33113 ) ) ;
-MUX2x1 ctmTdsLR_1_116271 ( .A ( tmp_net58958 ) , .B ( tmp_net58959 ) , 
+MUXI2x1 ctmTdsLR_1_116271 ( .A ( tmp_net58958 ) , .B ( tmp_net58959 ) , 
     .S ( ins1_ins11_ins5_ins1_w419_0_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a424_n2 ) ) ;
 INVx3 ZINV_418_inst_45250 ( .A ( ZINV_517_228 ) , .Y ( ZINV_418_302 ) ) ;
@@ -163055,7 +163055,7 @@ AOI222x1 ins1_ins11_ins4_ins1_m392_U8 ( .A ( HFSNET_5191 ) ,
 OR3x1 ins1_ins11_ins4_ins1_m392_U7 ( .A ( net_aps_6747 ) , 
     .B ( HFSNET_5552 ) , .C ( ins1_ins11_ins4_z3_79_ ) , 
     .Y ( ins1_ins11_ins4_ins1_m392_n1 ) ) ;
-MUX2x1 ctmTdsLR_3_48216 ( .A ( tmp_net25713 ) , .B ( tmp_net25714 ) , 
+MUXI2x1 ctmTdsLR_3_48216 ( .A ( tmp_net25713 ) , .B ( tmp_net25714 ) , 
     .S ( ZINV_1061_292 ) , .Y ( tmp_net25715 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m392_U5 ( .A ( ins1_ins11_ins4_z3_79_ ) , 
     .B ( net_aps_6747 ) , .Y ( ins1_ins11_ins4_ins1_m392_n6 ) ) ;
@@ -163482,7 +163482,7 @@ NAND3x1 ctmTdsLR_1_119791 ( .A ( ins1_ins11_ins9_aa_48__aa_m1_n8 ) ,
 INVx1 ZINV_474_inst_44424 ( .A ( ZBUF_550_255 ) , .Y ( ZINV_474_255 ) ) ;
 NAND2x1 ctmTdsLR_4_84904 ( .A ( tmp_net48337 ) , .B ( tmp_net19093 ) , 
     .Y ( tmp_net48340 ) ) ;
-MUX2x1 ctmTdsLR_1_115045 ( .A ( ZBUF_316_551 ) , 
+MUXI2x1 ctmTdsLR_1_115045 ( .A ( ZBUF_316_551 ) , 
     .B ( ins1_ins10_ins2_z4_172_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n369 ) ) ;
 OAI21x1 ctmTdsLR_4_110550 ( .A ( ins1_ins11_ins3_ins1_f_label_120__m_n6 ) , 
@@ -163853,7 +163853,7 @@ NAND2x1 ins1_ins11_ins4_ins1_m468_U6 ( .A ( ins1_ins11_ins4_z3_97_ ) ,
 OAI21x1 ctmTdsLR_2_69439 ( .A ( ZBUF_507_15 ) , .B ( tmp_net39498 ) , 
     .C ( HFSNET_6619 ) , .Y ( tmp_net39499 ) ) ;
 BUFx2 HFSBUF_3146_19001 ( .A ( ZINV_162_62 ) , .Y ( HFSNET_5098 ) ) ;
-MUX2x1 ctmTdsLR_2_117447 ( .A ( net_aps_1275 ) , .B ( ZBUF_374_281 ) , 
+MUXI2x1 ctmTdsLR_2_117447 ( .A ( net_aps_1275 ) , .B ( ZBUF_374_281 ) , 
     .S ( ins1_ins10_ins3_a63_n8 ) , .Y ( tmp_net59463 ) ) ;
 INVx2 HFSINV_3051_19003 ( .A ( ZINV_162_62 ) , .Y ( HFSNET_5100 ) ) ;
 BUFx3 HFSBUF_15799_19004 ( .A ( ZINV_2487_249 ) , .Y ( HFSNET_5101 ) ) ;
@@ -163926,7 +163926,7 @@ NAND2x1 ins1_ins11_ins4_ins1_a476_U9 ( .A ( HFSNET_3266 ) ,
     .B ( ins1_ins11_ins4_ins1_a476_n3 ) , 
     .Y ( ins1_ins11_ins4_ins1_a476_n4 ) ) ;
 INVx5 HFSINV_10215_19020 ( .A ( HFSNET_5124 ) , .Y ( HFSNET_5117 ) ) ;
-MUX2x1 ctmTdsLR_1_119066 ( .A ( net_aps_379 ) , .B ( HFSNET_4544 ) , 
+MUXI2x1 ctmTdsLR_1_119066 ( .A ( net_aps_379 ) , .B ( HFSNET_4544 ) , 
     .S ( ins1_ins11_ins2_aa_52__aa_m1_n8 ) , .Y ( tmp_net60244 ) ) ;
 BUFx1 copt_gre_h_inst_125637 ( .A ( ins1_ins11_ins5_n1355 ) , 
     .Y ( copt_gre_net_63501 ) ) ;
@@ -164323,7 +164323,7 @@ INVx3 HFSINV_19690_19113 ( .A ( ZINV_696_257 ) , .Y ( HFSNET_5210 ) ) ;
 INVx1 ZINV_1038_inst_44608 ( .A ( ZINV_1147_262 ) , .Y ( ZINV_1038_262 ) ) ;
 INVx1 ZINV_41_inst_45253 ( .A ( ins1_ins11_ins4_ins1_a884_n9 ) , 
     .Y ( ZINV_41_302 ) ) ;
-MUX2x1 ctmTdsLR_1_107589 ( .A ( ZBUF_273_201 ) , 
+MUXI2x1 ctmTdsLR_1_107589 ( .A ( ZBUF_273_201 ) , 
     .B ( ins1_ins10_ins2_z4_178_ ) , .S ( ZINV_1547_246 ) , 
     .Y ( ins1_ins10_ins2_n375 ) ) ;
 NAND2x1 ctmTdsLR_1_28950 ( .A ( HFSNET_4537 ) , .B ( HFSNET_3811 ) , 
@@ -164879,7 +164879,7 @@ NOR2x1 ins1_ins11_ins4_ins1_a564_U1 ( .A ( ins1_ins11_ins4_ins1_w559_0_ ) ,
 BUFx1 copt_h_inst_122106 ( .A ( x7_131_ ) , .Y ( copt_net_61842 ) ) ;
 NOR2x2 ctmTdsLR_4_23400 ( .A ( tmp_net12230 ) , .B ( tmp_net12231 ) , 
     .Y ( ins1_ins11_ins5_ins1_w423_0_ ) ) ;
-MUX2x1 ctmTdsLR_5_86888 ( .A ( tmp_net49733 ) , .B ( tmp_net49734 ) , 
+MUXI2x1 ctmTdsLR_5_86888 ( .A ( tmp_net49733 ) , .B ( tmp_net49734 ) , 
     .S ( HFSNET_1918 ) , .Y ( tmp_net49735 ) ) ;
 OR2x1 ctmTdsLR_6_86889 ( .A ( net_aps_8948 ) , .B ( tmp_net49071 ) , 
     .Y ( tmp_net49736 ) ) ;
@@ -165030,7 +165030,7 @@ BUFx5 HFSBUF_16343_19288 ( .A ( ZBUF_78_10 ) , .Y ( HFSNET_5385 ) ) ;
 OAI22x1 ctmTdsLR_2_37748 ( .A ( net_aps_6445 ) , 
     .B ( ins1_ins11_ins6_a68_n8 ) , .C ( net_aps_9827 ) , 
     .D ( gre_d_BUF_417_386 ) , .Y ( tmp_net20883 ) ) ;
-MUX2x1 ctmTdsLR_1_37749 ( .A ( HFSNET_3893 ) , .B ( copt_net_62745 ) , 
+MUXI2x1 ctmTdsLR_1_37749 ( .A ( HFSNET_3893 ) , .B ( copt_net_62745 ) , 
     .S ( ins1_ins11_ins7_aa_1__aa_n8 ) , .Y ( tmp_net20885 ) ) ;
 AOI222x1 ins1_ins11_ins4_ins1_m580_U7 ( .A ( HFSNET_5199 ) , 
     .B ( ZBUF_115_41 ) , .C ( HFSNET_5199 ) , 
@@ -165265,10 +165265,10 @@ BUFx3 HFSBUF_8497_19343 ( .A ( HFSNET_5442 ) , .Y ( HFSNET_5440 ) ) ;
 BUFx1 HFSBUF_8263_19344 ( .A ( HFSNET_5442 ) , .Y ( HFSNET_5441 ) ) ;
 NOR2x2 ctmTdsLR_4_23422 ( .A ( tmp_net12247 ) , .B ( tmp_net12246 ) , 
     .Y ( ins1_ins11_ins5_ins1_w633_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_23423 ( .A ( HFSNET_2459 ) , 
+MUXI2x1 ctmTdsLR_1_23423 ( .A ( HFSNET_2459 ) , 
     .B ( ins1_ins11_ins5_ins1_w709_1_ ) , 
     .S ( ins1_ins11_ins5_ins1_a714_n8 ) , .Y ( tmp_net12248 ) ) ;
-MUX2x1 ctmTdsLR_2_35324 ( .A ( HFSNET_4067 ) , .B ( ropt_net_64315 ) , 
+MUXI2x1 ctmTdsLR_2_35324 ( .A ( HFSNET_4067 ) , .B ( ropt_net_64315 ) , 
     .S ( ins1_ins11_ins8_aa_80__aa_n8 ) , .Y ( tmp_net19334 ) ) ;
 BUFx3 ZBUF_390_inst_97267 ( .A ( ZBUF_765_68 ) , .Y ( ZBUF_390_68 ) ) ;
 INVx1 ctmTdsLR_1_52955 ( .A ( net_aps_24 ) , .Y ( tmp_net28714 ) ) ;
@@ -165571,7 +165571,7 @@ OAI31x1 ctmTdsLR_2_119804 ( .A ( ins1_ins11_ins5_z_134_ ) ,
     .B ( ins1_ins11_ins5_z1_134_ ) , .C ( tmp_net60592 ) , 
     .D ( ins1_ins11_ins5_ins2_aa_67__aa_n1 ) , .Y ( tmp_net60593 ) ) ;
 BUFx3 HFSBUF_22253_19421 ( .A ( ZBUF_109_88 ) , .Y ( HFSNET_5518 ) ) ;
-MUX2x1 ctmTdsLR_1_106624 ( .A ( y2_72_ ) , .B ( HFSNET_3814 ) , 
+MUXI2x1 ctmTdsLR_1_106624 ( .A ( y2_72_ ) , .B ( HFSNET_3814 ) , 
     .S ( ZBUF_658_23 ) , .Y ( HFSNET_4506 ) ) ;
 NAND2x1 ctmTdsLR_1_23726 ( .A ( tmp_net12413 ) , .B ( ZBUF_343_50 ) , 
     .Y ( ins1_ins11_ins8_aa_66__aa_n8 ) ) ;
@@ -165684,7 +165684,7 @@ OR2x1 ctmTdsLR_1_35329 ( .A ( net_aps_5714 ) , .B ( ins1_ins11_ins3_R_107_ ) ,
     .Y ( tmp_net19337 ) ) ;
 BUFx3 HFSBUF_7779_19448 ( .A ( HFSNET_5547 ) , .Y ( HFSNET_5545 ) ) ;
 BUFx2 HFSBUF_7504_19449 ( .A ( HFSNET_5547 ) , .Y ( HFSNET_5546 ) ) ;
-MUX2x1 ctmTdsLR_1_83190 ( .A ( ZBUF_32_265 ) , .B ( y6_173_ ) , 
+MUXI2x1 ctmTdsLR_1_83190 ( .A ( ZBUF_32_265 ) , .B ( y6_173_ ) , 
     .S ( ins1_ins11_ins8_aa_86__aa_n8 ) , .Y ( tmp_net47602 ) ) ;
 AND3x1 ctmTdsLR_1_116284 ( .A ( ins1_ins11_ins5_ins1_a364_n2 ) , 
     .B ( tmp_net58964 ) , .C ( ins1_ins11_ins5_ins1_a364_n11 ) , 
@@ -165716,7 +165716,7 @@ INVx1 ctmTdsLR_3_72798 ( .A ( ins1_ins11_ins8_aa_15__aa_n8 ) ,
 AOI21x1 ctmTdsLR_1_120773 ( .A ( tmp_net12813 ) , .B ( tmp_net12814 ) , 
     .C ( tmp_net60985 ) , .Y ( ins1_ins10_v6_158_ ) ) ;
 BUFx1 ZBUF_1436_inst_97314 ( .A ( ZBUF_1986_86 ) , .Y ( ZBUF_1436_86 ) ) ;
-MUX2x1 ctmTdsLR_1_104861 ( .A ( y2_73_ ) , .B ( y6_73_ ) , 
+MUXI2x1 ctmTdsLR_1_104861 ( .A ( y2_73_ ) , .B ( y6_73_ ) , 
     .S ( ZBUF_658_23 ) , .Y ( n1805 ) ) ;
 INVx1 ctmTdsLR_3_120327 ( .A ( HFSNET_6798 ) , .Y ( tmp_net60834 ) ) ;
 NAND2x1 ctmTdsLR_3_118605 ( .A ( HFSNET_4563 ) , .B ( net_aps_347 ) , 
@@ -165910,7 +165910,7 @@ NOR2x1 ins1_ins11_ins4_ins1_a664_U1 ( .A ( HFSNET_1826 ) ,
     .Y ( ins1_ins11_ins4_ins1_a664_n3 ) ) ;
 NOR2x2 ctmTdsLR_4_23439 ( .A ( tmp_net12258 ) , .B ( tmp_net12259 ) , 
     .Y ( ins1_ins11_ins5_ins1_w753_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_37753 ( .A ( HFSNET_3896 ) , .B ( x6_11_ ) , 
+MUXI2x1 ctmTdsLR_1_37753 ( .A ( HFSNET_3896 ) , .B ( x6_11_ ) , 
     .S ( ins1_ins11_ins7_aa_5__aa_n8 ) , .Y ( tmp_net20887 ) ) ;
 AND3x1 ins1_ins11_ins4_ins1_a666_U11 ( .A ( net_aps_7580 ) , 
     .B ( ins1_ins11_ins4_ins1_a666_n9 ) , 
@@ -166015,7 +166015,7 @@ AOI22x1 ctmTdsLR_2_93847 ( .A ( tmp_net24727 ) , .B ( tmp_net51267 ) ,
 INVx2 HFSINV_14554_19523 ( .A ( HFSNET_5622 ) , .Y ( HFSNET_5620 ) ) ;
 BUFx1 copt_h_inst_122115 ( .A ( ins1_ins10_ins1_d1_80_ ) , 
     .Y ( copt_net_61851 ) ) ;
-MUX2x1 ctmTdsLR_1_93687 ( .A ( y2_184_ ) , .B ( y6_184_ ) , 
+MUXI2x1 ctmTdsLR_1_93687 ( .A ( y2_184_ ) , .B ( y6_184_ ) , 
     .S ( ZBUF_573_229 ) , .Y ( ZBUF_26_236 ) ) ;
 NAND2x1 ctmTdsLR_3_31924 ( .A ( tmp_net15491 ) , .B ( tmp_net15492 ) , 
     .Y ( tmp_net17186 ) ) ;
@@ -166078,7 +166078,7 @@ AOI222x1 ins1_ins11_ins4_ins1_m682_U10 ( .A ( ZINV_37_228 ) ,
 OR3x1 ins1_ins11_ins4_ins1_m682_U9 ( .A ( net_aps_6716 ) , 
     .B ( ZINV_469_88 ) , .C ( ins1_ins11_ins4_z3_141_ ) , 
     .Y ( ins1_ins11_ins4_ins1_m682_n5 ) ) ;
-MUX2x1 ctmTdsLR_1_83192 ( .A ( net_aps_273 ) , .B ( HFSNET_4254 ) , 
+MUXI2x1 ctmTdsLR_1_83192 ( .A ( net_aps_273 ) , .B ( HFSNET_4254 ) , 
     .S ( ins1_ins11_ins1_aa_9__aa_m1_n8 ) , .Y ( tmp_net47604 ) ) ;
 NOR3x1 ctmTdsLR_1_106380 ( .A ( copt_net_55135 ) , .B ( copt_net_55136 ) , 
     .C ( tmp_net38749 ) , .Y ( ins1_ins11_v2_106_ ) ) ;
@@ -166797,7 +166797,7 @@ NAND2x1 ins1_ins11_ins4_ins1_m748_U5 ( .A ( ZBUF_521_109 ) ,
 AOI22x1 ctmTdsLR_3_70508 ( .A ( tmp_net40131 ) , .B ( HFSNET_5753 ) , 
     .C ( ins1_ins10_ins1_ins7_label_82__m_n2 ) , .D ( HFSNET_5755 ) , 
     .Y ( ins1_ins10_ins1_U2_82_ ) ) ;
-MUX2x1 ctmTdsLR_1_23747 ( .A ( tmp_net12426 ) , .B ( tmp_net12427 ) , 
+MUXI2x1 ctmTdsLR_1_23747 ( .A ( tmp_net12426 ) , .B ( tmp_net12427 ) , 
     .S ( ZBUF_390_68 ) , .Y ( HFSNET_4470 ) ) ;
 INVx2 HFSINV_7162_19713 ( .A ( HFSNET_5811 ) , .Y ( HFSNET_5810 ) ) ;
 INVx1 HFSINV_7516_19714 ( .A ( ZINV_439_221 ) , .Y ( HFSNET_5811 ) ) ;
@@ -167013,7 +167013,7 @@ XNOR2x1 ctmTdsLR_4_48038 ( .A ( ZBUF_25_231 ) , .B ( ropt_net_64300 ) ,
 AOI21x1 ctmTdsLR_1_106383 ( .A ( ZBUF_1009_40 ) , 
     .B ( ins1_ins11_ins3_V1_143_ ) , .C ( copt_net_55139 ) , 
     .Y ( ins1_ins11_ins3_n887 ) ) ;
-MUX2x1 ctmTdsLR_1_109099 ( .A ( copt_net_55913 ) , .B ( copt_net_55914 ) , 
+MUXI2x1 ctmTdsLR_1_109099 ( .A ( copt_net_55913 ) , .B ( copt_net_55914 ) , 
     .S ( ins1_ins10_ins2_ins1_w943_0_ ) , .Y ( tmp_net39366 ) ) ;
 INVx2 HFSINV_4489_19756 ( .A ( HFSNET_5854 ) , .Y ( HFSNET_5852 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins1_a766_U1 ( .A ( ins1_ins11_ins4_ins1_w763_0_ ) , 
@@ -167127,7 +167127,7 @@ NOR2x1 ins1_ins11_ins4_ins1_a776_U1 ( .A ( ins1_ins11_ins4_ins1_w773_0_ ) ,
     .Y ( ins1_ins11_ins4_ins1_a776_n3 ) ) ;
 OAI21x1 ctmTdsLR_1_82633 ( .A ( HFSNET_4651 ) , .B ( net_aps_381 ) , 
     .C ( HFSNET_4073 ) , .Y ( tmp_net47330 ) ) ;
-MUX2x1 ctmTdsLR_1_104864 ( .A ( net_aps_1236 ) , .B ( ZBUF_259_278 ) , 
+MUXI2x1 ctmTdsLR_1_104864 ( .A ( net_aps_1236 ) , .B ( ZBUF_259_278 ) , 
     .S ( ins1_ins10_ins3_a2_n8 ) , .Y ( tmp_net12078 ) ) ;
 BUFx1 gre_d_BUF_95_inst_125146 ( .A ( ins1_ins11_v6_10_ ) , 
     .Y ( gre_d_BUF_95_541 ) ) ;
@@ -167452,7 +167452,7 @@ NOR2x1 ins1_ins11_ins4_ins1_a806_U1 ( .A ( ins1_ins11_ins4_ins1_w803_0_ ) ,
     .Y ( ins1_ins11_ins4_ins1_a806_n3 ) ) ;
 NAND3x2 ctmTdsLR_1_103342 ( .A ( ins1_ins11_ins6_a1_n4 ) , 
     .B ( gre_BUF_81_365 ) , .C ( ZINV_4_95 ) , .Y ( net_aps_9800 ) ) ;
-MUX2x1 ctmTdsLR_1_103343 ( .A ( tmp_net20172 ) , .B ( tmp_net20173 ) , 
+MUXI2x1 ctmTdsLR_1_103343 ( .A ( tmp_net20172 ) , .B ( tmp_net20173 ) , 
     .S ( HFSNET_5006 ) , .Y ( HFSNET_4419 ) ) ;
 OAI21x1 ctmTdsLR_2_71227 ( .A ( net_aps_388 ) , .B ( net_aps_387 ) , 
     .C ( HFSNET_4530 ) , .Y ( tmp_net40555 ) ) ;
@@ -167517,7 +167517,7 @@ NAND2x1 ins1_ins11_ins4_ins1_a814_U11 ( .A ( ins1_ins11_ins4_ins1_w807_1_ ) ,
 AND4x1 ctmTdsLR_3_115058 ( .A ( ins1_ins11_ins2_aa_6__aa_m1_n4 ) , 
     .B ( ins1_ins11_ins2_aa_6__aa_m1_n8 ) , .C ( tmp_net35801 ) , 
     .D ( net_aps_5038 ) , .Y ( copt_net_58482 ) ) ;
-MUX2x1 ctmTdsLR_2_94555 ( .A ( y6_193_ ) , .B ( y2_193_ ) , 
+MUXI2x1 ctmTdsLR_2_94555 ( .A ( y6_193_ ) , .B ( y2_193_ ) , 
     .S ( ZBUF_64_208 ) , .Y ( tmp_net51789 ) ) ;
 INVx2 HFSINV_24040_19868 ( .A ( ropt_net_64999 ) , .Y ( HFSNET_5963 ) ) ;
 AOI22x1 ctmTdsLR_1_94556 ( .A ( ins1_ins11_ins3_ins1_f_label_60__m_n6 ) , 
@@ -167830,7 +167830,7 @@ OAI22x1 ctmTdsLR_2_83204 ( .A ( ins1_ins11_ins8_aa_34__aa_n8 ) ,
     .Y ( tmp_net47611 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m842_U5 ( .A ( ins1_ins11_ins4_z3_173_ ) , 
     .B ( net_aps_6700 ) , .Y ( ins1_ins11_ins4_ins1_m842_n6 ) ) ;
-MUX2x1 ctmTdsLR_3_23455 ( .A ( net_aps_6455 ) , .B ( ins1_ins11_v4_157_ ) , 
+MUXI2x1 ctmTdsLR_3_23455 ( .A ( net_aps_6455 ) , .B ( ins1_ins11_v4_157_ ) , 
     .S ( ins1_ins11_ins6_a5_n8 ) , .Y ( tmp_net12271 ) ) ;
 INVx3 HFSINV_14740_19940 ( .A ( ZBUF_50_119 ) , .Y ( HFSNET_6035 ) ) ;
 INVx3 HFSINV_15855_19941 ( .A ( gre_d_BUF_83_438 ) , .Y ( HFSNET_6036 ) ) ;
@@ -167898,7 +167898,7 @@ OR3x1 ins1_ins11_ins4_ins1_m848_U7 ( .A ( net_aps_6700 ) ,
     .Y ( ins1_ins11_ins4_ins1_m848_n2 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m848_U6 ( .A ( ins1_ins11_ins4_z3_173_ ) , 
     .B ( net_aps_6700 ) , .Y ( ins1_ins11_ins4_ins1_m848_n6 ) ) ;
-MUX2x1 ctmTdsLR_1_107372 ( .A ( y6_44_ ) , .B ( y2_44_ ) , 
+MUXI2x1 ctmTdsLR_1_107372 ( .A ( y6_44_ ) , .B ( y2_44_ ) , 
     .S ( copt_net_55340 ) , .Y ( n1945 ) ) ;
 NAND2x1 ctmTdsLR_3_109108 ( .A ( net_aps_1181 ) , .B ( net_aps_1329 ) , 
     .Y ( copt_net_55917 ) ) ;
@@ -168040,9 +168040,9 @@ NAND2x1 ctmTdsLR_1_92569 ( .A ( tmp_net14376 ) , .B ( tmp_net14377 ) ,
 INVx1 ctmTdsLR_2_118621 ( .A ( net_aps_9588 ) , .Y ( tmp_net60030 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins1_m862_U6 ( .A ( ZBUF_360_134 ) , 
     .B ( net_aps_6699 ) , .Y ( ins1_ins11_ins4_ins1_m862_n6 ) ) ;
-MUX2x1 ctmTdsLR_2_116293 ( .A ( HFSNET_2262 ) , .B ( tmp_net58967 ) , 
+MUXI2x1 ctmTdsLR_2_116293 ( .A ( HFSNET_2262 ) , .B ( tmp_net58967 ) , 
     .S ( HFSNET_3612 ) , .Y ( tmp_net58968 ) ) ;
-MUX2x1 ctmTdsLR_2_113728 ( .A ( copt_net_55247 ) , .B ( copt_net_55248 ) , 
+MUXI2x1 ctmTdsLR_2_113728 ( .A ( copt_net_55247 ) , .B ( copt_net_55248 ) , 
     .S ( ZINV_4215_292 ) , .Y ( copt_net_57831 ) ) ;
 INVx1 ctmTdsLR_1_111001 ( .A ( ins1_ins10_ins1_ins1_t_176_ ) , 
     .Y ( HFSNET_2569 ) ) ;
@@ -169006,7 +169006,7 @@ NAND2x1 ins1_ins11_ins4_ins1_m952_U6 ( .A ( gre_INV_1312_512 ) ,
     .B ( gre_d_BUF_68_534 ) , .Y ( ins1_ins11_ins4_ins1_m952_n6 ) ) ;
 INVx4 HFSINV_307_20221 ( .A ( ZBUF_449_214 ) , .Y ( HFSNET_6316 ) ) ;
 INVx5 HFSINV_891_20222 ( .A ( ZBUF_449_214 ) , .Y ( HFSNET_6317 ) ) ;
-MUX2x1 ctmTdsLR_1_116306 ( .A ( HFSNET_3194 ) , .B ( tmp_net20184 ) , 
+MUXI2x1 ctmTdsLR_1_116306 ( .A ( HFSNET_3194 ) , .B ( tmp_net20184 ) , 
     .S ( ins1_ins11_ins4_ins1_w17_1_ ) , .Y ( tmp_net11304 ) ) ;
 BUFx3 HFSBUF_2553_20224 ( .A ( ZINV_192_214 ) , .Y ( HFSNET_6319 ) ) ;
 BUFx5 HFSBUF_2808_20225 ( .A ( ZBUF_204_81 ) , .Y ( HFSNET_6320 ) ) ;
@@ -169142,7 +169142,7 @@ NOR2x1 ctmTdsLR_1_117965 ( .A ( tmp_net59702 ) , .B ( tmp_net59703 ) ,
     .Y ( ins1_ins11_v1_94_ ) ) ;
 INVx1 ZINV_30_inst_44800 ( .A ( ins1_ins11_ins5_ins1_w627_0_ ) , 
     .Y ( ZINV_30_267 ) ) ;
-MUX2x1 ctmTdsLR_2_117966 ( .A ( net_aps_196 ) , .B ( HFSNET_4193 ) , 
+MUXI2x1 ctmTdsLR_2_117966 ( .A ( net_aps_196 ) , .B ( HFSNET_4193 ) , 
     .S ( ins1_ins11_ins1_aa_47__aa_m1_n8 ) , .Y ( tmp_net59702 ) ) ;
 OAI22x1 ctmTdsLR_1_48223 ( .A ( ins1_ins11_ins9_aa_89__aa_m1_n8 ) , 
     .B ( net_aps_8119 ) , .C ( copt_net_62979 ) , .D ( net_aps_10328 ) , 
@@ -169294,7 +169294,7 @@ OAI222x1 ctmTdsLR_2_80334 ( .A ( net_aps_6503 ) , .B ( net_aps_6495 ) ,
 INVx1 HFSINV_12714_20283 ( .A ( HFSNET_6380 ) , .Y ( ZBUF_429_10 ) ) ;
 AOI22x1 ctmTdsLR_1_93259 ( .A ( ropt_net_65281 ) , .B ( HFSNET_6910 ) , 
     .C ( HFSNET_6740 ) , .D ( ins1_ins10_ins1_R_70_ ) , .Y ( tmp_net50862 ) ) ;
-MUX2x1 ctmTdsLR_2_83829 ( .A ( HFSNET_4381 ) , .B ( y6_19_ ) , 
+MUXI2x1 ctmTdsLR_2_83829 ( .A ( HFSNET_4381 ) , .B ( y6_19_ ) , 
     .S ( ins1_ins11_ins8_aa_9__aa_n8 ) , .Y ( tmp_net47911 ) ) ;
 INVx1 HFSINV_13265_20285 ( .A ( ZBUF_124_18 ) , .Y ( HFSNET_6380 ) ) ;
 AOI21x1 ctmTdsLR_3_117970 ( .A ( ins1_ins10_ins4_aa_86__aa_n8 ) , 
@@ -169309,7 +169309,7 @@ INVx1 ctmTdsLR_2_117972 ( .A ( net_aps_188 ) , .Y ( tmp_net59706 ) ) ;
 NOR2x1 ctmTdsLR_3_65649 ( .A ( tmp_net31612 ) , .B ( ins1_ins9_n346 ) , 
     .Y ( tmp_net37002 ) ) ;
 INVx2 ZINV_74_inst_97365 ( .A ( tmp_net35203 ) , .Y ( ZINV_74_104 ) ) ;
-MUX2x1 ctmTdsLR_1_83831 ( .A ( HFSNET_3946 ) , .B ( ZBUF_164_180 ) , 
+MUXI2x1 ctmTdsLR_1_83831 ( .A ( HFSNET_3946 ) , .B ( ZBUF_164_180 ) , 
     .S ( ins1_ins11_ins7_aa_21__aa_n8 ) , .Y ( tmp_net47912 ) ) ;
 INVx1 ctmTdsLR_2_120348 ( .A ( ins1_ins11_ins4_z1_160_ ) , 
     .Y ( tmp_net60842 ) ) ;
@@ -169396,7 +169396,7 @@ OAI21x1 ctmTdsLR_2_26026 ( .A ( ZINV_555_302 ) , .B ( tmp_net13979 ) ,
     .C ( ZBUF_3139_218 ) , .Y ( tmp_net13980 ) ) ;
 OAI21x1 ctmTdsLR_3_26027 ( .A ( ins1_ins11_ins4_ins1_m240_n6 ) , 
     .B ( HFSNET_5249 ) , .C ( ZINV_2932_218 ) , .Y ( tmp_net13981 ) ) ;
-MUX2x1 ctmTdsLR_1_76948 ( .A ( net_aps_42 ) , .B ( HFSNET_4540 ) , 
+MUXI2x1 ctmTdsLR_1_76948 ( .A ( net_aps_42 ) , .B ( HFSNET_4540 ) , 
     .S ( ins1_ins11_ins2_aa_27__aa_m1_n8 ) , .Y ( tmp_net44356 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins2_aa_4__aa_U9 ( 
     .A ( ins1_ins11_ins4_ins2_aa_4__aa_n3 ) , .B ( net_aps_6676 ) , 
@@ -169583,7 +169583,7 @@ BUFx1 copt_gre_h_inst_125679 ( .A ( copt_gre_net_63545 ) ,
 BUFx3 ZBUF_459_inst_97395 ( .A ( ZBUF_869_1 ) , .Y ( ZBUF_459_118 ) ) ;
 BUFx1 ZBUF_5_inst_97396 ( .A ( ZINV_2362_290 ) , .Y ( ZBUF_5_118 ) ) ;
 INVx1 HFSINV_39165_20351 ( .A ( HFSNET_6447 ) , .Y ( HFSNET_6445 ) ) ;
-MUX2x1 ctmTdsLR_1_23766 ( .A ( tmp_net12438 ) , .B ( tmp_net12439 ) , 
+MUXI2x1 ctmTdsLR_1_23766 ( .A ( tmp_net12438 ) , .B ( tmp_net12439 ) , 
     .S ( ZINV_1361_280 ) , .Y ( HFSNET_4102 ) ) ;
 INVx1 HFSINV_39562_20352 ( .A ( HFSNET_6447 ) , .Y ( HFSNET_6446 ) ) ;
 INVx1 HFSINV_39686_20353 ( .A ( HFSNET_6448 ) , .Y ( HFSNET_6447 ) ) ;
@@ -169799,7 +169799,7 @@ OR2x1 ctmTdsLR_1_63195 ( .A ( net_aps_5750 ) , .B ( ins1_ins11_ins3_R_179_ ) ,
     .Y ( tmp_net35408 ) ) ;
 INVx1 ctmTdsLR_5_109125 ( .A ( ins1_ins10_ins5_aa_60__aa_n2 ) , 
     .Y ( copt_net_55926 ) ) ;
-MUX2x1 ctmTdsLR_2_103361 ( .A ( ZBUF_42_10 ) , .B ( y6_141_ ) , 
+MUXI2x1 ctmTdsLR_2_103361 ( .A ( ZBUF_42_10 ) , .B ( y6_141_ ) , 
     .S ( ins1_ins11_ins8_aa_70__aa_n8 ) , .Y ( copt_net_54246 ) ) ;
 INVx4 HFSINV_20117_20407 ( .A ( HFSNET_6505 ) , .Y ( HFSNET_6501 ) ) ;
 INVx1 ctmTdsLR_3_117463 ( .A ( ins1_ins11_ins1_aa_61__aa_m1_n8 ) , 
@@ -169829,7 +169829,7 @@ AOI22x1 ctmTdsLR_2_80735 ( .A ( HFSNET_5348 ) ,
     .D ( tmp_net46452 ) , .Y ( ins1_ins10_ins2_ins1_w971_0_ ) ) ;
 BUFx3 HFSBUF_24907_20414 ( .A ( HFSNET_6510 ) , .Y ( HFSNET_6508 ) ) ;
 BUFx5 HFSBUF_26111_20415 ( .A ( HFSNET_6510 ) , .Y ( HFSNET_6509 ) ) ;
-MUX2x1 ctmTdsLR_1_105349 ( .A ( tmp_net14631 ) , .B ( copt_net_54837 ) , 
+MUXI2x1 ctmTdsLR_1_105349 ( .A ( tmp_net14631 ) , .B ( copt_net_54837 ) , 
     .S ( ZBUF_765_68 ) , .Y ( tmp_net14633 ) ) ;
 AOI31x1 ctmTdsLR_1_119833 ( .A ( ZINV_2631_603 ) , .B ( gre_d_BUF_941_427 ) , 
     .C ( copt_gre_net_63659 ) , .D ( tmp_net60610 ) , .Y ( ins1_n1634 ) ) ;
@@ -170088,7 +170088,7 @@ AOI22x1 ins1_ins11_ins4_ins2_aa_36__aa_U6 ( .A ( ins1_ins11_ins4_z_72_ ) ,
 BUFx1 ZBUF_108_inst_97412 ( .A ( ZBUF_441_137 ) , .Y ( ZBUF_108_137 ) ) ;
 NAND2x1 ctmTdsLR_3_81911 ( .A ( tmp_net46965 ) , .B ( tmp_net41595 ) , 
     .Y ( tmp_net16193 ) ) ;
-MUX2x1 ctmTdsLR_1_23778 ( .A ( tmp_net12446 ) , .B ( tmp_net12447 ) , 
+MUXI2x1 ctmTdsLR_1_23778 ( .A ( tmp_net12446 ) , .B ( tmp_net12447 ) , 
     .S ( ZBUF_583_229 ) , .Y ( HFSNET_4228 ) ) ;
 INVx1 ctmTdsLR_2_23779 ( .A ( x2_58_ ) , .Y ( tmp_net12446 ) ) ;
 NOR2x1 ctmTdsLR_1_117465 ( .A ( tmp_net59472 ) , 
@@ -170116,7 +170116,7 @@ INVx3 HFSINV_14238_20472 ( .A ( HFSNET_6567 ) , .Y ( HFSNET_6566 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins2_aa_37__aa_U1 ( .A ( ins1_ins11_ins4_z_74_ ) , 
     .B ( ins1_ins11_ins4_z1_75_ ) , .Y ( ins1_ins11_ins4_ins2_aa_37__aa_n8 ) ) ;
 INVx1 ctmTdsLR_3_23780 ( .A ( gre_d_BUF_823_497 ) , .Y ( tmp_net12447 ) ) ;
-MUX2x1 ctmTdsLR_1_23781 ( .A ( tmp_net12448 ) , .B ( tmp_net12449 ) , 
+MUXI2x1 ctmTdsLR_1_23781 ( .A ( tmp_net12448 ) , .B ( tmp_net12449 ) , 
     .S ( ZINV_1361_280 ) , .Y ( HFSNET_4106 ) ) ;
 OAI21x1 ctmTdsLR_3_27980 ( .A ( tmp_net15310 ) , 
     .B ( ins1_ins11_ins4_z1_152_ ) , .C ( tmp_net15311 ) , 
@@ -170162,9 +170162,9 @@ INVx1 ctmTdsLR_5_69442 ( .A ( tmp_net39501 ) ,
 BUFx3 HFSBUF_16227_20482 ( .A ( ZINV_790_63 ) , .Y ( HFSNET_6576 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins2_aa_39__aa_U1 ( .A ( ins1_ins11_ins4_z_78_ ) , 
     .B ( ins1_ins11_ins4_z1_79_ ) , .Y ( ins1_ins11_ins4_ins2_aa_39__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_105855 ( .A ( net_aps_1202 ) , .B ( ins1_ins10_v1_177_ ) , 
+MUXI2x1 ctmTdsLR_1_105855 ( .A ( net_aps_1202 ) , .B ( ins1_ins10_v1_177_ ) , 
     .S ( ins1_ins10_ins3_a11_n8 ) , .Y ( tmp_net12103 ) ) ;
-MUX2x1 ctmTdsLR_1_23784 ( .A ( tmp_net12450 ) , .B ( tmp_net12451 ) , 
+MUXI2x1 ctmTdsLR_1_23784 ( .A ( tmp_net12450 ) , .B ( tmp_net12451 ) , 
     .S ( ZBUF_978_280 ) , .Y ( HFSNET_4231 ) ) ;
 AOI21x1 ctmTdsLR_1_118635 ( .A ( net_aps_325 ) , 
     .B ( ins1_ins11_ins8_aa_79__aa_n3 ) , .C ( tmp_net60038 ) , 
@@ -170237,7 +170237,7 @@ OAI31x1 ctmTdsLR_2_79737 ( .A ( tmp_net22105 ) , .B ( tmp_net46041 ) ,
     .C ( tmp_net22106 ) , .D ( tmp_net34685 ) , .Y ( tmp_net34686 ) ) ;
 NOR3x1 ctmTdsLR_1_116313 ( .A ( tmp_net58974 ) , .B ( HFSNET_2257 ) , 
     .C ( ins1_ins11_ins4_ins1_w307_0_ ) , .Y ( tmp_net18609 ) ) ;
-MUX2x1 ctmTdsLR_1_32921 ( .A ( net_aps_6666 ) , .B ( tmp_net17777 ) , 
+MUXI2x1 ctmTdsLR_1_32921 ( .A ( net_aps_6666 ) , .B ( tmp_net17777 ) , 
     .S ( ins1_ins11_ins4_z1_29_ ) , .Y ( tmp_net15291 ) ) ;
 XNOR2x1 ins1_ins11_ins4_ins2_aa_43__aa_U4 ( .A ( ins1_ins11_ins4_z1_86_ ) , 
     .B ( ins1_ins11_ins4_z_86_ ) , .Y ( ins1_ins11_ins4_ins2_aa_43__aa_n2 ) ) ;
@@ -170619,7 +170619,7 @@ OR2x1 ctmTdsLR_2_48880 ( .A ( tmp_net26132 ) , .B ( HFSNET_1892 ) ,
     .Y ( tmp_net26133 ) ) ;
 AND2x1 ctmTdsLR_1_119116 ( .A ( HFSNET_4014 ) , .B ( ZBUF_147_232 ) , 
     .Y ( copt_net_58691 ) ) ;
-MUX2x1 ctmTdsLR_1_112649 ( .A ( ins1_ins10_ins1_U2_115_ ) , 
+MUXI2x1 ctmTdsLR_1_112649 ( .A ( ins1_ins10_ins1_U2_115_ ) , 
     .B ( ZBUF_362_228 ) , .S ( gre_d_BUF_129_471 ) , 
     .Y ( ins1_ins10_ins1_n482 ) ) ;
 OAI31x1 ctmTdsLR_1_116315 ( .A ( ins1_ins11_ins5_ins1_w517_1_ ) , 
@@ -170715,7 +170715,7 @@ NOR2x1 ctmTdsLR_2_103368 ( .A ( copt_net_54248 ) , .B ( copt_net_54250 ) ,
     .Y ( copt_net_54251 ) ) ;
 OAI22x1 ctmTdsLR_1_118638 ( .A ( tmp_net60039 ) , .B ( gre_BUF_378_373 ) , 
     .C ( ZINV_1496_229 ) , .D ( net_aps_333 ) , .Y ( copt_net_54963 ) ) ;
-MUX2x1 ctmTdsLR_3_37788 ( .A ( ZBUF_330_37 ) , .B ( x6_91_ ) , 
+MUXI2x1 ctmTdsLR_3_37788 ( .A ( ZBUF_330_37 ) , .B ( x6_91_ ) , 
     .S ( ins1_ins11_ins7_aa_45__aa_n8 ) , .Y ( tmp_net20917 ) ) ;
 NAND2x1 ins1_ins11_ins4_ins2_aa_64__aa_U10 ( 
     .A ( ins1_ins11_ins4_ins2_aa_64__aa_n3 ) , .B ( net_aps_6616 ) , 
@@ -171005,7 +171005,7 @@ BUFx1 copt_h_inst_122177 ( .A ( ins1_ins11_ins4_n1285 ) ,
 XNOR2x1 ins1_ins11_ins4_ins2_aa_76__aa_U4 ( .A ( ins1_ins11_ins4_z1_152_ ) , 
     .B ( ins1_ins11_ins4_z_152_ ) , .Y ( ins1_ins11_ins4_ins2_aa_76__aa_n2 ) ) ;
 INVx2 ZINV_346_inst_97464 ( .A ( tmp_net26706 ) , .Y ( ZINV_346_174 ) ) ;
-MUX2x1 ctmTdsLR_1_23799 ( .A ( tmp_net12460 ) , .B ( tmp_net12461 ) , 
+MUXI2x1 ctmTdsLR_1_23799 ( .A ( tmp_net12460 ) , .B ( tmp_net12461 ) , 
     .S ( HFSNET_5032 ) , .Y ( HFSNET_4252 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins2_aa_76__aa_U1 ( .A ( ins1_ins11_ins4_z_152_ ) , 
     .B ( ins1_ins11_ins4_z1_153_ ) , 
@@ -171358,7 +171358,7 @@ BUFx3 HFSBUF_1222_20735 ( .A ( gre_BUF_154_366 ) , .Y ( HFSNET_6829 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins2_aa_91__aa_U1 ( .A ( ins1_ins11_ins4_z_182_ ) , 
     .B ( ins1_ins11_ins4_z1_183_ ) , 
     .Y ( ins1_ins11_ins4_ins2_aa_91__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_85747 ( .A ( HFSNET_3208 ) , .B ( tmp_net12654 ) , 
+MUXI2x1 ctmTdsLR_1_85747 ( .A ( HFSNET_3208 ) , .B ( tmp_net12654 ) , 
     .S ( ins1_ins11_ins4_ins1_w223_1_ ) , .Y ( tmp_net11331 ) ) ;
 NOR2x1 ctmTdsLR_2_36176 ( .A ( ins1_ins10_ins1_ins2_label_142__s1_m1_n8 ) , 
     .B ( net_aps_1617 ) , .Y ( tmp_net19905 ) ) ;
@@ -171470,7 +171470,7 @@ BUFx3 HFSBUF_38239_20757 ( .A ( HFSNET_6854 ) , .Y ( HFSNET_6851 ) ) ;
 XNOR2x1 ins1_ins11_ins4_ins2_aa_96__aa_U4 ( .A ( ins1_ins11_ins4_z1_192_ ) , 
     .B ( ZBUF_91_4 ) , .Y ( ins1_ins11_ins4_ins2_aa_96__aa_n2 ) ) ;
 INVx2 HFSINV_38304_20758 ( .A ( ropt_net_65203 ) , .Y ( HFSNET_6852 ) ) ;
-MUX2x1 ctmTdsLR_2_110583 ( .A ( ins1_ins11_ins5_z3_72_ ) , 
+MUXI2x1 ctmTdsLR_2_110583 ( .A ( ins1_ins11_ins5_z3_72_ ) , 
     .B ( ins1_ins11_v6_22_ ) , .S ( ZBUF_32_47 ) , 
     .Y ( ins1_ins11_ins5_n1165 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins2_aa_96__aa_U1 ( .A ( ZBUF_91_4 ) , 
@@ -171535,1728 +171535,1728 @@ INVx1 HFSINV_49337_20771 ( .A ( HFSNET_6885 ) , .Y ( HFSNET_6865 ) ) ;
 NAND2x1 ctmTdsLR_1_81267 ( .A ( net_aps_2597 ) , .B ( ZBUF_167_47 ) , 
     .Y ( tmp_net46686 ) ) ;
 INVx3 HFSINV_45951_20772 ( .A ( gre_d_BUF_559_446 ) , .Y ( HFSNET_6866 ) ) ;
-MUX2x1 ctmTdsLR_1_106879 ( .A ( ins1_ins10_v2_132_ ) , 
+MUXI2x1 ctmTdsLR_1_106879 ( .A ( ins1_ins10_v2_132_ ) , 
     .B ( ins1_ins10_ins2_z_132_ ) , .S ( gre_d_BUF_265_547 ) , 
     .Y ( ins1_ins10_ins2_n64 ) ) ;
 NOR2x1 ctmTdsLR_1_119123 ( .A ( tmp_net30209 ) , .B ( tmp_net60271 ) , 
     .Y ( tmp_net30211 ) ) ;
 NOR2x1 ins1_ins11_ins4_ins3_a2_U1 ( .A ( ins1_ins11_ins4_x_22_ ) , 
     .B ( ins1_ins11_ins4_x_23_ ) , .Y ( ins1_ins11_ins4_ins3_a2_n3 ) ) ;
-MUX2x1 ins1_ins11_ins5_U860 ( .A ( ins1_ins11_v5_193_ ) , 
+MUXI2x1 ins1_ins11_ins5_U860 ( .A ( ins1_ins11_v5_193_ ) , 
     .B ( copt_net_62477 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1668 ) ) ;
-MUX2x1 ins1_ins11_ins5_U859 ( .A ( ins1_ins11_v5_192_ ) , 
+MUXI2x1 ins1_ins11_ins5_U859 ( .A ( ins1_ins11_v5_192_ ) , 
     .B ( ins1_ins11_ins5_z_192_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1667 ) ) ;
-MUX2x1 ins1_ins11_ins5_U858 ( .A ( ins1_ins11_v5_191_ ) , 
+MUXI2x1 ins1_ins11_ins5_U858 ( .A ( ins1_ins11_v5_191_ ) , 
     .B ( ins1_ins11_ins5_z_191_ ) , .S ( ZBUF_24_224 ) , 
     .Y ( ins1_ins11_ins5_n1666 ) ) ;
-MUX2x1 ins1_ins11_ins5_U857 ( .A ( ins1_ins11_v5_190_ ) , 
+MUXI2x1 ins1_ins11_ins5_U857 ( .A ( ins1_ins11_v5_190_ ) , 
     .B ( ins1_ins11_ins5_z_190_ ) , .S ( ZBUF_24_224 ) , 
     .Y ( ins1_ins11_ins5_n1665 ) ) ;
-MUX2x1 ins1_ins11_ins5_U856 ( .A ( ins1_ins11_v5_189_ ) , 
+MUXI2x1 ins1_ins11_ins5_U856 ( .A ( ins1_ins11_v5_189_ ) , 
     .B ( copt_gre_net_63520 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1664 ) ) ;
-MUX2x1 ins1_ins11_ins5_U855 ( .A ( ins1_ins11_v5_188_ ) , 
+MUXI2x1 ins1_ins11_ins5_U855 ( .A ( ins1_ins11_v5_188_ ) , 
     .B ( ins1_ins11_ins5_z_188_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1663 ) ) ;
-MUX2x1 ins1_ins11_ins5_U854 ( .A ( ins1_ins11_v5_187_ ) , 
+MUXI2x1 ins1_ins11_ins5_U854 ( .A ( ins1_ins11_v5_187_ ) , 
     .B ( ins1_ins11_ins5_z_187_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1662 ) ) ;
-MUX2x1 ins1_ins11_ins5_U853 ( .A ( ins1_ins11_v5_186_ ) , 
+MUXI2x1 ins1_ins11_ins5_U853 ( .A ( ins1_ins11_v5_186_ ) , 
     .B ( ins1_ins11_ins5_z_186_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1661 ) ) ;
-MUX2x1 ins1_ins11_ins5_U852 ( .A ( ins1_ins11_v5_185_ ) , 
+MUXI2x1 ins1_ins11_ins5_U852 ( .A ( ins1_ins11_v5_185_ ) , 
     .B ( ins1_ins11_ins5_z_185_ ) , .S ( copt_net_61261 ) , 
     .Y ( ins1_ins11_ins5_n1660 ) ) ;
-MUX2x1 ins1_ins11_ins5_U851 ( .A ( ins1_ins11_v5_184_ ) , 
+MUXI2x1 ins1_ins11_ins5_U851 ( .A ( ins1_ins11_v5_184_ ) , 
     .B ( ins1_ins11_ins5_z_184_ ) , .S ( copt_net_61259 ) , 
     .Y ( ins1_ins11_ins5_n1659 ) ) ;
-MUX2x1 ins1_ins11_ins5_U850 ( .A ( ins1_ins11_v5_183_ ) , 
+MUXI2x1 ins1_ins11_ins5_U850 ( .A ( ins1_ins11_v5_183_ ) , 
     .B ( copt_net_61390 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1658 ) ) ;
-MUX2x1 ins1_ins11_ins5_U849 ( .A ( ins1_ins11_v5_182_ ) , 
+MUXI2x1 ins1_ins11_ins5_U849 ( .A ( ins1_ins11_v5_182_ ) , 
     .B ( copt_net_61430 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1657 ) ) ;
 OAI21x1 ctmTdsLR_1_113742 ( .A ( net_aps_188 ) , .B ( HFSNET_3996 ) , 
     .C ( copt_net_57842 ) , .Y ( ins1_ins11_ins7_aa_51__aa_n10 ) ) ;
-MUX2x1 ins1_ins11_ins5_U847 ( .A ( ins1_ins11_v5_181_ ) , 
+MUXI2x1 ins1_ins11_ins5_U847 ( .A ( ins1_ins11_v5_181_ ) , 
     .B ( ins1_ins11_ins5_z_181_ ) , .S ( ZBUF_24_224 ) , 
     .Y ( ins1_ins11_ins5_n1656 ) ) ;
-MUX2x1 ins1_ins11_ins5_U846 ( .A ( ins1_ins11_v5_180_ ) , 
+MUXI2x1 ins1_ins11_ins5_U846 ( .A ( ins1_ins11_v5_180_ ) , 
     .B ( ins1_ins11_ins5_z_180_ ) , .S ( copt_gre_net_63777 ) , 
     .Y ( ins1_ins11_ins5_n1655 ) ) ;
-MUX2x1 ins1_ins11_ins5_U845 ( .A ( ins1_ins11_v5_179_ ) , 
+MUXI2x1 ins1_ins11_ins5_U845 ( .A ( ins1_ins11_v5_179_ ) , 
     .B ( ins1_ins11_ins5_z_179_ ) , .S ( copt_gre_net_63776 ) , 
     .Y ( ins1_ins11_ins5_n1654 ) ) ;
-MUX2x1 ins1_ins11_ins5_U844 ( .A ( ins1_ins11_v5_178_ ) , 
+MUXI2x1 ins1_ins11_ins5_U844 ( .A ( ins1_ins11_v5_178_ ) , 
     .B ( ins1_ins11_ins5_z_178_ ) , .S ( copt_gre_net_63775 ) , 
     .Y ( ins1_ins11_ins5_n1653 ) ) ;
-MUX2x1 ins1_ins11_ins5_U843 ( .A ( ins1_ins11_v5_177_ ) , 
+MUXI2x1 ins1_ins11_ins5_U843 ( .A ( ins1_ins11_v5_177_ ) , 
     .B ( ropt_net_64823 ) , .S ( copt_gre_net_63775 ) , 
     .Y ( ins1_ins11_ins5_n1652 ) ) ;
-MUX2x1 ins1_ins11_ins5_U842 ( .A ( ins1_ins11_v5_176_ ) , 
+MUXI2x1 ins1_ins11_ins5_U842 ( .A ( ins1_ins11_v5_176_ ) , 
     .B ( ropt_net_64672 ) , .S ( copt_gre_net_63775 ) , 
     .Y ( ins1_ins11_ins5_n1651 ) ) ;
-MUX2x1 ins1_ins11_ins5_U841 ( .A ( ins1_ins11_v5_175_ ) , 
+MUXI2x1 ins1_ins11_ins5_U841 ( .A ( ins1_ins11_v5_175_ ) , 
     .B ( ins1_ins11_ins5_z_175_ ) , .S ( copt_gre_net_63775 ) , 
     .Y ( ins1_ins11_ins5_n1650 ) ) ;
-MUX2x1 ins1_ins11_ins5_U840 ( .A ( ins1_ins11_v5_174_ ) , 
+MUXI2x1 ins1_ins11_ins5_U840 ( .A ( ins1_ins11_v5_174_ ) , 
     .B ( ropt_net_64668 ) , .S ( copt_gre_net_63775 ) , 
     .Y ( ins1_ins11_ins5_n1649 ) ) ;
-MUX2x1 ins1_ins11_ins5_U839 ( .A ( ins1_ins11_v5_173_ ) , 
+MUXI2x1 ins1_ins11_ins5_U839 ( .A ( ins1_ins11_v5_173_ ) , 
     .B ( ins1_ins11_ins5_z_173_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1648 ) ) ;
-MUX2x1 ins1_ins11_ins5_U838 ( .A ( ins1_ins11_v5_172_ ) , 
+MUXI2x1 ins1_ins11_ins5_U838 ( .A ( ins1_ins11_v5_172_ ) , 
     .B ( ins1_ins11_ins5_z_172_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1647 ) ) ;
-MUX2x1 ins1_ins11_ins5_U837 ( .A ( ins1_ins11_v5_171_ ) , 
+MUXI2x1 ins1_ins11_ins5_U837 ( .A ( ins1_ins11_v5_171_ ) , 
     .B ( ins1_ins11_ins5_z_171_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1646 ) ) ;
-MUX2x1 ins1_ins11_ins5_U836 ( .A ( ins1_ins11_v5_170_ ) , 
+MUXI2x1 ins1_ins11_ins5_U836 ( .A ( ins1_ins11_v5_170_ ) , 
     .B ( ins1_ins11_ins5_z_170_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1645 ) ) ;
-MUX2x1 ins1_ins11_ins5_U835 ( .A ( ins1_ins11_v5_169_ ) , 
+MUXI2x1 ins1_ins11_ins5_U835 ( .A ( ins1_ins11_v5_169_ ) , 
     .B ( copt_gre_net_63972 ) , .S ( copt_gre_net_63775 ) , 
     .Y ( ins1_ins11_ins5_n1644 ) ) ;
-MUX2x1 ins1_ins11_ins5_U834 ( .A ( ins1_ins11_v5_168_ ) , 
+MUXI2x1 ins1_ins11_ins5_U834 ( .A ( ins1_ins11_v5_168_ ) , 
     .B ( copt_net_61702 ) , .S ( copt_gre_net_63938 ) , 
     .Y ( ins1_ins11_ins5_n1643 ) ) ;
-MUX2x1 ins1_ins11_ins5_U833 ( .A ( ins1_ins11_v5_167_ ) , 
+MUXI2x1 ins1_ins11_ins5_U833 ( .A ( ins1_ins11_v5_167_ ) , 
     .B ( ins1_ins11_ins5_z_167_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1642 ) ) ;
-MUX2x1 ins1_ins11_ins5_U832 ( .A ( ins1_ins11_v5_166_ ) , 
+MUXI2x1 ins1_ins11_ins5_U832 ( .A ( ins1_ins11_v5_166_ ) , 
     .B ( ins1_ins11_ins5_z_166_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1641 ) ) ;
-MUX2x1 ins1_ins11_ins5_U831 ( .A ( ins1_ins11_v5_165_ ) , 
+MUXI2x1 ins1_ins11_ins5_U831 ( .A ( ins1_ins11_v5_165_ ) , 
     .B ( ropt_net_65479 ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1640 ) ) ;
-MUX2x1 ins1_ins11_ins5_U830 ( .A ( ins1_ins11_v5_164_ ) , 
+MUXI2x1 ins1_ins11_ins5_U830 ( .A ( ins1_ins11_v5_164_ ) , 
     .B ( ins1_ins11_ins5_z_164_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1639 ) ) ;
-MUX2x1 ins1_ins11_ins5_U829 ( .A ( ins1_ins11_v5_163_ ) , 
+MUXI2x1 ins1_ins11_ins5_U829 ( .A ( ins1_ins11_v5_163_ ) , 
     .B ( ins1_ins11_ins5_z_163_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1638 ) ) ;
-MUX2x1 ins1_ins11_ins5_U828 ( .A ( ins1_ins11_v5_162_ ) , 
+MUXI2x1 ins1_ins11_ins5_U828 ( .A ( ins1_ins11_v5_162_ ) , 
     .B ( ins1_ins11_ins5_z_162_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1637 ) ) ;
-MUX2x1 ins1_ins11_ins5_U827 ( .A ( ins1_ins11_v5_161_ ) , 
+MUXI2x1 ins1_ins11_ins5_U827 ( .A ( ins1_ins11_v5_161_ ) , 
     .B ( ins1_ins11_ins5_z_161_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1636 ) ) ;
-MUX2x1 ins1_ins11_ins5_U826 ( .A ( ins1_ins11_v5_160_ ) , 
+MUXI2x1 ins1_ins11_ins5_U826 ( .A ( ins1_ins11_v5_160_ ) , 
     .B ( ins1_ins11_ins5_z_160_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1635 ) ) ;
-MUX2x1 ins1_ins11_ins5_U825 ( .A ( ins1_ins11_v5_159_ ) , 
+MUXI2x1 ins1_ins11_ins5_U825 ( .A ( ins1_ins11_v5_159_ ) , 
     .B ( copt_net_61335 ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1634 ) ) ;
-MUX2x1 ins1_ins11_ins5_U824 ( .A ( ins1_ins11_v5_158_ ) , 
+MUXI2x1 ins1_ins11_ins5_U824 ( .A ( ins1_ins11_v5_158_ ) , 
     .B ( copt_gre_net_63658 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1633 ) ) ;
 INVx1 ctmTdsLR_1_108228 ( .A ( ins1_ins11_ins4_ins1_w651_1_ ) , 
     .Y ( HFSNET_3309 ) ) ;
-MUX2x1 ins1_ins11_ins5_U822 ( .A ( ins1_ins11_v5_157_ ) , 
+MUXI2x1 ins1_ins11_ins5_U822 ( .A ( ins1_ins11_v5_157_ ) , 
     .B ( ins1_ins11_ins5_z_157_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1632 ) ) ;
-MUX2x1 ins1_ins11_ins5_U821 ( .A ( copt_gre_net_63718 ) , 
+MUXI2x1 ins1_ins11_ins5_U821 ( .A ( copt_gre_net_63718 ) , 
     .B ( ins1_ins11_ins5_z_156_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1631 ) ) ;
-MUX2x1 ins1_ins11_ins5_U820 ( .A ( ins1_ins11_v5_155_ ) , 
+MUXI2x1 ins1_ins11_ins5_U820 ( .A ( ins1_ins11_v5_155_ ) , 
     .B ( ins1_ins11_ins5_z_155_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1630 ) ) ;
-MUX2x1 ins1_ins11_ins5_U819 ( .A ( ins1_ins11_v5_154_ ) , 
+MUXI2x1 ins1_ins11_ins5_U819 ( .A ( ins1_ins11_v5_154_ ) , 
     .B ( ins1_ins11_ins5_z_154_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1629 ) ) ;
-MUX2x1 ins1_ins11_ins5_U818 ( .A ( ins1_ins11_v5_153_ ) , 
+MUXI2x1 ins1_ins11_ins5_U818 ( .A ( ins1_ins11_v5_153_ ) , 
     .B ( ins1_ins11_ins5_z_153_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1628 ) ) ;
-MUX2x1 ins1_ins11_ins5_U817 ( .A ( ins1_ins11_v5_152_ ) , 
+MUXI2x1 ins1_ins11_ins5_U817 ( .A ( ins1_ins11_v5_152_ ) , 
     .B ( ins1_ins11_ins5_z_152_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1627 ) ) ;
-MUX2x1 ins1_ins11_ins5_U816 ( .A ( ins1_ins11_v5_151_ ) , 
+MUXI2x1 ins1_ins11_ins5_U816 ( .A ( ins1_ins11_v5_151_ ) , 
     .B ( ins1_ins11_ins5_z_151_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1626 ) ) ;
-MUX2x1 ins1_ins11_ins5_U815 ( .A ( ins1_ins11_v5_150_ ) , 
+MUXI2x1 ins1_ins11_ins5_U815 ( .A ( ins1_ins11_v5_150_ ) , 
     .B ( ins1_ins11_ins5_z_150_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1625 ) ) ;
-MUX2x1 ins1_ins11_ins5_U814 ( .A ( ins1_ins11_v5_149_ ) , 
+MUXI2x1 ins1_ins11_ins5_U814 ( .A ( ins1_ins11_v5_149_ ) , 
     .B ( ins1_ins11_ins5_z_149_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1624 ) ) ;
-MUX2x1 ins1_ins11_ins5_U813 ( .A ( ins1_ins11_v5_148_ ) , 
+MUXI2x1 ins1_ins11_ins5_U813 ( .A ( ins1_ins11_v5_148_ ) , 
     .B ( ins1_ins11_ins5_z_148_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1623 ) ) ;
-MUX2x1 ins1_ins11_ins5_U812 ( .A ( ins1_ins11_v5_147_ ) , 
+MUXI2x1 ins1_ins11_ins5_U812 ( .A ( ins1_ins11_v5_147_ ) , 
     .B ( ins1_ins11_ins5_z_147_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1622 ) ) ;
-MUX2x1 ins1_ins11_ins5_U811 ( .A ( ins1_ins11_v5_146_ ) , 
+MUXI2x1 ins1_ins11_ins5_U811 ( .A ( ins1_ins11_v5_146_ ) , 
     .B ( ins1_ins11_ins5_z_146_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1621 ) ) ;
-MUX2x1 ins1_ins11_ins5_U810 ( .A ( ins1_ins11_v5_145_ ) , 
+MUXI2x1 ins1_ins11_ins5_U810 ( .A ( ins1_ins11_v5_145_ ) , 
     .B ( copt_net_62332 ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1620 ) ) ;
-MUX2x1 ins1_ins11_ins5_U809 ( .A ( ins1_ins11_v5_144_ ) , 
+MUXI2x1 ins1_ins11_ins5_U809 ( .A ( ins1_ins11_v5_144_ ) , 
     .B ( ins1_ins11_ins5_z_144_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1619 ) ) ;
-MUX2x1 ins1_ins11_ins5_U808 ( .A ( ins1_ins11_v5_143_ ) , 
+MUXI2x1 ins1_ins11_ins5_U808 ( .A ( ins1_ins11_v5_143_ ) , 
     .B ( ins1_ins11_ins5_z_143_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1618 ) ) ;
-MUX2x1 ins1_ins11_ins5_U807 ( .A ( ins1_ins11_v5_142_ ) , 
+MUXI2x1 ins1_ins11_ins5_U807 ( .A ( ins1_ins11_v5_142_ ) , 
     .B ( ins1_ins11_ins5_z_142_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1617 ) ) ;
-MUX2x1 ins1_ins11_ins5_U806 ( .A ( ins1_ins11_v5_141_ ) , 
+MUXI2x1 ins1_ins11_ins5_U806 ( .A ( ins1_ins11_v5_141_ ) , 
     .B ( ins1_ins11_ins5_z_141_ ) , .S ( ZBUF_1374_226 ) , 
     .Y ( ins1_ins11_ins5_n1616 ) ) ;
-MUX2x1 ins1_ins11_ins5_U805 ( .A ( ins1_ins11_v5_140_ ) , 
+MUXI2x1 ins1_ins11_ins5_U805 ( .A ( ins1_ins11_v5_140_ ) , 
     .B ( ins1_ins11_ins5_z_140_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1615 ) ) ;
-MUX2x1 ins1_ins11_ins5_U804 ( .A ( ins1_ins11_v5_139_ ) , 
+MUXI2x1 ins1_ins11_ins5_U804 ( .A ( ins1_ins11_v5_139_ ) , 
     .B ( ins1_ins11_ins5_z_139_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1614 ) ) ;
-MUX2x1 ins1_ins11_ins5_U803 ( .A ( ins1_ins11_v5_138_ ) , 
+MUXI2x1 ins1_ins11_ins5_U803 ( .A ( ins1_ins11_v5_138_ ) , 
     .B ( ins1_ins11_ins5_z_138_ ) , .S ( ZBUF_1795_226 ) , 
     .Y ( ins1_ins11_ins5_n1613 ) ) ;
-MUX2x1 ins1_ins11_ins5_U802 ( .A ( ins1_ins11_v5_137_ ) , 
+MUXI2x1 ins1_ins11_ins5_U802 ( .A ( ins1_ins11_v5_137_ ) , 
     .B ( ins1_ins11_ins5_z_137_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1612 ) ) ;
-MUX2x1 ins1_ins11_ins5_U801 ( .A ( ins1_ins11_v5_136_ ) , 
+MUXI2x1 ins1_ins11_ins5_U801 ( .A ( ins1_ins11_v5_136_ ) , 
     .B ( ins1_ins11_ins5_z_136_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1611 ) ) ;
-MUX2x1 ins1_ins11_ins5_U800 ( .A ( ins1_ins11_v5_135_ ) , 
+MUXI2x1 ins1_ins11_ins5_U800 ( .A ( ins1_ins11_v5_135_ ) , 
     .B ( ins1_ins11_ins5_z_135_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1610 ) ) ;
-MUX2x1 ins1_ins11_ins5_U799 ( .A ( ins1_ins11_v5_134_ ) , 
+MUXI2x1 ins1_ins11_ins5_U799 ( .A ( ins1_ins11_v5_134_ ) , 
     .B ( ins1_ins11_ins5_z_134_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1609 ) ) ;
-MUX2x1 ins1_ins11_ins5_U798 ( .A ( ins1_ins11_v5_133_ ) , 
+MUXI2x1 ins1_ins11_ins5_U798 ( .A ( ins1_ins11_v5_133_ ) , 
     .B ( copt_gre_net_63405 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1608 ) ) ;
-MUX2x1 ins1_ins11_ins5_U797 ( .A ( ins1_ins11_v5_132_ ) , 
+MUXI2x1 ins1_ins11_ins5_U797 ( .A ( ins1_ins11_v5_132_ ) , 
     .B ( copt_net_61525 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1607 ) ) ;
-MUX2x1 ins1_ins11_ins5_U796 ( .A ( ins1_ins11_v5_131_ ) , 
+MUXI2x1 ins1_ins11_ins5_U796 ( .A ( ins1_ins11_v5_131_ ) , 
     .B ( ropt_net_65489 ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1606 ) ) ;
-MUX2x1 ins1_ins11_ins5_U795 ( .A ( ins1_ins11_v5_130_ ) , 
+MUXI2x1 ins1_ins11_ins5_U795 ( .A ( ins1_ins11_v5_130_ ) , 
     .B ( ins1_ins11_ins5_z_130_ ) , .S ( HFSNET_4768 ) , 
     .Y ( ins1_ins11_ins5_n1605 ) ) ;
-MUX2x1 ins1_ins11_ins5_U794 ( .A ( ins1_ins11_v5_129_ ) , 
+MUXI2x1 ins1_ins11_ins5_U794 ( .A ( ins1_ins11_v5_129_ ) , 
     .B ( copt_gre_net_63610 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1604 ) ) ;
-MUX2x1 ins1_ins11_ins5_U793 ( .A ( ins1_ins11_v5_128_ ) , 
+MUXI2x1 ins1_ins11_ins5_U793 ( .A ( ins1_ins11_v5_128_ ) , 
     .B ( ropt_net_64743 ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1603 ) ) ;
-MUX2x1 ins1_ins11_ins5_U792 ( .A ( ins1_ins11_v5_127_ ) , 
+MUXI2x1 ins1_ins11_ins5_U792 ( .A ( ins1_ins11_v5_127_ ) , 
     .B ( copt_net_63070 ) , .S ( copt_net_63041 ) , 
     .Y ( ins1_ins11_ins5_n1602 ) ) ;
-MUX2x1 ins1_ins11_ins5_U791 ( .A ( ins1_ins11_v5_126_ ) , 
+MUXI2x1 ins1_ins11_ins5_U791 ( .A ( ins1_ins11_v5_126_ ) , 
     .B ( copt_net_62748 ) , .S ( copt_net_63041 ) , 
     .Y ( ins1_ins11_ins5_n1601 ) ) ;
-MUX2x1 ins1_ins11_ins5_U790 ( .A ( ins1_ins11_v5_125_ ) , 
+MUXI2x1 ins1_ins11_ins5_U790 ( .A ( ins1_ins11_v5_125_ ) , 
     .B ( ins1_ins11_ins5_z_125_ ) , .S ( copt_net_61270 ) , 
     .Y ( ins1_ins11_ins5_n1600 ) ) ;
-MUX2x1 ins1_ins11_ins5_U789 ( .A ( ins1_ins11_v5_124_ ) , 
+MUXI2x1 ins1_ins11_ins5_U789 ( .A ( ins1_ins11_v5_124_ ) , 
     .B ( ins1_ins11_ins5_z_124_ ) , .S ( copt_gre_net_63940 ) , 
     .Y ( ins1_ins11_ins5_n1599 ) ) ;
-MUX2x1 ins1_ins11_ins5_U788 ( .A ( ins1_ins11_v5_123_ ) , 
+MUXI2x1 ins1_ins11_ins5_U788 ( .A ( ins1_ins11_v5_123_ ) , 
     .B ( ins1_ins11_ins5_z_123_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1598 ) ) ;
-MUX2x1 ins1_ins11_ins5_U787 ( .A ( ins1_ins11_v5_122_ ) , 
+MUXI2x1 ins1_ins11_ins5_U787 ( .A ( ins1_ins11_v5_122_ ) , 
     .B ( ins1_ins11_ins5_z_122_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1597 ) ) ;
 INVx1 HFSINV_46075_20777 ( .A ( gre_d_BUF_559_446 ) , .Y ( HFSNET_6871 ) ) ;
-MUX2x1 ins1_ins11_ins5_U785 ( .A ( ins1_ins11_v5_121_ ) , 
+MUXI2x1 ins1_ins11_ins5_U785 ( .A ( ins1_ins11_v5_121_ ) , 
     .B ( ins1_ins11_ins5_z_121_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1596 ) ) ;
-MUX2x1 ins1_ins11_ins5_U784 ( .A ( ins1_ins11_v5_120_ ) , 
+MUXI2x1 ins1_ins11_ins5_U784 ( .A ( ins1_ins11_v5_120_ ) , 
     .B ( ins1_ins11_ins5_z_120_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1595 ) ) ;
-MUX2x1 ins1_ins11_ins5_U783 ( .A ( ins1_ins11_v5_119_ ) , 
+MUXI2x1 ins1_ins11_ins5_U783 ( .A ( ins1_ins11_v5_119_ ) , 
     .B ( ins1_ins11_ins5_z_119_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1594 ) ) ;
-MUX2x1 ins1_ins11_ins5_U782 ( .A ( ins1_ins11_v5_118_ ) , 
+MUXI2x1 ins1_ins11_ins5_U782 ( .A ( ins1_ins11_v5_118_ ) , 
     .B ( ins1_ins11_ins5_z_118_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1593 ) ) ;
-MUX2x1 ins1_ins11_ins5_U781 ( .A ( copt_net_62224 ) , 
+MUXI2x1 ins1_ins11_ins5_U781 ( .A ( copt_net_62224 ) , 
     .B ( ins1_ins11_ins5_z_117_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1592 ) ) ;
-MUX2x1 ins1_ins11_ins5_U780 ( .A ( ins1_ins11_v5_116_ ) , 
+MUXI2x1 ins1_ins11_ins5_U780 ( .A ( ins1_ins11_v5_116_ ) , 
     .B ( ins1_ins11_ins5_z_116_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1591 ) ) ;
-MUX2x1 ins1_ins11_ins5_U779 ( .A ( ins1_ins11_v5_115_ ) , 
+MUXI2x1 ins1_ins11_ins5_U779 ( .A ( ins1_ins11_v5_115_ ) , 
     .B ( ins1_ins11_ins5_z_115_ ) , .S ( copt_net_61244 ) , 
     .Y ( ins1_ins11_ins5_n1590 ) ) ;
-MUX2x1 ins1_ins11_ins5_U778 ( .A ( ins1_ins11_v5_114_ ) , 
+MUXI2x1 ins1_ins11_ins5_U778 ( .A ( ins1_ins11_v5_114_ ) , 
     .B ( ins1_ins11_ins5_z_114_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1589 ) ) ;
-MUX2x1 ins1_ins11_ins5_U777 ( .A ( ins1_ins11_v5_113_ ) , 
+MUXI2x1 ins1_ins11_ins5_U777 ( .A ( ins1_ins11_v5_113_ ) , 
     .B ( ins1_ins11_ins5_z_113_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1588 ) ) ;
-MUX2x1 ins1_ins11_ins5_U776 ( .A ( ins1_ins11_v5_112_ ) , 
+MUXI2x1 ins1_ins11_ins5_U776 ( .A ( ins1_ins11_v5_112_ ) , 
     .B ( ins1_ins11_ins5_z_112_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1587 ) ) ;
-MUX2x1 ins1_ins11_ins5_U775 ( .A ( ins1_ins11_v5_111_ ) , 
+MUXI2x1 ins1_ins11_ins5_U775 ( .A ( ins1_ins11_v5_111_ ) , 
     .B ( ins1_ins11_ins5_z_111_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1586 ) ) ;
-MUX2x1 ins1_ins11_ins5_U774 ( .A ( ins1_ins11_v5_110_ ) , 
+MUXI2x1 ins1_ins11_ins5_U774 ( .A ( ins1_ins11_v5_110_ ) , 
     .B ( ins1_ins11_ins5_z_110_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1585 ) ) ;
-MUX2x1 ins1_ins11_ins5_U773 ( .A ( ins1_ins11_v5_109_ ) , 
+MUXI2x1 ins1_ins11_ins5_U773 ( .A ( ins1_ins11_v5_109_ ) , 
     .B ( ins1_ins11_ins5_z_109_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1584 ) ) ;
-MUX2x1 ins1_ins11_ins5_U772 ( .A ( ins1_ins11_v5_108_ ) , 
+MUXI2x1 ins1_ins11_ins5_U772 ( .A ( ins1_ins11_v5_108_ ) , 
     .B ( ins1_ins11_ins5_z_108_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1583 ) ) ;
-MUX2x1 ins1_ins11_ins5_U771 ( .A ( ins1_ins11_v5_107_ ) , 
+MUXI2x1 ins1_ins11_ins5_U771 ( .A ( ins1_ins11_v5_107_ ) , 
     .B ( ins1_ins11_ins5_z_107_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1582 ) ) ;
-MUX2x1 ins1_ins11_ins5_U770 ( .A ( ins1_ins11_v5_106_ ) , 
+MUXI2x1 ins1_ins11_ins5_U770 ( .A ( ins1_ins11_v5_106_ ) , 
     .B ( ins1_ins11_ins5_z_106_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1581 ) ) ;
-MUX2x1 ins1_ins11_ins5_U769 ( .A ( ins1_ins11_v5_105_ ) , 
+MUXI2x1 ins1_ins11_ins5_U769 ( .A ( ins1_ins11_v5_105_ ) , 
     .B ( copt_net_63065 ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1580 ) ) ;
-MUX2x1 ins1_ins11_ins5_U768 ( .A ( ins1_ins11_v5_104_ ) , 
+MUXI2x1 ins1_ins11_ins5_U768 ( .A ( ins1_ins11_v5_104_ ) , 
     .B ( copt_net_62724 ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1579 ) ) ;
-MUX2x1 ins1_ins11_ins5_U767 ( .A ( ins1_ins11_v5_103_ ) , 
+MUXI2x1 ins1_ins11_ins5_U767 ( .A ( ins1_ins11_v5_103_ ) , 
     .B ( copt_gre_net_63913 ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1578 ) ) ;
-MUX2x1 ins1_ins11_ins5_U766 ( .A ( ins1_ins11_v5_102_ ) , 
+MUXI2x1 ins1_ins11_ins5_U766 ( .A ( ins1_ins11_v5_102_ ) , 
     .B ( ins1_ins11_ins5_z_102_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1577 ) ) ;
-MUX2x1 ins1_ins11_ins5_U765 ( .A ( ins1_ins11_v5_101_ ) , 
+MUXI2x1 ins1_ins11_ins5_U765 ( .A ( ins1_ins11_v5_101_ ) , 
     .B ( ins1_ins11_ins5_z_101_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1576 ) ) ;
-MUX2x1 ins1_ins11_ins5_U764 ( .A ( ins1_ins11_v5_100_ ) , 
+MUXI2x1 ins1_ins11_ins5_U764 ( .A ( ins1_ins11_v5_100_ ) , 
     .B ( ins1_ins11_ins5_z_100_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1575 ) ) ;
-MUX2x1 ins1_ins11_ins5_U763 ( .A ( ins1_ins11_v5_99_ ) , 
+MUXI2x1 ins1_ins11_ins5_U763 ( .A ( ins1_ins11_v5_99_ ) , 
     .B ( ins1_ins11_ins5_z_99_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1574 ) ) ;
-MUX2x1 ins1_ins11_ins5_U762 ( .A ( ins1_ins11_v5_98_ ) , 
+MUXI2x1 ins1_ins11_ins5_U762 ( .A ( ins1_ins11_v5_98_ ) , 
     .B ( ins1_ins11_ins5_z_98_ ) , .S ( copt_net_61271 ) , 
     .Y ( ins1_ins11_ins5_n1573 ) ) ;
-MUX2x1 ins1_ins11_ins5_U761 ( .A ( ins1_ins11_v5_97_ ) , 
+MUXI2x1 ins1_ins11_ins5_U761 ( .A ( ins1_ins11_v5_97_ ) , 
     .B ( ins1_ins11_ins5_z_97_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1572 ) ) ;
-MUX2x1 ins1_ins11_ins5_U760 ( .A ( ins1_ins11_v5_96_ ) , 
+MUXI2x1 ins1_ins11_ins5_U760 ( .A ( ins1_ins11_v5_96_ ) , 
     .B ( ins1_ins11_ins5_z_96_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1571 ) ) ;
-MUX2x1 ins1_ins11_ins5_U759 ( .A ( ins1_ins11_v5_95_ ) , 
+MUXI2x1 ins1_ins11_ins5_U759 ( .A ( ins1_ins11_v5_95_ ) , 
     .B ( ins1_ins11_ins5_z_95_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1570 ) ) ;
-MUX2x1 ins1_ins11_ins5_U758 ( .A ( ins1_ins11_v5_94_ ) , 
+MUXI2x1 ins1_ins11_ins5_U758 ( .A ( ins1_ins11_v5_94_ ) , 
     .B ( ins1_ins11_ins5_z_94_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1569 ) ) ;
-MUX2x1 ins1_ins11_ins5_U757 ( .A ( ins1_ins11_v5_93_ ) , 
+MUXI2x1 ins1_ins11_ins5_U757 ( .A ( ins1_ins11_v5_93_ ) , 
     .B ( ins1_ins11_ins5_z_93_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1568 ) ) ;
-MUX2x1 ins1_ins11_ins5_U756 ( .A ( ins1_ins11_v5_92_ ) , 
+MUXI2x1 ins1_ins11_ins5_U756 ( .A ( ins1_ins11_v5_92_ ) , 
     .B ( ins1_ins11_ins5_z_92_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1567 ) ) ;
-MUX2x1 ins1_ins11_ins5_U755 ( .A ( ins1_ins11_v5_91_ ) , 
+MUXI2x1 ins1_ins11_ins5_U755 ( .A ( ins1_ins11_v5_91_ ) , 
     .B ( ins1_ins11_ins5_z_91_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1566 ) ) ;
-MUX2x1 ins1_ins11_ins5_U754 ( .A ( ins1_ins11_v5_90_ ) , 
+MUXI2x1 ins1_ins11_ins5_U754 ( .A ( ins1_ins11_v5_90_ ) , 
     .B ( ins1_ins11_ins5_z_90_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1565 ) ) ;
-MUX2x1 ins1_ins11_ins5_U753 ( .A ( ins1_ins11_v5_89_ ) , 
+MUXI2x1 ins1_ins11_ins5_U753 ( .A ( ins1_ins11_v5_89_ ) , 
     .B ( ins1_ins11_ins5_z_89_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1564 ) ) ;
-MUX2x1 ins1_ins11_ins5_U752 ( .A ( ins1_ins11_v5_88_ ) , 
+MUXI2x1 ins1_ins11_ins5_U752 ( .A ( ins1_ins11_v5_88_ ) , 
     .B ( copt_net_61347 ) , .S ( copt_gre_net_63937 ) , 
     .Y ( ins1_ins11_ins5_n1563 ) ) ;
-MUX2x1 ins1_ins11_ins5_U751 ( .A ( ins1_ins11_v5_87_ ) , 
+MUXI2x1 ins1_ins11_ins5_U751 ( .A ( ins1_ins11_v5_87_ ) , 
     .B ( copt_net_61358 ) , .S ( copt_gre_net_63932 ) , 
     .Y ( ins1_ins11_ins5_n1562 ) ) ;
-MUX2x1 ins1_ins11_ins5_U750 ( .A ( ins1_ins11_v5_86_ ) , 
+MUXI2x1 ins1_ins11_ins5_U750 ( .A ( ins1_ins11_v5_86_ ) , 
     .B ( copt_net_61374 ) , .S ( copt_gre_net_63931 ) , 
     .Y ( ins1_ins11_ins5_n1561 ) ) ;
-MUX2x1 ctmTdsLR_2_113743 ( .A ( copt_net_57840 ) , .B ( copt_net_57841 ) , 
+MUXI2x1 ctmTdsLR_2_113743 ( .A ( copt_net_57840 ) , .B ( copt_net_57841 ) , 
     .S ( ins1_ins11_ins7_aa_51__aa_n8 ) , .Y ( copt_net_57842 ) ) ;
-MUX2x1 ins1_ins11_ins5_U748 ( .A ( ins1_ins11_v5_85_ ) , 
+MUXI2x1 ins1_ins11_ins5_U748 ( .A ( ins1_ins11_v5_85_ ) , 
     .B ( ins1_ins11_ins5_z_85_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1560 ) ) ;
-MUX2x1 ins1_ins11_ins5_U747 ( .A ( ins1_ins11_v5_84_ ) , 
+MUXI2x1 ins1_ins11_ins5_U747 ( .A ( ins1_ins11_v5_84_ ) , 
     .B ( ins1_ins11_ins5_z_84_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1559 ) ) ;
-MUX2x1 ins1_ins11_ins5_U746 ( .A ( ins1_ins11_v5_83_ ) , 
+MUXI2x1 ins1_ins11_ins5_U746 ( .A ( ins1_ins11_v5_83_ ) , 
     .B ( ins1_ins11_ins5_z_83_ ) , .S ( HFSNET_4783 ) , 
     .Y ( ins1_ins11_ins5_n1558 ) ) ;
-MUX2x1 ins1_ins11_ins5_U745 ( .A ( ins1_ins11_v5_82_ ) , 
+MUXI2x1 ins1_ins11_ins5_U745 ( .A ( ins1_ins11_v5_82_ ) , 
     .B ( ins1_ins11_ins5_z_82_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1557 ) ) ;
-MUX2x1 ins1_ins11_ins5_U744 ( .A ( ins1_ins11_v5_81_ ) , 
+MUXI2x1 ins1_ins11_ins5_U744 ( .A ( ins1_ins11_v5_81_ ) , 
     .B ( ins1_ins11_ins5_z_81_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1556 ) ) ;
-MUX2x1 ins1_ins11_ins5_U743 ( .A ( ins1_ins11_v5_80_ ) , 
+MUXI2x1 ins1_ins11_ins5_U743 ( .A ( ins1_ins11_v5_80_ ) , 
     .B ( ins1_ins11_ins5_z_80_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1555 ) ) ;
-MUX2x1 ins1_ins11_ins5_U742 ( .A ( ins1_ins11_v5_79_ ) , 
+MUXI2x1 ins1_ins11_ins5_U742 ( .A ( ins1_ins11_v5_79_ ) , 
     .B ( ins1_ins11_ins5_z_79_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1554 ) ) ;
-MUX2x1 ins1_ins11_ins5_U741 ( .A ( ins1_ins11_v5_78_ ) , 
+MUXI2x1 ins1_ins11_ins5_U741 ( .A ( ins1_ins11_v5_78_ ) , 
     .B ( ins1_ins11_ins5_z_78_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1553 ) ) ;
-MUX2x1 ins1_ins11_ins5_U740 ( .A ( ins1_ins11_v5_77_ ) , 
+MUXI2x1 ins1_ins11_ins5_U740 ( .A ( ins1_ins11_v5_77_ ) , 
     .B ( ins1_ins11_ins5_z_77_ ) , .S ( HFSNET_4783 ) , 
     .Y ( ins1_ins11_ins5_n1552 ) ) ;
-MUX2x1 ins1_ins11_ins5_U739 ( .A ( ins1_ins11_v5_76_ ) , 
+MUXI2x1 ins1_ins11_ins5_U739 ( .A ( ins1_ins11_v5_76_ ) , 
     .B ( ins1_ins11_ins5_z_76_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1551 ) ) ;
-MUX2x1 ins1_ins11_ins5_U738 ( .A ( ins1_ins11_v5_75_ ) , 
+MUXI2x1 ins1_ins11_ins5_U738 ( .A ( ins1_ins11_v5_75_ ) , 
     .B ( ins1_ins11_ins5_z_75_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1550 ) ) ;
-MUX2x1 ins1_ins11_ins5_U737 ( .A ( ins1_ins11_v5_74_ ) , 
+MUXI2x1 ins1_ins11_ins5_U737 ( .A ( ins1_ins11_v5_74_ ) , 
     .B ( ins1_ins11_ins5_z_74_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1549 ) ) ;
-MUX2x1 ins1_ins11_ins5_U736 ( .A ( ins1_ins11_v5_73_ ) , 
+MUXI2x1 ins1_ins11_ins5_U736 ( .A ( ins1_ins11_v5_73_ ) , 
     .B ( ins1_ins11_ins5_z_73_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1548 ) ) ;
-MUX2x1 ins1_ins11_ins5_U735 ( .A ( ins1_ins11_v5_72_ ) , 
+MUXI2x1 ins1_ins11_ins5_U735 ( .A ( ins1_ins11_v5_72_ ) , 
     .B ( ins1_ins11_ins5_z_72_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1547 ) ) ;
-MUX2x1 ins1_ins11_ins5_U734 ( .A ( ins1_ins11_v5_71_ ) , 
+MUXI2x1 ins1_ins11_ins5_U734 ( .A ( ins1_ins11_v5_71_ ) , 
     .B ( ins1_ins11_ins5_z_71_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1546 ) ) ;
-MUX2x1 ins1_ins11_ins5_U733 ( .A ( ins1_ins11_v5_70_ ) , 
+MUXI2x1 ins1_ins11_ins5_U733 ( .A ( ins1_ins11_v5_70_ ) , 
     .B ( ins1_ins11_ins5_z_70_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1545 ) ) ;
-MUX2x1 ins1_ins11_ins5_U732 ( .A ( ins1_ins11_v5_69_ ) , 
+MUXI2x1 ins1_ins11_ins5_U732 ( .A ( ins1_ins11_v5_69_ ) , 
     .B ( ins1_ins11_ins5_z_69_ ) , .S ( HFSNET_4783 ) , 
     .Y ( ins1_ins11_ins5_n1544 ) ) ;
-MUX2x1 ins1_ins11_ins5_U731 ( .A ( ins1_ins11_v5_68_ ) , 
+MUXI2x1 ins1_ins11_ins5_U731 ( .A ( ins1_ins11_v5_68_ ) , 
     .B ( ins1_ins11_ins5_z_68_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1543 ) ) ;
-MUX2x1 ins1_ins11_ins5_U730 ( .A ( ins1_ins11_v5_67_ ) , 
+MUXI2x1 ins1_ins11_ins5_U730 ( .A ( ins1_ins11_v5_67_ ) , 
     .B ( ins1_ins11_ins5_z_67_ ) , .S ( copt_gre_net_63936 ) , 
     .Y ( ins1_ins11_ins5_n1542 ) ) ;
-MUX2x1 ins1_ins11_ins5_U729 ( .A ( ins1_ins11_v5_66_ ) , 
+MUXI2x1 ins1_ins11_ins5_U729 ( .A ( ins1_ins11_v5_66_ ) , 
     .B ( ins1_ins11_ins5_z_66_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1541 ) ) ;
-MUX2x1 ins1_ins11_ins5_U728 ( .A ( copt_net_62066 ) , 
+MUXI2x1 ins1_ins11_ins5_U728 ( .A ( copt_net_62066 ) , 
     .B ( ins1_ins11_ins5_z_65_ ) , .S ( HFSNET_4783 ) , 
     .Y ( ins1_ins11_ins5_n1540 ) ) ;
-MUX2x1 ins1_ins11_ins5_U727 ( .A ( ins1_ins11_v5_64_ ) , 
+MUXI2x1 ins1_ins11_ins5_U727 ( .A ( ins1_ins11_v5_64_ ) , 
     .B ( ins1_ins11_ins5_z_64_ ) , .S ( HFSNET_4778 ) , 
     .Y ( ins1_ins11_ins5_n1539 ) ) ;
-MUX2x1 ins1_ins11_ins5_U726 ( .A ( ins1_ins11_v5_63_ ) , 
+MUXI2x1 ins1_ins11_ins5_U726 ( .A ( ins1_ins11_v5_63_ ) , 
     .B ( ins1_ins11_ins5_z_63_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1538 ) ) ;
-MUX2x1 ins1_ins11_ins5_U725 ( .A ( ins1_ins11_v5_62_ ) , 
+MUXI2x1 ins1_ins11_ins5_U725 ( .A ( ins1_ins11_v5_62_ ) , 
     .B ( ins1_ins11_ins5_z_62_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1537 ) ) ;
 AOI22x1 ctmTdsLR_1_106880 ( .A ( ZBUF_505_606 ) , .B ( tmp_net20450 ) , 
     .C ( tmp_net12388 ) , .D ( ZBUF_1356_228 ) , 
     .Y ( ins1_ins10_ins1_ins2_t_165_ ) ) ;
-MUX2x1 ins1_ins11_ins5_U723 ( .A ( ins1_ins11_v5_61_ ) , 
+MUXI2x1 ins1_ins11_ins5_U723 ( .A ( ins1_ins11_v5_61_ ) , 
     .B ( ins1_ins11_ins5_z_61_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1536 ) ) ;
-MUX2x1 ins1_ins11_ins5_U722 ( .A ( ins1_ins11_v5_60_ ) , 
+MUXI2x1 ins1_ins11_ins5_U722 ( .A ( ins1_ins11_v5_60_ ) , 
     .B ( copt_net_62881 ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1535 ) ) ;
-MUX2x1 ins1_ins11_ins5_U721 ( .A ( ins1_ins11_v5_59_ ) , 
+MUXI2x1 ins1_ins11_ins5_U721 ( .A ( ins1_ins11_v5_59_ ) , 
     .B ( ins1_ins11_ins5_z_59_ ) , .S ( copt_gre_net_63932 ) , 
     .Y ( ins1_ins11_ins5_n1534 ) ) ;
-MUX2x1 ins1_ins11_ins5_U720 ( .A ( ins1_ins11_v5_58_ ) , 
+MUXI2x1 ins1_ins11_ins5_U720 ( .A ( ins1_ins11_v5_58_ ) , 
     .B ( ins1_ins11_ins5_z_58_ ) , .S ( copt_gre_net_63932 ) , 
     .Y ( ins1_ins11_ins5_n1533 ) ) ;
-MUX2x1 ins1_ins11_ins5_U719 ( .A ( ins1_ins11_v5_57_ ) , 
+MUXI2x1 ins1_ins11_ins5_U719 ( .A ( ins1_ins11_v5_57_ ) , 
     .B ( ins1_ins11_ins5_z_57_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1532 ) ) ;
-MUX2x1 ins1_ins11_ins5_U718 ( .A ( ins1_ins11_v5_56_ ) , 
+MUXI2x1 ins1_ins11_ins5_U718 ( .A ( ins1_ins11_v5_56_ ) , 
     .B ( ins1_ins11_ins5_z_56_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1531 ) ) ;
-MUX2x1 ins1_ins11_ins5_U717 ( .A ( ins1_ins11_v5_55_ ) , 
+MUXI2x1 ins1_ins11_ins5_U717 ( .A ( ins1_ins11_v5_55_ ) , 
     .B ( ropt_net_64921 ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1530 ) ) ;
-MUX2x1 ins1_ins11_ins5_U716 ( .A ( ins1_ins11_v5_54_ ) , 
+MUXI2x1 ins1_ins11_ins5_U716 ( .A ( ins1_ins11_v5_54_ ) , 
     .B ( ins1_ins11_ins5_z_54_ ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1529 ) ) ;
-MUX2x1 ins1_ins11_ins5_U715 ( .A ( ins1_ins11_v5_53_ ) , 
+MUXI2x1 ins1_ins11_ins5_U715 ( .A ( ins1_ins11_v5_53_ ) , 
     .B ( ins1_ins11_ins5_z_53_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1528 ) ) ;
-MUX2x1 ins1_ins11_ins5_U714 ( .A ( ins1_ins11_v5_52_ ) , 
+MUXI2x1 ins1_ins11_ins5_U714 ( .A ( ins1_ins11_v5_52_ ) , 
     .B ( ins1_ins11_ins5_z_52_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1527 ) ) ;
-MUX2x1 ins1_ins11_ins5_U713 ( .A ( ins1_ins11_v5_51_ ) , 
+MUXI2x1 ins1_ins11_ins5_U713 ( .A ( ins1_ins11_v5_51_ ) , 
     .B ( ins1_ins11_ins5_z_51_ ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1526 ) ) ;
-MUX2x1 ins1_ins11_ins5_U712 ( .A ( ins1_ins11_v5_50_ ) , 
+MUXI2x1 ins1_ins11_ins5_U712 ( .A ( ins1_ins11_v5_50_ ) , 
     .B ( ins1_ins11_ins5_z_50_ ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1525 ) ) ;
 INVx1 HFSINV_50201_20780 ( .A ( HFSNET_6885 ) , .Y ( HFSNET_6874 ) ) ;
-MUX2x1 ins1_ins11_ins5_U710 ( .A ( ins1_ins11_v5_49_ ) , 
+MUXI2x1 ins1_ins11_ins5_U710 ( .A ( ins1_ins11_v5_49_ ) , 
     .B ( ins1_ins11_ins5_z_49_ ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1524 ) ) ;
-MUX2x1 ins1_ins11_ins5_U709 ( .A ( ins1_ins11_v5_48_ ) , 
+MUXI2x1 ins1_ins11_ins5_U709 ( .A ( ins1_ins11_v5_48_ ) , 
     .B ( ins1_ins11_ins5_z_48_ ) , .S ( copt_net_61240 ) , 
     .Y ( ins1_ins11_ins5_n1523 ) ) ;
-MUX2x1 ins1_ins11_ins5_U708 ( .A ( ins1_ins11_v5_47_ ) , 
+MUXI2x1 ins1_ins11_ins5_U708 ( .A ( ins1_ins11_v5_47_ ) , 
     .B ( copt_net_62037 ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1522 ) ) ;
-MUX2x1 ins1_ins11_ins5_U707 ( .A ( ins1_ins11_v5_46_ ) , 
+MUXI2x1 ins1_ins11_ins5_U707 ( .A ( ins1_ins11_v5_46_ ) , 
     .B ( copt_net_61974 ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1521 ) ) ;
-MUX2x1 ins1_ins11_ins5_U706 ( .A ( ins1_ins11_v5_45_ ) , 
+MUXI2x1 ins1_ins11_ins5_U706 ( .A ( ins1_ins11_v5_45_ ) , 
     .B ( ins1_ins11_ins5_z_45_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1520 ) ) ;
-MUX2x1 ins1_ins11_ins5_U705 ( .A ( ins1_ins11_v5_44_ ) , 
+MUXI2x1 ins1_ins11_ins5_U705 ( .A ( ins1_ins11_v5_44_ ) , 
     .B ( copt_net_62385 ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1519 ) ) ;
-MUX2x1 ins1_ins11_ins5_U704 ( .A ( ins1_ins11_v5_43_ ) , 
+MUXI2x1 ins1_ins11_ins5_U704 ( .A ( ins1_ins11_v5_43_ ) , 
     .B ( ins1_ins11_ins5_z_43_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1518 ) ) ;
-MUX2x1 ins1_ins11_ins5_U703 ( .A ( ins1_ins11_v5_42_ ) , 
+MUXI2x1 ins1_ins11_ins5_U703 ( .A ( ins1_ins11_v5_42_ ) , 
     .B ( ins1_ins11_ins5_z_42_ ) , .S ( HFSNET_4776 ) , 
     .Y ( ins1_ins11_ins5_n1517 ) ) ;
-MUX2x1 ins1_ins11_ins5_U702 ( .A ( ins1_ins11_v5_41_ ) , 
+MUXI2x1 ins1_ins11_ins5_U702 ( .A ( ins1_ins11_v5_41_ ) , 
     .B ( ropt_net_64971 ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1516 ) ) ;
-MUX2x1 ins1_ins11_ins5_U701 ( .A ( ins1_ins11_v5_40_ ) , 
+MUXI2x1 ins1_ins11_ins5_U701 ( .A ( ins1_ins11_v5_40_ ) , 
     .B ( ins1_ins11_ins5_z_40_ ) , .S ( HFSNET_4772 ) , 
     .Y ( ins1_ins11_ins5_n1515 ) ) ;
-MUX2x1 ins1_ins11_ins5_U700 ( .A ( ins1_ins11_v5_39_ ) , 
+MUXI2x1 ins1_ins11_ins5_U700 ( .A ( ins1_ins11_v5_39_ ) , 
     .B ( ins1_ins11_ins5_z_39_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1514 ) ) ;
-MUX2x1 ins1_ins11_ins5_U699 ( .A ( ins1_ins11_v5_38_ ) , 
+MUXI2x1 ins1_ins11_ins5_U699 ( .A ( ins1_ins11_v5_38_ ) , 
     .B ( ins1_ins11_ins5_z_38_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1513 ) ) ;
-MUX2x1 ins1_ins11_ins5_U698 ( .A ( ins1_ins11_v5_37_ ) , 
+MUXI2x1 ins1_ins11_ins5_U698 ( .A ( ins1_ins11_v5_37_ ) , 
     .B ( ins1_ins11_ins5_z_37_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1512 ) ) ;
-MUX2x1 ins1_ins11_ins5_U697 ( .A ( ins1_ins11_v5_36_ ) , 
+MUXI2x1 ins1_ins11_ins5_U697 ( .A ( ins1_ins11_v5_36_ ) , 
     .B ( ins1_ins11_ins5_z_36_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1511 ) ) ;
-MUX2x1 ins1_ins11_ins5_U696 ( .A ( ins1_ins11_v5_35_ ) , 
+MUXI2x1 ins1_ins11_ins5_U696 ( .A ( ins1_ins11_v5_35_ ) , 
     .B ( ins1_ins11_ins5_z_35_ ) , .S ( HFSNET_4771 ) , 
     .Y ( ins1_ins11_ins5_n1510 ) ) ;
-MUX2x1 ins1_ins11_ins5_U695 ( .A ( ins1_ins11_v5_34_ ) , 
+MUXI2x1 ins1_ins11_ins5_U695 ( .A ( ins1_ins11_v5_34_ ) , 
     .B ( ins1_ins11_ins5_z_34_ ) , .S ( copt_gre_net_63935 ) , 
     .Y ( ins1_ins11_ins5_n1509 ) ) ;
-MUX2x1 ins1_ins11_ins5_U694 ( .A ( ins1_ins11_v5_33_ ) , 
+MUXI2x1 ins1_ins11_ins5_U694 ( .A ( ins1_ins11_v5_33_ ) , 
     .B ( ins1_ins11_ins5_z_33_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1508 ) ) ;
-MUX2x1 ins1_ins11_ins5_U693 ( .A ( ins1_ins11_v5_32_ ) , 
+MUXI2x1 ins1_ins11_ins5_U693 ( .A ( ins1_ins11_v5_32_ ) , 
     .B ( ins1_ins11_ins5_z_32_ ) , .S ( HFSNET_4770 ) , 
     .Y ( ins1_ins11_ins5_n1507 ) ) ;
-MUX2x1 ins1_ins11_ins5_U692 ( .A ( ins1_ins11_v5_31_ ) , 
+MUXI2x1 ins1_ins11_ins5_U692 ( .A ( ins1_ins11_v5_31_ ) , 
     .B ( ins1_ins11_ins5_z_31_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1506 ) ) ;
-MUX2x1 ins1_ins11_ins5_U691 ( .A ( ins1_ins11_v5_30_ ) , 
+MUXI2x1 ins1_ins11_ins5_U691 ( .A ( ins1_ins11_v5_30_ ) , 
     .B ( ins1_ins11_ins5_z_30_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1505 ) ) ;
-MUX2x1 ins1_ins11_ins5_U690 ( .A ( ins1_ins11_v5_29_ ) , 
+MUXI2x1 ins1_ins11_ins5_U690 ( .A ( ins1_ins11_v5_29_ ) , 
     .B ( ins1_ins11_ins5_z_29_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1504 ) ) ;
-MUX2x1 ins1_ins11_ins5_U689 ( .A ( ins1_ins11_v5_28_ ) , 
+MUXI2x1 ins1_ins11_ins5_U689 ( .A ( ins1_ins11_v5_28_ ) , 
     .B ( ins1_ins11_ins5_z_28_ ) , .S ( HFSNET_4775 ) , 
     .Y ( ins1_ins11_ins5_n1503 ) ) ;
-MUX2x1 ins1_ins11_ins5_U688 ( .A ( ins1_ins11_v5_27_ ) , 
+MUXI2x1 ins1_ins11_ins5_U688 ( .A ( ins1_ins11_v5_27_ ) , 
     .B ( copt_net_61284 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1502 ) ) ;
-MUX2x1 ins1_ins11_ins5_U687 ( .A ( ins1_ins11_v5_26_ ) , 
+MUXI2x1 ins1_ins11_ins5_U687 ( .A ( ins1_ins11_v5_26_ ) , 
     .B ( ropt_net_64951 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1501 ) ) ;
 INVx2 HFSINV_33481_20781 ( .A ( ZBUF_63_215 ) , .Y ( HFSNET_6875 ) ) ;
-MUX2x1 ins1_ins11_ins5_U685 ( .A ( ins1_ins11_v5_25_ ) , 
+MUXI2x1 ins1_ins11_ins5_U685 ( .A ( ins1_ins11_v5_25_ ) , 
     .B ( copt_net_61385 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1500 ) ) ;
-MUX2x1 ins1_ins11_ins5_U684 ( .A ( ins1_ins11_v5_24_ ) , 
+MUXI2x1 ins1_ins11_ins5_U684 ( .A ( ins1_ins11_v5_24_ ) , 
     .B ( ins1_ins11_ins5_z_24_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1499 ) ) ;
-MUX2x1 ins1_ins11_ins5_U683 ( .A ( ins1_ins11_v5_23_ ) , 
+MUXI2x1 ins1_ins11_ins5_U683 ( .A ( ins1_ins11_v5_23_ ) , 
     .B ( copt_gre_net_63539 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1498 ) ) ;
-MUX2x1 ins1_ins11_ins5_U682 ( .A ( ins1_ins11_v5_22_ ) , 
+MUXI2x1 ins1_ins11_ins5_U682 ( .A ( ins1_ins11_v5_22_ ) , 
     .B ( ropt_net_64806 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1497 ) ) ;
-MUX2x1 ins1_ins11_ins5_U681 ( .A ( ins1_ins11_v5_21_ ) , 
+MUXI2x1 ins1_ins11_ins5_U681 ( .A ( ins1_ins11_v5_21_ ) , 
     .B ( ropt_net_64929 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1496 ) ) ;
-MUX2x1 ins1_ins11_ins5_U680 ( .A ( ins1_ins11_v5_20_ ) , 
+MUXI2x1 ins1_ins11_ins5_U680 ( .A ( ins1_ins11_v5_20_ ) , 
     .B ( copt_gre_net_63648 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1495 ) ) ;
-MUX2x1 ins1_ins11_ins5_U679 ( .A ( ins1_ins11_v5_19_ ) , 
+MUXI2x1 ins1_ins11_ins5_U679 ( .A ( ins1_ins11_v5_19_ ) , 
     .B ( ropt_net_64792 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1494 ) ) ;
-MUX2x1 ins1_ins11_ins5_U678 ( .A ( ins1_ins11_v5_18_ ) , 
+MUXI2x1 ins1_ins11_ins5_U678 ( .A ( ins1_ins11_v5_18_ ) , 
     .B ( ropt_net_64819 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1493 ) ) ;
-MUX2x1 ins1_ins11_ins5_U677 ( .A ( ins1_ins11_v5_17_ ) , 
+MUXI2x1 ins1_ins11_ins5_U677 ( .A ( ins1_ins11_v5_17_ ) , 
     .B ( ins1_ins11_ins5_z_17_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1492 ) ) ;
-MUX2x1 ins1_ins11_ins5_U676 ( .A ( ins1_ins11_v5_16_ ) , 
+MUXI2x1 ins1_ins11_ins5_U676 ( .A ( ins1_ins11_v5_16_ ) , 
     .B ( ins1_ins11_ins5_z_16_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1491 ) ) ;
-MUX2x1 ins1_ins11_ins5_U675 ( .A ( ins1_ins11_v5_15_ ) , 
+MUXI2x1 ins1_ins11_ins5_U675 ( .A ( ins1_ins11_v5_15_ ) , 
     .B ( ins1_ins11_ins5_z_15_ ) , .S ( copt_net_62599 ) , 
     .Y ( ins1_ins11_ins5_n1490 ) ) ;
-MUX2x1 ins1_ins11_ins5_U674 ( .A ( ins1_ins11_v5_14_ ) , 
+MUXI2x1 ins1_ins11_ins5_U674 ( .A ( ins1_ins11_v5_14_ ) , 
     .B ( ropt_net_64770 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1489 ) ) ;
 INVx3 HFSINV_33210_20782 ( .A ( HFSNET_6884 ) , .Y ( HFSNET_6876 ) ) ;
 INVx2 HFSINV_32401_20783 ( .A ( HFSNET_6884 ) , .Y ( HFSNET_6877 ) ) ;
-MUX2x1 ins1_ins11_ins5_U671 ( .A ( ins1_ins11_v5_13_ ) , 
+MUXI2x1 ins1_ins11_ins5_U671 ( .A ( ins1_ins11_v5_13_ ) , 
     .B ( copt_gre_net_63445 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1488 ) ) ;
-MUX2x1 ins1_ins11_ins5_U670 ( .A ( ins1_ins11_v5_12_ ) , 
+MUXI2x1 ins1_ins11_ins5_U670 ( .A ( ins1_ins11_v5_12_ ) , 
     .B ( ropt_net_64740 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1487 ) ) ;
-MUX2x1 ins1_ins11_ins5_U669 ( .A ( ins1_ins11_v5_11_ ) , 
+MUXI2x1 ins1_ins11_ins5_U669 ( .A ( ins1_ins11_v5_11_ ) , 
     .B ( copt_net_62725 ) , .S ( copt_net_63126 ) , 
     .Y ( ins1_ins11_ins5_n1486 ) ) ;
-MUX2x1 ins1_ins11_ins5_U668 ( .A ( ins1_ins11_v5_10_ ) , 
+MUXI2x1 ins1_ins11_ins5_U668 ( .A ( ins1_ins11_v5_10_ ) , 
     .B ( ins1_ins11_ins5_z_10_ ) , .S ( copt_net_61256 ) , 
     .Y ( ins1_ins11_ins5_n1485 ) ) ;
-MUX2x1 ins1_ins11_ins5_U667 ( .A ( ins1_ins11_v5_9_ ) , 
+MUXI2x1 ins1_ins11_ins5_U667 ( .A ( ins1_ins11_v5_9_ ) , 
     .B ( ins1_ins11_ins5_z_9_ ) , .S ( copt_net_61272 ) , 
     .Y ( ins1_ins11_ins5_n1484 ) ) ;
-MUX2x1 ins1_ins11_ins5_U666 ( .A ( ins1_ins11_v5_8_ ) , 
+MUXI2x1 ins1_ins11_ins5_U666 ( .A ( ins1_ins11_v5_8_ ) , 
     .B ( ins1_ins11_ins5_z_8_ ) , .S ( copt_net_61267 ) , 
     .Y ( ins1_ins11_ins5_n1483 ) ) ;
-MUX2x1 ins1_ins11_ins5_U665 ( .A ( ins1_ins11_v5_7_ ) , 
+MUXI2x1 ins1_ins11_ins5_U665 ( .A ( ins1_ins11_v5_7_ ) , 
     .B ( ins1_ins11_ins5_z_7_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1482 ) ) ;
-MUX2x1 ins1_ins11_ins5_U664 ( .A ( ins1_ins11_v5_6_ ) , 
+MUXI2x1 ins1_ins11_ins5_U664 ( .A ( ins1_ins11_v5_6_ ) , 
     .B ( ins1_ins11_ins5_z_6_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1481 ) ) ;
-MUX2x1 ins1_ins11_ins5_U663 ( .A ( ins1_ins11_v5_5_ ) , 
+MUXI2x1 ins1_ins11_ins5_U663 ( .A ( ins1_ins11_v5_5_ ) , 
     .B ( ins1_ins11_ins5_z_5_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1480 ) ) ;
-MUX2x1 ins1_ins11_ins5_U662 ( .A ( ins1_ins11_v5_4_ ) , 
+MUXI2x1 ins1_ins11_ins5_U662 ( .A ( ins1_ins11_v5_4_ ) , 
     .B ( ins1_ins11_ins5_z_4_ ) , .S ( HFSNET_4781 ) , 
     .Y ( ins1_ins11_ins5_n1479 ) ) ;
-MUX2x1 ins1_ins11_ins5_U661 ( .A ( ins1_ins11_v5_3_ ) , 
+MUXI2x1 ins1_ins11_ins5_U661 ( .A ( ins1_ins11_v5_3_ ) , 
     .B ( copt_gre_net_63907 ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1478 ) ) ;
-MUX2x1 ins1_ins11_ins5_U660 ( .A ( ins1_ins11_v5_2_ ) , 
+MUXI2x1 ins1_ins11_ins5_U660 ( .A ( ins1_ins11_v5_2_ ) , 
     .B ( ins1_ins11_ins5_z_2_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1477 ) ) ;
 INVx1 HFSINV_31605_20784 ( .A ( HFSNET_6884 ) , .Y ( HFSNET_6878 ) ) ;
 INVx1 HFSINV_31617_20785 ( .A ( HFSNET_6884 ) , .Y ( HFSNET_6879 ) ) ;
-MUX2x1 ins1_ins11_ins5_U657 ( .A ( ins1_ins11_v5_1_ ) , 
+MUXI2x1 ins1_ins11_ins5_U657 ( .A ( ins1_ins11_v5_1_ ) , 
     .B ( ins1_ins11_ins5_z_1_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1476 ) ) ;
-MUX2x1 ins1_ins11_ins5_U656 ( .A ( ins1_ins11_v5_0_ ) , 
+MUXI2x1 ins1_ins11_ins5_U656 ( .A ( ins1_ins11_v5_0_ ) , 
     .B ( ins1_ins11_ins5_z_0_ ) , .S ( HFSNET_4780 ) , 
     .Y ( ins1_ins11_ins5_n1475 ) ) ;
-MUX2x1 ins1_ins11_ins5_U655 ( .A ( ins1_ins11_ins5_z4_0_ ) , 
+MUXI2x1 ins1_ins11_ins5_U655 ( .A ( ins1_ins11_ins5_z4_0_ ) , 
     .B ( ins1_ins11_v4_0_ ) , .S ( gre_d_BUF_724_450 ) , 
     .Y ( ins1_ins11_ins5_n1474 ) ) ;
 AOI22x1 ctmTdsLR_2_119124 ( .A ( HFSNET_4286 ) , .B ( ZBUF_626_4 ) , 
     .C ( ZBUF_491_87 ) , .D ( HFSNET_4952 ) , .Y ( tmp_net60271 ) ) ;
-MUX2x1 ins1_ins11_ins5_U653 ( .A ( ins1_ins11_v4_2_ ) , 
+MUXI2x1 ins1_ins11_ins5_U653 ( .A ( ins1_ins11_v4_2_ ) , 
     .B ( ins1_ins11_ins5_z4_2_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1472 ) ) ;
-MUX2x1 ins1_ins11_ins5_U652 ( .A ( ins1_ins11_ins5_z4_3_ ) , 
+MUXI2x1 ins1_ins11_ins5_U652 ( .A ( ins1_ins11_ins5_z4_3_ ) , 
     .B ( ins1_ins11_v4_3_ ) , .S ( gre_d_BUF_724_450 ) , 
     .Y ( ins1_ins11_ins5_n1471 ) ) ;
-MUX2x1 ins1_ins11_ins5_U651 ( .A ( ins1_ins11_v4_4_ ) , 
+MUXI2x1 ins1_ins11_ins5_U651 ( .A ( ins1_ins11_v4_4_ ) , 
     .B ( ins1_ins11_ins5_z4_4_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1470 ) ) ;
-MUX2x1 ins1_ins11_ins5_U650 ( .A ( ins1_ins11_v4_5_ ) , 
+MUXI2x1 ins1_ins11_ins5_U650 ( .A ( ins1_ins11_v4_5_ ) , 
     .B ( ins1_ins11_ins5_z4_5_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1469 ) ) ;
-MUX2x1 ins1_ins11_ins5_U649 ( .A ( ins1_ins11_v4_6_ ) , 
+MUXI2x1 ins1_ins11_ins5_U649 ( .A ( ins1_ins11_v4_6_ ) , 
     .B ( ins1_ins11_ins5_z4_6_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1468 ) ) ;
-MUX2x1 ins1_ins11_ins5_U648 ( .A ( ins1_ins11_v4_7_ ) , 
+MUXI2x1 ins1_ins11_ins5_U648 ( .A ( ins1_ins11_v4_7_ ) , 
     .B ( ins1_ins11_ins5_z4_7_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1467 ) ) ;
-MUX2x1 ins1_ins11_ins5_U647 ( .A ( gre_d_BUF_376_541 ) , 
+MUXI2x1 ins1_ins11_ins5_U647 ( .A ( gre_d_BUF_376_541 ) , 
     .B ( ins1_ins11_ins5_z4_8_ ) , .S ( ZINV_890_215 ) , 
     .Y ( ins1_ins11_ins5_n1466 ) ) ;
-MUX2x1 ins1_ins11_ins5_U646 ( .A ( HFSNET_3716 ) , 
+MUXI2x1 ins1_ins11_ins5_U646 ( .A ( HFSNET_3716 ) , 
     .B ( ins1_ins11_ins5_z4_9_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1465 ) ) ;
-MUX2x1 ins1_ins11_ins5_U645 ( .A ( HFSNET_3699 ) , 
+MUXI2x1 ins1_ins11_ins5_U645 ( .A ( HFSNET_3699 ) , 
     .B ( ins1_ins11_ins5_z4_10_ ) , .S ( ZINV_890_215 ) , 
     .Y ( ins1_ins11_ins5_n1464 ) ) ;
-MUX2x1 ins1_ins11_ins5_U644 ( .A ( gre_d_BUF_467_486 ) , 
+MUXI2x1 ins1_ins11_ins5_U644 ( .A ( gre_d_BUF_467_486 ) , 
     .B ( ins1_ins11_ins5_z4_11_ ) , .S ( ZINV_890_215 ) , 
     .Y ( ins1_ins11_ins5_n1463 ) ) ;
-MUX2x1 ins1_ins11_ins5_U643 ( .A ( ins1_ins11_v4_12_ ) , 
+MUXI2x1 ins1_ins11_ins5_U643 ( .A ( ins1_ins11_v4_12_ ) , 
     .B ( ins1_ins11_ins5_z4_12_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1462 ) ) ;
-MUX2x1 ins1_ins11_ins5_U642 ( .A ( ZBUF_133_16 ) , 
+MUXI2x1 ins1_ins11_ins5_U642 ( .A ( ZBUF_133_16 ) , 
     .B ( ins1_ins11_ins5_z4_13_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1461 ) ) ;
-MUX2x1 ins1_ins11_ins5_U641 ( .A ( ins1_ins11_v4_14_ ) , 
+MUXI2x1 ins1_ins11_ins5_U641 ( .A ( ins1_ins11_v4_14_ ) , 
     .B ( ins1_ins11_ins5_z4_14_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1460 ) ) ;
-MUX2x1 ins1_ins11_ins5_U640 ( .A ( ins1_ins11_v4_15_ ) , 
+MUXI2x1 ins1_ins11_ins5_U640 ( .A ( ins1_ins11_v4_15_ ) , 
     .B ( ins1_ins11_ins5_z4_15_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1459 ) ) ;
-MUX2x1 ins1_ins11_ins5_U639 ( .A ( ins1_ins11_v4_16_ ) , 
+MUXI2x1 ins1_ins11_ins5_U639 ( .A ( ins1_ins11_v4_16_ ) , 
     .B ( ins1_ins11_ins5_z4_16_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1458 ) ) ;
-MUX2x1 ins1_ins11_ins5_U638 ( .A ( ins1_ins11_v4_17_ ) , 
+MUXI2x1 ins1_ins11_ins5_U638 ( .A ( ins1_ins11_v4_17_ ) , 
     .B ( ins1_ins11_ins5_z4_17_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1457 ) ) ;
-MUX2x1 ins1_ins11_ins5_U637 ( .A ( ins1_ins11_v4_18_ ) , 
+MUXI2x1 ins1_ins11_ins5_U637 ( .A ( ins1_ins11_v4_18_ ) , 
     .B ( ins1_ins11_ins5_z4_18_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1456 ) ) ;
-MUX2x1 ins1_ins11_ins5_U636 ( .A ( ins1_ins11_v4_19_ ) , 
+MUXI2x1 ins1_ins11_ins5_U636 ( .A ( ins1_ins11_v4_19_ ) , 
     .B ( ins1_ins11_ins5_z4_19_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1455 ) ) ;
-MUX2x1 ins1_ins11_ins5_U635 ( .A ( ins1_ins11_v4_20_ ) , 
+MUXI2x1 ins1_ins11_ins5_U635 ( .A ( ins1_ins11_v4_20_ ) , 
     .B ( ins1_ins11_ins5_z4_20_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1454 ) ) ;
-MUX2x1 ins1_ins11_ins5_U634 ( .A ( ropt_net_64193 ) , 
+MUXI2x1 ins1_ins11_ins5_U634 ( .A ( ropt_net_64193 ) , 
     .B ( ins1_ins11_ins5_z4_21_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1453 ) ) ;
-MUX2x1 ins1_ins11_ins5_U633 ( .A ( ZBUF_244_150 ) , 
+MUXI2x1 ins1_ins11_ins5_U633 ( .A ( ZBUF_244_150 ) , 
     .B ( ins1_ins11_ins5_z4_22_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1452 ) ) ;
-MUX2x1 ins1_ins11_ins5_U632 ( .A ( ins1_ins11_v4_23_ ) , 
+MUXI2x1 ins1_ins11_ins5_U632 ( .A ( ins1_ins11_v4_23_ ) , 
     .B ( ins1_ins11_ins5_z4_23_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1451 ) ) ;
-MUX2x1 ins1_ins11_ins5_U631 ( .A ( ins1_ins11_v6_72_ ) , 
+MUXI2x1 ins1_ins11_ins5_U631 ( .A ( ins1_ins11_v6_72_ ) , 
     .B ( ins1_ins11_ins5_z4_24_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1450 ) ) ;
-MUX2x1 ins1_ins11_ins5_U630 ( .A ( ropt_net_64377 ) , 
+MUXI2x1 ins1_ins11_ins5_U630 ( .A ( ropt_net_64377 ) , 
     .B ( ins1_ins11_ins5_z4_25_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1449 ) ) ;
-MUX2x1 ins1_ins11_ins5_U629 ( .A ( ins1_ins11_v6_78_ ) , 
+MUXI2x1 ins1_ins11_ins5_U629 ( .A ( ins1_ins11_v6_78_ ) , 
     .B ( ins1_ins11_ins5_z4_26_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1448 ) ) ;
-MUX2x1 ins1_ins11_ins5_U628 ( .A ( ZBUF_60_232 ) , 
+MUXI2x1 ins1_ins11_ins5_U628 ( .A ( ZBUF_60_232 ) , 
     .B ( ins1_ins11_ins5_z4_27_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1447 ) ) ;
-MUX2x1 ins1_ins11_ins5_U627 ( .A ( HFSNET_3726 ) , 
+MUXI2x1 ins1_ins11_ins5_U627 ( .A ( HFSNET_3726 ) , 
     .B ( ins1_ins11_ins5_z4_28_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1446 ) ) ;
-MUX2x1 ins1_ins11_ins5_U626 ( .A ( ins1_ins11_v6_85_ ) , 
+MUXI2x1 ins1_ins11_ins5_U626 ( .A ( ins1_ins11_v6_85_ ) , 
     .B ( ins1_ins11_ins5_z4_29_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1445 ) ) ;
-MUX2x1 ins1_ins11_ins5_U625 ( .A ( ins1_ins11_v6_90_ ) , 
+MUXI2x1 ins1_ins11_ins5_U625 ( .A ( ins1_ins11_v6_90_ ) , 
     .B ( ins1_ins11_ins5_z4_30_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1444 ) ) ;
-MUX2x1 ins1_ins11_ins5_U624 ( .A ( ins1_ins11_v6_91_ ) , 
+MUXI2x1 ins1_ins11_ins5_U624 ( .A ( ins1_ins11_v6_91_ ) , 
     .B ( ins1_ins11_ins5_z4_31_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1443 ) ) ;
-MUX2x1 ins1_ins11_ins5_U623 ( .A ( ins1_ins11_v6_96_ ) , 
+MUXI2x1 ins1_ins11_ins5_U623 ( .A ( ins1_ins11_v6_96_ ) , 
     .B ( ins1_ins11_ins5_z4_32_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1442 ) ) ;
-MUX2x1 ins1_ins11_ins5_U622 ( .A ( ins1_ins11_ins5_z4_33_ ) , 
+MUXI2x1 ins1_ins11_ins5_U622 ( .A ( ins1_ins11_ins5_z4_33_ ) , 
     .B ( gre_d_BUF_200_563 ) , .S ( ZBUF_5_289 ) , 
     .Y ( ins1_ins11_ins5_n1441 ) ) ;
-MUX2x1 ins1_ins11_ins5_U621 ( .A ( ins1_ins11_v6_102_ ) , 
+MUXI2x1 ins1_ins11_ins5_U621 ( .A ( ins1_ins11_v6_102_ ) , 
     .B ( ins1_ins11_ins5_z4_34_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1440 ) ) ;
-MUX2x1 ins1_ins11_ins5_U620 ( .A ( ins1_ins11_v6_103_ ) , 
+MUXI2x1 ins1_ins11_ins5_U620 ( .A ( ins1_ins11_v6_103_ ) , 
     .B ( ins1_ins11_ins5_z4_35_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1439 ) ) ;
-MUX2x1 ins1_ins11_ins5_U619 ( .A ( ins1_ins11_v6_108_ ) , 
+MUXI2x1 ins1_ins11_ins5_U619 ( .A ( ins1_ins11_v6_108_ ) , 
     .B ( ins1_ins11_ins5_z4_36_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1438 ) ) ;
-MUX2x1 ins1_ins11_ins5_U618 ( .A ( ins1_ins11_v6_109_ ) , 
+MUXI2x1 ins1_ins11_ins5_U618 ( .A ( ins1_ins11_v6_109_ ) , 
     .B ( ins1_ins11_ins5_z4_37_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1437 ) ) ;
-MUX2x1 ins1_ins11_ins5_U617 ( .A ( HFSNET_3740 ) , 
+MUXI2x1 ins1_ins11_ins5_U617 ( .A ( HFSNET_3740 ) , 
     .B ( ins1_ins11_ins5_z4_38_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1436 ) ) ;
-MUX2x1 ins1_ins11_ins5_U616 ( .A ( ins1_ins11_v6_115_ ) , 
+MUXI2x1 ins1_ins11_ins5_U616 ( .A ( ins1_ins11_v6_115_ ) , 
     .B ( ins1_ins11_ins5_z4_39_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1435 ) ) ;
-MUX2x1 ins1_ins11_ins5_U615 ( .A ( ins1_ins11_v6_120_ ) , 
+MUXI2x1 ins1_ins11_ins5_U615 ( .A ( ins1_ins11_v6_120_ ) , 
     .B ( copt_net_62471 ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1434 ) ) ;
-MUX2x1 ins1_ins11_ins5_U614 ( .A ( ins1_ins11_v6_121_ ) , 
+MUXI2x1 ins1_ins11_ins5_U614 ( .A ( ins1_ins11_v6_121_ ) , 
     .B ( ins1_ins11_ins5_z4_41_ ) , .S ( ZINV_810_9 ) , 
     .Y ( ins1_ins11_ins5_n1433 ) ) ;
-MUX2x1 ins1_ins11_ins5_U613 ( .A ( HFSNET_3748 ) , 
+MUXI2x1 ins1_ins11_ins5_U613 ( .A ( HFSNET_3748 ) , 
     .B ( ins1_ins11_ins5_z4_42_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1432 ) ) ;
-MUX2x1 ins1_ins11_ins5_U612 ( .A ( ins1_ins11_v6_127_ ) , 
+MUXI2x1 ins1_ins11_ins5_U612 ( .A ( ins1_ins11_v6_127_ ) , 
     .B ( ins1_ins11_ins5_z4_43_ ) , .S ( ZINV_810_9 ) , 
     .Y ( ins1_ins11_ins5_n1431 ) ) ;
-MUX2x1 ins1_ins11_ins5_U611 ( .A ( ins1_ins11_v6_132_ ) , 
+MUXI2x1 ins1_ins11_ins5_U611 ( .A ( ins1_ins11_v6_132_ ) , 
     .B ( ins1_ins11_ins5_z4_44_ ) , .S ( ZINV_810_9 ) , 
     .Y ( ins1_ins11_ins5_n1430 ) ) ;
-MUX2x1 ins1_ins11_ins5_U610 ( .A ( ins1_ins11_v6_133_ ) , 
+MUXI2x1 ins1_ins11_ins5_U610 ( .A ( ins1_ins11_v6_133_ ) , 
     .B ( ins1_ins11_ins5_z4_45_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1429 ) ) ;
-MUX2x1 ins1_ins11_ins5_U609 ( .A ( ins1_ins11_v6_138_ ) , 
+MUXI2x1 ins1_ins11_ins5_U609 ( .A ( ins1_ins11_v6_138_ ) , 
     .B ( ins1_ins11_ins5_z4_46_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1428 ) ) ;
-MUX2x1 ins1_ins11_ins5_U608 ( .A ( ropt_net_64243 ) , 
+MUXI2x1 ins1_ins11_ins5_U608 ( .A ( ropt_net_64243 ) , 
     .B ( ins1_ins11_ins5_z4_47_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1427 ) ) ;
-MUX2x1 ins1_ins11_ins5_U607 ( .A ( ins1_ins11_v6_144_ ) , 
+MUXI2x1 ins1_ins11_ins5_U607 ( .A ( ins1_ins11_v6_144_ ) , 
     .B ( ins1_ins11_ins5_z4_48_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1426 ) ) ;
-MUX2x1 ins1_ins11_ins5_U606 ( .A ( ins1_ins11_v6_145_ ) , 
+MUXI2x1 ins1_ins11_ins5_U606 ( .A ( ins1_ins11_v6_145_ ) , 
     .B ( ins1_ins11_ins5_z4_49_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1425 ) ) ;
-MUX2x1 ins1_ins11_ins5_U605 ( .A ( ins1_ins11_v6_150_ ) , 
+MUXI2x1 ins1_ins11_ins5_U605 ( .A ( ins1_ins11_v6_150_ ) , 
     .B ( ins1_ins11_ins5_z4_50_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1424 ) ) ;
-MUX2x1 ins1_ins11_ins5_U604 ( .A ( ins1_ins11_v6_151_ ) , 
+MUXI2x1 ins1_ins11_ins5_U604 ( .A ( ins1_ins11_v6_151_ ) , 
     .B ( ins1_ins11_ins5_z4_51_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1423 ) ) ;
-MUX2x1 ins1_ins11_ins5_U603 ( .A ( ins1_ins11_v6_156_ ) , 
+MUXI2x1 ins1_ins11_ins5_U603 ( .A ( ins1_ins11_v6_156_ ) , 
     .B ( ins1_ins11_ins5_z4_52_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1422 ) ) ;
-MUX2x1 ins1_ins11_ins5_U602 ( .A ( ins1_ins11_v6_157_ ) , 
+MUXI2x1 ins1_ins11_ins5_U602 ( .A ( ins1_ins11_v6_157_ ) , 
     .B ( ins1_ins11_ins5_z4_53_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1421 ) ) ;
-MUX2x1 ins1_ins11_ins5_U601 ( .A ( HFSNET_3768 ) , 
+MUXI2x1 ins1_ins11_ins5_U601 ( .A ( HFSNET_3768 ) , 
     .B ( ins1_ins11_ins5_z4_54_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1420 ) ) ;
-MUX2x1 ins1_ins11_ins5_U600 ( .A ( ins1_ins11_v6_163_ ) , 
+MUXI2x1 ins1_ins11_ins5_U600 ( .A ( ins1_ins11_v6_163_ ) , 
     .B ( ins1_ins11_ins5_z4_55_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1419 ) ) ;
-MUX2x1 ins1_ins11_ins5_U599 ( .A ( ins1_ins11_v6_168_ ) , 
+MUXI2x1 ins1_ins11_ins5_U599 ( .A ( ins1_ins11_v6_168_ ) , 
     .B ( ins1_ins11_ins5_z4_56_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1418 ) ) ;
-MUX2x1 ins1_ins11_ins5_U598 ( .A ( ins1_ins11_v6_169_ ) , 
+MUXI2x1 ins1_ins11_ins5_U598 ( .A ( ins1_ins11_v6_169_ ) , 
     .B ( ins1_ins11_ins5_z4_57_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1417 ) ) ;
-MUX2x1 ins1_ins11_ins5_U597 ( .A ( ins1_ins11_v6_174_ ) , 
+MUXI2x1 ins1_ins11_ins5_U597 ( .A ( ins1_ins11_v6_174_ ) , 
     .B ( ins1_ins11_ins5_z4_58_ ) , .S ( ZINV_810_9 ) , 
     .Y ( ins1_ins11_ins5_n1416 ) ) ;
-MUX2x1 ins1_ins11_ins5_U596 ( .A ( gre_d_BUF_183_471 ) , 
+MUXI2x1 ins1_ins11_ins5_U596 ( .A ( gre_d_BUF_183_471 ) , 
     .B ( ins1_ins11_ins5_z4_59_ ) , .S ( HFSNET_5985 ) , 
     .Y ( ins1_ins11_ins5_n1415 ) ) ;
-MUX2x1 ins1_ins11_ins5_U595 ( .A ( ins1_ins11_v6_180_ ) , 
+MUXI2x1 ins1_ins11_ins5_U595 ( .A ( ins1_ins11_v6_180_ ) , 
     .B ( ins1_ins11_ins5_z4_60_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1414 ) ) ;
-MUX2x1 ins1_ins11_ins5_U594 ( .A ( gre_d_BUF_36_467 ) , 
+MUXI2x1 ins1_ins11_ins5_U594 ( .A ( gre_d_BUF_36_467 ) , 
     .B ( ins1_ins11_ins5_z4_61_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1413 ) ) ;
-MUX2x1 ins1_ins11_ins5_U593 ( .A ( HFSNET_3785 ) , 
+MUXI2x1 ins1_ins11_ins5_U593 ( .A ( HFSNET_3785 ) , 
     .B ( ins1_ins11_ins5_z4_62_ ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1412 ) ) ;
-MUX2x1 ins1_ins11_ins5_U592 ( .A ( gre_d_INV_60_471 ) , 
+MUXI2x1 ins1_ins11_ins5_U592 ( .A ( gre_d_INV_60_471 ) , 
     .B ( ropt_net_64651 ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1411 ) ) ;
-MUX2x1 ins1_ins11_ins5_U591 ( .A ( ins1_ins11_v6_192_ ) , 
+MUXI2x1 ins1_ins11_ins5_U591 ( .A ( ins1_ins11_v6_192_ ) , 
     .B ( ropt_net_64687 ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1410 ) ) ;
-MUX2x1 ins1_ins11_ins5_U590 ( .A ( ins1_ins11_v6_193_ ) , 
+MUXI2x1 ins1_ins11_ins5_U590 ( .A ( ins1_ins11_v6_193_ ) , 
     .B ( copt_net_62323 ) , .S ( ZINV_374_244 ) , 
     .Y ( ins1_ins11_ins5_n1409 ) ) ;
-MUX2x1 ins1_ins11_ins5_U589 ( .A ( gre_INV_230_376 ) , .B ( ropt_net_65485 ) , 
+MUXI2x1 ins1_ins11_ins5_U589 ( .A ( gre_INV_230_376 ) , .B ( ropt_net_65485 ) , 
     .S ( HFSNET_6035 ) , .Y ( ins1_ins11_ins5_n1408 ) ) ;
-MUX2x1 ins1_ins11_ins5_U588 ( .A ( ropt_net_64148 ) , .B ( ropt_net_65477 ) , 
+MUXI2x1 ins1_ins11_ins5_U588 ( .A ( ropt_net_64148 ) , .B ( ropt_net_65477 ) , 
     .S ( HFSNET_6035 ) , .Y ( ins1_ins11_ins5_n1407 ) ) ;
-MUX2x1 ins1_ins11_ins5_U587 ( .A ( gre_d_BUF_61_541 ) , 
+MUXI2x1 ins1_ins11_ins5_U587 ( .A ( gre_d_BUF_61_541 ) , 
     .B ( copt_gre_net_63612 ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1406 ) ) ;
-MUX2x1 ins1_ins11_ins5_U586 ( .A ( ZBUF_552_305 ) , 
+MUXI2x1 ins1_ins11_ins5_U586 ( .A ( ZBUF_552_305 ) , 
     .B ( ins1_ins11_ins5_z4_69_ ) , .S ( HFSNET_6038 ) , 
     .Y ( ins1_ins11_ins5_n1405 ) ) ;
-MUX2x1 ins1_ins11_ins5_U585 ( .A ( ZBUF_79_276 ) , 
+MUXI2x1 ins1_ins11_ins5_U585 ( .A ( ZBUF_79_276 ) , 
     .B ( ins1_ins11_ins5_z4_70_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1404 ) ) ;
-MUX2x1 ins1_ins11_ins5_U584 ( .A ( ropt_net_64731 ) , 
+MUXI2x1 ins1_ins11_ins5_U584 ( .A ( ropt_net_64731 ) , 
     .B ( ins1_ins11_ins5_z4_71_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1403 ) ) ;
-MUX2x1 ins1_ins11_ins5_U583 ( .A ( ins1_ins11_v6_22_ ) , 
+MUXI2x1 ins1_ins11_ins5_U583 ( .A ( ins1_ins11_v6_22_ ) , 
     .B ( ins1_ins11_ins5_z4_72_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1402 ) ) ;
-MUX2x1 ins1_ins11_ins5_U582 ( .A ( ins1_ins11_v6_23_ ) , 
+MUXI2x1 ins1_ins11_ins5_U582 ( .A ( ins1_ins11_v6_23_ ) , 
     .B ( ins1_ins11_ins5_z4_73_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1401 ) ) ;
-MUX2x1 ins1_ins11_ins5_U581 ( .A ( ins1_ins11_v4_74_ ) , 
+MUXI2x1 ins1_ins11_ins5_U581 ( .A ( ins1_ins11_v4_74_ ) , 
     .B ( ins1_ins11_ins5_z4_74_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1400 ) ) ;
-MUX2x1 ins1_ins11_ins5_U580 ( .A ( ZBUF_303_199 ) , 
+MUXI2x1 ins1_ins11_ins5_U580 ( .A ( ZBUF_303_199 ) , 
     .B ( ins1_ins11_ins5_z4_75_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1399 ) ) ;
 INVx4 ZINV_108_inst_97495 ( .A ( ZBUF_342_36 ) , .Y ( ZINV_108_200 ) ) ;
-MUX2x1 ins1_ins11_ins5_U578 ( .A ( ins1_ins11_v4_76_ ) , 
+MUXI2x1 ins1_ins11_ins5_U578 ( .A ( ins1_ins11_v4_76_ ) , 
     .B ( ins1_ins11_ins5_z4_76_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1398 ) ) ;
-MUX2x1 ins1_ins11_ins5_U577 ( .A ( ZBUF_160_317 ) , 
+MUXI2x1 ins1_ins11_ins5_U577 ( .A ( ZBUF_160_317 ) , 
     .B ( ins1_ins11_ins5_z4_77_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1397 ) ) ;
-MUX2x1 ins1_ins11_ins5_U576 ( .A ( ins1_ins11_v4_78_ ) , 
+MUXI2x1 ins1_ins11_ins5_U576 ( .A ( ins1_ins11_v4_78_ ) , 
     .B ( ins1_ins11_ins5_z4_78_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1396 ) ) ;
-MUX2x1 ins1_ins11_ins5_U575 ( .A ( ZBUF_275_154 ) , 
+MUXI2x1 ins1_ins11_ins5_U575 ( .A ( ZBUF_275_154 ) , 
     .B ( ins1_ins11_ins5_z4_79_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1395 ) ) ;
-MUX2x1 ins1_ins11_ins5_U574 ( .A ( ins1_ins11_v4_80_ ) , 
+MUXI2x1 ins1_ins11_ins5_U574 ( .A ( ins1_ins11_v4_80_ ) , 
     .B ( copt_gre_net_63730 ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1394 ) ) ;
-MUX2x1 ins1_ins11_ins5_U573 ( .A ( ZBUF_236_176 ) , 
+MUXI2x1 ins1_ins11_ins5_U573 ( .A ( ZBUF_236_176 ) , 
     .B ( ins1_ins11_ins5_z4_81_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1393 ) ) ;
-MUX2x1 ins1_ins11_ins5_U572 ( .A ( ZBUF_371_136 ) , 
+MUXI2x1 ins1_ins11_ins5_U572 ( .A ( ZBUF_371_136 ) , 
     .B ( ins1_ins11_ins5_z4_82_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1392 ) ) ;
-MUX2x1 ins1_ins11_ins5_U571 ( .A ( ins1_ins11_v4_83_ ) , 
+MUXI2x1 ins1_ins11_ins5_U571 ( .A ( ins1_ins11_v4_83_ ) , 
     .B ( ins1_ins11_ins5_z4_83_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1391 ) ) ;
-MUX2x1 ins1_ins11_ins5_U570 ( .A ( ZBUF_364_171 ) , .B ( ropt_net_64662 ) , 
+MUXI2x1 ins1_ins11_ins5_U570 ( .A ( ZBUF_364_171 ) , .B ( ropt_net_64662 ) , 
     .S ( ZINV_1150_226 ) , .Y ( ins1_ins11_ins5_n1390 ) ) ;
-MUX2x1 ins1_ins11_ins5_U569 ( .A ( ZBUF_228_167 ) , 
+MUXI2x1 ins1_ins11_ins5_U569 ( .A ( ZBUF_228_167 ) , 
     .B ( ins1_ins11_ins5_z4_85_ ) , .S ( ZINV_1150_226 ) , 
     .Y ( ins1_ins11_ins5_n1389 ) ) ;
-MUX2x1 ins1_ins11_ins5_U568 ( .A ( ins1_ins11_v4_86_ ) , 
+MUXI2x1 ins1_ins11_ins5_U568 ( .A ( ins1_ins11_v4_86_ ) , 
     .B ( ins1_ins11_ins5_z4_86_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1388 ) ) ;
 INVx4 HFSINV_32848_20787 ( .A ( HFSNET_6884 ) , .Y ( HFSNET_6881 ) ) ;
-MUX2x1 ins1_ins11_ins5_U566 ( .A ( ZBUF_217_81 ) , 
+MUXI2x1 ins1_ins11_ins5_U566 ( .A ( ZBUF_217_81 ) , 
     .B ( ins1_ins11_ins5_z4_87_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1387 ) ) ;
-MUX2x1 ins1_ins11_ins5_U565 ( .A ( ins1_ins11_v4_88_ ) , 
+MUXI2x1 ins1_ins11_ins5_U565 ( .A ( ins1_ins11_v4_88_ ) , 
     .B ( ins1_ins11_ins5_z4_88_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1386 ) ) ;
-MUX2x1 ins1_ins11_ins5_U564 ( .A ( ZBUF_336_192 ) , 
+MUXI2x1 ins1_ins11_ins5_U564 ( .A ( ZBUF_336_192 ) , 
     .B ( ins1_ins11_ins5_z4_89_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1385 ) ) ;
-MUX2x1 ins1_ins11_ins5_U563 ( .A ( ZBUF_257_125 ) , .B ( ropt_net_65512 ) , 
+MUXI2x1 ins1_ins11_ins5_U563 ( .A ( ZBUF_257_125 ) , .B ( ropt_net_65512 ) , 
     .S ( HFSNET_6035 ) , .Y ( ins1_ins11_ins5_n1384 ) ) ;
-MUX2x1 ins1_ins11_ins5_U562 ( .A ( ins1_ins11_v4_91_ ) , 
+MUXI2x1 ins1_ins11_ins5_U562 ( .A ( ins1_ins11_v4_91_ ) , 
     .B ( ins1_ins11_ins5_z4_91_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1383 ) ) ;
-MUX2x1 ins1_ins11_ins5_U561 ( .A ( ZBUF_384_118 ) , 
+MUXI2x1 ins1_ins11_ins5_U561 ( .A ( ZBUF_384_118 ) , 
     .B ( ins1_ins11_ins5_z4_92_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1382 ) ) ;
-MUX2x1 ins1_ins11_ins5_U560 ( .A ( ZBUF_225_107 ) , 
+MUXI2x1 ins1_ins11_ins5_U560 ( .A ( ZBUF_225_107 ) , 
     .B ( ins1_ins11_ins5_z4_93_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1381 ) ) ;
-MUX2x1 ins1_ins11_ins5_U559 ( .A ( ins1_ins11_v4_94_ ) , 
+MUXI2x1 ins1_ins11_ins5_U559 ( .A ( ins1_ins11_v4_94_ ) , 
     .B ( copt_gre_net_63653 ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1380 ) ) ;
-MUX2x1 ins1_ins11_ins5_U558 ( .A ( ins1_ins11_v4_95_ ) , 
+MUXI2x1 ins1_ins11_ins5_U558 ( .A ( ins1_ins11_v4_95_ ) , 
     .B ( ins1_ins11_ins5_z4_95_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1379 ) ) ;
-MUX2x1 ins1_ins11_ins5_U557 ( .A ( ZBUF_385_105 ) , 
+MUXI2x1 ins1_ins11_ins5_U557 ( .A ( ZBUF_385_105 ) , 
     .B ( ins1_ins11_ins5_z4_96_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1378 ) ) ;
-MUX2x1 ins1_ins11_ins5_U556 ( .A ( ZBUF_232_231 ) , 
+MUXI2x1 ins1_ins11_ins5_U556 ( .A ( ZBUF_232_231 ) , 
     .B ( ins1_ins11_ins5_z4_97_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1377 ) ) ;
-MUX2x1 ins1_ins11_ins5_U555 ( .A ( ins1_ins11_v4_98_ ) , 
+MUXI2x1 ins1_ins11_ins5_U555 ( .A ( ins1_ins11_v4_98_ ) , 
     .B ( ins1_ins11_ins5_z4_98_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1376 ) ) ;
 INVx1 HFSINV_34054_20788 ( .A ( ZBUF_63_215 ) , .Y ( HFSNET_6882 ) ) ;
 BUFx3 ZBUF_561_inst_97482 ( .A ( ins1_ins10_v1_158_ ) , .Y ( ZBUF_561_191 ) ) ;
-MUX2x1 ins1_ins11_ins5_U552 ( .A ( ins1_ins11_v4_99_ ) , 
+MUXI2x1 ins1_ins11_ins5_U552 ( .A ( ins1_ins11_v4_99_ ) , 
     .B ( ins1_ins11_ins5_z4_99_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1375 ) ) ;
-MUX2x1 ins1_ins11_ins5_U551 ( .A ( ins1_ins11_v4_100_ ) , 
+MUXI2x1 ins1_ins11_ins5_U551 ( .A ( ins1_ins11_v4_100_ ) , 
     .B ( ins1_ins11_ins5_z4_100_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1374 ) ) ;
-MUX2x1 ins1_ins11_ins5_U550 ( .A ( ZBUF_488_176 ) , 
+MUXI2x1 ins1_ins11_ins5_U550 ( .A ( ZBUF_488_176 ) , 
     .B ( ins1_ins11_ins5_z4_101_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1373 ) ) ;
-MUX2x1 ins1_ins11_ins5_U549 ( .A ( ZBUF_301_186 ) , 
+MUXI2x1 ins1_ins11_ins5_U549 ( .A ( ZBUF_301_186 ) , 
     .B ( ins1_ins11_ins5_z4_102_ ) , .S ( HFSNET_6038 ) , 
     .Y ( ins1_ins11_ins5_n1372 ) ) ;
-MUX2x1 ins1_ins11_ins5_U548 ( .A ( ropt_net_64152 ) , 
+MUXI2x1 ins1_ins11_ins5_U548 ( .A ( ropt_net_64152 ) , 
     .B ( ins1_ins11_ins5_z4_103_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1371 ) ) ;
-MUX2x1 ins1_ins11_ins5_U547 ( .A ( ins1_ins11_v4_104_ ) , 
+MUXI2x1 ins1_ins11_ins5_U547 ( .A ( ins1_ins11_v4_104_ ) , 
     .B ( ins1_ins11_ins5_z4_104_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1370 ) ) ;
-MUX2x1 ins1_ins11_ins5_U546 ( .A ( ZBUF_332_281 ) , 
+MUXI2x1 ins1_ins11_ins5_U546 ( .A ( ZBUF_332_281 ) , 
     .B ( ins1_ins11_ins5_z4_105_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1369 ) ) ;
-MUX2x1 ins1_ins11_ins5_U545 ( .A ( ins1_ins11_v4_106_ ) , 
+MUXI2x1 ins1_ins11_ins5_U545 ( .A ( ins1_ins11_v4_106_ ) , 
     .B ( ins1_ins11_ins5_z4_106_ ) , .S ( HFSNET_6037 ) , 
     .Y ( ins1_ins11_ins5_n1368 ) ) ;
-MUX2x1 ins1_ins11_ins5_U544 ( .A ( ins1_ins11_v4_107_ ) , 
+MUXI2x1 ins1_ins11_ins5_U544 ( .A ( ins1_ins11_v4_107_ ) , 
     .B ( ins1_ins11_ins5_z4_107_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1367 ) ) ;
-MUX2x1 ins1_ins11_ins5_U543 ( .A ( ZBUF_330_134 ) , 
+MUXI2x1 ins1_ins11_ins5_U543 ( .A ( ZBUF_330_134 ) , 
     .B ( ins1_ins11_ins5_z4_108_ ) , .S ( HFSNET_6038 ) , 
     .Y ( ins1_ins11_ins5_n1366 ) ) ;
-MUX2x1 ins1_ins11_ins5_U542 ( .A ( ZBUF_306_106 ) , 
+MUXI2x1 ins1_ins11_ins5_U542 ( .A ( ZBUF_306_106 ) , 
     .B ( ins1_ins11_ins5_z4_109_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1365 ) ) ;
-MUX2x1 ins1_ins11_ins5_U541 ( .A ( gre_BUF_163_526 ) , .B ( ropt_net_64644 ) , 
+MUXI2x1 ins1_ins11_ins5_U541 ( .A ( gre_BUF_163_526 ) , .B ( ropt_net_64644 ) , 
     .S ( HFSNET_6038 ) , .Y ( ins1_ins11_ins5_n1364 ) ) ;
-MUX2x1 ins1_ins11_ins5_U540 ( .A ( ZBUF_165_36 ) , 
+MUXI2x1 ins1_ins11_ins5_U540 ( .A ( ZBUF_165_36 ) , 
     .B ( ins1_ins11_ins5_z4_111_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1363 ) ) ;
-MUX2x1 ins1_ins11_ins5_U539 ( .A ( ropt_net_64107 ) , .B ( ropt_net_64623 ) , 
+MUXI2x1 ins1_ins11_ins5_U539 ( .A ( ropt_net_64107 ) , .B ( ropt_net_64623 ) , 
     .S ( HFSNET_6036 ) , .Y ( ins1_ins11_ins5_n1362 ) ) ;
-MUX2x1 ins1_ins11_ins5_U538 ( .A ( HFSNET_3817 ) , 
+MUXI2x1 ins1_ins11_ins5_U538 ( .A ( HFSNET_3817 ) , 
     .B ( ins1_ins11_ins5_z4_113_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1361 ) ) ;
-MUX2x1 ins1_ins11_ins5_U537 ( .A ( ropt_net_64144 ) , 
+MUXI2x1 ins1_ins11_ins5_U537 ( .A ( ropt_net_64144 ) , 
     .B ( ins1_ins11_ins5_z4_114_ ) , .S ( HFSNET_6038 ) , 
     .Y ( ins1_ins11_ins5_n1360 ) ) ;
-MUX2x1 ins1_ins11_ins5_U536 ( .A ( HFSNET_3825 ) , 
+MUXI2x1 ins1_ins11_ins5_U536 ( .A ( HFSNET_3825 ) , 
     .B ( ins1_ins11_ins5_z4_115_ ) , .S ( HFSNET_6036 ) , 
     .Y ( ins1_ins11_ins5_n1359 ) ) ;
-MUX2x1 ins1_ins11_ins5_U535 ( .A ( ZBUF_71_208 ) , 
+MUXI2x1 ins1_ins11_ins5_U535 ( .A ( ZBUF_71_208 ) , 
     .B ( ins1_ins11_ins5_z4_116_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1358 ) ) ;
-MUX2x1 ins1_ins11_ins5_U534 ( .A ( ZBUF_204_46 ) , 
+MUXI2x1 ins1_ins11_ins5_U534 ( .A ( ZBUF_204_46 ) , 
     .B ( ins1_ins11_ins5_z4_117_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1357 ) ) ;
-MUX2x1 ins1_ins11_ins5_U533 ( .A ( ZBUF_351_348 ) , 
+MUXI2x1 ins1_ins11_ins5_U533 ( .A ( ZBUF_351_348 ) , 
     .B ( ins1_ins11_ins5_z4_118_ ) , .S ( HFSNET_6035 ) , 
     .Y ( ins1_ins11_ins5_n1356 ) ) ;
-MUX2x1 ins1_ins11_ins5_U532 ( .A ( ZBUF_166_90 ) , .B ( ropt_net_64460 ) , 
+MUXI2x1 ins1_ins11_ins5_U532 ( .A ( ZBUF_166_90 ) , .B ( ropt_net_64460 ) , 
     .S ( HFSNET_6035 ) , .Y ( ins1_ins11_ins5_n1355 ) ) ;
-MUX2x1 ins1_ins11_ins5_U531 ( .A ( gre_BUF_75_520 ) , .B ( ropt_net_65074 ) , 
+MUXI2x1 ins1_ins11_ins5_U531 ( .A ( gre_BUF_75_520 ) , .B ( ropt_net_65074 ) , 
     .S ( ZINV_374_244 ) , .Y ( ins1_ins11_ins5_n1354 ) ) ;
-MUX2x1 ins1_ins11_ins5_U530 ( .A ( ZINV_4_182 ) , .B ( ropt_net_64434 ) , 
+MUXI2x1 ins1_ins11_ins5_U530 ( .A ( ZINV_4_182 ) , .B ( ropt_net_64434 ) , 
     .S ( ZINV_374_244 ) , .Y ( ins1_ins11_ins5_n1353 ) ) ;
-MUX2x1 ins1_ins11_ins5_U529 ( .A ( HFSNET_3887 ) , .B ( copt_net_61744 ) , 
+MUXI2x1 ins1_ins11_ins5_U529 ( .A ( HFSNET_3887 ) , .B ( copt_net_61744 ) , 
     .S ( ZINV_579_215 ) , .Y ( ins1_ins11_ins5_n1352 ) ) ;
-MUX2x1 ins1_ins11_ins5_U528 ( .A ( ZBUF_651_212 ) , .B ( ropt_net_64424 ) , 
+MUXI2x1 ins1_ins11_ins5_U528 ( .A ( ZBUF_651_212 ) , .B ( ropt_net_64424 ) , 
     .S ( ZINV_579_215 ) , .Y ( ins1_ins11_ins5_n1351 ) ) ;
-MUX2x1 ins1_ins11_ins5_U527 ( .A ( ZINV_4_179 ) , .B ( ropt_net_64439 ) , 
+MUXI2x1 ins1_ins11_ins5_U527 ( .A ( ZINV_4_179 ) , .B ( ropt_net_64439 ) , 
     .S ( ZINV_579_215 ) , .Y ( ins1_ins11_ins5_n1350 ) ) ;
-MUX2x1 ins1_ins11_ins5_U526 ( .A ( ZBUF_364_187 ) , 
+MUXI2x1 ins1_ins11_ins5_U526 ( .A ( ZBUF_364_187 ) , 
     .B ( ins1_ins11_ins5_z4_125_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1349 ) ) ;
-MUX2x1 ins1_ins11_ins5_U525 ( .A ( ins1_ins11_v4_126_ ) , 
+MUXI2x1 ins1_ins11_ins5_U525 ( .A ( ins1_ins11_v4_126_ ) , 
     .B ( ins1_ins11_ins5_z4_126_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1348 ) ) ;
-MUX2x1 ins1_ins11_ins5_U524 ( .A ( ZBUF_416_166 ) , 
+MUXI2x1 ins1_ins11_ins5_U524 ( .A ( ZBUF_416_166 ) , 
     .B ( ins1_ins11_ins5_z4_127_ ) , .S ( ZINV_579_215 ) , 
     .Y ( ins1_ins11_ins5_n1347 ) ) ;
-MUX2x1 ins1_ins11_ins5_U523 ( .A ( ins1_ins11_ins5_z4_128_ ) , 
+MUXI2x1 ins1_ins11_ins5_U523 ( .A ( ins1_ins11_ins5_z4_128_ ) , 
     .B ( ins1_ins11_v4_128_ ) , .S ( ropt_net_64374 ) , 
     .Y ( ins1_ins11_ins5_n1346 ) ) ;
-MUX2x1 ins1_ins11_ins5_U522 ( .A ( ins1_ins11_v4_129_ ) , 
+MUXI2x1 ins1_ins11_ins5_U522 ( .A ( ins1_ins11_v4_129_ ) , 
     .B ( ins1_ins11_ins5_z4_129_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1345 ) ) ;
-MUX2x1 ins1_ins11_ins5_U521 ( .A ( ins1_ins11_v4_130_ ) , 
+MUXI2x1 ins1_ins11_ins5_U521 ( .A ( ins1_ins11_v4_130_ ) , 
     .B ( ins1_ins11_ins5_z4_130_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1344 ) ) ;
-MUX2x1 ins1_ins11_ins5_U520 ( .A ( ZBUF_181_227 ) , 
+MUXI2x1 ins1_ins11_ins5_U520 ( .A ( ZBUF_181_227 ) , 
     .B ( ins1_ins11_ins5_z4_131_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1343 ) ) ;
-MUX2x1 ins1_ins11_ins5_U519 ( .A ( ZBUF_563_149 ) , 
+MUXI2x1 ins1_ins11_ins5_U519 ( .A ( ZBUF_563_149 ) , 
     .B ( ins1_ins11_ins5_z4_132_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1342 ) ) ;
-MUX2x1 ins1_ins11_ins5_U518 ( .A ( ins1_ins11_v4_133_ ) , 
+MUXI2x1 ins1_ins11_ins5_U518 ( .A ( ins1_ins11_v4_133_ ) , 
     .B ( ins1_ins11_ins5_z4_133_ ) , .S ( ZINV_1466_215 ) , 
     .Y ( ins1_ins11_ins5_n1341 ) ) ;
-MUX2x1 ins1_ins11_ins5_U517 ( .A ( ZBUF_315_94 ) , 
+MUXI2x1 ins1_ins11_ins5_U517 ( .A ( ZBUF_315_94 ) , 
     .B ( ins1_ins11_ins5_z4_134_ ) , .S ( ZINV_890_215 ) , 
     .Y ( ins1_ins11_ins5_n1340 ) ) ;
-MUX2x1 ins1_ins11_ins5_U516 ( .A ( ZBUF_386_152 ) , 
+MUXI2x1 ins1_ins11_ins5_U516 ( .A ( ZBUF_386_152 ) , 
     .B ( ins1_ins11_ins5_z4_135_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1339 ) ) ;
-MUX2x1 ins1_ins11_ins5_U515 ( .A ( gre_d_BUF_422_410 ) , 
+MUXI2x1 ins1_ins11_ins5_U515 ( .A ( gre_d_BUF_422_410 ) , 
     .B ( ins1_ins11_ins5_z4_136_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1338 ) ) ;
-MUX2x1 ins1_ins11_ins5_U514 ( .A ( ZBUF_436_106 ) , .B ( copt_net_62455 ) , 
+MUXI2x1 ins1_ins11_ins5_U514 ( .A ( ZBUF_436_106 ) , .B ( copt_net_62455 ) , 
     .S ( ZINV_551_226 ) , .Y ( ins1_ins11_ins5_n1337 ) ) ;
-MUX2x1 ins1_ins11_ins5_U513 ( .A ( ZBUF_399_38 ) , 
+MUXI2x1 ins1_ins11_ins5_U513 ( .A ( ZBUF_399_38 ) , 
     .B ( ins1_ins11_ins5_z4_138_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1336 ) ) ;
-MUX2x1 ins1_ins11_ins5_U512 ( .A ( ins1_ins11_ins5_z4_139_ ) , 
+MUXI2x1 ins1_ins11_ins5_U512 ( .A ( ins1_ins11_ins5_z4_139_ ) , 
     .B ( ZBUF_297_188 ) , .S ( gre_d_BUF_152_450 ) , 
     .Y ( ins1_ins11_ins5_n1335 ) ) ;
-MUX2x1 ins1_ins11_ins5_U511 ( .A ( ZBUF_492_164 ) , 
+MUXI2x1 ins1_ins11_ins5_U511 ( .A ( ZBUF_492_164 ) , 
     .B ( ins1_ins11_ins5_z4_140_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1334 ) ) ;
-MUX2x1 ins1_ins11_ins5_U510 ( .A ( ZBUF_338_139 ) , 
+MUXI2x1 ins1_ins11_ins5_U510 ( .A ( ZBUF_338_139 ) , 
     .B ( ins1_ins11_ins5_z4_141_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1333 ) ) ;
-MUX2x1 ins1_ins11_ins5_U509 ( .A ( ins1_ins11_ins5_z4_142_ ) , 
+MUXI2x1 ins1_ins11_ins5_U509 ( .A ( ins1_ins11_ins5_z4_142_ ) , 
     .B ( ZBUF_373_220 ) , .S ( gre_d_BUF_152_450 ) , 
     .Y ( ins1_ins11_ins5_n1332 ) ) ;
-MUX2x1 ins1_ins11_ins5_U508 ( .A ( ins1_ins11_v4_143_ ) , 
+MUXI2x1 ins1_ins11_ins5_U508 ( .A ( ins1_ins11_v4_143_ ) , 
     .B ( ins1_ins11_ins5_z4_143_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1331 ) ) ;
-MUX2x1 ins1_ins11_ins5_U507 ( .A ( ins1_ins11_v4_144_ ) , 
+MUXI2x1 ins1_ins11_ins5_U507 ( .A ( ins1_ins11_v4_144_ ) , 
     .B ( ins1_ins11_ins5_z4_144_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1330 ) ) ;
-MUX2x1 ins1_ins11_ins5_U506 ( .A ( ins1_ins11_v4_145_ ) , 
+MUXI2x1 ins1_ins11_ins5_U506 ( .A ( ins1_ins11_v4_145_ ) , 
     .B ( ins1_ins11_ins5_z4_145_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1329 ) ) ;
-MUX2x1 ins1_ins11_ins5_U505 ( .A ( ZBUF_542_70 ) , 
+MUXI2x1 ins1_ins11_ins5_U505 ( .A ( ZBUF_542_70 ) , 
     .B ( ins1_ins11_ins5_z4_146_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1328 ) ) ;
 INVx1 ctmTdsLR_2_116499 ( .A ( HFSNET_3237 ) , .Y ( tmp_net59052 ) ) ;
-MUX2x1 ins1_ins11_ins5_U503 ( .A ( ins1_ins11_v4_147_ ) , 
+MUXI2x1 ins1_ins11_ins5_U503 ( .A ( ins1_ins11_v4_147_ ) , 
     .B ( ins1_ins11_ins5_z4_147_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1327 ) ) ;
-MUX2x1 ins1_ins11_ins5_U502 ( .A ( ropt_net_64136 ) , 
+MUXI2x1 ins1_ins11_ins5_U502 ( .A ( ropt_net_64136 ) , 
     .B ( ins1_ins11_ins5_z4_148_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1326 ) ) ;
-MUX2x1 ins1_ins11_ins5_U501 ( .A ( gre_BUF_312_520 ) , 
+MUXI2x1 ins1_ins11_ins5_U501 ( .A ( gre_BUF_312_520 ) , 
     .B ( ins1_ins11_ins5_z4_149_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1325 ) ) ;
-MUX2x1 ins1_ins11_ins5_U500 ( .A ( ZBUF_92_621 ) , 
+MUXI2x1 ins1_ins11_ins5_U500 ( .A ( ZBUF_92_621 ) , 
     .B ( ins1_ins11_ins5_z4_150_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1324 ) ) ;
-MUX2x1 ins1_ins11_ins5_U499 ( .A ( gre_BUF_842_515 ) , 
+MUXI2x1 ins1_ins11_ins5_U499 ( .A ( gre_BUF_842_515 ) , 
     .B ( ins1_ins11_ins5_z4_151_ ) , .S ( ZINV_551_226 ) , 
     .Y ( ins1_ins11_ins5_n1323 ) ) ;
-MUX2x1 ins1_ins11_ins5_U498 ( .A ( gre_d_BUF_461_393 ) , 
+MUXI2x1 ins1_ins11_ins5_U498 ( .A ( gre_d_BUF_461_393 ) , 
     .B ( ins1_ins11_ins5_z4_152_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1322 ) ) ;
-MUX2x1 ins1_ins11_ins5_U497 ( .A ( ins1_ins11_v4_153_ ) , 
+MUXI2x1 ins1_ins11_ins5_U497 ( .A ( ins1_ins11_v4_153_ ) , 
     .B ( ins1_ins11_ins5_z4_153_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1321 ) ) ;
-MUX2x1 ins1_ins11_ins5_U496 ( .A ( ZBUF_272_18 ) , 
+MUXI2x1 ins1_ins11_ins5_U496 ( .A ( ZBUF_272_18 ) , 
     .B ( ins1_ins11_ins5_z4_154_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1320 ) ) ;
-MUX2x1 ins1_ins11_ins5_U495 ( .A ( ropt_net_64303 ) , 
+MUXI2x1 ins1_ins11_ins5_U495 ( .A ( ropt_net_64303 ) , 
     .B ( ins1_ins11_ins5_z4_155_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1319 ) ) ;
-MUX2x1 ins1_ins11_ins5_U494 ( .A ( gre_BUF_753_373 ) , 
+MUXI2x1 ins1_ins11_ins5_U494 ( .A ( gre_BUF_753_373 ) , 
     .B ( ins1_ins11_ins5_z4_156_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1318 ) ) ;
-MUX2x1 ins1_ins11_ins5_U493 ( .A ( gre_d_BUF_36_488 ) , 
+MUXI2x1 ins1_ins11_ins5_U493 ( .A ( gre_d_BUF_36_488 ) , 
     .B ( ins1_ins11_ins5_z4_157_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1317 ) ) ;
-MUX2x1 ins1_ins11_ins5_U492 ( .A ( gre_BUF_550_362 ) , 
+MUXI2x1 ins1_ins11_ins5_U492 ( .A ( gre_BUF_550_362 ) , 
     .B ( ins1_ins11_ins5_z4_158_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1316 ) ) ;
-MUX2x1 ins1_ins11_ins5_U491 ( .A ( gre_d_BUF_417_386 ) , 
+MUXI2x1 ins1_ins11_ins5_U491 ( .A ( gre_d_BUF_417_386 ) , 
     .B ( ins1_ins11_ins5_z4_159_ ) , .S ( ZINV_462_321 ) , 
     .Y ( ins1_ins11_ins5_n1315 ) ) ;
-MUX2x1 ins1_ins11_ins5_U490 ( .A ( ins1_ins11_v4_160_ ) , 
+MUXI2x1 ins1_ins11_ins5_U490 ( .A ( ins1_ins11_v4_160_ ) , 
     .B ( copt_net_61978 ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1314 ) ) ;
-MUX2x1 ins1_ins11_ins5_U489 ( .A ( copt_net_62504 ) , 
+MUXI2x1 ins1_ins11_ins5_U489 ( .A ( copt_net_62504 ) , 
     .B ( ins1_ins11_ins5_z4_161_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1313 ) ) ;
-MUX2x1 ins1_ins11_ins5_U488 ( .A ( ZBUF_194_191 ) , .B ( copt_net_62117 ) , 
+MUXI2x1 ins1_ins11_ins5_U488 ( .A ( ZBUF_194_191 ) , .B ( copt_net_62117 ) , 
     .S ( HFSNET_5993 ) , .Y ( ins1_ins11_ins5_n1312 ) ) ;
-MUX2x1 ins1_ins11_ins5_U487 ( .A ( ins1_ins11_v4_163_ ) , 
+MUXI2x1 ins1_ins11_ins5_U487 ( .A ( ins1_ins11_v4_163_ ) , 
     .B ( ins1_ins11_ins5_z4_163_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1311 ) ) ;
-MUX2x1 ins1_ins11_ins5_U486 ( .A ( ins1_ins11_v4_164_ ) , 
+MUXI2x1 ins1_ins11_ins5_U486 ( .A ( ins1_ins11_v4_164_ ) , 
     .B ( copt_net_61856 ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1310 ) ) ;
-MUX2x1 ins1_ins11_ins5_U485 ( .A ( ins1_ins11_v4_165_ ) , 
+MUXI2x1 ins1_ins11_ins5_U485 ( .A ( ins1_ins11_v4_165_ ) , 
     .B ( copt_net_61852 ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1309 ) ) ;
-MUX2x1 ins1_ins11_ins5_U484 ( .A ( ins1_ins11_v4_166_ ) , 
+MUXI2x1 ins1_ins11_ins5_U484 ( .A ( ins1_ins11_v4_166_ ) , 
     .B ( ins1_ins11_ins5_z4_166_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1308 ) ) ;
-MUX2x1 ins1_ins11_ins5_U483 ( .A ( ins1_ins11_v4_167_ ) , 
+MUXI2x1 ins1_ins11_ins5_U483 ( .A ( ins1_ins11_v4_167_ ) , 
     .B ( ins1_ins11_ins5_z4_167_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1307 ) ) ;
-MUX2x1 ins1_ins11_ins5_U482 ( .A ( ins1_ins11_v4_168_ ) , 
+MUXI2x1 ins1_ins11_ins5_U482 ( .A ( ins1_ins11_v4_168_ ) , 
     .B ( ins1_ins11_ins5_z4_168_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1306 ) ) ;
-MUX2x1 ins1_ins11_ins5_U481 ( .A ( ins1_ins11_v4_169_ ) , 
+MUXI2x1 ins1_ins11_ins5_U481 ( .A ( ins1_ins11_v4_169_ ) , 
     .B ( ins1_ins11_ins5_z4_169_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1305 ) ) ;
-MUX2x1 ins1_ins11_ins5_U480 ( .A ( ins1_ins11_v4_170_ ) , 
+MUXI2x1 ins1_ins11_ins5_U480 ( .A ( ins1_ins11_v4_170_ ) , 
     .B ( ins1_ins11_ins5_z4_170_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1304 ) ) ;
-MUX2x1 ins1_ins11_ins5_U479 ( .A ( ins1_ins11_v4_171_ ) , 
+MUXI2x1 ins1_ins11_ins5_U479 ( .A ( ins1_ins11_v4_171_ ) , 
     .B ( ins1_ins11_ins5_z4_171_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1303 ) ) ;
-MUX2x1 ins1_ins11_ins5_U478 ( .A ( ins1_ins11_v4_172_ ) , 
+MUXI2x1 ins1_ins11_ins5_U478 ( .A ( ins1_ins11_v4_172_ ) , 
     .B ( ropt_net_65462 ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1302 ) ) ;
-MUX2x1 ins1_ins11_ins5_U477 ( .A ( ZBUF_297_212 ) , .B ( copt_net_62474 ) , 
+MUXI2x1 ins1_ins11_ins5_U477 ( .A ( ZBUF_297_212 ) , .B ( copt_net_62474 ) , 
     .S ( HFSNET_5996 ) , .Y ( ins1_ins11_ins5_n1301 ) ) ;
-MUX2x1 ins1_ins11_ins5_U476 ( .A ( ins1_ins11_v4_174_ ) , 
+MUXI2x1 ins1_ins11_ins5_U476 ( .A ( ins1_ins11_v4_174_ ) , 
     .B ( ins1_ins11_ins5_z4_174_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1300 ) ) ;
-MUX2x1 ins1_ins11_ins5_U475 ( .A ( ZBUF_186_208 ) , .B ( ropt_net_65466 ) , 
+MUXI2x1 ins1_ins11_ins5_U475 ( .A ( ZBUF_186_208 ) , .B ( ropt_net_65466 ) , 
     .S ( HFSNET_5996 ) , .Y ( ins1_ins11_ins5_n1299 ) ) ;
-MUX2x1 ins1_ins11_ins5_U474 ( .A ( ZBUF_146_227 ) , 
+MUXI2x1 ins1_ins11_ins5_U474 ( .A ( ZBUF_146_227 ) , 
     .B ( ins1_ins11_ins5_z4_176_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1298 ) ) ;
 INVx2 HFSINV_51353_20791 ( .A ( ZBUF_16_23 ) , .Y ( HFSNET_6885 ) ) ;
-MUX2x1 ins1_ins11_ins5_U472 ( .A ( ins1_ins11_v4_177_ ) , 
+MUXI2x1 ins1_ins11_ins5_U472 ( .A ( ins1_ins11_v4_177_ ) , 
     .B ( ins1_ins11_ins5_z4_177_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1297 ) ) ;
-MUX2x1 ins1_ins11_ins5_U471 ( .A ( ins1_ins11_v4_178_ ) , 
+MUXI2x1 ins1_ins11_ins5_U471 ( .A ( ins1_ins11_v4_178_ ) , 
     .B ( ins1_ins11_ins5_z4_178_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1296 ) ) ;
-MUX2x1 ins1_ins11_ins5_U470 ( .A ( ins1_ins11_v4_179_ ) , 
+MUXI2x1 ins1_ins11_ins5_U470 ( .A ( ins1_ins11_v4_179_ ) , 
     .B ( ins1_ins11_ins5_z4_179_ ) , .S ( HFSNET_5996 ) , 
     .Y ( ins1_ins11_ins5_n1295 ) ) ;
-MUX2x1 ins1_ins11_ins5_U469 ( .A ( ZBUF_663_119 ) , 
+MUXI2x1 ins1_ins11_ins5_U469 ( .A ( ZBUF_663_119 ) , 
     .B ( ins1_ins11_ins5_z4_180_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1294 ) ) ;
-MUX2x1 ins1_ins11_ins5_U468 ( .A ( ZBUF_289_200 ) , 
+MUXI2x1 ins1_ins11_ins5_U468 ( .A ( ZBUF_289_200 ) , 
     .B ( ins1_ins11_ins5_z4_181_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1293 ) ) ;
-MUX2x1 ins1_ins11_ins5_U467 ( .A ( ZBUF_551_144 ) , 
+MUXI2x1 ins1_ins11_ins5_U467 ( .A ( ZBUF_551_144 ) , 
     .B ( ins1_ins11_ins5_z4_182_ ) , .S ( ZINV_890_215 ) , 
     .Y ( ins1_ins11_ins5_n1292 ) ) ;
-MUX2x1 ins1_ins11_ins5_U466 ( .A ( ZBUF_343_129 ) , 
+MUXI2x1 ins1_ins11_ins5_U466 ( .A ( ZBUF_343_129 ) , 
     .B ( ins1_ins11_ins5_z4_183_ ) , .S ( ZINV_890_215 ) , 
     .Y ( ins1_ins11_ins5_n1291 ) ) ;
-MUX2x1 ins1_ins11_ins5_U465 ( .A ( ZBUF_643_146 ) , 
+MUXI2x1 ins1_ins11_ins5_U465 ( .A ( ZBUF_643_146 ) , 
     .B ( ins1_ins11_ins5_z4_184_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1290 ) ) ;
-MUX2x1 ins1_ins11_ins5_U464 ( .A ( ins1_ins11_ins5_z4_185_ ) , 
+MUXI2x1 ins1_ins11_ins5_U464 ( .A ( ins1_ins11_ins5_z4_185_ ) , 
     .B ( gre_d_BUF_751_416 ) , .S ( ZINV_1109_244 ) , 
     .Y ( ins1_ins11_ins5_n1289 ) ) ;
-MUX2x1 ins1_ins11_ins5_U463 ( .A ( gre_d_BUF_521_490 ) , 
+MUXI2x1 ins1_ins11_ins5_U463 ( .A ( gre_d_BUF_521_490 ) , 
     .B ( ins1_ins11_ins5_z4_186_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1288 ) ) ;
-MUX2x1 ins1_ins11_ins5_U462 ( .A ( ZBUF_283_199 ) , 
+MUXI2x1 ins1_ins11_ins5_U462 ( .A ( ZBUF_283_199 ) , 
     .B ( ins1_ins11_ins5_z4_187_ ) , .S ( ZINV_2737_215 ) , 
     .Y ( ins1_ins11_ins5_n1287 ) ) ;
-MUX2x1 ins1_ins11_ins5_U461 ( .A ( ins1_ins11_v4_193_ ) , 
+MUXI2x1 ins1_ins11_ins5_U461 ( .A ( ins1_ins11_v4_193_ ) , 
     .B ( ins1_ins11_ins5_z3_193_ ) , .S ( ZBUF_138_247 ) , 
     .Y ( ins1_ins11_ins5_n1286 ) ) ;
 AOI21x1 ctmTdsLR_1_94558 ( .A ( ins1_ins10_ins1_V1_146_ ) , 
     .B ( tmp_net51791 ) , .C ( tmp_net51795 ) , .Y ( ins1_ins10_ins1_n884 ) ) ;
-MUX2x1 ins1_ins11_ins5_U459 ( .A ( ZBUF_283_273 ) , .B ( copt_net_62371 ) , 
+MUXI2x1 ins1_ins11_ins5_U459 ( .A ( ZBUF_283_273 ) , .B ( copt_net_62371 ) , 
     .S ( ZBUF_814_40 ) , .Y ( ins1_ins11_ins5_n1285 ) ) ;
 NAND2x2 ctmTdsLR_1_101881 ( .A ( copt_net_53813 ) , .B ( copt_net_53815 ) , 
     .Y ( HFSNET_4613 ) ) ;
-MUX2x1 ins1_ins11_ins5_U457 ( .A ( ZBUF_29_324 ) , 
+MUXI2x1 ins1_ins11_ins5_U457 ( .A ( ZBUF_29_324 ) , 
     .B ( ins1_ins11_ins5_z3_190_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1283 ) ) ;
-MUX2x1 ins1_ins11_ins5_U456 ( .A ( ZBUF_118_108 ) , 
+MUXI2x1 ins1_ins11_ins5_U456 ( .A ( ZBUF_118_108 ) , 
     .B ( ins1_ins11_ins5_z3_189_ ) , .S ( ZBUF_138_247 ) , 
     .Y ( ins1_ins11_ins5_n1282 ) ) ;
-MUX2x1 ins1_ins11_ins5_U455 ( .A ( ZBUF_118_167 ) , 
+MUXI2x1 ins1_ins11_ins5_U455 ( .A ( ZBUF_118_167 ) , 
     .B ( ins1_ins11_ins5_z3_188_ ) , .S ( ZBUF_1017_9 ) , 
     .Y ( ins1_ins11_ins5_n1281 ) ) ;
-MUX2x1 ins1_ins11_ins5_U454 ( .A ( ZBUF_283_199 ) , 
+MUXI2x1 ins1_ins11_ins5_U454 ( .A ( ZBUF_283_199 ) , 
     .B ( ins1_ins11_ins5_z3_187_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1280 ) ) ;
-MUX2x1 ins1_ins11_ins5_U453 ( .A ( gre_d_BUF_521_490 ) , 
+MUXI2x1 ins1_ins11_ins5_U453 ( .A ( gre_d_BUF_521_490 ) , 
     .B ( ins1_ins11_ins5_z3_186_ ) , .S ( ZBUF_1017_9 ) , 
     .Y ( ins1_ins11_ins5_n1279 ) ) ;
-MUX2x1 ins1_ins11_ins5_U452 ( .A ( gre_d_BUF_751_416 ) , 
+MUXI2x1 ins1_ins11_ins5_U452 ( .A ( gre_d_BUF_751_416 ) , 
     .B ( ins1_ins11_ins5_z3_185_ ) , .S ( HFSNET_6001 ) , 
     .Y ( ins1_ins11_ins5_n1278 ) ) ;
-MUX2x1 ins1_ins11_ins5_U451 ( .A ( ZBUF_643_146 ) , 
+MUXI2x1 ins1_ins11_ins5_U451 ( .A ( ZBUF_643_146 ) , 
     .B ( ins1_ins11_ins5_z3_184_ ) , .S ( HFSNET_6002 ) , 
     .Y ( ins1_ins11_ins5_n1277 ) ) ;
-MUX2x1 ins1_ins11_ins5_U450 ( .A ( ZBUF_343_129 ) , 
+MUXI2x1 ins1_ins11_ins5_U450 ( .A ( ZBUF_343_129 ) , 
     .B ( ins1_ins11_ins5_z3_183_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1276 ) ) ;
-MUX2x1 ins1_ins11_ins5_U449 ( .A ( ropt_net_64172 ) , 
+MUXI2x1 ins1_ins11_ins5_U449 ( .A ( ropt_net_64172 ) , 
     .B ( ins1_ins11_ins5_z3_182_ ) , .S ( ZBUF_890_278 ) , 
     .Y ( ins1_ins11_ins5_n1275 ) ) ;
-MUX2x1 ins1_ins11_ins5_U448 ( .A ( ZBUF_289_200 ) , 
+MUXI2x1 ins1_ins11_ins5_U448 ( .A ( ZBUF_289_200 ) , 
     .B ( ins1_ins11_ins5_z3_181_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1274 ) ) ;
-MUX2x1 ins1_ins11_ins5_U447 ( .A ( ZBUF_663_119 ) , .B ( ropt_net_65507 ) , 
+MUXI2x1 ins1_ins11_ins5_U447 ( .A ( ZBUF_663_119 ) , .B ( ropt_net_65507 ) , 
     .S ( HFSNET_5995 ) , .Y ( ins1_ins11_ins5_n1273 ) ) ;
-MUX2x1 ins1_ins11_ins5_U446 ( .A ( ins1_ins11_v4_179_ ) , 
+MUXI2x1 ins1_ins11_ins5_U446 ( .A ( ins1_ins11_v4_179_ ) , 
     .B ( ins1_ins11_ins5_z3_179_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1272 ) ) ;
-MUX2x1 ins1_ins11_ins5_U445 ( .A ( ins1_ins11_v4_178_ ) , 
+MUXI2x1 ins1_ins11_ins5_U445 ( .A ( ins1_ins11_v4_178_ ) , 
     .B ( ropt_net_65486 ) , .S ( HFSNET_6001 ) , 
     .Y ( ins1_ins11_ins5_n1271 ) ) ;
-MUX2x1 ins1_ins11_ins5_U444 ( .A ( gre_d_BUF_133_386 ) , 
+MUXI2x1 ins1_ins11_ins5_U444 ( .A ( gre_d_BUF_133_386 ) , 
     .B ( ins1_ins11_ins5_z3_177_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1270 ) ) ;
-MUX2x1 ins1_ins11_ins5_U443 ( .A ( ZBUF_86_227 ) , 
+MUXI2x1 ins1_ins11_ins5_U443 ( .A ( ZBUF_86_227 ) , 
     .B ( ins1_ins11_ins5_z3_176_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1269 ) ) ;
-MUX2x1 ins1_ins11_ins5_U442 ( .A ( ropt_net_64173 ) , 
+MUXI2x1 ins1_ins11_ins5_U442 ( .A ( ropt_net_64173 ) , 
     .B ( ins1_ins11_ins5_z3_175_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1268 ) ) ;
-MUX2x1 ins1_ins11_ins5_U441 ( .A ( ins1_ins11_v4_174_ ) , 
+MUXI2x1 ins1_ins11_ins5_U441 ( .A ( ins1_ins11_v4_174_ ) , 
     .B ( ins1_ins11_ins5_z3_174_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1267 ) ) ;
-MUX2x1 ins1_ins11_ins5_U440 ( .A ( ZBUF_297_212 ) , .B ( ZBUF_368_210 ) , 
+MUXI2x1 ins1_ins11_ins5_U440 ( .A ( ZBUF_297_212 ) , .B ( ZBUF_368_210 ) , 
     .S ( HFSNET_5995 ) , .Y ( ins1_ins11_ins5_n1266 ) ) ;
-MUX2x1 ins1_ins11_ins5_U439 ( .A ( ins1_ins11_v4_172_ ) , 
+MUXI2x1 ins1_ins11_ins5_U439 ( .A ( ins1_ins11_v4_172_ ) , 
     .B ( ins1_ins11_ins5_z3_172_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1265 ) ) ;
-MUX2x1 ins1_ins11_ins5_U438 ( .A ( ins1_ins11_v4_171_ ) , 
+MUXI2x1 ins1_ins11_ins5_U438 ( .A ( ins1_ins11_v4_171_ ) , 
     .B ( ins1_ins11_ins5_z3_171_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1264 ) ) ;
-MUX2x1 ins1_ins11_ins5_U437 ( .A ( ins1_ins11_v4_170_ ) , 
+MUXI2x1 ins1_ins11_ins5_U437 ( .A ( ins1_ins11_v4_170_ ) , 
     .B ( ins1_ins11_ins5_z3_170_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1263 ) ) ;
-MUX2x1 ins1_ins11_ins5_U436 ( .A ( ins1_ins11_v4_169_ ) , 
+MUXI2x1 ins1_ins11_ins5_U436 ( .A ( ins1_ins11_v4_169_ ) , 
     .B ( ins1_ins11_ins5_z3_169_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1262 ) ) ;
-MUX2x1 ins1_ins11_ins5_U435 ( .A ( ins1_ins11_v4_168_ ) , 
+MUXI2x1 ins1_ins11_ins5_U435 ( .A ( ins1_ins11_v4_168_ ) , 
     .B ( ins1_ins11_ins5_z3_168_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1261 ) ) ;
-MUX2x1 ins1_ins11_ins5_U434 ( .A ( ins1_ins11_v4_167_ ) , 
+MUXI2x1 ins1_ins11_ins5_U434 ( .A ( ins1_ins11_v4_167_ ) , 
     .B ( ins1_ins11_ins5_z3_167_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1260 ) ) ;
-MUX2x1 ins1_ins11_ins5_U433 ( .A ( ins1_ins11_v4_166_ ) , 
+MUXI2x1 ins1_ins11_ins5_U433 ( .A ( ins1_ins11_v4_166_ ) , 
     .B ( ins1_ins11_ins5_z3_166_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1259 ) ) ;
-MUX2x1 ins1_ins11_ins5_U432 ( .A ( ins1_ins11_v4_165_ ) , 
+MUXI2x1 ins1_ins11_ins5_U432 ( .A ( ins1_ins11_v4_165_ ) , 
     .B ( ins1_ins11_ins5_z3_165_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1258 ) ) ;
-MUX2x1 ins1_ins11_ins5_U431 ( .A ( ins1_ins11_v4_164_ ) , 
+MUXI2x1 ins1_ins11_ins5_U431 ( .A ( ins1_ins11_v4_164_ ) , 
     .B ( ins1_ins11_ins5_z3_164_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1257 ) ) ;
-MUX2x1 ins1_ins11_ins5_U430 ( .A ( ins1_ins11_v4_163_ ) , 
+MUXI2x1 ins1_ins11_ins5_U430 ( .A ( ins1_ins11_v4_163_ ) , 
     .B ( ins1_ins11_ins5_z3_163_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1256 ) ) ;
-MUX2x1 ins1_ins11_ins5_U429 ( .A ( ZBUF_194_191 ) , .B ( ropt_net_64135 ) , 
+MUXI2x1 ins1_ins11_ins5_U429 ( .A ( ZBUF_194_191 ) , .B ( ropt_net_64135 ) , 
     .S ( HFSNET_5991 ) , .Y ( ins1_ins11_ins5_n1255 ) ) ;
-MUX2x1 ins1_ins11_ins5_U428 ( .A ( ins1_ins11_v4_161_ ) , 
+MUXI2x1 ins1_ins11_ins5_U428 ( .A ( ins1_ins11_v4_161_ ) , 
     .B ( ins1_ins11_ins5_z3_161_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1254 ) ) ;
-MUX2x1 ins1_ins11_ins5_U427 ( .A ( ins1_ins11_v4_160_ ) , 
+MUXI2x1 ins1_ins11_ins5_U427 ( .A ( ins1_ins11_v4_160_ ) , 
     .B ( ins1_ins11_ins5_z3_160_ ) , .S ( HFSNET_5992 ) , 
     .Y ( ins1_ins11_ins5_n1253 ) ) ;
-MUX2x1 ins1_ins11_ins5_U426 ( .A ( gre_d_BUF_417_386 ) , 
+MUXI2x1 ins1_ins11_ins5_U426 ( .A ( gre_d_BUF_417_386 ) , 
     .B ( ins1_ins11_ins5_z3_159_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1252 ) ) ;
-MUX2x1 ins1_ins11_ins5_U425 ( .A ( gre_BUF_550_362 ) , 
+MUXI2x1 ins1_ins11_ins5_U425 ( .A ( gre_BUF_550_362 ) , 
     .B ( ins1_ins11_ins5_z3_158_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1251 ) ) ;
-MUX2x1 ins1_ins11_ins5_U424 ( .A ( gre_d_BUF_36_488 ) , 
+MUXI2x1 ins1_ins11_ins5_U424 ( .A ( gre_d_BUF_36_488 ) , 
     .B ( ins1_ins11_ins5_z3_157_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1250 ) ) ;
-MUX2x1 ins1_ins11_ins5_U423 ( .A ( gre_BUF_753_373 ) , 
+MUXI2x1 ins1_ins11_ins5_U423 ( .A ( gre_BUF_753_373 ) , 
     .B ( ins1_ins11_ins5_z3_156_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1249 ) ) ;
-MUX2x1 ins1_ins11_ins5_U422 ( .A ( ropt_net_64303 ) , 
+MUXI2x1 ins1_ins11_ins5_U422 ( .A ( ropt_net_64303 ) , 
     .B ( ins1_ins11_ins5_z3_155_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1248 ) ) ;
-MUX2x1 ins1_ins11_ins5_U421 ( .A ( ropt_net_64139 ) , 
+MUXI2x1 ins1_ins11_ins5_U421 ( .A ( ropt_net_64139 ) , 
     .B ( ins1_ins11_ins5_z3_154_ ) , .S ( copt_net_61273 ) , 
     .Y ( ins1_ins11_ins5_n1247 ) ) ;
-MUX2x1 ins1_ins11_ins5_U420 ( .A ( ins1_ins11_v4_153_ ) , 
+MUXI2x1 ins1_ins11_ins5_U420 ( .A ( ins1_ins11_v4_153_ ) , 
     .B ( ins1_ins11_ins5_z3_153_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1246 ) ) ;
-MUX2x1 ins1_ins11_ins5_U419 ( .A ( gre_d_BUF_461_393 ) , 
+MUXI2x1 ins1_ins11_ins5_U419 ( .A ( gre_d_BUF_461_393 ) , 
     .B ( ins1_ins11_ins5_z3_152_ ) , .S ( copt_net_61273 ) , 
     .Y ( ins1_ins11_ins5_n1245 ) ) ;
-MUX2x1 ins1_ins11_ins5_U418 ( .A ( gre_BUF_842_515 ) , 
+MUXI2x1 ins1_ins11_ins5_U418 ( .A ( gre_BUF_842_515 ) , 
     .B ( ins1_ins11_ins5_z3_151_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1244 ) ) ;
-MUX2x1 ins1_ins11_ins5_U417 ( .A ( ZBUF_92_621 ) , 
+MUXI2x1 ins1_ins11_ins5_U417 ( .A ( ZBUF_92_621 ) , 
     .B ( ins1_ins11_ins5_z3_150_ ) , .S ( copt_net_61273 ) , 
     .Y ( ins1_ins11_ins5_n1243 ) ) ;
-MUX2x1 ins1_ins11_ins5_U416 ( .A ( gre_BUF_312_520 ) , 
+MUXI2x1 ins1_ins11_ins5_U416 ( .A ( gre_BUF_312_520 ) , 
     .B ( ins1_ins11_ins5_z3_149_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1242 ) ) ;
-MUX2x1 ins1_ins11_ins5_U415 ( .A ( ZBUF_344_90 ) , 
+MUXI2x1 ins1_ins11_ins5_U415 ( .A ( ZBUF_344_90 ) , 
     .B ( ins1_ins11_ins5_z3_148_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1241 ) ) ;
-MUX2x1 ins1_ins11_ins5_U414 ( .A ( ins1_ins11_v4_147_ ) , 
+MUXI2x1 ins1_ins11_ins5_U414 ( .A ( ins1_ins11_v4_147_ ) , 
     .B ( ins1_ins11_ins5_z3_147_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1240 ) ) ;
-MUX2x1 ins1_ins11_ins5_U413 ( .A ( ZBUF_542_70 ) , .B ( copt_net_61917 ) , 
+MUXI2x1 ins1_ins11_ins5_U413 ( .A ( ZBUF_542_70 ) , .B ( copt_net_61917 ) , 
     .S ( HFSNET_5993 ) , .Y ( ins1_ins11_ins5_n1239 ) ) ;
-MUX2x1 ins1_ins11_ins5_U412 ( .A ( ins1_ins11_v4_145_ ) , 
+MUXI2x1 ins1_ins11_ins5_U412 ( .A ( ins1_ins11_v4_145_ ) , 
     .B ( ins1_ins11_ins5_z3_145_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1238 ) ) ;
-MUX2x1 ins1_ins11_ins5_U411 ( .A ( ZBUF_240_7 ) , .B ( copt_net_61909 ) , 
+MUXI2x1 ins1_ins11_ins5_U411 ( .A ( ZBUF_240_7 ) , .B ( copt_net_61909 ) , 
     .S ( HFSNET_5993 ) , .Y ( ins1_ins11_ins5_n1237 ) ) ;
-MUX2x1 ins1_ins11_ins5_U410 ( .A ( ins1_ins11_v4_143_ ) , 
+MUXI2x1 ins1_ins11_ins5_U410 ( .A ( ins1_ins11_v4_143_ ) , 
     .B ( ins1_ins11_ins5_z3_143_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1236 ) ) ;
-MUX2x1 ins1_ins11_ins5_U409 ( .A ( ZBUF_373_220 ) , .B ( copt_net_61882 ) , 
+MUXI2x1 ins1_ins11_ins5_U409 ( .A ( ZBUF_373_220 ) , .B ( copt_net_61882 ) , 
     .S ( HFSNET_5993 ) , .Y ( ins1_ins11_ins5_n1235 ) ) ;
-MUX2x1 ins1_ins11_ins5_U408 ( .A ( ZBUF_338_139 ) , 
+MUXI2x1 ins1_ins11_ins5_U408 ( .A ( ZBUF_338_139 ) , 
     .B ( ins1_ins11_ins5_z3_141_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1234 ) ) ;
-MUX2x1 ins1_ins11_ins5_U407 ( .A ( ZBUF_492_164 ) , 
+MUXI2x1 ins1_ins11_ins5_U407 ( .A ( ZBUF_492_164 ) , 
     .B ( ins1_ins11_ins5_z3_140_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1233 ) ) ;
-MUX2x1 ins1_ins11_ins5_U406 ( .A ( ZBUF_297_188 ) , 
+MUXI2x1 ins1_ins11_ins5_U406 ( .A ( ZBUF_297_188 ) , 
     .B ( ins1_ins11_ins5_z3_139_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1232 ) ) ;
-MUX2x1 ins1_ins11_ins5_U405 ( .A ( ZBUF_399_38 ) , 
+MUXI2x1 ins1_ins11_ins5_U405 ( .A ( ZBUF_399_38 ) , 
     .B ( ins1_ins11_ins5_z3_138_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1231 ) ) ;
-MUX2x1 ins1_ins11_ins5_U404 ( .A ( ZBUF_436_106 ) , 
+MUXI2x1 ins1_ins11_ins5_U404 ( .A ( ZBUF_436_106 ) , 
     .B ( ins1_ins11_ins5_z3_137_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1230 ) ) ;
-MUX2x1 ins1_ins11_ins5_U403 ( .A ( gre_d_BUF_422_410 ) , 
+MUXI2x1 ins1_ins11_ins5_U403 ( .A ( gre_d_BUF_422_410 ) , 
     .B ( ins1_ins11_ins5_z3_136_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1229 ) ) ;
-MUX2x1 ins1_ins11_ins5_U402 ( .A ( ZBUF_386_152 ) , 
+MUXI2x1 ins1_ins11_ins5_U402 ( .A ( ZBUF_386_152 ) , 
     .B ( ins1_ins11_ins5_z3_135_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1228 ) ) ;
-MUX2x1 ins1_ins11_ins5_U401 ( .A ( ZBUF_224_20 ) , 
+MUXI2x1 ins1_ins11_ins5_U401 ( .A ( ZBUF_224_20 ) , 
     .B ( ins1_ins11_ins5_z3_134_ ) , .S ( HFSNET_5993 ) , 
     .Y ( ins1_ins11_ins5_n1227 ) ) ;
-MUX2x1 ins1_ins11_ins5_U400 ( .A ( ins1_ins11_v4_133_ ) , 
+MUXI2x1 ins1_ins11_ins5_U400 ( .A ( ins1_ins11_v4_133_ ) , 
     .B ( ins1_ins11_ins5_z3_133_ ) , .S ( HFSNET_5991 ) , 
     .Y ( ins1_ins11_ins5_n1226 ) ) ;
-MUX2x1 ins1_ins11_ins5_U399 ( .A ( ZBUF_563_149 ) , 
+MUXI2x1 ins1_ins11_ins5_U399 ( .A ( ZBUF_563_149 ) , 
     .B ( ins1_ins11_ins5_z3_132_ ) , .S ( ZINV_1161_278 ) , 
     .Y ( ins1_ins11_ins5_n1225 ) ) ;
-MUX2x1 ins1_ins11_ins5_U398 ( .A ( ZBUF_181_227 ) , 
+MUXI2x1 ins1_ins11_ins5_U398 ( .A ( ZBUF_181_227 ) , 
     .B ( ins1_ins11_ins5_z3_131_ ) , .S ( ZBUF_1126_247 ) , 
     .Y ( ins1_ins11_ins5_n1224 ) ) ;
-MUX2x1 ins1_ins11_ins5_U397 ( .A ( ZBUF_80_280 ) , 
+MUXI2x1 ins1_ins11_ins5_U397 ( .A ( ZBUF_80_280 ) , 
     .B ( ins1_ins11_ins5_z3_130_ ) , .S ( ZINV_1161_278 ) , 
     .Y ( ins1_ins11_ins5_n1223 ) ) ;
-MUX2x1 ins1_ins11_ins5_U396 ( .A ( ZBUF_318_160 ) , .B ( ZBUF_9_11 ) , 
+MUXI2x1 ins1_ins11_ins5_U396 ( .A ( ZBUF_318_160 ) , .B ( ZBUF_9_11 ) , 
     .S ( HFSNET_6002 ) , .Y ( ins1_ins11_ins5_n1222 ) ) ;
-MUX2x1 ins1_ins11_ins5_U395 ( .A ( ZBUF_285_233 ) , .B ( copt_net_61946 ) , 
+MUXI2x1 ins1_ins11_ins5_U395 ( .A ( ZBUF_285_233 ) , .B ( copt_net_61946 ) , 
     .S ( ZINV_1161_278 ) , .Y ( ins1_ins11_ins5_n1221 ) ) ;
-MUX2x1 ins1_ins11_ins5_U394 ( .A ( ZBUF_416_166 ) , .B ( ZBUF_380_234 ) , 
+MUXI2x1 ins1_ins11_ins5_U394 ( .A ( ZBUF_416_166 ) , .B ( ZBUF_380_234 ) , 
     .S ( ZBUF_1017_9 ) , .Y ( ins1_ins11_ins5_n1220 ) ) ;
-MUX2x1 ins1_ins11_ins5_U393 ( .A ( ZBUF_314_283 ) , 
+MUXI2x1 ins1_ins11_ins5_U393 ( .A ( ZBUF_314_283 ) , 
     .B ( ins1_ins11_ins5_z3_126_ ) , .S ( HFSNET_6002 ) , 
     .Y ( ins1_ins11_ins5_n1219 ) ) ;
-MUX2x1 ins1_ins11_ins5_U392 ( .A ( ZBUF_364_187 ) , .B ( gre_BUF_796_513 ) , 
+MUXI2x1 ins1_ins11_ins5_U392 ( .A ( ZBUF_364_187 ) , .B ( gre_BUF_796_513 ) , 
     .S ( ZBUF_814_40 ) , .Y ( ins1_ins11_ins5_n1218 ) ) ;
-MUX2x1 ins1_ins11_ins5_U391 ( .A ( ZINV_453_177 ) , 
+MUXI2x1 ins1_ins11_ins5_U391 ( .A ( ZINV_453_177 ) , 
     .B ( ins1_ins11_ins5_z3_124_ ) , .S ( ZBUF_1017_9 ) , 
     .Y ( ins1_ins11_ins5_n1217 ) ) ;
-MUX2x1 ins1_ins11_ins5_U390 ( .A ( ZBUF_651_212 ) , 
+MUXI2x1 ins1_ins11_ins5_U390 ( .A ( ZBUF_651_212 ) , 
     .B ( ins1_ins11_ins5_z3_123_ ) , .S ( HFSNET_6002 ) , 
     .Y ( ins1_ins11_ins5_n1216 ) ) ;
-MUX2x1 ins1_ins11_ins5_U389 ( .A ( HFSNET_3889 ) , 
+MUXI2x1 ins1_ins11_ins5_U389 ( .A ( HFSNET_3889 ) , 
     .B ( ins1_ins11_ins5_z3_122_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1215 ) ) ;
-MUX2x1 ins1_ins11_ins5_U388 ( .A ( ZBUF_250_181 ) , 
+MUXI2x1 ins1_ins11_ins5_U388 ( .A ( ZBUF_250_181 ) , 
     .B ( ins1_ins11_ins5_z3_121_ ) , .S ( HFSNET_6012 ) , 
     .Y ( ins1_ins11_ins5_n1214 ) ) ;
-MUX2x1 ins1_ins11_ins5_U387 ( .A ( gre_BUF_75_520 ) , 
+MUXI2x1 ins1_ins11_ins5_U387 ( .A ( gre_BUF_75_520 ) , 
     .B ( ins1_ins11_ins5_z3_120_ ) , .S ( HFSNET_6020 ) , 
     .Y ( ins1_ins11_ins5_n1213 ) ) ;
-MUX2x1 ins1_ins11_ins5_U386 ( .A ( ZBUF_17_90 ) , 
+MUXI2x1 ins1_ins11_ins5_U386 ( .A ( ZBUF_17_90 ) , 
     .B ( ins1_ins11_ins5_z3_119_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1212 ) ) ;
-MUX2x1 ins1_ins11_ins5_U385 ( .A ( ZBUF_351_348 ) , 
+MUXI2x1 ins1_ins11_ins5_U385 ( .A ( ZBUF_351_348 ) , 
     .B ( ins1_ins11_ins5_z3_118_ ) , .S ( HFSNET_6012 ) , 
     .Y ( ins1_ins11_ins5_n1211 ) ) ;
-MUX2x1 ins1_ins11_ins5_U384 ( .A ( ZBUF_204_46 ) , 
+MUXI2x1 ins1_ins11_ins5_U384 ( .A ( ZBUF_204_46 ) , 
     .B ( ins1_ins11_ins5_z3_117_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1210 ) ) ;
-MUX2x1 ins1_ins11_ins5_U383 ( .A ( ropt_net_64121 ) , .B ( copt_net_62378 ) , 
+MUXI2x1 ins1_ins11_ins5_U383 ( .A ( ropt_net_64121 ) , .B ( copt_net_62378 ) , 
     .S ( HFSNET_6012 ) , .Y ( ins1_ins11_ins5_n1209 ) ) ;
-MUX2x1 ins1_ins11_ins5_U382 ( .A ( ropt_net_64104 ) , .B ( ZBUF_490_192 ) , 
+MUXI2x1 ins1_ins11_ins5_U382 ( .A ( ropt_net_64104 ) , .B ( ZBUF_490_192 ) , 
     .S ( HFSNET_6024 ) , .Y ( ins1_ins11_ins5_n1208 ) ) ;
-MUX2x1 ins1_ins11_ins5_U381 ( .A ( ZBUF_74_12 ) , 
+MUXI2x1 ins1_ins11_ins5_U381 ( .A ( ZBUF_74_12 ) , 
     .B ( ins1_ins11_ins5_z3_114_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1207 ) ) ;
-MUX2x1 ins1_ins11_ins5_U380 ( .A ( HFSNET_3817 ) , 
+MUXI2x1 ins1_ins11_ins5_U380 ( .A ( HFSNET_3817 ) , 
     .B ( ins1_ins11_ins5_z3_113_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1206 ) ) ;
-MUX2x1 ins1_ins11_ins5_U379 ( .A ( ZBUF_255_8 ) , 
+MUXI2x1 ins1_ins11_ins5_U379 ( .A ( ZBUF_255_8 ) , 
     .B ( ins1_ins11_ins5_z3_112_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1205 ) ) ;
-MUX2x1 ins1_ins11_ins5_U378 ( .A ( ZBUF_165_36 ) , 
+MUXI2x1 ins1_ins11_ins5_U378 ( .A ( ZBUF_165_36 ) , 
     .B ( ins1_ins11_ins5_z3_111_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1204 ) ) ;
-MUX2x1 ins1_ins11_ins5_U377 ( .A ( gre_BUF_280_526 ) , 
+MUXI2x1 ins1_ins11_ins5_U377 ( .A ( gre_BUF_280_526 ) , 
     .B ( ins1_ins11_ins5_z3_110_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1203 ) ) ;
 NAND2x1 ctmTdsLR_1_116326 ( .A ( tmp_net58980 ) , 
     .B ( ins1_ins11_ins10_aa_48__aa_m1_n8 ) , .Y ( tmp_net48924 ) ) ;
-MUX2x1 ins1_ins11_ins5_U375 ( .A ( ZBUF_440_224 ) , .B ( ZBUF_306_106 ) , 
+MUXI2x1 ins1_ins11_ins5_U375 ( .A ( ZBUF_440_224 ) , .B ( ZBUF_306_106 ) , 
     .S ( ropt_net_64254 ) , .Y ( ins1_ins11_ins5_n1202 ) ) ;
-MUX2x1 ins1_ins11_ins5_U374 ( .A ( ZBUF_330_134 ) , 
+MUXI2x1 ins1_ins11_ins5_U374 ( .A ( ZBUF_330_134 ) , 
     .B ( copt_gre_net_63706 ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1201 ) ) ;
-MUX2x1 ins1_ins11_ins5_U373 ( .A ( gre_BUF_281_377 ) , 
+MUXI2x1 ins1_ins11_ins5_U373 ( .A ( gre_BUF_281_377 ) , 
     .B ( ins1_ins11_ins5_z3_107_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1200 ) ) ;
-MUX2x1 ins1_ins11_ins5_U372 ( .A ( ZBUF_24_80 ) , 
+MUXI2x1 ins1_ins11_ins5_U372 ( .A ( ZBUF_24_80 ) , 
     .B ( ins1_ins11_ins5_z3_106_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1199 ) ) ;
-MUX2x1 ins1_ins11_ins5_U371 ( .A ( ZBUF_332_281 ) , 
+MUXI2x1 ins1_ins11_ins5_U371 ( .A ( ZBUF_332_281 ) , 
     .B ( ins1_ins11_ins5_z3_105_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1198 ) ) ;
-MUX2x1 ins1_ins11_ins5_U370 ( .A ( ropt_net_64962 ) , .B ( gre_INV_83_367 ) , 
+MUXI2x1 ins1_ins11_ins5_U370 ( .A ( ropt_net_64962 ) , .B ( gre_INV_83_367 ) , 
     .S ( ropt_net_64254 ) , .Y ( ins1_ins11_ins5_n1197 ) ) ;
-MUX2x1 ins1_ins11_ins5_U369 ( .A ( ZBUF_38_51 ) , 
+MUXI2x1 ins1_ins11_ins5_U369 ( .A ( ZBUF_38_51 ) , 
     .B ( ins1_ins11_ins5_z3_103_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1196 ) ) ;
-MUX2x1 ins1_ins11_ins5_U368 ( .A ( ZBUF_301_186 ) , .B ( copt_net_62079 ) , 
+MUXI2x1 ins1_ins11_ins5_U368 ( .A ( ZBUF_301_186 ) , .B ( copt_net_62079 ) , 
     .S ( HFSNET_6023 ) , .Y ( ins1_ins11_ins5_n1195 ) ) ;
-MUX2x1 ins1_ins11_ins5_U367 ( .A ( ZBUF_488_176 ) , 
+MUXI2x1 ins1_ins11_ins5_U367 ( .A ( ZBUF_488_176 ) , 
     .B ( ins1_ins11_ins5_z3_101_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1194 ) ) ;
-MUX2x1 ins1_ins11_ins5_U366 ( .A ( ins1_ins11_v4_100_ ) , 
+MUXI2x1 ins1_ins11_ins5_U366 ( .A ( ins1_ins11_v4_100_ ) , 
     .B ( ropt_net_64827 ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1193 ) ) ;
-MUX2x1 ins1_ins11_ins5_U365 ( .A ( gre_d_BUF_84_538 ) , 
+MUXI2x1 ins1_ins11_ins5_U365 ( .A ( gre_d_BUF_84_538 ) , 
     .B ( ins1_ins11_ins5_z3_99_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1192 ) ) ;
-MUX2x1 ins1_ins11_ins5_U364 ( .A ( ins1_ins11_v4_98_ ) , 
+MUXI2x1 ins1_ins11_ins5_U364 ( .A ( ins1_ins11_v4_98_ ) , 
     .B ( ropt_net_64755 ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1191 ) ) ;
 INVx5 HFSINV_22516_20794 ( .A ( ZBUF_344_266 ) , .Y ( HFSNET_6888 ) ) ;
-MUX2x1 ins1_ins11_ins5_U362 ( .A ( ZBUF_232_231 ) , 
+MUXI2x1 ins1_ins11_ins5_U362 ( .A ( ZBUF_232_231 ) , 
     .B ( ins1_ins11_ins5_z3_97_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1190 ) ) ;
-MUX2x1 ins1_ins11_ins5_U361 ( .A ( ZBUF_385_105 ) , 
+MUXI2x1 ins1_ins11_ins5_U361 ( .A ( ZBUF_385_105 ) , 
     .B ( ins1_ins11_ins5_z3_96_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1189 ) ) ;
-MUX2x1 ins1_ins11_ins5_U360 ( .A ( ins1_ins11_v4_95_ ) , 
+MUXI2x1 ins1_ins11_ins5_U360 ( .A ( ins1_ins11_v4_95_ ) , 
     .B ( copt_gre_net_63452 ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1188 ) ) ;
-MUX2x1 ins1_ins11_ins5_U359 ( .A ( gre_d_BUF_67_489 ) , 
+MUXI2x1 ins1_ins11_ins5_U359 ( .A ( gre_d_BUF_67_489 ) , 
     .B ( ins1_ins11_ins5_z3_94_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1187 ) ) ;
-MUX2x1 ins1_ins11_ins5_U358 ( .A ( ZBUF_225_107 ) , 
+MUXI2x1 ins1_ins11_ins5_U358 ( .A ( ZBUF_225_107 ) , 
     .B ( ins1_ins11_ins5_z3_93_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1186 ) ) ;
-MUX2x1 ins1_ins11_ins5_U357 ( .A ( ZBUF_384_118 ) , 
+MUXI2x1 ins1_ins11_ins5_U357 ( .A ( ZBUF_384_118 ) , 
     .B ( copt_gre_net_63619 ) , .S ( ZINV_112_226 ) , 
     .Y ( ins1_ins11_ins5_n1185 ) ) ;
-MUX2x1 ins1_ins11_ins5_U356 ( .A ( ins1_ins11_v4_91_ ) , 
+MUXI2x1 ins1_ins11_ins5_U356 ( .A ( ins1_ins11_v4_91_ ) , 
     .B ( copt_gre_net_63372 ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1184 ) ) ;
-MUX2x1 ins1_ins11_ins5_U355 ( .A ( ZBUF_257_125 ) , .B ( copt_net_61807 ) , 
+MUXI2x1 ins1_ins11_ins5_U355 ( .A ( ZBUF_257_125 ) , .B ( copt_net_61807 ) , 
     .S ( HFSNET_6030 ) , .Y ( ins1_ins11_ins5_n1183 ) ) ;
-MUX2x1 ins1_ins11_ins5_U354 ( .A ( ZBUF_37_192 ) , .B ( ZBUF_294_276 ) , 
+MUXI2x1 ins1_ins11_ins5_U354 ( .A ( ZBUF_37_192 ) , .B ( ZBUF_294_276 ) , 
     .S ( ZINV_523_226 ) , .Y ( ins1_ins11_ins5_n1182 ) ) ;
-MUX2x1 ins1_ins11_ins5_U353 ( .A ( ins1_ins11_v4_88_ ) , 
+MUXI2x1 ins1_ins11_ins5_U353 ( .A ( ins1_ins11_v4_88_ ) , 
     .B ( ropt_net_64739 ) , .S ( ZINV_112_226 ) , 
     .Y ( ins1_ins11_ins5_n1181 ) ) ;
-MUX2x1 ins1_ins11_ins5_U352 ( .A ( ZBUF_217_81 ) , .B ( ZBUF_242_234 ) , 
+MUXI2x1 ins1_ins11_ins5_U352 ( .A ( ZBUF_217_81 ) , .B ( ZBUF_242_234 ) , 
     .S ( ZINV_1099_226 ) , .Y ( ins1_ins11_ins5_n1180 ) ) ;
 AOI222x1 ctmTdsLR_1_106648 ( .A ( copt_net_55192 ) , .B ( y7_189_ ) , 
     .C ( HFSNET_6461 ) , .D ( y1_189_ ) , .E ( gre_d_BUF_64_482 ) , 
     .F ( y6_189_ ) , .Y ( n1325 ) ) ;
 INVx4 HFSINV_19635_20795 ( .A ( ZBUF_50_266 ) , .Y ( HFSNET_6889 ) ) ;
-MUX2x1 ctmTdsLR_1_112654 ( .A ( ins1_ins10_v2_101_ ) , 
+MUXI2x1 ctmTdsLR_1_112654 ( .A ( ins1_ins10_v2_101_ ) , 
     .B ( ins1_ins10_ins2_z_101_ ) , .S ( HFSNET_4723 ) , 
     .Y ( ins1_ins10_ins2_n95 ) ) ;
-MUX2x1 ctmTdsLR_1_107379 ( .A ( ins1_ins10_v3_145_ ) , 
+MUXI2x1 ctmTdsLR_1_107379 ( .A ( ins1_ins10_v3_145_ ) , 
     .B ( ins1_ins10_ins1_U2_49_ ) , .S ( gre_d_BUF_1080_511 ) , 
     .Y ( ins1_ins10_ins1_n548 ) ) ;
-MUX2x1 ins1_ins11_ins5_U347 ( .A ( ZBUF_364_171 ) , 
+MUXI2x1 ins1_ins11_ins5_U347 ( .A ( ZBUF_364_171 ) , 
     .B ( ins1_ins11_ins5_z3_84_ ) , .S ( HFSNET_6031 ) , 
     .Y ( ins1_ins11_ins5_n1177 ) ) ;
-MUX2x1 ins1_ins11_ins5_U346 ( .A ( ins1_ins11_v4_83_ ) , 
+MUXI2x1 ins1_ins11_ins5_U346 ( .A ( ins1_ins11_v4_83_ ) , 
     .B ( ins1_ins11_ins5_z3_83_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1176 ) ) ;
-MUX2x1 ins1_ins11_ins5_U345 ( .A ( ZBUF_371_136 ) , 
+MUXI2x1 ins1_ins11_ins5_U345 ( .A ( ZBUF_371_136 ) , 
     .B ( ins1_ins11_ins5_z3_82_ ) , .S ( HFSNET_6031 ) , 
     .Y ( ins1_ins11_ins5_n1175 ) ) ;
-MUX2x1 ins1_ins11_ins5_U344 ( .A ( ZBUF_236_176 ) , 
+MUXI2x1 ins1_ins11_ins5_U344 ( .A ( ZBUF_236_176 ) , 
     .B ( ins1_ins11_ins5_z3_81_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1174 ) ) ;
-MUX2x1 ins1_ins11_ins5_U343 ( .A ( ins1_ins11_v4_80_ ) , 
+MUXI2x1 ins1_ins11_ins5_U343 ( .A ( ins1_ins11_v4_80_ ) , 
     .B ( ins1_ins11_ins5_z3_80_ ) , .S ( HFSNET_6031 ) , 
     .Y ( ins1_ins11_ins5_n1173 ) ) ;
-MUX2x1 ins1_ins11_ins5_U342 ( .A ( ZBUF_275_154 ) , 
+MUXI2x1 ins1_ins11_ins5_U342 ( .A ( ZBUF_275_154 ) , 
     .B ( ins1_ins11_ins5_z3_79_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1172 ) ) ;
-MUX2x1 ins1_ins11_ins5_U341 ( .A ( ins1_ins11_v4_78_ ) , 
+MUXI2x1 ins1_ins11_ins5_U341 ( .A ( ins1_ins11_v4_78_ ) , 
     .B ( ins1_ins11_ins5_z3_78_ ) , .S ( HFSNET_6031 ) , 
     .Y ( ins1_ins11_ins5_n1171 ) ) ;
 INVx1 ctmTdsLR_2_106649 ( .A ( ZINV_1621_221 ) , .Y ( copt_net_55192 ) ) ;
-MUX2x1 ins1_ins11_ins5_U339 ( .A ( ZBUF_90_181 ) , 
+MUXI2x1 ins1_ins11_ins5_U339 ( .A ( ZBUF_90_181 ) , 
     .B ( ins1_ins11_ins5_z3_76_ ) , .S ( HFSNET_6031 ) , 
     .Y ( ins1_ins11_ins5_n1169 ) ) ;
-MUX2x1 ins1_ins11_ins5_U338 ( .A ( ZBUF_303_199 ) , 
+MUXI2x1 ins1_ins11_ins5_U338 ( .A ( ZBUF_303_199 ) , 
     .B ( copt_gre_net_63410 ) , .S ( ZINV_112_226 ) , 
     .Y ( ins1_ins11_ins5_n1168 ) ) ;
 NAND2x1 ctmTdsLR_2_105860 ( .A ( ins1_ins10_ins5_aa_21__aa_n8 ) , 
     .B ( copt_net_54975 ) , .Y ( copt_net_54976 ) ) ;
-MUX2x1 ins1_ins11_ins5_U336 ( .A ( ins1_ins11_v6_23_ ) , 
+MUXI2x1 ins1_ins11_ins5_U336 ( .A ( ins1_ins11_v6_23_ ) , 
     .B ( ins1_ins11_ins5_z3_73_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1166 ) ) ;
 OAI222x1 ctmTdsLR_3_117989 ( .A ( HFSNET_4089 ) , .B ( HFSNET_3827 ) , 
     .C ( HFSNET_4089 ) , .D ( net_aps_192 ) , .E ( HFSNET_3827 ) , 
     .F ( net_aps_192 ) , .Y ( tmp_net59714 ) ) ;
-MUX2x1 ins1_ins11_ins5_U334 ( .A ( ZBUF_181_128 ) , 
+MUXI2x1 ins1_ins11_ins5_U334 ( .A ( ZBUF_181_128 ) , 
     .B ( ins1_ins11_ins5_z3_71_ ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1164 ) ) ;
-MUX2x1 ctmTdsLR_1_106403 ( .A ( ins1_ins10_v2_139_ ) , 
+MUXI2x1 ctmTdsLR_1_106403 ( .A ( ins1_ins10_v2_139_ ) , 
     .B ( ins1_ins10_ins2_z_139_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n57 ) ) ;
-MUX2x1 ins1_ins11_ins5_U332 ( .A ( ZBUF_552_305 ) , 
+MUXI2x1 ins1_ins11_ins5_U332 ( .A ( ZBUF_552_305 ) , 
     .B ( ins1_ins11_ins5_z3_69_ ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1162 ) ) ;
-MUX2x1 ins1_ins11_ins5_U331 ( .A ( gre_d_BUF_95_541 ) , 
+MUXI2x1 ins1_ins11_ins5_U331 ( .A ( gre_d_BUF_95_541 ) , 
     .B ( ins1_ins11_ins5_z3_68_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1161 ) ) ;
-MUX2x1 ins1_ins11_ins5_U330 ( .A ( ZBUF_100_185 ) , 
+MUXI2x1 ins1_ins11_ins5_U330 ( .A ( ZBUF_100_185 ) , 
     .B ( ins1_ins11_ins5_z3_67_ ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1160 ) ) ;
 NAND2x1 ctmTdsLR_3_105861 ( .A ( net_aps_4274 ) , 
     .B ( ins1_ins10_ins5_aa_21__aa_n3 ) , .Y ( copt_net_54975 ) ) ;
-MUX2x1 ins1_ins11_ins5_U328 ( .A ( HFSNET_1503 ) , 
+MUXI2x1 ins1_ins11_ins5_U328 ( .A ( HFSNET_1503 ) , 
     .B ( ins1_ins11_ins5_z3_65_ ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1158 ) ) ;
-MUX2x1 ins1_ins11_ins5_U327 ( .A ( HFSNET_3789 ) , 
+MUXI2x1 ins1_ins11_ins5_U327 ( .A ( HFSNET_3789 ) , 
     .B ( ins1_ins11_ins5_z3_64_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1157 ) ) ;
-MUX2x1 ins1_ins11_ins5_U326 ( .A ( gre_d_INV_6_471 ) , 
+MUXI2x1 ins1_ins11_ins5_U326 ( .A ( gre_d_INV_6_471 ) , 
     .B ( ins1_ins11_ins5_z3_63_ ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1156 ) ) ;
-MUX2x1 ins1_ins11_ins5_U325 ( .A ( HFSNET_3786 ) , 
+MUXI2x1 ins1_ins11_ins5_U325 ( .A ( HFSNET_3786 ) , 
     .B ( ins1_ins11_ins5_z3_62_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1155 ) ) ;
-MUX2x1 ins1_ins11_ins5_U324 ( .A ( gre_d_BUF_36_467 ) , 
+MUXI2x1 ins1_ins11_ins5_U324 ( .A ( gre_d_BUF_36_467 ) , 
     .B ( ins1_ins11_ins5_z3_61_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1154 ) ) ;
-MUX2x1 ins1_ins11_ins5_U323 ( .A ( ins1_ins11_v6_180_ ) , 
+MUXI2x1 ins1_ins11_ins5_U323 ( .A ( ins1_ins11_v6_180_ ) , 
     .B ( ins1_ins11_ins5_z3_60_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1153 ) ) ;
-MUX2x1 ins1_ins11_ins5_U322 ( .A ( gre_d_BUF_183_471 ) , 
+MUXI2x1 ins1_ins11_ins5_U322 ( .A ( gre_d_BUF_183_471 ) , 
     .B ( ins1_ins11_ins5_z3_59_ ) , .S ( ZINV_523_226 ) , 
     .Y ( ins1_ins11_ins5_n1152 ) ) ;
-MUX2x1 ins1_ins11_ins5_U321 ( .A ( ins1_ins11_v6_174_ ) , 
+MUXI2x1 ins1_ins11_ins5_U321 ( .A ( ins1_ins11_v6_174_ ) , 
     .B ( ins1_ins11_ins5_z3_58_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1151 ) ) ;
-MUX2x1 ins1_ins11_ins5_U320 ( .A ( HFSNET_1497 ) , 
+MUXI2x1 ins1_ins11_ins5_U320 ( .A ( HFSNET_1497 ) , 
     .B ( ins1_ins11_ins5_z3_57_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1150 ) ) ;
-MUX2x1 ins1_ins11_ins5_U319 ( .A ( ins1_ins11_v6_168_ ) , 
+MUXI2x1 ins1_ins11_ins5_U319 ( .A ( ins1_ins11_v6_168_ ) , 
     .B ( ins1_ins11_ins5_z3_56_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1149 ) ) ;
-MUX2x1 ins1_ins11_ins5_U318 ( .A ( HFSNET_1496 ) , 
+MUXI2x1 ins1_ins11_ins5_U318 ( .A ( HFSNET_1496 ) , 
     .B ( ins1_ins11_ins5_z3_55_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1148 ) ) ;
-MUX2x1 ins1_ins11_ins5_U317 ( .A ( ins1_ins11_v6_162_ ) , 
+MUXI2x1 ins1_ins11_ins5_U317 ( .A ( ins1_ins11_v6_162_ ) , 
     .B ( ins1_ins11_ins5_z3_54_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1147 ) ) ;
-MUX2x1 ins1_ins11_ins5_U316 ( .A ( ins1_ins11_v6_157_ ) , 
+MUXI2x1 ins1_ins11_ins5_U316 ( .A ( ins1_ins11_v6_157_ ) , 
     .B ( ins1_ins11_ins5_z3_53_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1146 ) ) ;
-MUX2x1 ins1_ins11_ins5_U315 ( .A ( ropt_net_64659 ) , 
+MUXI2x1 ins1_ins11_ins5_U315 ( .A ( ropt_net_64659 ) , 
     .B ( ins1_ins11_ins5_z3_52_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1145 ) ) ;
-MUX2x1 ins1_ins11_ins5_U314 ( .A ( ins1_ins11_v6_151_ ) , 
+MUXI2x1 ins1_ins11_ins5_U314 ( .A ( ins1_ins11_v6_151_ ) , 
     .B ( ins1_ins11_ins5_z3_51_ ) , .S ( ropt_net_64373 ) , 
     .Y ( ins1_ins11_ins5_n1144 ) ) ;
-MUX2x1 ins1_ins11_ins5_U313 ( .A ( ins1_ins11_v6_150_ ) , 
+MUXI2x1 ins1_ins11_ins5_U313 ( .A ( ins1_ins11_v6_150_ ) , 
     .B ( ins1_ins11_ins5_z3_50_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1143 ) ) ;
-MUX2x1 ins1_ins11_ins5_U312 ( .A ( HFSNET_1491 ) , 
+MUXI2x1 ins1_ins11_ins5_U312 ( .A ( HFSNET_1491 ) , 
     .B ( ins1_ins11_ins5_z3_49_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1142 ) ) ;
-MUX2x1 ins1_ins11_ins5_U311 ( .A ( ins1_ins11_v6_144_ ) , 
+MUXI2x1 ins1_ins11_ins5_U311 ( .A ( ins1_ins11_v6_144_ ) , 
     .B ( ins1_ins11_ins5_z3_48_ ) , .S ( HFSNET_6022 ) , 
     .Y ( ins1_ins11_ins5_n1141 ) ) ;
-MUX2x1 ins1_ins11_ins5_U310 ( .A ( HFSNET_1490 ) , 
+MUXI2x1 ins1_ins11_ins5_U310 ( .A ( HFSNET_1490 ) , 
     .B ( ins1_ins11_ins5_z3_47_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1140 ) ) ;
-MUX2x1 ins1_ins11_ins5_U309 ( .A ( ins1_ins11_v6_138_ ) , 
+MUXI2x1 ins1_ins11_ins5_U309 ( .A ( ins1_ins11_v6_138_ ) , 
     .B ( ins1_ins11_ins5_z3_46_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1139 ) ) ;
-MUX2x1 ins1_ins11_ins5_U308 ( .A ( ins1_ins11_v6_133_ ) , 
+MUXI2x1 ins1_ins11_ins5_U308 ( .A ( ins1_ins11_v6_133_ ) , 
     .B ( ins1_ins11_ins5_z3_45_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1138 ) ) ;
-MUX2x1 ins1_ins11_ins5_U307 ( .A ( ins1_ins11_v6_132_ ) , 
+MUXI2x1 ins1_ins11_ins5_U307 ( .A ( ins1_ins11_v6_132_ ) , 
     .B ( ins1_ins11_ins5_z3_44_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1137 ) ) ;
-MUX2x1 ins1_ins11_ins5_U306 ( .A ( HFSNET_1488 ) , 
+MUXI2x1 ins1_ins11_ins5_U306 ( .A ( HFSNET_1488 ) , 
     .B ( ins1_ins11_ins5_z3_43_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1136 ) ) ;
-MUX2x1 ins1_ins11_ins5_U305 ( .A ( gre_d_INV_6_451 ) , 
+MUXI2x1 ins1_ins11_ins5_U305 ( .A ( gre_d_INV_6_451 ) , 
     .B ( ins1_ins11_ins5_z3_42_ ) , .S ( HFSNET_6022 ) , 
     .Y ( ins1_ins11_ins5_n1135 ) ) ;
-MUX2x1 ins1_ins11_ins5_U304 ( .A ( ins1_ins11_v6_121_ ) , 
+MUXI2x1 ins1_ins11_ins5_U304 ( .A ( ins1_ins11_v6_121_ ) , 
     .B ( ins1_ins11_ins5_z3_41_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1134 ) ) ;
-MUX2x1 ins1_ins11_ins5_U303 ( .A ( gre_d_BUF_176_407 ) , 
+MUXI2x1 ins1_ins11_ins5_U303 ( .A ( gre_d_BUF_176_407 ) , 
     .B ( ins1_ins11_ins5_z3_40_ ) , .S ( HFSNET_6022 ) , 
     .Y ( ins1_ins11_ins5_n1133 ) ) ;
-MUX2x1 ins1_ins11_ins5_U302 ( .A ( HFSNET_1486 ) , 
+MUXI2x1 ins1_ins11_ins5_U302 ( .A ( HFSNET_1486 ) , 
     .B ( ins1_ins11_ins5_z3_39_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1132 ) ) ;
-MUX2x1 ins1_ins11_ins5_U301 ( .A ( ins1_ins11_v6_114_ ) , 
+MUXI2x1 ins1_ins11_ins5_U301 ( .A ( ins1_ins11_v6_114_ ) , 
     .B ( ins1_ins11_ins5_z3_38_ ) , .S ( HFSNET_6022 ) , 
     .Y ( ins1_ins11_ins5_n1131 ) ) ;
-MUX2x1 ins1_ins11_ins5_U300 ( .A ( HFSNET_1485 ) , 
+MUXI2x1 ins1_ins11_ins5_U300 ( .A ( HFSNET_1485 ) , 
     .B ( ins1_ins11_ins5_z3_37_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1130 ) ) ;
-MUX2x1 ins1_ins11_ins5_U299 ( .A ( ins1_ins11_v6_108_ ) , 
+MUXI2x1 ins1_ins11_ins5_U299 ( .A ( ins1_ins11_v6_108_ ) , 
     .B ( ins1_ins11_ins5_z3_36_ ) , .S ( HFSNET_6022 ) , 
     .Y ( ins1_ins11_ins5_n1129 ) ) ;
-MUX2x1 ins1_ins11_ins5_U298 ( .A ( ins1_ins11_v6_103_ ) , 
+MUXI2x1 ins1_ins11_ins5_U298 ( .A ( ins1_ins11_v6_103_ ) , 
     .B ( ins1_ins11_ins5_z3_35_ ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1128 ) ) ;
-MUX2x1 ins1_ins11_ins5_U297 ( .A ( ins1_ins11_ins5_z3_34_ ) , 
+MUXI2x1 ins1_ins11_ins5_U297 ( .A ( ins1_ins11_ins5_z3_34_ ) , 
     .B ( ins1_ins11_v6_102_ ) , .S ( ZBUF_32_47 ) , 
     .Y ( ins1_ins11_ins5_n1127 ) ) ;
-MUX2x1 ins1_ins11_ins5_U296 ( .A ( gre_d_BUF_200_563 ) , 
+MUXI2x1 ins1_ins11_ins5_U296 ( .A ( gre_d_BUF_200_563 ) , 
     .B ( gre_BUF_301_355 ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1126 ) ) ;
-MUX2x1 ins1_ins11_ins5_U295 ( .A ( HFSNET_3735 ) , .B ( copt_gre_net_63694 ) , 
+MUXI2x1 ins1_ins11_ins5_U295 ( .A ( HFSNET_3735 ) , .B ( copt_gre_net_63694 ) , 
     .S ( HFSNET_6024 ) , .Y ( ins1_ins11_ins5_n1125 ) ) ;
-MUX2x1 ins1_ins11_ins5_U294 ( .A ( HFSNET_1482 ) , 
+MUXI2x1 ins1_ins11_ins5_U294 ( .A ( HFSNET_1482 ) , 
     .B ( ins1_ins11_ins5_z3_31_ ) , .S ( HFSNET_6023 ) , 
     .Y ( ins1_ins11_ins5_n1124 ) ) ;
-MUX2x1 ins1_ins11_ins5_U293 ( .A ( ins1_ins11_v6_90_ ) , 
+MUXI2x1 ins1_ins11_ins5_U293 ( .A ( ins1_ins11_v6_90_ ) , 
     .B ( copt_net_62537 ) , .S ( HFSNET_6022 ) , 
     .Y ( ins1_ins11_ins5_n1123 ) ) ;
-MUX2x1 ins1_ins11_ins5_U292 ( .A ( ins1_ins11_v6_85_ ) , .B ( ZINV_4_323 ) , 
+MUXI2x1 ins1_ins11_ins5_U292 ( .A ( ins1_ins11_v6_85_ ) , .B ( ZINV_4_323 ) , 
     .S ( HFSNET_6012 ) , .Y ( ins1_ins11_ins5_n1122 ) ) ;
-MUX2x1 ins1_ins11_ins5_U291 ( .A ( HFSNET_3728 ) , 
+MUXI2x1 ins1_ins11_ins5_U291 ( .A ( HFSNET_3728 ) , 
     .B ( ins1_ins11_ins5_z3_28_ ) , .S ( HFSNET_6012 ) , 
     .Y ( ins1_ins11_ins5_n1121 ) ) ;
-MUX2x1 ins1_ins11_ins5_U290 ( .A ( ins1_ins11_v6_79_ ) , 
+MUXI2x1 ins1_ins11_ins5_U290 ( .A ( ins1_ins11_v6_79_ ) , 
     .B ( ins1_ins11_ins5_z3_27_ ) , .S ( HFSNET_6020 ) , 
     .Y ( ins1_ins11_ins5_n1120 ) ) ;
-MUX2x1 ins1_ins11_ins5_U289 ( .A ( gre_d_BUF_96_560 ) , 
+MUXI2x1 ins1_ins11_ins5_U289 ( .A ( gre_d_BUF_96_560 ) , 
     .B ( ropt_net_64704 ) , .S ( HFSNET_6024 ) , 
     .Y ( ins1_ins11_ins5_n1119 ) ) ;
-MUX2x1 ins1_ins11_ins5_U288 ( .A ( ropt_net_64377 ) , 
+MUXI2x1 ins1_ins11_ins5_U288 ( .A ( ropt_net_64377 ) , 
     .B ( ins1_ins11_ins5_z3_25_ ) , .S ( HFSNET_6020 ) , 
     .Y ( ins1_ins11_ins5_n1118 ) ) ;
 INVx1 ctmTdsLR_1_100298 ( .A ( ins1_ins11_ins3_V_163_ ) , 
     .Y ( net_aps_5457 ) ) ;
-MUX2x1 ins1_ins11_ins5_U286 ( .A ( ins1_ins11_v4_23_ ) , 
+MUXI2x1 ins1_ins11_ins5_U286 ( .A ( ins1_ins11_v4_23_ ) , 
     .B ( ins1_ins11_ins5_z3_23_ ) , .S ( ZBUF_1017_9 ) , 
     .Y ( ins1_ins11_ins5_n1116 ) ) ;
-MUX2x1 ins1_ins11_ins5_U285 ( .A ( ZBUF_244_150 ) , 
+MUXI2x1 ins1_ins11_ins5_U285 ( .A ( ZBUF_244_150 ) , 
     .B ( ins1_ins11_ins5_z3_22_ ) , .S ( HFSNET_6020 ) , 
     .Y ( ins1_ins11_ins5_n1115 ) ) ;
-MUX2x1 ins1_ins11_ins5_U284 ( .A ( HFSNET_3710 ) , 
+MUXI2x1 ins1_ins11_ins5_U284 ( .A ( HFSNET_3710 ) , 
     .B ( ins1_ins11_ins5_z3_21_ ) , .S ( HFSNET_6020 ) , 
     .Y ( ins1_ins11_ins5_n1114 ) ) ;
-MUX2x1 ins1_ins11_ins5_U283 ( .A ( gre_d_BUF_203_545 ) , 
+MUXI2x1 ins1_ins11_ins5_U283 ( .A ( gre_d_BUF_203_545 ) , 
     .B ( copt_net_62523 ) , .S ( HFSNET_6020 ) , 
     .Y ( ins1_ins11_ins5_n1113 ) ) ;
-MUX2x1 ins1_ins11_ins5_U282 ( .A ( ins1_ins11_v4_19_ ) , 
+MUXI2x1 ins1_ins11_ins5_U282 ( .A ( ins1_ins11_v4_19_ ) , 
     .B ( ins1_ins11_ins5_z3_19_ ) , .S ( ZBUF_1017_9 ) , 
     .Y ( ins1_ins11_ins5_n1112 ) ) ;
-MUX2x1 ins1_ins11_ins5_U281 ( .A ( ropt_net_64217 ) , 
+MUXI2x1 ins1_ins11_ins5_U281 ( .A ( ropt_net_64217 ) , 
     .B ( ins1_ins11_ins5_z3_18_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1111 ) ) ;
 NAND2x1 ctmTdsLR_2_101882 ( .A ( y2_66_ ) , .B ( copt_net_52255 ) , 
     .Y ( copt_net_53813 ) ) ;
-MUX2x1 ins1_ins11_ins5_U279 ( .A ( ins1_ins11_v4_17_ ) , 
+MUXI2x1 ins1_ins11_ins5_U279 ( .A ( ins1_ins11_v4_17_ ) , 
     .B ( ins1_ins11_ins5_z3_17_ ) , .S ( ZBUF_179_9 ) , 
     .Y ( ins1_ins11_ins5_n1110 ) ) ;
-MUX2x1 ins1_ins11_ins5_U278 ( .A ( gre_BUF_54_376 ) , 
+MUXI2x1 ins1_ins11_ins5_U278 ( .A ( gre_BUF_54_376 ) , 
     .B ( ins1_ins11_ins5_z3_16_ ) , .S ( ZINV_3287_215 ) , 
     .Y ( ins1_ins11_ins5_n1109 ) ) ;
-MUX2x1 ins1_ins11_ins5_U277 ( .A ( ins1_ins11_v4_15_ ) , 
+MUXI2x1 ins1_ins11_ins5_U277 ( .A ( ins1_ins11_v4_15_ ) , 
     .B ( ins1_ins11_ins5_z3_15_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1108 ) ) ;
-MUX2x1 ins1_ins11_ins5_U276 ( .A ( ins1_ins11_v4_14_ ) , 
+MUXI2x1 ins1_ins11_ins5_U276 ( .A ( ins1_ins11_v4_14_ ) , 
     .B ( ins1_ins11_ins5_z3_14_ ) , .S ( ZINV_3287_215 ) , 
     .Y ( ins1_ins11_ins5_n1107 ) ) ;
 AOI21x1 ctmTdsLR_2_121079 ( .A ( tmp_net37457 ) , .B ( tmp_net37458 ) , 
     .C ( tmp_net61129 ) , .Y ( tmp_net61130 ) ) ;
-MUX2x1 ins1_ins11_ins5_U274 ( .A ( ZBUF_26_59 ) , 
+MUXI2x1 ins1_ins11_ins5_U274 ( .A ( ZBUF_26_59 ) , 
     .B ( ins1_ins11_ins5_z3_12_ ) , .S ( ZINV_3287_215 ) , 
     .Y ( ins1_ins11_ins5_n1105 ) ) ;
-MUX2x1 ins1_ins11_ins5_U273 ( .A ( gre_d_BUF_13_486 ) , 
+MUXI2x1 ins1_ins11_ins5_U273 ( .A ( gre_d_BUF_13_486 ) , 
     .B ( ins1_ins11_ins5_z3_11_ ) , .S ( HFSNET_6001 ) , 
     .Y ( ins1_ins11_ins5_n1104 ) ) ;
-MUX2x1 ins1_ins11_ins5_U272 ( .A ( HFSNET_3700 ) , 
+MUXI2x1 ins1_ins11_ins5_U272 ( .A ( HFSNET_3700 ) , 
     .B ( ins1_ins11_ins5_z3_10_ ) , .S ( ZINV_3287_215 ) , 
     .Y ( ins1_ins11_ins5_n1103 ) ) ;
-MUX2x1 ins1_ins11_ins5_U271 ( .A ( ins1_ins11_v4_9_ ) , 
+MUXI2x1 ins1_ins11_ins5_U271 ( .A ( ins1_ins11_v4_9_ ) , 
     .B ( ins1_ins11_ins5_z3_9_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1102 ) ) ;
-MUX2x1 ins1_ins11_ins5_U270 ( .A ( HFSNET_3708 ) , 
+MUXI2x1 ins1_ins11_ins5_U270 ( .A ( HFSNET_3708 ) , 
     .B ( ins1_ins11_ins5_z3_8_ ) , .S ( ZINV_3287_215 ) , 
     .Y ( ins1_ins11_ins5_n1101 ) ) ;
-MUX2x1 ins1_ins11_ins5_U269 ( .A ( ins1_ins11_v4_7_ ) , 
+MUXI2x1 ins1_ins11_ins5_U269 ( .A ( ins1_ins11_v4_7_ ) , 
     .B ( ins1_ins11_ins5_z3_7_ ) , .S ( ZBUF_179_9 ) , 
     .Y ( ins1_ins11_ins5_n1100 ) ) ;
-MUX2x1 ins1_ins11_ins5_U268 ( .A ( ins1_ins11_ins5_z3_6_ ) , 
+MUXI2x1 ins1_ins11_ins5_U268 ( .A ( ins1_ins11_ins5_z3_6_ ) , 
     .B ( ins1_ins11_v4_6_ ) , .S ( gre_INV_266_379 ) , 
     .Y ( ins1_ins11_ins5_n1099 ) ) ;
 INVx1 HFSINV_20648_20798 ( .A ( ZBUF_63_9 ) , .Y ( HFSNET_6892 ) ) ;
-MUX2x1 ins1_ins11_ins5_U266 ( .A ( ins1_ins11_ins5_z3_5_ ) , 
+MUXI2x1 ins1_ins11_ins5_U266 ( .A ( ins1_ins11_ins5_z3_5_ ) , 
     .B ( ins1_ins11_v4_5_ ) , .S ( gre_d_BUF_724_450 ) , 
     .Y ( ins1_ins11_ins5_n1098 ) ) ;
-MUX2x1 ins1_ins11_ins5_U265 ( .A ( ins1_ins11_v4_4_ ) , 
+MUXI2x1 ins1_ins11_ins5_U265 ( .A ( ins1_ins11_v4_4_ ) , 
     .B ( ins1_ins11_ins5_z3_4_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1097 ) ) ;
-MUX2x1 ins1_ins11_ins5_U264 ( .A ( ZBUF_14_12 ) , 
+MUXI2x1 ins1_ins11_ins5_U264 ( .A ( ZBUF_14_12 ) , 
     .B ( ins1_ins11_ins5_z3_3_ ) , .S ( ZBUF_190_606 ) , 
     .Y ( ins1_ins11_ins5_n1096 ) ) ;
-MUX2x1 ins1_ins11_ins5_U263 ( .A ( ins1_ins11_v4_2_ ) , 
+MUXI2x1 ins1_ins11_ins5_U263 ( .A ( ins1_ins11_v4_2_ ) , 
     .B ( copt_net_61790 ) , .S ( ropt_net_64346 ) , 
     .Y ( ins1_ins11_ins5_n1095 ) ) ;
 OAI31x1 ctmTdsLR_4_111628 ( .A ( net_aps_1919 ) , 
     .B ( ins1_ins10_ins1_R_65_ ) , .C ( HFSNET_6585 ) , .D ( HFSNET_6522 ) , 
     .Y ( tmp_net23257 ) ) ;
-MUX2x1 ins1_ins11_ins5_U261 ( .A ( ins1_ins11_v4_0_ ) , 
+MUXI2x1 ins1_ins11_ins5_U261 ( .A ( ins1_ins11_v4_0_ ) , 
     .B ( ropt_net_64832 ) , .S ( ropt_net_64346 ) , 
     .Y ( ins1_ins11_ins5_n1093 ) ) ;
 OAI21x1 ins1_ins11_ins5_U260 ( .A ( ins1_ins11_done3 ) , 
@@ -173411,7 +173411,7 @@ NAND2x1 ins1_ins11_ins5_U185 ( .A ( gre_INV_177_379 ) ,
     .B ( ins1_ins11_ins5_z2_24_ ) , .Y ( ins1_ins11_ins5_n916 ) ) ;
 INVx2 ctmTdsLR_3_23807 ( .A ( ZBUF_683_50 ) , .Y ( tmp_net12465 ) ) ;
 INVx1 ctmTdsLR_5_39233 ( .A ( tmp_net21854 ) , .Y ( ins1_ins11_n158 ) ) ;
-MUX2x1 ctmTdsLR_1_23808 ( .A ( tmp_net12466 ) , .B ( tmp_net12467 ) , 
+MUXI2x1 ctmTdsLR_1_23808 ( .A ( tmp_net12466 ) , .B ( tmp_net12467 ) , 
     .S ( ZBUF_201_25 ) , .Y ( HFSNET_4127 ) ) ;
 INVx1 ctmTdsLR_1_74892 ( .A ( y2_88_ ) , .Y ( tmp_net43017 ) ) ;
 NAND2x1 ctmTdsLR_3_37274 ( .A ( HFSNET_5105 ) , 
@@ -173485,7 +173485,7 @@ BUFx1 copt_h_inst_122183 ( .A ( copt_net_61920 ) , .Y ( copt_net_61919 ) ) ;
 NOR2x2 ctmTdsLR_3_81926 ( .A ( tmp_net46973 ) , 
     .B ( ins1_ins11_ins1_aa_26__aa_m1_n2 ) , .Y ( ins1_ins11_v1_53_ ) ) ;
 INVx1 ctmTdsLR_2_85424 ( .A ( HFSNET_5252 ) , .Y ( tmp_net48709 ) ) ;
-MUX2x1 ctmTdsLR_3_41106 ( .A ( HFSNET_3924 ) , .B ( x6_75_ ) , 
+MUXI2x1 ctmTdsLR_3_41106 ( .A ( HFSNET_3924 ) , .B ( x6_75_ ) , 
     .S ( ins1_ins11_ins7_aa_37__aa_n8 ) , .Y ( tmp_net23172 ) ) ;
 NAND2x1 ins1_ins11_ins5_U141 ( .A ( tmp_net19861 ) , .B ( tmp_net19862 ) , 
     .Y ( ins1_ins11_ins5_n958 ) ) ;
@@ -173635,7 +173635,7 @@ OAI21x1 ctmTdsLR_2_51987 ( .A ( net_aps_8118 ) , .B ( net_aps_8117 ) ,
     .C ( net_aps_10331 ) , .Y ( tmp_net28103 ) ) ;
 AND3x1 ctmTdsLR_1_111395 ( .A ( copt_gre_net_63666 ) , .B ( tmp_net47892 ) , 
     .C ( tmp_net30683 ) , .Y ( ins1_n1574 ) ) ;
-MUX2x1 ctmTdsLR_1_41118 ( .A ( n1953 ) , .B ( x6_97_ ) , 
+MUXI2x1 ctmTdsLR_1_41118 ( .A ( n1953 ) , .B ( x6_97_ ) , 
     .S ( ins1_ins11_ins7_aa_48__aa_n8 ) , .Y ( tmp_net23181 ) ) ;
 AND3x1 ctmTdsLR_2_80362 ( .A ( ins1_ins10_ins2_ins1_a486_n8 ) , 
     .B ( tmp_net46300 ) , .C ( ins1_ins10_ins2_ins1_a486_n4 ) , 
@@ -175414,7 +175414,7 @@ OAI22x1 ctmTdsLR_2_28030 ( .A ( net_aps_9258 ) , .B ( tmp_net17914 ) ,
     .Y ( tmp_net15353 ) ) ;
 INVx1 ZINV_899_inst_20843 ( .A ( ZINV_1227_0 ) , .Y ( ZINV_899_0 ) ) ;
 INVx2 ZINV_1227_inst_20844 ( .A ( ZBUF_2_227 ) , .Y ( ZINV_1227_0 ) ) ;
-MUX2x1 ctmTdsLR_2_111013 ( .A ( ins1_ins11_ins3_V_187_ ) , 
+MUXI2x1 ctmTdsLR_2_111013 ( .A ( ins1_ins11_ins3_V_187_ ) , 
     .B ( copt_net_56744 ) , .S ( HFSNET_3120 ) , .Y ( copt_net_54649 ) ) ;
 XOR2x1 ctmTdsLR_3_111014 ( .A ( ins1_ins11_ins3_ins2_t_187_ ) , 
     .B ( ins1_ins11_ins3_V_186_ ) , .Y ( copt_net_56744 ) ) ;
@@ -175589,7 +175589,7 @@ BUFx1 copt_h_inst_122190 ( .A ( copt_net_61927 ) , .Y ( copt_net_61926 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins1_m14_U4 ( .A ( HFSNET_3809 ) , 
     .B ( net_aps_8402 ) , .Y ( ins1_ins11_ins5_ins1_m14_n8 ) ) ;
 BUFx3 ZBUF_152_inst_20907 ( .A ( ZBUF_316_105 ) , .Y ( ZBUF_152_2 ) ) ;
-MUX2x1 ctmTdsLR_1_103000 ( .A ( y2_164_ ) , .B ( y6_164_ ) , 
+MUXI2x1 ctmTdsLR_1_103000 ( .A ( y2_164_ ) , .B ( y6_164_ ) , 
     .S ( ZBUF_293_218 ) , .Y ( n1896 ) ) ;
 BUFx1 ZBUF_115_inst_20909 ( .A ( ZBUF_273_201 ) , .Y ( ZBUF_115_2 ) ) ;
 AOI222x1 ins1_ins11_ins5_ins1_m16_U10 ( .A ( HFSNET_5588 ) , 
@@ -175683,7 +175683,7 @@ INVx1 ctmTdsLR_1_23829 ( .A ( ZBUF_295_279 ) , .Y ( ZBUF_20_2 ) ) ;
 BUFx3 ctmTdsLR_1_23830 ( .A ( ZBUF_199_23 ) , .Y ( HFSNET_6550 ) ) ;
 INVx1 ctmTdsLR_1_81934 ( .A ( ins1_ins11_ins1_aa_72__aa_m1_n8 ) , 
     .Y ( tmp_net46977 ) ) ;
-MUX2x1 ctmTdsLR_1_109138 ( .A ( copt_net_55936 ) , .B ( copt_net_52276 ) , 
+MUXI2x1 ctmTdsLR_1_109138 ( .A ( copt_net_55936 ) , .B ( copt_net_52276 ) , 
     .S ( ZINV_2074_292 ) , .Y ( copt_net_52278 ) ) ;
 NAND2x1 ctmTdsLR_1_105865 ( .A ( tmp_net60626 ) , .B ( tmp_net60627 ) , 
     .Y ( tmp_net51445 ) ) ;
@@ -175738,7 +175738,7 @@ NAND2x1 ins1_ins11_ins5_ins1_a30_U9 ( .A ( ins1_ins11_ins5_ins1_a30_n3 ) ,
     .B ( HFSNET_3410 ) , .Y ( ins1_ins11_ins5_ins1_a30_n4 ) ) ;
 XOR2x1 ctmTdsLR_1_31977 ( .A ( ZBUF_1284_229 ) , .B ( ZINV_365_257 ) , 
     .Y ( ins1_ins11_ins8_aa_83__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_4_41129 ( .A ( HFSNET_3881 ) , .B ( ZBUF_86_43 ) , 
+MUXI2x1 ctmTdsLR_4_41129 ( .A ( HFSNET_3881 ) , .B ( ZBUF_86_43 ) , 
     .S ( ins1_ins11_ins7_aa_54__aa_n8 ) , .Y ( tmp_net23189 ) ) ;
 XNOR2x1 ctmTdsLR_2_38705 ( .A ( x6_126_ ) , .B ( x2_126_ ) , 
     .Y ( tmp_net21486 ) ) ;
@@ -176227,7 +176227,7 @@ XNOR2x1 ins1_ins11_ins5_ins1_a80_U7 ( .A ( ins1_ins11_ins5_ins1_w77_0_ ) ,
     .B ( ins1_ins11_ins5_ins1_w75_0_ ) , .Y ( ins1_ins11_ins5_ins1_a80_n8 ) ) ;
 AND3x1 ctmTdsLR_1_119853 ( .A ( tmp_net60622 ) , .B ( tmp_net34492 ) , 
     .C ( tmp_net42900 ) , .Y ( ins1_ins10_ins1_n724 ) ) ;
-MUX2x1 ctmTdsLR_1_42194 ( .A ( tmp_net23903 ) , .B ( tmp_net23904 ) , 
+MUXI2x1 ctmTdsLR_1_42194 ( .A ( tmp_net23903 ) , .B ( tmp_net23904 ) , 
     .S ( ZINV_3602_292 ) , .Y ( HFSNET_4344 ) ) ;
 INVx1 ZINV_1597_inst_43598 ( .A ( ZINV_2227_221 ) , .Y ( ZINV_1597_221 ) ) ;
 OR2x1 ctmTdsLR_1_49550 ( .A ( ins1_ins11_ins5_z3_111_ ) , 
@@ -176443,7 +176443,7 @@ NOR2x1 ins1_ins11_ins5_ins1_a100_U1 ( .A ( ins1_ins11_ins5_ins1_w97_0_ ) ,
     .B ( ins1_ins11_ins5_ins1_w97_1_ ) , .Y ( ins1_ins11_ins5_ins1_a100_n3 ) ) ;
 NAND2x1 ctmTdsLR_4_100301 ( .A ( ins1_ins11_ins3_ins2_t_162_ ) , 
     .B ( ins1_ins11_ins3_V_163_ ) , .Y ( copt_net_53009 ) ) ;
-MUX2x1 ctmTdsLR_1_111021 ( .A ( ins1_ins11_ins3_U2_53_ ) , 
+MUXI2x1 ctmTdsLR_1_111021 ( .A ( ins1_ins11_ins3_U2_53_ ) , 
     .B ( ins1_ins11_v3_53_ ) , .S ( ZINV_1594_255 ) , 
     .Y ( ins1_ins11_ins3_n544 ) ) ;
 BUFx1 copt_h_inst_122210 ( .A ( copt_net_61945 ) , .Y ( copt_net_61946 ) ) ;
@@ -176645,7 +176645,7 @@ BUFx1 copt_gre_h_inst_125694 ( .A ( copt_net_62061 ) ,
 XNOR2x1 ins1_ins11_ins5_ins1_a118_U7 ( .A ( ins1_ins11_ins5_ins1_w111_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w113_0_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a118_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_41133 ( .A ( HFSNET_3851 ) , .B ( x6_115_ ) , 
+MUXI2x1 ctmTdsLR_1_41133 ( .A ( HFSNET_3851 ) , .B ( x6_115_ ) , 
     .S ( ins1_ins11_ins7_aa_57__aa_n8 ) , .Y ( tmp_net23192 ) ) ;
 NAND3x2 ctmTdsLR_1_109842 ( .A ( copt_net_56253 ) , .B ( copt_net_53559 ) , 
     .C ( copt_net_56254 ) , .Y ( ins1_ins11_ins7_aa_30__aa_n8 ) ) ;
@@ -176940,7 +176940,7 @@ NAND2x1 ctmTdsLR_1_68440 ( .A ( tmp_net18547 ) ,
 INVx1 ctmTdsLR_4_32965 ( .A ( net_aps_1698 ) , .Y ( tmp_net17803 ) ) ;
 NAND2x1 ctmTdsLR_3_37313 ( .A ( ZBUF_1210_18 ) , 
     .B ( ins1_ins11_ins5_ins1_m858_n2 ) , .Y ( tmp_net20641 ) ) ;
-MUX2x1 ctmTdsLR_3_37841 ( .A ( ZBUF_218_287 ) , .B ( y6_123_ ) , 
+MUXI2x1 ctmTdsLR_3_37841 ( .A ( ZBUF_218_287 ) , .B ( y6_123_ ) , 
     .S ( ins1_ins11_ins8_aa_61__aa_n8 ) , .Y ( tmp_net20958 ) ) ;
 AOI21x1 ctmTdsLR_1_83230 ( .A ( ins1_ins11_ins1_aa_31__aa_m1_n8 ) , 
     .B ( ZINV_469_208 ) , .C ( tmp_net23704 ) , .Y ( ins1_ins11_v1_62_ ) ) ;
@@ -177215,7 +177215,7 @@ OR3x1 ctmTdsLR_2_121150 ( .A ( net_aps_1928 ) , .B ( HFSNET_6485 ) ,
 NAND2x1 ins1_ins11_ins5_ins1_a174_U13 ( .A ( ins1_ins11_ins5_ins1_a174_n10 ) , 
     .B ( HFSNET_3630 ) , .Y ( ins1_ins11_ins5_ins1_a174_n11 ) ) ;
 INVx1 ZINV_100_inst_97739 ( .A ( ZINV_765_246 ) , .Y ( ZINV_100_403 ) ) ;
-MUX2x1 ctmTdsLR_4_99277 ( .A ( tmp_net24756 ) , .B ( tmp_net24755 ) , 
+MUXI2x1 ctmTdsLR_4_99277 ( .A ( tmp_net24756 ) , .B ( tmp_net24755 ) , 
     .S ( ins1_ins11_ins4_ins1_w347_1_ ) , .Y ( copt_net_52483 ) ) ;
 OAI21x1 ctmTdsLR_2_23905 ( .A ( ins1_ins10_ins2_ins1_m478_n6 ) , 
     .B ( HFSNET_5370 ) , .C ( HFSNET_5413 ) , .Y ( tmp_net12541 ) ) ;
@@ -177280,7 +177280,7 @@ BUFx1 copt_gre_h_inst_125699 ( .A ( ins1_ins10_v4_100_ ) ,
 NAND2x1 ctmTdsLR_2_114356 ( .A ( copt_net_58137 ) , .B ( copt_net_58138 ) , 
     .Y ( copt_net_58139 ) ) ;
 INVx2 ZINV_347_inst_97740 ( .A ( ZINV_765_246 ) , .Y ( ZINV_347_403 ) ) ;
-MUX2x1 ctmTdsLR_2_118657 ( .A ( HFSNET_3861 ) , .B ( ropt_net_64310 ) , 
+MUXI2x1 ctmTdsLR_2_118657 ( .A ( HFSNET_3861 ) , .B ( ropt_net_64310 ) , 
     .S ( ins1_ins11_ins7_aa_59__aa_n8 ) , .Y ( tmp_net60050 ) ) ;
 OR2x1 ctmTdsLR_2_29611 ( .A ( ropt_net_64313 ) , .B ( net_aps_6753 ) , 
     .Y ( tmp_net16395 ) ) ;
@@ -177316,7 +177316,7 @@ XOR2x1 ctmTdsLR_1_37315 ( .A ( tmp_net20646 ) ,
 BUFx2 ZBUF_272_inst_97692 ( .A ( x6_174_ ) , .Y ( ZBUF_272_367 ) ) ;
 BUFx2 ZBUF_477_inst_44711 ( .A ( ZINV_809_13 ) , .Y ( ZBUF_477_266 ) ) ;
 BUFx1 copt_h_inst_122227 ( .A ( x6_19_ ) , .Y ( copt_net_61963 ) ) ;
-MUX2x1 ctmTdsLR_1_103379 ( .A ( y2_112_ ) , .B ( ropt_net_65473 ) , 
+MUXI2x1 ctmTdsLR_1_103379 ( .A ( y2_112_ ) , .B ( ropt_net_65473 ) , 
     .S ( HFSNET_5001 ) , .Y ( n1943 ) ) ;
 INVx1 ctmTdsLR_2_116507 ( .A ( ZBUF_96_13 ) , .Y ( tmp_net59055 ) ) ;
 INVx1 ctmTdsLR_2_29161 ( .A ( net_aps_4208 ) , .Y ( tmp_net16108 ) ) ;
@@ -177332,7 +177332,7 @@ NAND2x1 ctmTdsLR_2_37316 ( .A ( tmp_net20645 ) , .B ( tmp_net20644 ) ,
     .Y ( tmp_net20646 ) ) ;
 NOR3x1 ctmTdsLR_1_117477 ( .A ( tmp_net20090 ) , .B ( tmp_net59476 ) , 
     .C ( tmp_net20089 ) , .Y ( tmp_net59477 ) ) ;
-MUX2x1 ctmTdsLR_2_35397 ( .A ( tmp_net19381 ) , .B ( tmp_net19382 ) , 
+MUXI2x1 ctmTdsLR_2_35397 ( .A ( tmp_net19381 ) , .B ( tmp_net19382 ) , 
     .S ( HFSNET_5033 ) , .Y ( tmp_net19383 ) ) ;
 NAND2x1 ctmTdsLR_1_81283 ( .A ( HFSNET_3942 ) , .B ( net_aps_2613 ) , 
     .Y ( tmp_net46692 ) ) ;
@@ -177453,7 +177453,7 @@ INVx3 ZINV_2041_inst_21335 ( .A ( ZINV_2263_11 ) , .Y ( ZINV_2041_11 ) ) ;
 NOR4x1 ctmTdsLR_1_113750 ( .A ( HFSNET_6074 ) , .B ( copt_net_57844 ) , 
     .C ( ZBUF_387_252 ) , .D ( ZBUF_69_61 ) , .Y ( tmp_net42670 ) ) ;
 INVx1 ZINV_2263_inst_21336 ( .A ( HFSNET_5342 ) , .Y ( ZINV_2263_11 ) ) ;
-MUX2x1 ctmTdsLR_1_101894 ( .A ( x6_70_ ) , .B ( x2_70_ ) , 
+MUXI2x1 ctmTdsLR_1_101894 ( .A ( x6_70_ ) , .B ( x2_70_ ) , 
     .S ( copt_net_53821 ) , .Y ( n1988 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins1_a194_U1 ( .A ( ins1_ins11_ins5_ins1_w189_0_ ) , 
     .B ( HFSNET_2379 ) , .Y ( ins1_ins11_ins5_ins1_a194_n9 ) ) ;
@@ -177620,7 +177620,7 @@ NAND2x1 ins1_ins11_ins5_ins1_m210_U5 ( .A ( ins1_ins11_ins5_z3_47_ ) ,
 INVx1 ctmTdsLR_4_35399 ( .A ( tmp_net18438 ) , .Y ( tmp_net19382 ) ) ;
 NOR2x1 ctmTdsLR_1_79221 ( .A ( ins1_ins11_v5_155_ ) , .B ( net_aps_10292 ) , 
     .Y ( tmp_net45769 ) ) ;
-MUX2x1 ctmTdsLR_2_79222 ( .A ( net_aps_8143 ) , .B ( ins1_ins11_v7_154_ ) , 
+MUXI2x1 ctmTdsLR_2_79222 ( .A ( net_aps_8143 ) , .B ( ins1_ins11_v7_154_ ) , 
     .S ( ins1_ins11_ins9_aa_77__aa_m1_n8 ) , .Y ( tmp_net45770 ) ) ;
 BUFx2 ZBUF_1336_inst_21372 ( .A ( HFSNET_6568 ) , .Y ( ZBUF_1336_13 ) ) ;
 AOI222x1 ins1_ins11_ins5_ins1_m212_U10 ( .A ( HFSNET_5059 ) , 
@@ -177779,7 +177779,7 @@ BUFx3 ZBUF_507_inst_21406 ( .A ( ZBUF_656_15 ) , .Y ( ZBUF_507_15 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins1_a224_U1 ( .A ( ins1_ins11_ins5_ins1_w219_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w217_1_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a224_n9 ) ) ;
-MUX2x1 ctmTdsLR_2_80759 ( .A ( tmp_net46461 ) , 
+MUXI2x1 ctmTdsLR_2_80759 ( .A ( tmp_net46461 ) , 
     .B ( ins1_ins11_ins5_z_192_ ) , .S ( ins1_ins11_ins5_z1_193_ ) , 
     .Y ( tmp_net22342 ) ) ;
 OR2x1 ctmTdsLR_1_80392 ( .A ( ins1_ins11_ins3_V1_23_ ) , 
@@ -177837,7 +177837,7 @@ OR3x1 ins1_ins11_ins5_ins1_m230_U9 ( .A ( net_aps_8477 ) ,
     .Y ( ins1_ins11_ins5_ins1_m230_n5 ) ) ;
 OR2x1 ctmTdsLR_2_109843 ( .A ( ZBUF_442_137 ) , .B ( x2_60_ ) , 
     .Y ( copt_net_56253 ) ) ;
-MUX2x1 ctmTdsLR_2_82675 ( .A ( ZBUF_218_36 ) , .B ( x6_105_ ) , 
+MUXI2x1 ctmTdsLR_2_82675 ( .A ( ZBUF_218_36 ) , .B ( x6_105_ ) , 
     .S ( ins1_ins11_ins7_aa_52__aa_n8 ) , .Y ( tmp_net47352 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins1_m230_U6 ( .A ( ins1_ins11_ins5_z3_49_ ) , 
     .B ( net_aps_8477 ) , .Y ( ins1_ins11_ins5_ins1_m230_n6 ) ) ;
@@ -178223,7 +178223,7 @@ BUFx1 copt_h_inst_122241 ( .A ( ins1_ins11_ins5_z4_160_ ) ,
 BUFx1 ZBUF_588_inst_21506 ( .A ( HFSNET_5736 ) , .Y ( ZBUF_588_21 ) ) ;
 NOR2x1 ctmTdsLR_3_26320 ( .A ( tmp_net14173 ) , .B ( tmp_net14174 ) , 
     .Y ( ins1_ins11_ins5_z2_107_ ) ) ;
-MUX2x1 ctmTdsLR_3_87075 ( .A ( tmp_net49865 ) , .B ( HFSNET_3429 ) , 
+MUXI2x1 ctmTdsLR_3_87075 ( .A ( tmp_net49865 ) , .B ( HFSNET_3429 ) , 
     .S ( ins1_ins11_ins5_ins1_w337_1_ ) , .Y ( tmp_net49866 ) ) ;
 INVx2 ZINV_366_inst_21507 ( .A ( ZBUF_170_207 ) , .Y ( ZINV_366_21 ) ) ;
 INVx4 ZINV_4_inst_21508 ( .A ( ZBUF_170_207 ) , .Y ( HFSNET_5193 ) ) ;
@@ -178256,11 +178256,11 @@ NAND2x1 ctmTdsLR_1_23957 ( .A ( tmp_net12580 ) , .B ( HFSNET_5081 ) ,
     .Y ( ins1_ins11_ins5_ins1_m600_n5 ) ) ;
 AND2x1 ctmTdsLR_1_120579 ( .A ( net_aps_182 ) , 
     .B ( ins1_ins11_ins7_aa_54__aa_n3 ) , .Y ( copt_net_53942 ) ) ;
-MUX2x1 ctmTdsLR_1_35406 ( .A ( tmp_net19387 ) , .B ( tmp_net19388 ) , 
+MUXI2x1 ctmTdsLR_1_35406 ( .A ( tmp_net19387 ) , .B ( tmp_net19388 ) , 
     .S ( gre_BUF_1134_369 ) , .Y ( HFSNET_4191 ) ) ;
 INVx1 ZINV_68_inst_44819 ( .A ( ins1_ins10_ins1_ins2_t_160_ ) , 
     .Y ( ZINV_68_270 ) ) ;
-MUX2x1 ctmTdsLR_2_100306 ( .A ( copt_net_53011 ) , .B ( copt_net_53012 ) , 
+MUXI2x1 ctmTdsLR_2_100306 ( .A ( copt_net_53011 ) , .B ( copt_net_53012 ) , 
     .S ( ZINV_3602_292 ) , .Y ( copt_net_53013 ) ) ;
 BUFx1 ctmTdsLR_1_120580 ( .A ( n1817 ) , .Y ( HFSNET_4381 ) ) ;
 INVx1 ctmTdsLR_2_35407 ( .A ( x2_14_ ) , .Y ( tmp_net19387 ) ) ;
@@ -178359,7 +178359,7 @@ OAI22x1 ctmTdsLR_5_37847 ( .A ( ins1_ins11_ins8_aa_71__aa_n8 ) ,
     .B ( n1782 ) , .C ( net_aps_341 ) , .D ( HFSNET_4328 ) , 
     .Y ( tmp_net20963 ) ) ;
 BUFx1 copt_h_inst_122242 ( .A ( copt_net_61977 ) , .Y ( copt_net_61978 ) ) ;
-MUX2x1 ctmTdsLR_1_72807 ( .A ( HFSNET_2885 ) , .B ( tmp_net20178 ) , 
+MUXI2x1 ctmTdsLR_1_72807 ( .A ( HFSNET_2885 ) , .B ( tmp_net20178 ) , 
     .S ( ins1_ins10_ins2_ins1_w703_1_ ) , .Y ( tmp_net18088 ) ) ;
 BUFx2 copt_h_inst_122243 ( .A ( copt_net_61980 ) , .Y ( copt_net_61979 ) ) ;
 AOI22x1 ctmTdsLR_3_45731 ( .A ( HFSNET_5258 ) , .B ( tmp_net24388 ) , 
@@ -178371,7 +178371,7 @@ NOR2x1 ins1_ins11_ins5_ins1_a274_U1 ( .A ( ins1_ins11_ins5_ins1_w269_0_ ) ,
 NOR2x2 ctmTdsLR_4_87076 ( .A ( tmp_net49866 ) , .B ( tmp_net23969 ) , 
     .Y ( ins1_ins11_ins5_ins1_w343_1_ ) ) ;
 INVx1 ctmTdsLR_3_35408 ( .A ( x6_14_ ) , .Y ( tmp_net19388 ) ) ;
-MUX2x1 ctmTdsLR_1_35409 ( .A ( tmp_net19389 ) , .B ( tmp_net19390 ) , 
+MUXI2x1 ctmTdsLR_1_35409 ( .A ( tmp_net19389 ) , .B ( tmp_net19390 ) , 
     .S ( ZINV_1361_280 ) , .Y ( HFSNET_3937 ) ) ;
 INVx1 ctmTdsLR_2_35410 ( .A ( x2_57_ ) , .Y ( tmp_net19389 ) ) ;
 BUFx1 copt_h_inst_122244 ( .A ( copt_net_61982 ) , .Y ( copt_net_61980 ) ) ;
@@ -178607,7 +178607,7 @@ NAND2x1 ins1_ins11_ins5_ins1_a296_U10 ( .A ( HFSNET_3418 ) ,
 BUFx3 ZBUF_729_inst_21593 ( .A ( HFSNET_6570 ) , .Y ( ZBUF_729_24 ) ) ;
 OR2x1 ctmTdsLR_1_29172 ( .A ( HFSNET_6626 ) , 
     .B ( ins1_ins11_ins3_ins2_f_label_16__m_n6 ) , .Y ( tmp_net16114 ) ) ;
-MUX2x1 ctmTdsLR_2_86237 ( .A ( HFSNET_3255 ) , .B ( tmp_net12663 ) , 
+MUXI2x1 ctmTdsLR_2_86237 ( .A ( HFSNET_3255 ) , .B ( tmp_net12663 ) , 
     .S ( ins1_ins11_ins4_ins1_w413_1_ ) , .Y ( tmp_net49264 ) ) ;
 NOR2x1 ctmTdsLR_2_23969 ( .A ( ins1_ins10_ins2_z3_73_ ) , 
     .B ( net_aps_2804 ) , .Y ( tmp_net12584 ) ) ;
@@ -178622,7 +178622,7 @@ NOR2x2 ctmTdsLR_3_32369 ( .A ( tmp_net17408 ) , .B ( tmp_net17409 ) ,
 NOR2x1 ins1_ins11_ins5_ins1_a296_U1 ( .A ( ins1_ins11_ins5_ins1_w293_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w293_1_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a296_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_35415 ( .A ( tmp_net19393 ) , .B ( tmp_net19394 ) , 
+MUXI2x1 ctmTdsLR_1_35415 ( .A ( tmp_net19393 ) , .B ( tmp_net19394 ) , 
     .S ( ZBUF_120_68 ) , .Y ( HFSNET_4400 ) ) ;
 INVx1 ctmTdsLR_2_35416 ( .A ( y2_117_ ) , .Y ( tmp_net19393 ) ) ;
 BUFx3 ZBUF_347_inst_29908 ( .A ( HFSNET_6230 ) , .Y ( ZBUF_347_40 ) ) ;
@@ -178671,7 +178671,7 @@ AOI222x1 ins1_ins11_ins5_ins1_m302_U10 ( .A ( ZBUF_32_11 ) ,
 OR3x1 ins1_ins11_ins5_ins1_m302_U9 ( .A ( net_aps_8470 ) , 
     .B ( HFSNET_5637 ) , .C ( ropt_net_65383 ) , 
     .Y ( ins1_ins11_ins5_ins1_m302_n5 ) ) ;
-MUX2x1 ctmTdsLR_1_103385 ( .A ( x6_37_ ) , .B ( x2_37_ ) , 
+MUXI2x1 ctmTdsLR_1_103385 ( .A ( x6_37_ ) , .B ( x2_37_ ) , 
     .S ( copt_net_54257 ) , .Y ( n2024 ) ) ;
 OR3x1 ins1_ins11_ins5_ins1_m302_U7 ( .A ( net_aps_8470 ) , 
     .B ( HFSNET_5306 ) , .C ( ins1_ins11_ins5_z3_63_ ) , 
@@ -178709,7 +178709,7 @@ BUFx3 ZBUF_1218_inst_21617 ( .A ( HFSNET_6704 ) , .Y ( ZBUF_1218_25 ) ) ;
 NAND2x1 ctmTdsLR_3_109844 ( .A ( x2_60_ ) , .B ( ZBUF_442_137 ) , 
     .Y ( copt_net_56254 ) ) ;
 INVx1 ZINV_1287_inst_44054 ( .A ( HFSNET_5692 ) , .Y ( ZINV_1287_237 ) ) ;
-MUX2x1 ctmTdsLR_1_98668 ( .A ( gre_d_BUF_639_482 ) , .B ( y2_54_ ) , 
+MUXI2x1 ctmTdsLR_1_98668 ( .A ( gre_d_BUF_639_482 ) , .B ( y2_54_ ) , 
     .S ( copt_net_52271 ) , .Y ( n1951 ) ) ;
 INVx1 ctmTdsLR_1_86917 ( .A ( ZINV_508_289 ) , .Y ( ZBUF_681_227 ) ) ;
 INVx1 ctmTdsLR_1_85089 ( .A ( ins1_ins11_ins4_z1_68_ ) , .Y ( tmp_net48469 ) ) ;
@@ -178820,7 +178820,7 @@ OR2x1 ctmTdsLR_1_46760 ( .A ( tmp_net25034 ) , .B ( tmp_net25035 ) ,
     .Y ( ins1_ins11_ins5_ins1_a494_n4 ) ) ;
 NOR2x1 ctmTdsLR_1_64447 ( .A ( ins1_ins10_ins5_aa_76__aa_n8 ) , 
     .B ( HFSNET_4390 ) , .Y ( tmp_net36221 ) ) ;
-MUX2x1 ctmTdsLR_2_80401 ( .A ( tmp_net46316 ) , .B ( ins1_ins10_ins2_z_32_ ) , 
+MUXI2x1 ctmTdsLR_2_80401 ( .A ( tmp_net46316 ) , .B ( ins1_ins10_ins2_z_32_ ) , 
     .S ( ins1_ins10_ins2_z1_33_ ) , .Y ( tmp_net21787 ) ) ;
 INVx1 ZINV_45_inst_44827 ( .A ( ins1_ins10_ins2_z1_4_ ) , .Y ( ZINV_45_272 ) ) ;
 INVx1 ZINV_157_inst_44828 ( .A ( ins1_ins11_ins3_ins2_t_6_ ) , 
@@ -179079,7 +179079,7 @@ BUFx3 ZBUF_25_inst_97845 ( .A ( ZBUF_115_241 ) , .Y ( ZBUF_25_0 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins1_a336_U1 ( .A ( ZBUF_59_16 ) , 
     .B ( ins1_ins11_ins5_ins1_w333_1_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a336_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_42220 ( .A ( tmp_net23921 ) , .B ( tmp_net23922 ) , 
+MUXI2x1 ctmTdsLR_2_42220 ( .A ( tmp_net23921 ) , .B ( tmp_net23922 ) , 
     .S ( ZBUF_218_24 ) , .Y ( tmp_net23923 ) ) ;
 OR3x1 ins1_ins11_ins5_ins1_m338_U9 ( .A ( copt_net_62794 ) , 
     .B ( HFSNET_5618 ) , .C ( ropt_net_65301 ) , 
@@ -179355,7 +179355,7 @@ BUFx1 ZBUF_65_inst_97851 ( .A ( ins1_ins11_ins3_U_192_ ) , .Y ( ZBUF_65_0 ) ) ;
 INVx2 ZINV_163_inst_44846 ( .A ( ins1_ins11_ins3_ins2_t_162_ ) , 
     .Y ( ZINV_163_274 ) ) ;
 INVx1 ZINV_1307_inst_21768 ( .A ( ZINV_1364_29 ) , .Y ( ZINV_1307_29 ) ) ;
-MUX2x1 ctmTdsLR_1_106415 ( .A ( ZBUF_307_103 ) , .B ( ropt_net_64446 ) , 
+MUXI2x1 ctmTdsLR_1_106415 ( .A ( ZBUF_307_103 ) , .B ( ropt_net_64446 ) , 
     .S ( ZINV_238_36 ) , .Y ( ins1_ins10_ins2_n314 ) ) ;
 INVx1 ZINV_1364_inst_21770 ( .A ( HFSNET_6776 ) , .Y ( ZINV_1364_29 ) ) ;
 NAND2x1 ctmTdsLR_2_26340 ( .A ( ins1_ins11_ins5_ins2_aa_92__aa_n2 ) , 
@@ -179798,7 +179798,7 @@ INVx1 ctmTdsLR_3_21860 ( .A ( HFSNET_6084 ) , .Y ( tmp_net11165 ) ) ;
 INVx1 ctmTdsLR_1_81296 ( .A ( net_aps_3668 ) , .Y ( tmp_net46697 ) ) ;
 BUFx1 copt_h_inst_122254 ( .A ( ins1_ins11_ins3_R_156_ ) , 
     .Y ( copt_net_61990 ) ) ;
-MUX2x1 ctmTdsLR_3_32380 ( .A ( x2_42_ ) , .B ( ZBUF_639_94 ) , 
+MUXI2x1 ctmTdsLR_3_32380 ( .A ( x2_42_ ) , .B ( ZBUF_639_94 ) , 
     .S ( ZBUF_1067_64 ) , .Y ( tmp_net17418 ) ) ;
 XNOR2x1 ctmTdsLR_1_32016 ( .A ( tmp_net17231 ) , 
     .B ( ins1_ins11_ins4_ins1_w877_0_ ) , 
@@ -179869,7 +179869,7 @@ OAI21x1 ctmTdsLR_2_110604 ( .A ( ZBUF_198_606 ) , .B ( copt_net_56587 ) ,
 INVx1 ctmTdsLR_6_21877 ( .A ( tmp_net11179 ) , .Y ( ins1_ins10_n362 ) ) ;
 INVx1 ctmTdsLR_1_24164 ( .A ( ins1_ins11_ins5_ins1_w491_0_ ) , 
     .Y ( tmp_net12716 ) ) ;
-MUX2x1 ctmTdsLR_1_117080 ( .A ( ins1_ins11_ins5_ins1_w271_0_ ) , 
+MUXI2x1 ctmTdsLR_1_117080 ( .A ( ins1_ins11_ins5_ins1_w271_0_ ) , 
     .B ( copt_net_52543 ) , .S ( ins1_ins11_ins5_ins1_w273_0_ ) , 
     .Y ( copt_net_52542 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins1_a406_U1 ( .A ( ins1_ins11_ins5_ins1_w403_0_ ) , 
@@ -179942,7 +179942,7 @@ NOR2x2 ctmTdsLR_3_50450 ( .A ( tmp_net27131 ) , .B ( tmp_net27132 ) ,
 AOI221x1 ctmTdsLR_4_83859 ( .A ( ZINV_534_247 ) , .B ( ZINV_534_247 ) , 
     .C ( tmp_net47924 ) , .D ( ins1_ins10_ins2_z_42_ ) , .E ( tmp_net47925 ) , 
     .Y ( tmp_net47927 ) ) ;
-MUX2x1 ctmTdsLR_2_42227 ( .A ( tmp_net23926 ) , .B ( tmp_net23927 ) , 
+MUXI2x1 ctmTdsLR_2_42227 ( .A ( tmp_net23926 ) , .B ( tmp_net23927 ) , 
     .S ( ropt_net_65249 ) , .Y ( tmp_net23928 ) ) ;
 NOR2x1 ctmTdsLR_2_21893 ( .A ( ZINV_45_284 ) , .B ( tmp_net12776 ) , 
     .Y ( ins1_ins11_v10_117_ ) ) ;
@@ -179978,7 +179978,7 @@ OAI21x1 ctmTdsLR_2_24170 ( .A ( HFSNET_5298 ) ,
     .B ( ins1_ins11_ins5_ins1_m602_n6 ) , .C ( HFSNET_5629 ) , 
     .Y ( tmp_net12722 ) ) ;
 INVx1 ctmTdsLR_4_42229 ( .A ( x6_23_ ) , .Y ( tmp_net23927 ) ) ;
-MUX2x1 ctmTdsLR_1_42230 ( .A ( tmp_net23929 ) , .B ( tmp_net23930 ) , 
+MUXI2x1 ctmTdsLR_1_42230 ( .A ( tmp_net23929 ) , .B ( tmp_net23930 ) , 
     .S ( HFSNET_5034 ) , .Y ( HFSNET_4004 ) ) ;
 OAI22x1 ctmTdsLR_1_24668 ( .A ( HFSNET_4164 ) , 
     .B ( ins1_ins10_ins5_aa_31__aa_n8 ) , .C ( HFSNET_4163 ) , 
@@ -179991,7 +179991,7 @@ NAND2x2 ctmTdsLR_2_63198 ( .A ( ins1_ins11_ins2_aa_33__aa_m1_n4 ) ,
 INVx1 ctmTdsLR_2_42231 ( .A ( x2_25_ ) , .Y ( tmp_net23929 ) ) ;
 OAI21x1 ctmTdsLR_3_63313 ( .A ( ins1_ins10_ins4_aa_88__aa_n8 ) , 
     .B ( HFSNET_4023 ) , .C ( tmp_net35485 ) , .Y ( tmp_net35486 ) ) ;
-MUX2x1 ctmTdsLR_1_81964 ( .A ( tmp_net12436 ) , .B ( tmp_net12437 ) , 
+MUXI2x1 ctmTdsLR_1_81964 ( .A ( tmp_net12436 ) , .B ( tmp_net12437 ) , 
     .S ( ZINV_2030_292 ) , .Y ( ZBUF_66_67 ) ) ;
 AOI21x1 ctmTdsLR_1_119158 ( .A ( tmp_net60289 ) , .B ( HFSNET_4843 ) , 
     .C ( tmp_net36997 ) , .Y ( ins1_n1468 ) ) ;
@@ -180855,7 +180855,7 @@ INVx1 ctmTdsLR_1_24195 ( .A ( ins1_ins11_ins5_ins1_w931_0_ ) ,
     .Y ( tmp_net12742 ) ) ;
 NOR2x1 ctmTdsLR_1_81969 ( .A ( ZINV_1102_261 ) , .B ( ZBUF_357_96 ) , 
     .Y ( tmp_net46991 ) ) ;
-MUX2x1 ctmTdsLR_2_81970 ( .A ( net_aps_345 ) , .B ( HFSNET_4460 ) , 
+MUXI2x1 ctmTdsLR_2_81970 ( .A ( net_aps_345 ) , .B ( HFSNET_4460 ) , 
     .S ( tmp_net46991 ) , .Y ( tmp_net44520 ) ) ;
 AOI21x1 ctmTdsLR_2_36194 ( .A ( net_aps_1609 ) , .B ( HFSNET_2673 ) , 
     .C ( net_aps_1608 ) , .Y ( tmp_net19917 ) ) ;
@@ -181159,7 +181159,7 @@ OAI22x1 ctmTdsLR_1_22139 ( .A ( net_aps_7111 ) , .B ( tmp_net12656 ) ,
     .Y ( tmp_net11340 ) ) ;
 NAND2x2 ctmTdsLR_1_35456 ( .A ( tmp_net19420 ) , .B ( tmp_net19421 ) , 
     .Y ( ins1_ins11_ins5_ins1_a704_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_35457 ( .A ( ins1_ins11_ins5_ins1_w699_1_ ) , 
+MUXI2x1 ctmTdsLR_2_35457 ( .A ( ins1_ins11_ins5_ins1_w699_1_ ) , 
     .B ( ins1_ins11_ins5_ins1_w699_0_ ) , 
     .S ( ins1_ins11_ins5_ins1_w697_1_ ) , .Y ( tmp_net19420 ) ) ;
 INVx1 ctmTdsLR_2_22140 ( .A ( ins1_ins11_ins4_ins1_w271_1_ ) , 
@@ -181209,7 +181209,7 @@ NOR2x1 ctmTdsLR_3_83866 ( .A ( tmp_net16439 ) , .B ( tmp_net47929 ) ,
     .Y ( tmp_net47931 ) ) ;
 NAND2x1 ctmTdsLR_1_120796 ( .A ( HFSNET_4941 ) , .B ( ZBUF_320_141 ) , 
     .Y ( tmp_net60267 ) ) ;
-MUX2x1 ctmTdsLR_4_37864 ( .A ( HFSNET_4441 ) , .B ( ropt_net_64203 ) , 
+MUXI2x1 ctmTdsLR_4_37864 ( .A ( HFSNET_4441 ) , .B ( ropt_net_64203 ) , 
     .S ( ins1_ins11_ins8_aa_93__aa_n8 ) , .Y ( tmp_net20977 ) ) ;
 NAND3x1 ctmTdsLR_2_119165 ( .A ( ZBUF_664_604 ) , .B ( HFSNET_4012 ) , 
     .C ( HFSNET_4986 ) , .Y ( tmp_net60293 ) ) ;
@@ -181237,7 +181237,7 @@ OAI221x1 ctmTdsLR_1_119166 ( .A ( copt_net_58383 ) , .B ( ZBUF_1043_403 ) ,
     .Y ( copt_net_58385 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins1_m520_U6 ( .A ( ins1_ins11_ins5_z3_105_ ) , 
     .B ( net_aps_8449 ) , .Y ( ins1_ins11_ins5_ins1_m520_n6 ) ) ;
-MUX2x1 ctmTdsLR_2_86561 ( .A ( ins1_ins11_ins5_ins1_w469_0_ ) , 
+MUXI2x1 ctmTdsLR_2_86561 ( .A ( ins1_ins11_ins5_ins1_w469_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w469_1_ ) , .S ( HFSNET_3468 ) , 
     .Y ( tmp_net49499 ) ) ;
 OAI22x1 ctmTdsLR_1_22155 ( .A ( net_aps_7171 ) , .B ( HFSNET_738 ) , 
@@ -181617,7 +181617,7 @@ OR3x1 ins1_ins11_ins5_ins1_m552_U8 ( .A ( net_aps_8444 ) ,
     .B ( ZBUF_1484_218 ) , .C ( ZBUF_490_192 ) , 
     .Y ( ins1_ins11_ins5_ins1_m552_n5 ) ) ;
 BUFx3 gre_d_BUF_4_inst_125163 ( .A ( HFSNET_341 ) , .Y ( gre_d_BUF_4_545 ) ) ;
-MUX2x1 ctmTdsLR_4_100321 ( .A ( gre_INV_158_525 ) , .B ( copt_net_53019 ) , 
+MUXI2x1 ctmTdsLR_4_100321 ( .A ( gre_INV_158_525 ) , .B ( copt_net_53019 ) , 
     .S ( ins1_ins11_v8_15_ ) , .Y ( tmp_net24581 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins1_m552_U5 ( .A ( ZBUF_490_192 ) , 
     .B ( net_aps_8444 ) , .Y ( ins1_ins11_ins5_ins1_m552_n6 ) ) ;
@@ -182101,7 +182101,7 @@ OAI22x1 ctmTdsLR_1_22322 ( .A ( net_aps_8721 ) , .B ( tmp_net12693 ) ,
 INVx1 ctmTdsLR_2_22323 ( .A ( ins1_ins11_ins5_ins1_w181_1_ ) , 
     .Y ( tmp_net11475 ) ) ;
 BUFx2 ZBUF_1221_inst_43687 ( .A ( HFSNET_5717 ) , .Y ( ZBUF_1221_224 ) ) ;
-MUX2x1 ctmTdsLR_1_101242 ( .A ( HFSNET_2058 ) , 
+MUXI2x1 ctmTdsLR_1_101242 ( .A ( HFSNET_2058 ) , 
     .B ( ins1_ins10_ins2_ins1_w169_1_ ) , 
     .S ( ins1_ins10_ins2_ins1_a174_n8 ) , .Y ( tmp_net47802 ) ) ;
 AOI222x1 ins1_ins11_ins5_ins1_m590_U10 ( .A ( ZBUF_5236_286 ) , 
@@ -182153,7 +182153,7 @@ NAND2x1 ins1_ins11_ins5_ins1_m592_U6 ( .A ( ins1_ins11_ins5_z3_121_ ) ,
     .B ( net_aps_8441 ) , .Y ( ins1_ins11_ins5_ins1_m592_n6 ) ) ;
 AND2x1 ctmTdsLR_1_109159 ( .A ( copt_net_55950 ) , .B ( tmp_net30584 ) , 
     .Y ( ins1_n1425 ) ) ;
-MUX2x1 ctmTdsLR_1_105881 ( .A ( x6_66_ ) , .B ( x2_66_ ) , 
+MUXI2x1 ctmTdsLR_1_105881 ( .A ( x6_66_ ) , .B ( x2_66_ ) , 
     .S ( copt_net_54984 ) , .Y ( n1992 ) ) ;
 XOR2x1 ctmTdsLR_3_82702 ( .A ( ins1_ins11_v8_82_ ) , .B ( tmp_net47366 ) , 
     .Y ( ins1_ins11_ins10_aa_41__aa_m1_n8 ) ) ;
@@ -182395,7 +182395,7 @@ NAND2x1 ins1_ins11_ins5_ins1_m612_U6 ( .A ( ins1_ins11_ins5_z3_123_ ) ,
     .B ( net_aps_8440 ) , .Y ( ins1_ins11_ins5_ins1_m612_n6 ) ) ;
 OR2x1 ctmTdsLR_1_63523 ( .A ( net_aps_1568 ) , .B ( ins1_ins10_ins1_U_177_ ) , 
     .Y ( tmp_net35624 ) ) ;
-MUX2x1 ctmTdsLR_4_41152 ( .A ( HFSNET_4019 ) , .B ( x6_175_ ) , 
+MUXI2x1 ctmTdsLR_4_41152 ( .A ( HFSNET_4019 ) , .B ( x6_175_ ) , 
     .S ( ins1_ins11_ins7_aa_87__aa_n8 ) , .Y ( tmp_net23206 ) ) ;
 INVx1 ctmTdsLR_2_22381 ( .A ( ins1_ins11_ins5_ins1_w441_1_ ) , 
     .Y ( tmp_net11521 ) ) ;
@@ -182481,7 +182481,7 @@ OAI22x1 ctmTdsLR_1_22396 ( .A ( net_aps_9094 ) , .B ( tmp_net12717 ) ,
     .Y ( tmp_net11534 ) ) ;
 INVx1 ctmTdsLR_2_22397 ( .A ( ins1_ins11_ins5_ins1_w501_1_ ) , 
     .Y ( tmp_net11533 ) ) ;
-MUX2x1 ctmTdsLR_1_85763 ( .A ( ins1_ins11_ins5_z_36_ ) , 
+MUXI2x1 ctmTdsLR_1_85763 ( .A ( ins1_ins11_ins5_z_36_ ) , 
     .B ( ins1_ins11_ins5_z_37_ ) , .S ( net_aps_8737 ) , .Y ( tmp_net48277 ) ) ;
 INVx1 ctmTdsLR_2_85983 ( .A ( ins1_ins11_ins5_ins1_w599_0_ ) , 
     .Y ( tmp_net49088 ) ) ;
@@ -182807,7 +182807,7 @@ NAND2x1 ctmTdsLR_4_52828 ( .A ( tmp_net28626 ) , .B ( tmp_net20143 ) ,
 OAI22x1 ctmTdsLR_3_22460 ( .A ( net_aps_9629 ) , .B ( tmp_net12743 ) , 
     .C ( ins1_ins11_ins5_ins1_w963_1_ ) , .D ( HFSNET_3585 ) , 
     .Y ( tmp_net11584 ) ) ;
-MUX2x1 ctmTdsLR_1_41158 ( .A ( ZBUF_158_83 ) , .B ( gre_d_BUF_601_480 ) , 
+MUXI2x1 ctmTdsLR_1_41158 ( .A ( ZBUF_158_83 ) , .B ( gre_d_BUF_601_480 ) , 
     .S ( ins1_ins11_ins7_aa_89__aa_n8 ) , .Y ( tmp_net23211 ) ) ;
 NAND2x1 ctmTdsLR_2_81977 ( .A ( tmp_net20479 ) , .B ( tmp_net46994 ) , 
     .Y ( tmp_net20481 ) ) ;
@@ -184064,7 +184064,7 @@ AND2x1 ctmTdsLR_1_120846 ( .A ( HFSNET_4975 ) , .B ( gre_INV_481_532 ) ,
     .Y ( tmp_net60299 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins1_m742_U6 ( .A ( ropt_net_64712 ) , 
     .B ( net_aps_8426 ) , .Y ( ins1_ins11_ins5_ins1_m742_n6 ) ) ;
-MUX2x1 ctmTdsLR_3_109863 ( .A ( net_aps_1208 ) , .B ( ins1_ins10_v1_171_ ) , 
+MUXI2x1 ctmTdsLR_3_109863 ( .A ( net_aps_1208 ) , .B ( ins1_ins10_v1_171_ ) , 
     .S ( ins1_ins10_ins3_a8_n8 ) , .Y ( tmp_net12095 ) ) ;
 INVx1 ctmTdsLR_1_22723 ( .A ( ins1_ins11_ins5_ins1_w479_1_ ) , 
     .Y ( tmp_net11779 ) ) ;
@@ -184120,7 +184120,7 @@ AOI21x1 ctmTdsLR_3_24360 ( .A ( tmp_net12848 ) ,
     .Y ( tmp_net12850 ) ) ;
 OR3x1 ctmTdsLR_1_121156 ( .A ( tmp_net60710 ) , .B ( ins1_n563_CDR1 ) , 
     .C ( ins1_n480_CDR1 ) , .Y ( tmp_net46035 ) ) ;
-MUX2x1 ctmTdsLR_2_83288 ( .A ( net_aps_58 ) , .B ( HFSNET_4511 ) , 
+MUXI2x1 ctmTdsLR_2_83288 ( .A ( net_aps_58 ) , .B ( HFSNET_4511 ) , 
     .S ( tmp_net47655 ) , .Y ( tmp_net42140 ) ) ;
 NAND2x1 ctmTdsLR_2_116841 ( .A ( x6_44_ ) , .B ( ZBUF_817_64 ) , 
     .Y ( tmp_net59204 ) ) ;
@@ -185065,7 +185065,7 @@ NAND2x1 ins1_ins11_ins5_ins1_m822_U6 ( .A ( ins1_ins11_ins5_z3_167_ ) ,
 BUFx1 copt_gre_h_inst_125738 ( .A ( ins1_ins10_ins2_ins1_w421_1_ ) , 
     .Y ( copt_gre_net_63602 ) ) ;
 INVx2 ctmTdsLR_1_24381 ( .A ( ZINV_799_606 ) , .Y ( HFSNET_6671 ) ) ;
-MUX2x1 ctmTdsLR_1_24382 ( .A ( tmp_net12851 ) , .B ( tmp_net12852 ) , 
+MUXI2x1 ctmTdsLR_1_24382 ( .A ( tmp_net12851 ) , .B ( tmp_net12852 ) , 
     .S ( ZINV_4215_292 ) , .Y ( ins1_n487 ) ) ;
 XOR2x1 ctmTdsLR_2_24383 ( .A ( ZBUF_463_16 ) , .B ( tmp_net12419 ) , 
     .Y ( tmp_net12851 ) ) ;
@@ -185383,7 +185383,7 @@ OR2x1 ctmTdsLR_1_24440 ( .A ( ins1_ins11_ins4_z3_65_ ) , .B ( net_aps_6754 ) ,
 NOR2x1 ins1_ins11_ins5_ins1_a846_U1 ( .A ( ins1_ins11_ins5_ins1_w843_0_ ) , 
     .B ( ins1_ins11_ins5_ins1_w843_1_ ) , 
     .Y ( ins1_ins11_ins5_ins1_a846_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_74894 ( .A ( ropt_net_64887 ) , .B ( tmp_net43018 ) , 
+MUXI2x1 ctmTdsLR_3_74894 ( .A ( ropt_net_64887 ) , .B ( tmp_net43018 ) , 
     .S ( HFSNET_5001 ) , .Y ( tmp_net43019 ) ) ;
 OR3x1 ins1_ins11_ins5_ins1_m848_U9 ( .A ( net_aps_8415 ) , 
     .B ( ZBUF_1351_2 ) , .C ( ZBUF_368_210 ) , 
@@ -186002,7 +186002,7 @@ NAND2x1 ctmTdsLR_1_78418 ( .A ( ZBUF_192_13 ) ,
     .B ( ins1_ins11_ins3_ins2_f_label_144__m_n6 ) , .Y ( tmp_net19237 ) ) ;
 NAND2x1 ctmTdsLR_3_35521 ( .A ( ZBUF_3465_218 ) , 
     .B ( ins1_ins11_ins4_ins1_m260_n1 ) , .Y ( tmp_net19462 ) ) ;
-MUX2x1 ctmTdsLR_1_121166 ( .A ( ins1_ins11_ins3_ins1_t_68_ ) , 
+MUXI2x1 ctmTdsLR_1_121166 ( .A ( ins1_ins11_ins3_ins1_t_68_ ) , 
     .B ( net_aps_5286 ) , .S ( ins1_ins11_ins3_S_68_ ) , .Y ( tmp_net42189 ) ) ;
 NAND2x1 ctmTdsLR_4_26420 ( .A ( tmp_net14240 ) , .B ( tmp_net14239 ) , 
     .Y ( tmp_net14241 ) ) ;
@@ -186524,7 +186524,7 @@ AND2x1 ctmTdsLR_3_121174 ( .A ( ins1_ins11_ins3_S2_140_ ) ,
     .B ( HFSNET_6256 ) , .Y ( tmp_net61177 ) ) ;
 INVx1 ctmTdsLR_2_85590 ( .A ( ins1_ins11_ins5_ins1_w85_1_ ) , 
     .Y ( tmp_net48827 ) ) ;
-MUX2x1 ctmTdsLR_3_108244 ( .A ( HFSNET_2883 ) , .B ( copt_net_55492 ) , 
+MUXI2x1 ctmTdsLR_3_108244 ( .A ( HFSNET_2883 ) , .B ( copt_net_55492 ) , 
     .S ( ins1_ins10_ins2_ins1_w693_1_ ) , .Y ( tmp_net13247 ) ) ;
 NOR2x1 ctmTdsLR_5_101267 ( .A ( copt_net_53484 ) , .B ( tmp_net49444 ) , 
     .Y ( copt_net_53485 ) ) ;
@@ -186651,7 +186651,7 @@ OAI21x1 ctmTdsLR_2_26435 ( .A ( ZINV_1102_24 ) , .B ( tmp_net14251 ) ,
     .C ( ZBUF_1563_601 ) , .Y ( tmp_net14252 ) ) ;
 BUFx1 copt_gre_h_inst_125743 ( .A ( copt_gre_net_63609 ) , 
     .Y ( copt_gre_net_63607 ) ) ;
-MUX2x1 ctmTdsLR_1_83299 ( .A ( HFSNET_3973 ) , .B ( copt_gre_net_63536 ) , 
+MUXI2x1 ctmTdsLR_1_83299 ( .A ( HFSNET_3973 ) , .B ( copt_gre_net_63536 ) , 
     .S ( ins1_ins11_ins7_aa_75__aa_n8 ) , .Y ( tmp_net47659 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins1_a944_U6 ( .A ( ins1_ins11_ins5_ins1_w937_1_ ) , 
     .B ( HFSNET_3657 ) , .Y ( ins1_ins11_ins5_ins1_a944_n1 ) ) ;
@@ -186732,7 +186732,7 @@ NAND2x1 ins1_ins11_ins5_ins1_m950_U6 ( .A ( ins1_ins11_ins5_z3_191_ ) ,
 BUFx3 ctmTdsLR_1_109877 ( .A ( HFSNET_6780 ) , .Y ( ZBUF_289_52 ) ) ;
 NAND2x1 ctmTdsLR_2_109878 ( .A ( HFSNET_6780 ) , 
     .B ( ins1_ins11_ins3_U_130_ ) , .Y ( tmp_net34633 ) ) ;
-MUX2x1 ctmTdsLR_2_111413 ( .A ( ins1_ins10_v1_13_ ) , 
+MUXI2x1 ctmTdsLR_2_111413 ( .A ( ins1_ins10_v1_13_ ) , 
     .B ( ins1_ins10_ins2_z3_13_ ) , .S ( HFSNET_5908 ) , 
     .Y ( ins1_ins10_ins2_n565 ) ) ;
 AOI22x1 ctmTdsLR_5_85291 ( .A ( ins1_ins11_ins4_z1_75_ ) , 
@@ -186963,7 +186963,7 @@ NAND2x1 ins1_ins11_ins5_ins1_m968_U6 ( .A ( ZINV_392_266 ) ,
     .B ( net_aps_8404 ) , .Y ( ins1_ins11_ins5_ins1_m968_n6 ) ) ;
 NOR2x2 ctmTdsLR_3_24959 ( .A ( tmp_net13245 ) , .B ( tmp_net13246 ) , 
     .Y ( ins1_ins10_ins2_z1_134_ ) ) ;
-MUX2x1 ctmTdsLR_1_110625 ( .A ( ropt_net_64176 ) , .B ( y2_96_ ) , 
+MUXI2x1 ctmTdsLR_1_110625 ( .A ( ropt_net_64176 ) , .B ( y2_96_ ) , 
     .S ( ZINV_564_23 ) , .Y ( n1904 ) ) ;
 AOI21x1 ctmTdsLR_4_100358 ( .A ( tmp_net23023 ) , .B ( tmp_net23022 ) , 
     .C ( ins1_ins10_ins1_V_104_ ) , .Y ( tmp_net35302 ) ) ;
@@ -187269,7 +187269,7 @@ BUFx1 copt_gre_h_inst_125744 ( .A ( ins1_x3c_119_ ) ,
     .Y ( copt_gre_net_63608 ) ) ;
 OAI21x1 ctmTdsLR_1_62484 ( .A ( tmp_net34845 ) , .B ( tmp_net34846 ) , 
     .C ( ins1_ins10_ins1_ins2_label_156__s1_m1_n4 ) , .Y ( tmp_net19924 ) ) ;
-MUX2x1 ctmTdsLR_1_80491 ( .A ( ins1_ins11_ins3_S_139_ ) , .B ( ZINV_60_317 ) , 
+MUXI2x1 ctmTdsLR_1_80491 ( .A ( ins1_ins11_ins3_S_139_ ) , .B ( ZINV_60_317 ) , 
     .S ( ZINV_203_294 ) , .Y ( tmp_net33542 ) ) ;
 XOR2x1 ctmTdsLR_1_50457 ( .A ( ins1_ins11_v7_113_ ) , 
     .B ( ins1_ins11_v5_112_ ) , .Y ( net_aps_10852 ) ) ;
@@ -187309,7 +187309,7 @@ AOI21x1 ins1_ins11_ins5_ins2_aa_9__aa_U12 (
     .C ( tmp_net15318 ) , .Y ( ins1_ins11_ins5_z2_18_ ) ) ;
 NOR2x1 ctmTdsLR_3_29252 ( .A ( tmp_net16165 ) , .B ( tmp_net16166 ) , 
     .Y ( ins1_ins11_ins5_z1_33_ ) ) ;
-MUX2x1 ctmTdsLR_1_37895 ( .A ( tmp_net20997 ) , .B ( tmp_net20998 ) , 
+MUXI2x1 ctmTdsLR_1_37895 ( .A ( tmp_net20997 ) , .B ( tmp_net20998 ) , 
     .S ( ZBUF_1780_280 ) , .Y ( ins1_ins11_ins1_aa_17__aa_m1_n8 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins2_aa_9__aa_U9 ( .A ( net_aps_8386 ) , 
     .B ( ins1_ins11_ins5_ins2_aa_9__aa_n3 ) , 
@@ -187669,7 +187669,7 @@ NOR2x1 ctmTdsLR_3_85297 ( .A ( net_aps_6967 ) , .B ( HFSNET_3191 ) ,
     .Y ( tmp_net48618 ) ) ;
 AND2x1 ctmTdsLR_4_25106 ( .A ( tmp_net13345 ) , .B ( tmp_net13346 ) , 
     .Y ( ins1_ins11_ins3_ins1_t_146_ ) ) ;
-MUX2x1 ctmTdsLR_2_111051 ( .A ( y6_79_ ) , .B ( y2_79_ ) , 
+MUXI2x1 ctmTdsLR_2_111051 ( .A ( y6_79_ ) , .B ( y2_79_ ) , 
     .S ( ZINV_564_23 ) , .Y ( n1799 ) ) ;
 NOR2x2 ctmTdsLR_1_103418 ( .A ( copt_net_54270 ) , .B ( tmp_net46270 ) , 
     .Y ( ins1_ins11_v6_15_ ) ) ;
@@ -187725,7 +187725,7 @@ XNOR2x1 ins1_ins11_ins5_ins2_aa_24__aa_U4 ( .A ( ZBUF_211_225 ) ,
     .B ( ins1_ins11_ins5_z_48_ ) , .Y ( ins1_ins11_ins5_ins2_aa_24__aa_n2 ) ) ;
 OAI21x1 ctmTdsLR_1_83309 ( .A ( gre_d_BUF_197_451 ) , .B ( ZBUF_26_57 ) , 
     .C ( tmp_net29937 ) , .Y ( tmp_net47664 ) ) ;
-MUX2x1 ctmTdsLR_2_83310 ( .A ( net_aps_383 ) , .B ( HFSNET_4652 ) , 
+MUXI2x1 ctmTdsLR_2_83310 ( .A ( net_aps_383 ) , .B ( HFSNET_4652 ) , 
     .S ( ins1_ins11_ins2_aa_50__aa_m1_n8 ) , .Y ( tmp_net47665 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins2_aa_24__aa_U1 ( .A ( ins1_ins11_ins5_z_48_ ) , 
     .B ( ins1_ins11_ins5_z1_49_ ) , .Y ( ins1_ins11_ins5_ins2_aa_24__aa_n8 ) ) ;
@@ -187770,7 +187770,7 @@ AOI22x1 ins1_ins11_ins5_ins2_aa_26__aa_U6 ( .A ( ins1_ins11_ins5_z_52_ ) ,
     .B ( ZBUF_162_275 ) , .C ( net_aps_8832 ) , .D ( ins1_ins11_ins5_z_53_ ) , 
     .Y ( ins1_ins11_ins5_ins2_aa_26__aa_n1 ) ) ;
 BUFx1 copt_h_inst_122319 ( .A ( ins1_ins11_v5_69_ ) , .Y ( copt_net_62055 ) ) ;
-MUX2x1 ctmTdsLR_1_83907 ( .A ( ins1_ins11_ins5_z_126_ ) , 
+MUXI2x1 ctmTdsLR_1_83907 ( .A ( ins1_ins11_ins5_z_126_ ) , 
     .B ( tmp_net17914 ) , .S ( ZBUF_94_50 ) , 
     .Y ( ins1_ins11_ins5_ins2_aa_63__aa_n9 ) ) ;
 OR2x1 ctmTdsLR_1_25127 ( .A ( net_aps_5744 ) , .B ( ins1_ins11_ins3_R_167_ ) , 
@@ -187803,7 +187803,7 @@ OR2x1 ctmTdsLR_1_25131 ( .A ( net_aps_5745 ) , .B ( ins1_ins11_ins3_R_169_ ) ,
     .Y ( tmp_net13365 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins2_aa_27__aa_U1 ( .A ( ins1_ins11_ins5_z_54_ ) , 
     .B ( ins1_ins11_ins5_z1_55_ ) , .Y ( ins1_ins11_ins5_ins2_aa_27__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_107609 ( .A ( ins1_ins10_v1_94_ ) , 
+MUXI2x1 ctmTdsLR_1_107609 ( .A ( ins1_ins10_v1_94_ ) , 
     .B ( ins1_ins10_ins1_U2_94_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n503 ) ) ;
 AOI222x1 ctmTdsLR_1_75764 ( .A ( HFSNET_6418 ) , .B ( x1_37_ ) , 
@@ -188066,7 +188066,7 @@ INVx1 ctmTdsLR_1_80790 ( .A ( ins1_ins11_ins7_aa_49__aa_n8 ) ,
     .Y ( tmp_net46479 ) ) ;
 NAND2x1 ctmTdsLR_1_107152 ( .A ( tmp_net37275 ) , .B ( tmp_net37274 ) , 
     .Y ( tmp_net37276 ) ) ;
-MUX2x1 ctmTdsLR_2_111422 ( .A ( x2_161_ ) , .B ( ropt_net_64299 ) , 
+MUXI2x1 ctmTdsLR_2_111422 ( .A ( x2_161_ ) , .B ( ropt_net_64299 ) , 
     .S ( HFSNET_4997 ) , .Y ( n2094 ) ) ;
 BUFx3 ctmTdsLR_1_37364 ( .A ( HFSNET_5572 ) , .Y ( ZBUF_287_1 ) ) ;
 OAI31x1 ctmTdsLR_1_111423 ( .A ( copt_net_56910 ) , .B ( ZBUF_2358_25 ) , 
@@ -188079,7 +188079,7 @@ XNOR2x1 ins1_ins11_ins5_ins2_aa_38__aa_U7 ( .A ( ins1_ins11_ins5_z1_76_ ) ,
     .B ( ins1_ins11_ins5_z_76_ ) , .Y ( ins1_ins11_ins5_ins2_aa_38__aa_n9 ) ) ;
 INVx1 ctmTdsLR_1_25184 ( .A ( ins1_ins11_ins4_ins1_w139_0_ ) , 
     .Y ( tmp_net13406 ) ) ;
-MUX2x1 ctmTdsLR_4_113150 ( .A ( HFSNET_2754 ) , .B ( copt_net_57540 ) , 
+MUXI2x1 ctmTdsLR_4_113150 ( .A ( HFSNET_2754 ) , .B ( copt_net_57540 ) , 
     .S ( ins1_ins10_ins2_ins1_w117_1_ ) , .Y ( tmp_net11230 ) ) ;
 AOI22x1 ctmTdsLR_1_42302 ( .A ( ins1_ins11_ins5_ins1_w819_1_ ) , 
     .B ( tmp_net23415 ) , .C ( HFSNET_3558 ) , 
@@ -188203,7 +188203,7 @@ AOI21x1 ctmTdsLR_1_37368 ( .A ( ins1_ins10_ins2_ins1_a128_n1 ) ,
     .B ( tmp_net11869 ) , .C ( tmp_net17259 ) , 
     .Y ( ins1_ins10_ins2_ins1_w127_0_ ) ) ;
 INVx1 ctmTdsLR_4_117514 ( .A ( net_aps_8392 ) , .Y ( tmp_net59492 ) ) ;
-MUX2x1 ctmTdsLR_2_110637 ( .A ( ins1_ins11_ins3_S_99_ ) , 
+MUXI2x1 ctmTdsLR_2_110637 ( .A ( ins1_ins11_ins3_S_99_ ) , 
     .B ( copt_net_56596 ) , .S ( ZINV_198_315 ) , .Y ( tmp_net30669 ) ) ;
 AOI22x1 ctmTdsLR_1_37918 ( .A ( copt_net_62739 ) , .B ( tmp_net21013 ) , 
     .C ( ins1_ins11_ins3_ins1_f_label_188__m_n2 ) , .D ( ZBUF_1018_2 ) , 
@@ -188284,7 +188284,7 @@ BUFx1 copt_h_inst_122343 ( .A ( ins1_ins11_ins5_z3_102_ ) ,
 OAI22x1 ctmTdsLR_1_25224 ( .A ( net_aps_8910 ) , .B ( tmp_net14613 ) , 
     .C ( ins1_ins11_ins5_ins1_w343_1_ ) , .D ( HFSNET_3430 ) , 
     .Y ( tmp_net13433 ) ) ;
-MUX2x1 ctmTdsLR_5_87297 ( .A ( tmp_net50021 ) , .B ( tmp_net50020 ) , 
+MUXI2x1 ctmTdsLR_5_87297 ( .A ( tmp_net50021 ) , .B ( tmp_net50020 ) , 
     .S ( ins1_ins11_ins5_ins1_w443_0_ ) , .Y ( tmp_net16173 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins2_aa_46__aa_U1 ( .A ( ZBUF_47_303 ) , 
     .B ( ins1_ins11_ins5_z1_93_ ) , .Y ( ins1_ins11_ins5_ins2_aa_46__aa_n8 ) ) ;
@@ -188387,7 +188387,7 @@ NOR2x2 ctmTdsLR_3_25244 ( .A ( tmp_net13446 ) , .B ( tmp_net13445 ) ,
 OAI22x1 ctmTdsLR_1_25245 ( .A ( net_aps_9314 ) , .B ( tmp_net14618 ) , 
     .C ( ins1_ins11_ins5_ins1_w693_1_ ) , .D ( HFSNET_3518 ) , 
     .Y ( tmp_net13447 ) ) ;
-MUX2x1 ctmTdsLR_1_82014 ( .A ( tmp_net40532 ) , .B ( ZBUF_35_274 ) , 
+MUXI2x1 ctmTdsLR_1_82014 ( .A ( tmp_net40532 ) , .B ( ZBUF_35_274 ) , 
     .S ( ins1_ins10_ins2_z1_130_ ) , .Y ( net_aps_4108 ) ) ;
 INVx1 gre_INV_23_inst_123485 ( .A ( ins1_ins11_ins4_z1_145_ ) , 
     .Y ( gre_INV_23_360 ) ) ;
@@ -188655,7 +188655,7 @@ OAI21x1 ctmTdsLR_2_76634 ( .A ( net_aps_162 ) , .B ( HFSNET_3852 ) ,
     .C ( tmp_net44136 ) , .Y ( tmp_net44137 ) ) ;
 NAND3x1 ctmTdsLR_1_92208 ( .A ( ZBUF_309_76 ) , .B ( net_aps_6687 ) , 
     .C ( tmp_net50250 ) , .Y ( ins1_ins11_ins4_ins1_m14_n4 ) ) ;
-MUX2x1 ctmTdsLR_3_50460 ( .A ( tmp_net27135 ) , .B ( tmp_net27136 ) , 
+MUXI2x1 ctmTdsLR_3_50460 ( .A ( tmp_net27135 ) , .B ( tmp_net27136 ) , 
     .S ( ZBUF_1581_292 ) , .Y ( tmp_net27137 ) ) ;
 NOR2x1 ins1_ins11_ins5_ins2_aa_60__aa_U1 ( .A ( HFSNET_1946 ) , 
     .B ( ins1_ins11_ins5_z1_121_ ) , 
@@ -188707,7 +188707,7 @@ AOI22x1 ins1_ins11_ins5_ins2_aa_62__aa_U6 ( .A ( ins1_ins11_ins5_z_124_ ) ,
 BUFx1 copt_h_inst_122350 ( .A ( copt_net_62085 ) , .Y ( copt_net_62086 ) ) ;
 XNOR2x1 ins1_ins11_ins5_ins2_aa_62__aa_U4 ( .A ( ZBUF_117_272 ) , 
     .B ( ins1_ins11_ins5_z_124_ ) , .Y ( ins1_ins11_ins5_ins2_aa_62__aa_n2 ) ) ;
-MUX2x1 ctmTdsLR_1_103422 ( .A ( y2_30_ ) , .B ( ropt_net_64200 ) , 
+MUXI2x1 ctmTdsLR_1_103422 ( .A ( y2_30_ ) , .B ( ropt_net_64200 ) , 
     .S ( ZBUF_390_68 ) , .Y ( n1935 ) ) ;
 NOR2x2 ctmTdsLR_5_25304 ( .A ( tmp_net26198 ) , .B ( tmp_net26199 ) , 
     .Y ( ins1_ins11_v7_18_ ) ) ;
@@ -189050,7 +189050,7 @@ OAI21x1 ins1_ins11_ins5_ins2_aa_75__aa_U7 ( .A ( net_aps_9400 ) ,
 AOI22x1 ins1_ins11_ins5_ins2_aa_75__aa_U6 ( .A ( ins1_ins11_ins5_z_150_ ) , 
     .B ( ins1_ins11_ins5_z1_150_ ) , .C ( net_aps_9400 ) , 
     .D ( ins1_ins11_ins5_z_151_ ) , .Y ( ins1_ins11_ins5_ins2_aa_75__aa_n1 ) ) ;
-MUX2x1 ctmTdsLR_1_106428 ( .A ( ins1_ins11_v3_169_ ) , 
+MUXI2x1 ctmTdsLR_1_106428 ( .A ( ins1_ins11_v3_169_ ) , 
     .B ( ins1_ins11_ins3_U2_169_ ) , .S ( ZBUF_71_600 ) , 
     .Y ( ins1_ins11_ins3_n428 ) ) ;
 XNOR2x1 ins1_ins11_ins5_ins2_aa_75__aa_U4 ( .A ( ins1_ins11_ins5_z1_150_ ) , 
@@ -189088,7 +189088,7 @@ NAND2x1 ctmTdsLR_1_36284 ( .A ( ins1_ins11_ins3_ins2_label_30__s1_m1_n8 ) ,
     .B ( ins1_ins11_ins3_ins2_label_30__s1_m1_n4 ) , .Y ( tmp_net19983 ) ) ;
 NOR2x2 ctmTdsLR_1_109189 ( .A ( copt_net_55967 ) , .B ( copt_net_55971 ) , 
     .Y ( ins1_ins10_v3_88_ ) ) ;
-MUX2x1 ctmTdsLR_3_29300 ( .A ( HFSNET_4352 ) , .B ( y6_125_ ) , 
+MUXI2x1 ctmTdsLR_3_29300 ( .A ( HFSNET_4352 ) , .B ( y6_125_ ) , 
     .S ( ins1_ins11_ins8_aa_62__aa_n8 ) , .Y ( tmp_net16200 ) ) ;
 NAND2x1 ins1_ins11_ins5_ins2_aa_77__aa_U11 ( 
     .A ( ins1_ins11_ins5_ins2_aa_77__aa_n8 ) , .B ( net_aps_8318 ) , 
@@ -189279,7 +189279,7 @@ NAND2x1 ctmTdsLR_2_118047 ( .A ( ins1_ins11_ins1_aa_23__aa_m1_n8 ) ,
     .B ( ins1_ins11_ins1_aa_23__aa_m1_n4 ) , .Y ( tmp_net59745 ) ) ;
 AOI21x1 ctmTdsLR_3_25408 ( .A ( ZBUF_430_0 ) , .B ( gre_d_BUF_592_386 ) , 
     .C ( tmp_net13569 ) , .Y ( tmp_net13570 ) ) ;
-MUX2x1 ctmTdsLR_1_103425 ( .A ( y2_171_ ) , .B ( gre_d_BUF_543_420 ) , 
+MUXI2x1 ctmTdsLR_1_103425 ( .A ( y2_171_ ) , .B ( gre_d_BUF_543_420 ) , 
     .S ( ZBUF_73_21 ) , .Y ( n2144 ) ) ;
 OAI21x1 ctmTdsLR_4_25409 ( .A ( ins1_ins11_ins8_aa_78__aa_n8 ) , 
     .B ( HFSNET_4047 ) , .C ( tmp_net13570 ) , .Y ( tmp_net13572 ) ) ;
@@ -189591,7 +189591,7 @@ BUFx1 copt_h_inst_122384 ( .A ( copt_net_62121 ) , .Y ( copt_net_62120 ) ) ;
 OAI31x1 ctmTdsLR_2_114397 ( .A ( HFSNET_3935 ) , .B ( copt_net_58159 ) , 
     .C ( ZBUF_398_221 ) , .D ( ins1_ins11_ins7_aa_30__aa_n8 ) , 
     .Y ( copt_net_58160 ) ) ;
-MUX2x1 ctmTdsLR_1_100383 ( .A ( y2_179_ ) , .B ( ZBUF_439_166 ) , 
+MUXI2x1 ctmTdsLR_1_100383 ( .A ( y2_179_ ) , .B ( ZBUF_439_166 ) , 
     .S ( ZBUF_362_23 ) , .Y ( n2147 ) ) ;
 OAI22x1 ctmTdsLR_4_25464 ( .A ( tmp_net13608 ) , .B ( HFSNET_2178 ) , 
     .C ( HFSNET_2901 ) , .D ( ins1_ins10_ins2_ins1_w757_1_ ) , 
@@ -190277,7 +190277,7 @@ NAND2x1 ctmTdsLR_3_26514 ( .A ( net_aps_5369 ) , .B ( net_aps_5368 ) ,
     .Y ( tmp_net14306 ) ) ;
 AND2x1 ctmTdsLR_1_80843 ( .A ( ZBUF_969_27 ) , .B ( ins1_ins10_ins1_S_47_ ) , 
     .Y ( tmp_net36381 ) ) ;
-MUX2x1 ctmTdsLR_1_80844 ( .A ( net_aps_6623 ) , .B ( tmp_net14820 ) , 
+MUXI2x1 ctmTdsLR_1_80844 ( .A ( net_aps_6623 ) , .B ( tmp_net14820 ) , 
     .S ( ins1_ins11_ins4_z1_115_ ) , .Y ( tmp_net14136 ) ) ;
 NOR2x1 ins1_ins11_ins6_a23_U1 ( .A ( ZBUF_285_233 ) , .B ( ZBUF_318_160 ) , 
     .Y ( ins1_ins11_ins6_a23_n3 ) ) ;
@@ -190328,7 +190328,7 @@ NAND2x1 ctmTdsLR_1_81353 ( .A ( copt_gre_net_63594 ) , .B ( ZINV_1215_287 ) ,
 NAND2x1 ctmTdsLR_5_26524 ( .A ( net_aps_5382 ) , .B ( net_aps_5383 ) , 
     .Y ( tmp_net14314 ) ) ;
 BUFx1 copt_h_inst_122408 ( .A ( copt_net_62143 ) , .Y ( copt_net_62144 ) ) ;
-MUX2x1 ctmTdsLR_2_113783 ( .A ( net_aps_1263 ) , .B ( ZBUF_307_103 ) , 
+MUXI2x1 ctmTdsLR_2_113783 ( .A ( net_aps_1263 ) , .B ( ZBUF_307_103 ) , 
     .S ( ins1_ins10_ins3_a75_n8 ) , .Y ( copt_net_57864 ) ) ;
 NOR2x1 ins1_ins11_ins6_a25_U1 ( .A ( HFSNET_3887 ) , .B ( ZBUF_651_212 ) , 
     .Y ( ins1_ins11_ins6_a25_n3 ) ) ;
@@ -190441,7 +190441,7 @@ AOI31x1 ctmTdsLR_1_80856 ( .A ( ins1_ins11_ins4_ins1_a266_n9 ) ,
     .D ( ins1_ins11_ins4_z_50_ ) , .Y ( ins1_ins11_ins4_ins2_aa_25__aa_n8 ) ) ;
 NAND2x1 ctmTdsLR_1_118061 ( .A ( tmp_net59754 ) , .B ( tmp_net59755 ) , 
     .Y ( ins1_ins11_ins4_n1063 ) ) ;
-MUX2x1 ctmTdsLR_1_83323 ( .A ( net_aps_339 ) , .B ( HFSNET_4616 ) , 
+MUXI2x1 ctmTdsLR_1_83323 ( .A ( net_aps_339 ) , .B ( HFSNET_4616 ) , 
     .S ( ins1_ins11_ins2_aa_72__aa_m1_n8 ) , .Y ( tmp_net47671 ) ) ;
 AOI21x1 ctmTdsLR_3_105899 ( .A ( ZBUF_461_215 ) , .B ( ZBUF_621_5 ) , 
     .C ( copt_net_54988 ) , .Y ( copt_net_54989 ) ) ;
@@ -191063,7 +191063,7 @@ XNOR2x1 ins1_ins11_ins6_a54_U7 ( .A ( ins1_ins11_ins6_w7_0_ ) ,
     .B ( ins1_ins11_v4_144_ ) , .Y ( ins1_ins11_ins6_a54_n8 ) ) ;
 NAND2x1 ctmTdsLR_3_87109 ( .A ( tmp_net49888 ) , .B ( tmp_net21973 ) , 
     .Y ( ins1_ins11_ins4_n934 ) ) ;
-MUX2x1 ctmTdsLR_1_104382 ( .A ( ZINV_575_506 ) , .B ( ins1_ins10_v1_145_ ) , 
+MUXI2x1 ctmTdsLR_1_104382 ( .A ( ZINV_575_506 ) , .B ( ins1_ins10_v1_145_ ) , 
     .S ( ins1_ins10_ins3_a3_n8 ) , .Y ( tmp_net12081 ) ) ;
 OAI21x1 ctmTdsLR_1_26671 ( .A ( ins1_ins11_ins3_ins2_f_label_60__m_n6 ) , 
     .B ( HFSNET_6622 ) , .C ( HFSNET_6683 ) , .Y ( tmp_net14417 ) ) ;
@@ -191154,7 +191154,7 @@ AOI22x1 ctmTdsLR_3_26689 ( .A ( tmp_net14429 ) , .B ( HFSNET_6631 ) ,
 OAI22x1 ctmTdsLR_2_116863 ( .A ( ins1_ins11_ins5_ins1_a120_n2 ) , 
     .B ( tmp_net24616 ) , .C ( tmp_net11960 ) , .D ( tmp_net11959 ) , 
     .Y ( tmp_net59214 ) ) ;
-MUX2x1 ctmTdsLR_1_83336 ( .A ( net_aps_297 ) , .B ( HFSNET_4670 ) , 
+MUXI2x1 ctmTdsLR_1_83336 ( .A ( net_aps_297 ) , .B ( HFSNET_4670 ) , 
     .S ( ins1_ins11_ins2_aa_93__aa_m1_n8 ) , .Y ( tmp_net47681 ) ) ;
 NAND2x1 ctmTdsLR_2_83337 ( .A ( ZBUF_135_302 ) , .B ( gre_d_BUF_929_483 ) , 
     .Y ( tmp_net47680 ) ) ;
@@ -191164,7 +191164,7 @@ XNOR2x1 ins1_ins11_ins6_a58_U7 ( .A ( ins1_ins11_ins6_w5_0_ ) ,
 AOI22x1 ctmTdsLR_3_26692 ( .A ( HFSNET_6631 ) , .B ( tmp_net14431 ) , 
     .C ( ins1_ins11_ins3_ins2_f_label_70__m_n5 ) , .D ( ZBUF_184_222 ) , 
     .Y ( ins1_ins11_ins3_ins2_t_71_ ) ) ;
-MUX2x1 ctmTdsLR_3_74384 ( .A ( tmp_net42674 ) , .B ( ropt_net_64558 ) , 
+MUXI2x1 ctmTdsLR_3_74384 ( .A ( tmp_net42674 ) , .B ( ropt_net_64558 ) , 
     .S ( HFSNET_5001 ) , .Y ( tmp_net42676 ) ) ;
 NOR2x1 ctmTdsLR_1_109901 ( .A ( copt_net_54841 ) , .B ( copt_net_54842 ) , 
     .Y ( ins1_ins10_ins1_V1_47_ ) ) ;
@@ -191459,7 +191459,7 @@ AND2x1 ctmTdsLR_1_83346 ( .A ( HFSNET_4961 ) , .B ( x6_31_ ) ,
 NAND3x1 ctmTdsLR_1_83347 ( .A ( HFSNET_4954 ) , .B ( HFSNET_4861 ) , 
     .C ( ropt_net_64949 ) , .Y ( tmp_net39087 ) ) ;
 BUFx3 ctmTdsLR_1_104919 ( .A ( gre_d_BUF_32_436 ) , .Y ( ZBUF_61_5 ) ) ;
-MUX2x1 ctmTdsLR_1_106433 ( .A ( ins1_ins10_v2_22_ ) , 
+MUXI2x1 ctmTdsLR_1_106433 ( .A ( ins1_ins10_v2_22_ ) , 
     .B ( ins1_ins10_ins2_z_22_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n174 ) ) ;
 AOI21x1 ctmTdsLR_3_85464 ( .A ( tmp_net48736 ) , .B ( HFSNET_1188 ) , 
@@ -191707,7 +191707,7 @@ OR2x1 ctmTdsLR_1_26802 ( .A ( net_aps_7229 ) , .B ( HFSNET_3248 ) ,
     .Y ( tmp_net14506 ) ) ;
 XNOR2x1 ins1_ins11_ins6_a80_U7 ( .A ( ins1_ins11_ins6_w12_0_ ) , 
     .B ( ins1_ins11_v4_170_ ) , .Y ( ins1_ins11_ins6_a80_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_94421 ( .A ( ZINV_762_229 ) , .B ( net_aps_317 ) , 
+MUXI2x1 ctmTdsLR_1_94421 ( .A ( ZINV_762_229 ) , .B ( net_aps_317 ) , 
     .S ( tmp_net51688 ) , .Y ( tmp_net47269 ) ) ;
 NAND3x1 ctmTdsLR_1_83942 ( .A ( ins1_ins11_ins7_aa_15__aa_n8 ) , 
     .B ( ins1_ins11_ins7_aa_15__aa_n4 ) , .C ( net_aps_10108 ) , 
@@ -191963,7 +191963,7 @@ NOR2x1 ctmTdsLR_3_26852 ( .A ( tmp_net14541 ) , .B ( tmp_net14542 ) ,
     .Y ( ins1_ins11_ins5_z1_57_ ) ) ;
 AOI21x1 ctmTdsLR_1_118744 ( .A ( ins1_ins10_ins1_ins1_t_186_ ) , 
     .B ( tmp_net22960 ) , .C ( tmp_net60092 ) , .Y ( net_aps_2228 ) ) ;
-MUX2x1 ctmTdsLR_2_46054 ( .A ( tmp_net24586 ) , .B ( tmp_net24408 ) , 
+MUXI2x1 ctmTdsLR_2_46054 ( .A ( tmp_net24586 ) , .B ( tmp_net24408 ) , 
     .S ( ins1_ins11_ins5_ins1_w427_1_ ) , .Y ( tmp_net23905 ) ) ;
 OR2x1 ctmTdsLR_2_80933 ( .A ( HFSNET_5006 ) , .B ( tmp_net46545 ) , 
     .Y ( ins1_ins11_ins8_aa_10__aa_n8 ) ) ;
@@ -192335,7 +192335,7 @@ OAI221x1 ctmTdsLR_1_118076 ( .A ( net_aps_262 ) , .B ( HFSNET_4245 ) ,
     .C ( net_aps_262 ) , .D ( net_aps_261 ) , 
     .E ( ins1_ins11_ins1_aa_15__aa_m1_n8 ) , .Y ( tmp_net59763 ) ) ;
 BUFx1 copt_h_inst_122501 ( .A ( ZBUF_574_310 ) , .Y ( copt_net_62237 ) ) ;
-MUX2x1 ctmTdsLR_1_74262 ( .A ( HFSNET_2749 ) , 
+MUXI2x1 ctmTdsLR_1_74262 ( .A ( HFSNET_2749 ) , 
     .B ( ins1_ins10_ins1_ins2_label_94__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_95_ ) , .Y ( tmp_net22172 ) ) ;
 NOR2x1 ctmTdsLR_2_118745 ( .A ( net_aps_1534 ) , .B ( net_aps_1535 ) , 
@@ -192365,10 +192365,10 @@ OR2x1 ctmTdsLR_1_42330 ( .A ( net_aps_8439 ) , .B ( gre_BUF_796_513 ) ,
     .Y ( tmp_net23995 ) ) ;
 INVx1 ctmTdsLR_1_26949 ( .A ( ins1_ins11_ins5_ins1_w951_0_ ) , 
     .Y ( tmp_net14630 ) ) ;
-MUX2x1 ctmTdsLR_4_111950 ( .A ( HFSNET_2714 ) , 
+MUXI2x1 ctmTdsLR_4_111950 ( .A ( HFSNET_2714 ) , 
     .B ( ins1_ins10_ins1_ins2_label_42__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_43_ ) , .Y ( tmp_net22116 ) ) ;
-MUX2x1 ctmTdsLR_1_26951 ( .A ( y2_108_ ) , .B ( y6_108_ ) , 
+MUXI2x1 ctmTdsLR_1_26951 ( .A ( y2_108_ ) , .B ( y6_108_ ) , 
     .S ( ZINV_4215_292 ) , .Y ( ZBUF_38_2 ) ) ;
 OAI21x1 ctmTdsLR_2_42331 ( .A ( HFSNET_5573 ) , .B ( tmp_net23995 ) , 
     .C ( HFSNET_5623 ) , .Y ( tmp_net23996 ) ) ;
@@ -192475,7 +192475,7 @@ NAND2x1 ctmTdsLR_2_83360 ( .A ( tmp_net47689 ) , .B ( tmp_net30802 ) ,
     .Y ( tmp_net42835 ) ) ;
 OAI21x1 ctmTdsLR_1_35582 ( .A ( tmp_net19511 ) , .B ( HFSNET_5397 ) , 
     .C ( tmp_net19513 ) , .Y ( ins1_ins10_ins2_ins1_w957_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_118078 ( .A ( HFSNET_4071 ) , .B ( ins1_ins10_v3_165_ ) , 
+MUXI2x1 ctmTdsLR_1_118078 ( .A ( HFSNET_4071 ) , .B ( ins1_ins10_v3_165_ ) , 
     .S ( ins1_ins10_ins5_aa_82__aa_n8 ) , .Y ( tmp_net59765 ) ) ;
 BUFx1 copt_h_inst_122505 ( .A ( ZBUF_365_307 ) , .Y ( copt_net_62241 ) ) ;
 NAND2x1 ins1_ins11_ins7_aa_24__aa_U9 ( .A ( ins1_ins11_ins7_aa_24__aa_n3 ) , 
@@ -192671,7 +192671,7 @@ AOI221x1 ctmTdsLR_1_107402 ( .A ( HFSNET_6233 ) ,
     .Y ( ins1_ins11_ins3_n900 ) ) ;
 OR2x1 ctmTdsLR_1_106911 ( .A ( ins1_ins10_ins1_ins1_f_label_164__m_n6 ) , 
     .B ( ZINV_1939_266 ) , .Y ( ZINV_87_150 ) ) ;
-MUX2x1 ctmTdsLR_1_27016 ( .A ( tmp_net14682 ) , .B ( tmp_net14681 ) , 
+MUXI2x1 ctmTdsLR_1_27016 ( .A ( tmp_net14682 ) , .B ( tmp_net14681 ) , 
     .S ( ZBUF_343_50 ) , .Y ( HFSNET_4482 ) ) ;
 INVx1 ctmTdsLR_2_27017 ( .A ( y2_116_ ) , .Y ( tmp_net14681 ) ) ;
 NOR2x1 ctmTdsLR_5_48407 ( .A ( tmp_net25832 ) , .B ( tmp_net25831 ) , 
@@ -192681,7 +192681,7 @@ OR2x1 ctmTdsLR_1_27019 ( .A ( HFSNET_5005 ) , .B ( tmp_net14683 ) ,
     .Y ( ins1_ins11_ins8_aa_30__aa_n8 ) ) ;
 OAI21x1 ctmTdsLR_1_117536 ( .A ( net_aps_102 ) , .B ( HFSNET_3882 ) , 
     .C ( tmp_net15931 ) , .Y ( tmp_net59504 ) ) ;
-MUX2x1 ctmTdsLR_1_110647 ( .A ( y6_50_ ) , .B ( y2_50_ ) , 
+MUXI2x1 ctmTdsLR_1_110647 ( .A ( y6_50_ ) , .B ( y2_50_ ) , 
     .S ( copt_net_56599 ) , .Y ( n1948 ) ) ;
 AND2x1 ctmTdsLR_1_82066 ( .A ( HFSNET_4530 ) , .B ( net_aps_387 ) , 
     .Y ( tmp_net26448 ) ) ;
@@ -192701,7 +192701,7 @@ AND2x1 ctmTdsLR_2_51205 ( .A ( HFSNET_6153 ) , .B ( tmp_net21723 ) ,
 BUFx1 copt_h_inst_122513 ( .A ( ins1_ins11_ins4_z3_41_ ) , 
     .Y ( copt_net_62249 ) ) ;
 INVx1 ctmTdsLR_1_27024 ( .A ( tmp_net14688 ) , .Y ( HFSNET_4223 ) ) ;
-MUX2x1 ctmTdsLR_2_27025 ( .A ( tmp_net14686 ) , .B ( tmp_net14687 ) , 
+MUXI2x1 ctmTdsLR_2_27025 ( .A ( tmp_net14686 ) , .B ( tmp_net14687 ) , 
     .S ( ZINV_698_50 ) , .Y ( tmp_net14688 ) ) ;
 NOR2x1 ins1_ins11_ins7_aa_33__aa_U1 ( .A ( HFSNET_4220 ) , 
     .B ( HFSNET_3931 ) , .Y ( ins1_ins11_ins7_aa_33__aa_n3 ) ) ;
@@ -192721,7 +192721,7 @@ INVx1 ctmTdsLR_4_27027 ( .A ( ZBUF_462_348 ) , .Y ( tmp_net14687 ) ) ;
 INVx1 gre_INV_15_inst_123493 ( .A ( gre_INV_881_361 ) , 
     .Y ( gre_INV_15_361 ) ) ;
 INVx2 ctmTdsLR_1_27028 ( .A ( tmp_net14691 ) , .Y ( HFSNET_4247 ) ) ;
-MUX2x1 ctmTdsLR_2_27029 ( .A ( tmp_net14689 ) , .B ( tmp_net14690 ) , 
+MUXI2x1 ctmTdsLR_2_27029 ( .A ( tmp_net14689 ) , .B ( tmp_net14690 ) , 
     .S ( ZBUF_218_24 ) , .Y ( tmp_net14691 ) ) ;
 INVx1 ctmTdsLR_3_27030 ( .A ( x2_26_ ) , .Y ( tmp_net14689 ) ) ;
 NOR2x1 ins1_ins11_ins7_aa_34__aa_U1 ( .A ( ZBUF_340_66 ) , 
@@ -192736,7 +192736,7 @@ AOI22x1 ctmTdsLR_4_100415 ( .A ( ZINV_1063_30 ) ,
 INVx1 ctmTdsLR_4_27031 ( .A ( x6_26_ ) , .Y ( tmp_net14690 ) ) ;
 OAI21x1 ctmTdsLR_2_39377 ( .A ( ins1_y3c_192_ ) , .B ( HFSNET_6141 ) , 
     .C ( HFSNET_6887 ) , .Y ( tmp_net21959 ) ) ;
-MUX2x1 ctmTdsLR_1_27032 ( .A ( tmp_net14692 ) , .B ( tmp_net14693 ) , 
+MUXI2x1 ctmTdsLR_1_27032 ( .A ( tmp_net14692 ) , .B ( tmp_net14693 ) , 
     .S ( HFSNET_5034 ) , .Y ( HFSNET_4250 ) ) ;
 NAND2x1 ctmTdsLR_2_76967 ( .A ( tmp_net44369 ) , .B ( tmp_net27811 ) , 
     .Y ( tmp_net44371 ) ) ;
@@ -192773,7 +192773,7 @@ OAI21x1 ctmTdsLR_2_42337 ( .A ( ZINV_184_207 ) , .B ( tmp_net23999 ) ,
 NAND2x1 ins1_ins11_ins7_aa_37__aa_U9 ( .A ( net_aps_217 ) , 
     .B ( ins1_ins11_ins7_aa_37__aa_n3 ) , 
     .Y ( ins1_ins11_ins7_aa_37__aa_n4 ) ) ;
-MUX2x1 ctmTdsLR_1_27042 ( .A ( tmp_net14699 ) , .B ( tmp_net14700 ) , 
+MUXI2x1 ctmTdsLR_1_27042 ( .A ( tmp_net14699 ) , .B ( tmp_net14700 ) , 
     .S ( ZBUF_218_24 ) , .Y ( HFSNET_4302 ) ) ;
 AOI22x1 ctmTdsLR_3_41295 ( .A ( ZBUF_412_221 ) , .B ( ZINV_87_150 ) , 
     .C ( ins1_ins10_ins1_ins1_f_label_164__m_n2 ) , .D ( ZBUF_1658_2 ) , 
@@ -192830,7 +192830,7 @@ NOR2x1 ctmTdsLR_1_27054 ( .A ( net_aps_6941 ) , .B ( HFSNET_3690 ) ,
     .Y ( tmp_net14707 ) ) ;
 INVx1 ctmTdsLR_2_49219 ( .A ( ins1_ins10_ins2_ins1_w361_0_ ) , 
     .Y ( tmp_net26354 ) ) ;
-MUX2x1 ctmTdsLR_2_117537 ( .A ( HFSNET_3883 ) , .B ( x6_189_ ) , 
+MUXI2x1 ctmTdsLR_2_117537 ( .A ( HFSNET_3883 ) , .B ( x6_189_ ) , 
     .S ( ins1_ins11_ins7_aa_94__aa_n8 ) , .Y ( tmp_net59505 ) ) ;
 BUFx2 ZBUF_9_inst_30072 ( .A ( ropt_net_64353 ) , .Y ( ZBUF_9_52 ) ) ;
 AOI22x1 ctmTdsLR_1_29364 ( .A ( tmp_net16243 ) , .B ( HFSNET_5401 ) , 
@@ -192859,7 +192859,7 @@ NAND2x1 ctmTdsLR_2_33044 ( .A ( ins1_ins11_ins3_ins2_t_40_ ) ,
 NAND2x1 ctmTdsLR_1_118080 ( .A ( tmp_net59767 ) , .B ( copt_net_53849 ) , 
     .Y ( copt_net_53850 ) ) ;
 INVx1 ctmTdsLR_1_74901 ( .A ( HFSNET_6579 ) , .Y ( tmp_net43022 ) ) ;
-MUX2x1 ctmTdsLR_1_66519 ( .A ( net_aps_10298 ) , 
+MUXI2x1 ctmTdsLR_1_66519 ( .A ( net_aps_10298 ) , 
     .B ( ins1_ins11_ins9_aa_79__aa_m1_n8 ) , .S ( ins1_ins11_v5_159_ ) , 
     .Y ( tmp_net27238 ) ) ;
 NAND2x2 ctmTdsLR_1_38864 ( .A ( ZINV_75_249 ) , .B ( tmp_net15100 ) , 
@@ -193322,7 +193322,7 @@ NAND2x1 ctmTdsLR_1_28349 ( .A ( ZBUF_80_280 ) , .B ( ZBUF_399_38 ) ,
     .Y ( tmp_net15574 ) ) ;
 OAI21x1 ctmTdsLR_2_28350 ( .A ( net_aps_6465 ) , .B ( ZBUF_181_227 ) , 
     .C ( tmp_net15574 ) , .Y ( tmp_net15575 ) ) ;
-MUX2x1 ctmTdsLR_3_28351 ( .A ( net_aps_6473 ) , .B ( ZBUF_297_188 ) , 
+MUXI2x1 ctmTdsLR_3_28351 ( .A ( net_aps_6473 ) , .B ( ZBUF_297_188 ) , 
     .S ( ins1_ins11_ins6_a0_n8 ) , .Y ( tmp_net15576 ) ) ;
 OAI21x1 ctmTdsLR_4_51997 ( .A ( tmp_net40474 ) , .B ( ZBUF_39_5 ) , 
     .C ( tmp_net28109 ) , .Y ( tmp_net28110 ) ) ;
@@ -193331,14 +193331,14 @@ NAND2x1 ctmTdsLR_2_29372 ( .A ( ZBUF_434_2 ) , .B ( tmp_net16247 ) ,
 INVx1 ctmTdsLR_3_29373 ( .A ( ins1_ins11_ins5_ins1_m810_n6 ) , 
     .Y ( tmp_net16247 ) ) ;
 INVx1 ctmTdsLR_3_109911 ( .A ( HFSNET_5688 ) , .Y ( copt_net_56275 ) ) ;
-MUX2x1 ctmTdsLR_1_105408 ( .A ( gre_INV_135_376 ) , 
+MUXI2x1 ctmTdsLR_1_105408 ( .A ( gre_INV_135_376 ) , 
     .B ( ins1_ins11_ins5_z3_66_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1159 ) ) ;
 NOR2x2 ctmTdsLR_4_28352 ( .A ( tmp_net15576 ) , .B ( tmp_net15575 ) , 
     .Y ( ins1_ins11_ins6_w0_0_ ) ) ;
 NOR2x1 ctmTdsLR_1_66330 ( .A ( net_aps_223 ) , .B ( HFSNET_3929 ) , 
     .Y ( tmp_net37459 ) ) ;
-MUX2x1 ctmTdsLR_1_106444 ( .A ( ins1_ins11_v3_17_ ) , 
+MUXI2x1 ctmTdsLR_1_106444 ( .A ( ins1_ins11_v3_17_ ) , 
     .B ( ins1_ins11_ins3_U2_17_ ) , .S ( ZBUF_587_6 ) , 
     .Y ( ins1_ins11_ins3_n580 ) ) ;
 NOR2x1 ctmTdsLR_3_54930 ( .A ( tmp_net29999 ) , .B ( tmp_net30000 ) , 
@@ -193374,7 +193374,7 @@ NOR2x1 ins1_ins11_ins7_aa_62__aa_U1 ( .A ( HFSNET_4131 ) ,
     .B ( HFSNET_3974 ) , .Y ( ins1_ins11_ins7_aa_62__aa_n3 ) ) ;
 AOI21x1 ins1_ins11_ins7_aa_63__aa_U12 ( .A ( HFSNET_4270 ) , .B ( x6_126_ ) , 
     .C ( ins1_ins11_ins7_aa_63__aa_n10 ) , .Y ( ins1_ins11_v7_126_ ) ) ;
-MUX2x1 ctmTdsLR_1_80951 ( .A ( ins1_ins11_ins3_S_113_ ) , .B ( HFSNET_957 ) , 
+MUXI2x1 ctmTdsLR_1_80951 ( .A ( ins1_ins11_ins3_S_113_ ) , .B ( HFSNET_957 ) , 
     .S ( ZINV_305_315 ) , .Y ( tmp_net30452 ) ) ;
 AND2x1 ctmTdsLR_1_66520 ( .A ( HFSNET_6316 ) , .B ( ins1_ins11_ins3_S_97_ ) , 
     .Y ( tmp_net37589 ) ) ;
@@ -193389,7 +193389,7 @@ OAI21x1 ctmTdsLR_2_28364 ( .A ( net_aps_6443 ) , .B ( ins1_ins11_v4_153_ ) ,
     .C ( tmp_net15585 ) , .Y ( tmp_net15586 ) ) ;
 AOI21x1 ctmTdsLR_1_50619 ( .A ( HFSNET_1440 ) , .B ( gre_INV_219_511 ) , 
     .C ( HFSNET_3565 ) , .Y ( ins1_ins11_ins5_ins1_a844_n7 ) ) ;
-MUX2x1 ctmTdsLR_3_28365 ( .A ( net_aps_6451 ) , .B ( ins1_ins11_v4_161_ ) , 
+MUXI2x1 ctmTdsLR_3_28365 ( .A ( net_aps_6451 ) , .B ( ins1_ins11_v4_161_ ) , 
     .S ( ins1_ins11_ins6_a7_n8 ) , .Y ( tmp_net15587 ) ) ;
 NOR2x1 ctmTdsLR_4_28366 ( .A ( tmp_net15587 ) , .B ( tmp_net15586 ) , 
     .Y ( ins1_ins11_ins6_w7_0_ ) ) ;
@@ -193443,7 +193443,7 @@ AOI222x1 ins1_ins11_ins7_aa_65__aa_U5 ( .A ( HFSNET_4277 ) ,
     .B ( net_aps_160 ) , .C ( HFSNET_4277 ) , .D ( HFSNET_3983 ) , 
     .E ( net_aps_160 ) , .F ( HFSNET_3983 ) , 
     .Y ( ins1_ins11_ins7_aa_65__aa_n2 ) ) ;
-MUX2x1 ctmTdsLR_3_28375 ( .A ( net_aps_6419 ) , .B ( ins1_ins11_v4_193_ ) , 
+MUXI2x1 ctmTdsLR_3_28375 ( .A ( net_aps_6419 ) , .B ( ins1_ins11_v4_193_ ) , 
     .S ( ins1_ins11_ins6_a15_n8 ) , .Y ( tmp_net15595 ) ) ;
 NOR2x1 ctmTdsLR_4_28376 ( .A ( tmp_net15595 ) , .B ( tmp_net15594 ) , 
     .Y ( ins1_ins11_ins6_w15_0_ ) ) ;
@@ -193548,7 +193548,7 @@ AND2x1 ctmTdsLR_1_71920 ( .A ( ZBUF_685_74 ) , .B ( ins1_ins10_ins1_d1_85_ ) ,
     .Y ( tmp_net40971 ) ) ;
 NAND2x1 ins1_ins11_ins7_aa_70__aa_U9 ( .A ( ins1_ins11_ins7_aa_70__aa_n3 ) , 
     .B ( net_aps_150 ) , .Y ( ins1_ins11_ins7_aa_70__aa_n4 ) ) ;
-MUX2x1 ctmTdsLR_1_106678 ( .A ( ins1_ins10_v1_92_ ) , 
+MUXI2x1 ctmTdsLR_1_106678 ( .A ( ins1_ins10_v1_92_ ) , 
     .B ( ins1_ins10_ins1_U2_92_ ) , .S ( HFSNET_4676 ) , 
     .Y ( ins1_ins10_ins1_n505 ) ) ;
 XNOR2x1 ins1_ins11_ins7_aa_70__aa_U7 ( .A ( HFSNET_4288 ) , 
@@ -193864,7 +193864,7 @@ AND3x1 ins1_ins11_ins7_aa_84__aa_U10 ( .A ( ins1_ins11_ins7_aa_84__aa_n8 ) ,
 NAND2x1 ins1_ins11_ins7_aa_84__aa_U9 ( .A ( ins1_ins11_ins7_aa_84__aa_n3 ) , 
     .B ( net_aps_122 ) , .Y ( ins1_ins11_ins7_aa_84__aa_n4 ) ) ;
 INVx4 ZINV_112_inst_45348 ( .A ( ins1_ins10_v3_99_ ) , .Y ( ZINV_112_317 ) ) ;
-MUX2x1 ctmTdsLR_1_114419 ( .A ( x2_168_ ) , .B ( x6_168_ ) , 
+MUXI2x1 ctmTdsLR_1_114419 ( .A ( x2_168_ ) , .B ( x6_168_ ) , 
     .S ( ZBUF_398_287 ) , .Y ( n2091 ) ) ;
 INVx1 ZINV_1009_inst_43744 ( .A ( ZINV_1144_226 ) , .Y ( ZINV_1009_226 ) ) ;
 BUFx1 ZBUF_38_inst_97978 ( .A ( ropt_net_64152 ) , .Y ( ZBUF_38_51 ) ) ;
@@ -193941,7 +193941,7 @@ OAI21x1 ctmTdsLR_1_83962 ( .A ( net_aps_6624 ) ,
     .B ( ins1_ins11_ins4_z1_113_ ) , .C ( HFSNET_5941 ) , 
     .Y ( tmp_net47980 ) ) ;
 BUFx1 copt_h_inst_122582 ( .A ( ins1_ins10_v2_14_ ) , .Y ( copt_net_62318 ) ) ;
-MUX2x1 ctmTdsLR_2_110654 ( .A ( ins1_ins11_ins3_V_147_ ) , 
+MUXI2x1 ctmTdsLR_2_110654 ( .A ( ins1_ins11_ins3_V_147_ ) , 
     .B ( copt_net_56600 ) , .S ( HFSNET_3093 ) , .Y ( tmp_net20048 ) ) ;
 NAND2x1 ins1_ins11_ins7_aa_88__aa_U9 ( .A ( ins1_ins11_ins7_aa_88__aa_n3 ) , 
     .B ( net_aps_114 ) , .Y ( ins1_ins11_ins7_aa_88__aa_n4 ) ) ;
@@ -194256,7 +194256,7 @@ NOR2x1 ins1_ins11_ins8_aa_4__aa_U1 ( .A ( ZINV_1866_229 ) ,
 NAND2x1 ctmTdsLR_5_33065 ( .A ( net_aps_5568 ) , .B ( net_aps_5569 ) , 
     .Y ( tmp_net17859 ) ) ;
 BUFx5 ZBUF_327_inst_44090 ( .A ( HFSNET_6662 ) , .Y ( ZBUF_327_240 ) ) ;
-MUX2x1 ctmTdsLR_1_82084 ( .A ( ins1_ins11_ins4_z1_50_ ) , 
+MUXI2x1 ctmTdsLR_1_82084 ( .A ( ins1_ins11_ins4_z1_50_ ) , 
     .B ( ins1_ins11_ins4_ins2_aa_25__aa_n8 ) , .S ( HFSNET_3665 ) , 
     .Y ( tmp_net47047 ) ) ;
 NAND2x1 ins1_ins11_ins8_aa_5__aa_U9 ( .A ( net_aps_86 ) , 
@@ -194301,7 +194301,7 @@ NAND3x1 ctmTdsLR_2_82789 ( .A ( tmp_net47415 ) ,
 OAI21x1 ctmTdsLR_2_101311 ( .A ( copt_net_53507 ) , 
     .B ( ins1_ins11_ins5_ins1_w703_1_ ) , .C ( copt_net_53508 ) , 
     .Y ( tmp_net49473 ) ) ;
-MUX2x1 ctmTdsLR_1_103871 ( .A ( gre_BUF_391_526 ) , .B ( y2_1_ ) , 
+MUXI2x1 ctmTdsLR_1_103871 ( .A ( gre_BUF_391_526 ) , .B ( y2_1_ ) , 
     .S ( copt_net_54398 ) , .Y ( n1774 ) ) ;
 BUFx1 ZBUF_41_inst_97993 ( .A ( ZBUF_409_58 ) , .Y ( ZBUF_41_58 ) ) ;
 INVx1 ctmTdsLR_1_33066 ( .A ( tmp_net17864 ) , 
@@ -194561,7 +194561,7 @@ AND3x1 ins1_ins11_ins8_aa_19__aa_U10 ( .A ( net_aps_10431 ) ,
 NAND2x1 ins1_ins11_ins8_aa_19__aa_U9 ( .A ( ins1_ins11_ins8_aa_19__aa_n3 ) , 
     .B ( net_aps_58 ) , .Y ( ins1_ins11_ins8_aa_19__aa_n4 ) ) ;
 INVx1 ZINV_142_inst_45396 ( .A ( ZINV_472_43 ) , .Y ( ZINV_142_321 ) ) ;
-MUX2x1 ctmTdsLR_1_106683 ( .A ( ins1_ins10_v2_23_ ) , 
+MUXI2x1 ctmTdsLR_1_106683 ( .A ( ins1_ins10_v2_23_ ) , 
     .B ( ins1_ins10_ins2_z_23_ ) , .S ( HFSNET_4730 ) , 
     .Y ( ins1_ins10_ins2_n173 ) ) ;
 BUFx1 copt_h_inst_122608 ( .A ( ins1_ins11_ins3_R_28_ ) , 
@@ -194569,7 +194569,7 @@ BUFx1 copt_h_inst_122608 ( .A ( ins1_ins11_ins3_R_28_ ) ,
 XOR2x1 ctmTdsLR_1_77238 ( .A ( ZBUF_45_265 ) , .B ( ZBUF_551_44 ) , 
     .Y ( ins1_ins11_ins2_aa_87__aa_m1_n8 ) ) ;
 BUFx1 copt_h_inst_122609 ( .A ( copt_net_62344 ) , .Y ( copt_net_62345 ) ) ;
-MUX2x1 ctmTdsLR_1_94367 ( .A ( HFSNET_890 ) , .B ( ins1_ins10_ins1_V_167_ ) , 
+MUXI2x1 ctmTdsLR_1_94367 ( .A ( HFSNET_890 ) , .B ( ins1_ins10_ins1_V_167_ ) , 
     .S ( ins1_ins10_ins1_ins2_t_166_ ) , .Y ( tmp_net18825 ) ) ;
 INVx1 ZINV_48_inst_44110 ( .A ( ins1_ins10_ins2_z1_52_ ) , 
     .Y ( ZINV_48_241 ) ) ;
@@ -195100,7 +195100,7 @@ XOR2x1 ctmTdsLR_1_32487 ( .A ( gre_INV_63_362 ) , .B ( ZBUF_285_232 ) ,
     .Y ( ins1_ins11_ins7_aa_66__aa_n8 ) ) ;
 NOR2x1 ins1_ins11_ins8_aa_43__aa_U1 ( .A ( ZBUF_550_255 ) , 
     .B ( HFSNET_4082 ) , .Y ( ins1_ins11_ins8_aa_43__aa_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_104938 ( .A ( x2_114_ ) , .B ( x6_114_ ) , 
+MUXI2x1 ctmTdsLR_1_104938 ( .A ( x2_114_ ) , .B ( x6_114_ ) , 
     .S ( HFSNET_5034 ) , .Y ( n2035 ) ) ;
 BUFx1 copt_h_inst_122651 ( .A ( ins1_ins10_ins2_z4_11_ ) , 
     .Y ( copt_net_62387 ) ) ;
@@ -195264,7 +195264,7 @@ AOI31x1 ctmTdsLR_1_117555 ( .A ( ZBUF_470_231 ) , .B ( ropt_net_65585 ) ,
 OR3x1 ctmTdsLR_2_48058 ( .A ( tmp_net11491 ) , .B ( tmp_net25615 ) , 
     .C ( tmp_net25366 ) , .Y ( tmp_net25616 ) ) ;
 INVx1 ctmTdsLR_2_32505 ( .A ( HFSNET_2808 ) , .Y ( tmp_net17503 ) ) ;
-MUX2x1 ctmTdsLR_3_32506 ( .A ( HFSNET_2807 ) , .B ( tmp_net17503 ) , 
+MUXI2x1 ctmTdsLR_3_32506 ( .A ( HFSNET_2807 ) , .B ( tmp_net17503 ) , 
     .S ( ins1_ins10_ins2_ins1_a344_n2 ) , .Y ( tmp_net17505 ) ) ;
 NOR2x2 ctmTdsLR_4_32507 ( .A ( tmp_net17505 ) , .B ( ZINV_4_21 ) , 
     .Y ( ins1_ins10_ins2_ins1_w343_0_ ) ) ;
@@ -195361,7 +195361,7 @@ OAI22x1 ctmTdsLR_2_30778 ( .A ( ins1_ins11_ins3_V_7_ ) , .B ( ZINV_157_272 ) ,
     .C ( tmp_net50224 ) , .D ( tmp_net50226 ) , .Y ( tmp_net16492 ) ) ;
 NAND2x1 ctmTdsLR_3_82796 ( .A ( tmp_net47418 ) , .B ( tmp_net47419 ) , 
     .Y ( tmp_net33220 ) ) ;
-MUX2x1 ctmTdsLR_2_30780 ( .A ( net_aps_6224 ) , .B ( tmp_net16493 ) , 
+MUXI2x1 ctmTdsLR_2_30780 ( .A ( net_aps_6224 ) , .B ( tmp_net16493 ) , 
     .S ( net_aps_6406 ) , .Y ( tmp_net16494 ) ) ;
 NOR2x1 ins1_ins11_ins8_aa_54__aa_U1 ( .A ( ZBUF_449_213 ) , 
     .B ( ZBUF_438_61 ) , .Y ( ins1_ins11_ins8_aa_54__aa_n3 ) ) ;
@@ -195589,7 +195589,7 @@ OR2x1 ctmTdsLR_1_56484 ( .A ( net_aps_5680 ) , .B ( ins1_ins11_ins3_U_17_ ) ,
 NOR2x1 ctmTdsLR_1_86936 ( .A ( tmp_net16169 ) , .B ( tmp_net16170 ) , 
     .Y ( tmp_net49767 ) ) ;
 INVx1 ctmTdsLR_1_86937 ( .A ( net_aps_8341 ) , .Y ( tmp_net49768 ) ) ;
-MUX2x1 ctmTdsLR_1_106922 ( .A ( ZBUF_517_273 ) , 
+MUXI2x1 ctmTdsLR_1_106922 ( .A ( ZBUF_517_273 ) , 
     .B ( ins1_ins10_ins2_z4_167_ ) , .S ( HFSNET_5902 ) , 
     .Y ( ins1_ins10_ins2_n364 ) ) ;
 NOR2x1 ins1_ins11_ins8_aa_64__aa_U1 ( .A ( ZINV_1101_233 ) , 
@@ -195887,7 +195887,7 @@ OAI22x1 ctmTdsLR_1_93590 ( .A ( ins1_ins11_ins3_ins1_t_80_ ) ,
     .Y ( tmp_net51092 ) ) ;
 XOR2x1 ctmTdsLR_1_30921 ( .A ( ins1_ins11_ins4_z1_118_ ) , 
     .B ( ZBUF_17_158 ) , .Y ( net_aps_8043 ) ) ;
-MUX2x1 ctmTdsLR_2_110658 ( .A ( copt_net_56601 ) , .B ( ins1_ins10_v3_108_ ) , 
+MUXI2x1 ctmTdsLR_2_110658 ( .A ( copt_net_56601 ) , .B ( ins1_ins10_v3_108_ ) , 
     .S ( ZBUF_449_213 ) , .Y ( copt_net_56602 ) ) ;
 BUFx1 copt_h_inst_122691 ( .A ( ins1_ins10_v1_98_ ) , .Y ( copt_net_62427 ) ) ;
 XOR2x1 ctmTdsLR_1_30923 ( .A ( ins1_ins11_ins4_ins1_a876_n11 ) , 
@@ -195941,7 +195941,7 @@ NAND2x2 ctmTdsLR_3_30937 ( .A ( tmp_net16571 ) , .B ( tmp_net16572 ) ,
     .Y ( tmp_net16573 ) ) ;
 NOR2x1 ins1_ins11_ins8_aa_79__aa_U1 ( .A ( HFSNET_4574 ) , 
     .B ( ZINV_1588_263 ) , .Y ( ins1_ins11_ins8_aa_79__aa_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_32577 ( .A ( tmp_net17547 ) , .B ( tmp_net17548 ) , 
+MUXI2x1 ctmTdsLR_3_32577 ( .A ( tmp_net17547 ) , .B ( tmp_net17548 ) , 
     .S ( ZINV_91_253 ) , .Y ( tmp_net15545 ) ) ;
 NAND2x1 ctmTdsLR_2_116579 ( .A ( tmp_net33244 ) , .B ( HFSNET_6831 ) , 
     .Y ( tmp_net59093 ) ) ;
@@ -195955,7 +195955,7 @@ NAND2x1 ctmTdsLR_1_85498 ( .A ( ins1_ins11_ins5_ins1_w419_1_ ) ,
 BUFx1 copt_h_inst_122695 ( .A ( ins1_y3c_193_ ) , .Y ( copt_net_62431 ) ) ;
 NAND2x1 ctmTdsLR_1_30939 ( .A ( net_aps_55 ) , .B ( HFSNET_4535 ) , 
     .Y ( tmp_net16574 ) ) ;
-MUX2x1 ctmTdsLR_2_81440 ( .A ( ins1_ins11_ins4_z1_88_ ) , 
+MUXI2x1 ctmTdsLR_2_81440 ( .A ( ins1_ins11_ins4_z1_88_ ) , 
     .B ( ins1_ins11_ins4_ins2_aa_44__aa_n8 ) , .S ( net_aps_6636 ) , 
     .Y ( tmp_net46753 ) ) ;
 NAND2x1 ctmTdsLR_2_30940 ( .A ( HFSNET_4536 ) , .B ( y6_42_ ) , 
@@ -195997,7 +195997,7 @@ OAI21x1 ctmTdsLR_1_39410 ( .A ( net_aps_6631 ) ,
     .B ( ins1_ins11_ins4_z1_99_ ) , .C ( HFSNET_5940 ) , .Y ( tmp_net21980 ) ) ;
 AND2x1 ctmTdsLR_3_77541 ( .A ( tmp_net44758 ) , .B ( tmp_net44759 ) , 
     .Y ( ins1_ins11_ins3_ins1_t_41_ ) ) ;
-MUX2x1 ctmTdsLR_1_82800 ( .A ( net_aps_1515 ) , 
+MUXI2x1 ctmTdsLR_1_82800 ( .A ( net_aps_1515 ) , 
     .B ( ins1_ins10_ins1_ins1_t_166_ ) , 
     .S ( ins1_ins10_ins1_ins1_label_166__s1_m1_n8 ) , .Y ( tmp_net47421 ) ) ;
 NAND2x1 ins1_ins11_ins8_aa_82__aa_U9 ( .A ( ins1_ins11_ins8_aa_82__aa_n3 ) , 
@@ -196064,7 +196064,7 @@ AOI22x1 ctmTdsLR_3_30963 ( .A ( tmp_net16586 ) , .B ( HFSNET_6497 ) ,
 INVx1 ctmTdsLR_3_48059 ( .A ( ins1_ins11_ins5_z_46_ ) , .Y ( tmp_net25615 ) ) ;
 BUFx1 copt_h_inst_122698 ( .A ( copt_net_62435 ) , .Y ( copt_net_62434 ) ) ;
 INVx1 ctmTdsLR_2_92753 ( .A ( HFSNET_5545 ) , .Y ( tmp_net50581 ) ) ;
-MUX2x1 ctmTdsLR_3_116580 ( .A ( gre_INV_558_367 ) , .B ( HFSNET_4137 ) , 
+MUXI2x1 ctmTdsLR_3_116580 ( .A ( gre_INV_558_367 ) , .B ( HFSNET_4137 ) , 
     .S ( ins1_ins11_ins1_aa_67__aa_m1_n8 ) , .Y ( tmp_net59094 ) ) ;
 NOR2x1 ins1_ins11_ins8_aa_84__aa_U1 ( .A ( ZBUF_197_185 ) , 
     .B ( HFSNET_4564 ) , .Y ( ins1_ins11_ins8_aa_84__aa_n3 ) ) ;
@@ -196273,7 +196273,7 @@ XOR2x1 ctmTdsLR_1_31016 ( .A ( ins1_ins11_ins3_ins1_t_153_ ) ,
 AOI21x1 ctmTdsLR_1_38013 ( .A ( ins1_ins10_ins2_ins1_a334_n9 ) , 
     .B ( tmp_net13742 ) , .C ( tmp_net13744 ) , 
     .Y ( ins1_ins10_ins2_ins1_w333_0_ ) ) ;
-MUX2x1 ctmTdsLR_3_101335 ( .A ( HFSNET_2787 ) , .B ( copt_net_53515 ) , 
+MUXI2x1 ctmTdsLR_3_101335 ( .A ( HFSNET_2787 ) , .B ( copt_net_53515 ) , 
     .S ( ins1_ins10_ins2_ins1_w263_1_ ) , .Y ( copt_net_52878 ) ) ;
 INVx1 ctmTdsLR_2_114431 ( .A ( ins1_ins9_n170 ) , .Y ( copt_net_58172 ) ) ;
 BUFx1 copt_h_inst_122711 ( .A ( copt_net_62446 ) , .Y ( copt_net_62447 ) ) ;
@@ -196641,7 +196641,7 @@ NOR2x2 ctmTdsLR_4_52506 ( .A ( tmp_net47311 ) , .B ( tmp_net47310 ) ,
     .Y ( ins1_ins11_v1_66_ ) ) ;
 INVx1 ctmTdsLR_1_65682 ( .A ( ZBUF_1453_19 ) , .Y ( tmp_net37025 ) ) ;
 INVx1 ctmTdsLR_1_50477 ( .A ( tmp_net19630 ) , .Y ( tmp_net27148 ) ) ;
-MUX2x1 ctmTdsLR_1_118104 ( .A ( ropt_net_64206 ) , .B ( ins1_ins10_v2_13_ ) , 
+MUXI2x1 ctmTdsLR_1_118104 ( .A ( ropt_net_64206 ) , .B ( ins1_ins10_v2_13_ ) , 
     .S ( ropt_net_65423 ) , .Y ( tmp_net59780 ) ) ;
 NAND2x1 ctmTdsLR_1_31101 ( .A ( ins1_ins11_ins5_ins1_a596_n8 ) , 
     .B ( ins1_ins11_ins5_ins1_a596_n4 ) , .Y ( tmp_net16684 ) ) ;
@@ -196700,7 +196700,7 @@ AND2x1 ctmTdsLR_1_84001 ( .A ( HFSNET_4819 ) , .B ( ins1_y3c_25_ ) ,
     .Y ( tmp_net42471 ) ) ;
 NOR2x1 ins1_ins11_ins9_aa_13__aa_m1_U1 ( .A ( ins1_ins11_v5_27_ ) , 
     .B ( ins1_ins11_v5_26_ ) , .Y ( ins1_ins11_ins9_aa_13__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_3_99331 ( .A ( tmp_net49347 ) , .B ( tmp_net49348 ) , 
+MUXI2x1 ctmTdsLR_3_99331 ( .A ( tmp_net49347 ) , .B ( tmp_net49348 ) , 
     .S ( ins1_ins11_ins5_ins1_w543_0_ ) , .Y ( copt_net_52515 ) ) ;
 AOI21x1 ctmTdsLR_1_67497 ( .A ( ins1_ins10_ins4_aa_46__aa_n8 ) , 
     .B ( tmp_net31344 ) , .C ( tmp_net31498 ) , .Y ( ins1_ins10_v4_92_ ) ) ;
@@ -197009,7 +197009,7 @@ OR2x1 ctmTdsLR_1_98084 ( .A ( ins1_ins11_ins5_ins1_m668_n6 ) ,
     .B ( ZBUF_240_86 ) , .Y ( ZINV_4_0 ) ) ;
 XNOR2x1 ins1_ins11_ins9_aa_26__aa_m1_U7 ( .A ( ins1_ins11_v7_53_ ) , 
     .B ( ins1_ins11_v5_52_ ) , .Y ( ins1_ins11_ins9_aa_26__aa_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_98713 ( .A ( gre_d_BUF_1025_467 ) , .B ( y2_144_ ) , 
+MUXI2x1 ctmTdsLR_1_98713 ( .A ( gre_d_BUF_1025_467 ) , .B ( y2_144_ ) , 
     .S ( copt_net_52290 ) , .Y ( n1931 ) ) ;
 NAND2x1 ctmTdsLR_3_52182 ( .A ( tmp_net28219 ) , .B ( tmp_net28220 ) , 
     .Y ( HFSNET_482 ) ) ;
@@ -197294,7 +197294,7 @@ NOR2x1 ins1_ins11_ins9_aa_37__aa_m1_U1 ( .A ( ins1_ins11_v5_74_ ) ,
     .B ( ins1_ins11_v5_75_ ) , .Y ( ins1_ins11_ins9_aa_37__aa_m1_n3 ) ) ;
 BUFx1 copt_gre_h_inst_125869 ( .A ( copt_net_61919 ) , 
     .Y ( copt_gre_net_63733 ) ) ;
-MUX2x1 ctmTdsLR_1_102017 ( .A ( ZBUF_649_198 ) , .B ( y2_136_ ) , 
+MUXI2x1 ctmTdsLR_1_102017 ( .A ( ZBUF_649_198 ) , .B ( y2_136_ ) , 
     .S ( ZBUF_53_606 ) , .Y ( n1889 ) ) ;
 AND3x1 ins1_ins11_ins9_aa_38__aa_m1_U10 ( .A ( net_aps_10817 ) , 
     .B ( ins1_ins11_ins9_aa_38__aa_m1_n8 ) , 
@@ -197572,7 +197572,7 @@ NOR2x1 ctmTdsLR_5_31296 ( .A ( gre_INV_1004_363 ) , .B ( ZBUF_305_252 ) ,
     .Y ( tmp_net16809 ) ) ;
 NOR2x1 ctmTdsLR_6_31297 ( .A ( tmp_net16808 ) , .B ( tmp_net16809 ) , 
     .Y ( tmp_net16811 ) ) ;
-MUX2x1 ctmTdsLR_3_84021 ( .A ( tmp_net47999 ) , 
+MUXI2x1 ctmTdsLR_3_84021 ( .A ( tmp_net47999 ) , 
     .B ( ins1_ins11_ins3_ins1_label_120__s1_m1_n3 ) , .S ( HFSNET_2966 ) , 
     .Y ( tmp_net48001 ) ) ;
 XOR2x1 ctmTdsLR_1_81471 ( .A ( HFSNET_4158 ) , .B ( net_aps_84 ) , 
@@ -197662,7 +197662,7 @@ OAI31x1 ctmTdsLR_1_117127 ( .A ( tmp_net19920 ) , .B ( tmp_net19921 ) ,
     .C ( tmp_net35521 ) , .D ( tmp_net35523 ) , .Y ( tmp_net35524 ) ) ;
 NAND2x1 ctmTdsLR_1_54487 ( .A ( ins1_ins11_ins9_aa_55__aa_m1_n4 ) , 
     .B ( ins1_ins11_ins9_aa_55__aa_m1_n8 ) , .Y ( tmp_net29716 ) ) ;
-MUX2x1 ctmTdsLR_2_98091 ( .A ( tmp_net48754 ) , .B ( HFSNET_738 ) , 
+MUXI2x1 ctmTdsLR_2_98091 ( .A ( tmp_net48754 ) , .B ( HFSNET_738 ) , 
     .S ( tmp_net16883 ) , .Y ( copt_net_52082 ) ) ;
 NOR2x1 ctmTdsLR_1_98092 ( .A ( copt_net_52085 ) , 
     .B ( ins1_ins11_ins6_a11_n2 ) , .Y ( ins1_ins11_ins6_w11_1_ ) ) ;
@@ -197703,7 +197703,7 @@ NAND2x1 ctmTdsLR_1_33196 ( .A ( tmp_net17920 ) , .B ( tmp_net17918 ) ,
     .Y ( ins1_ins11_ins9_aa_42__aa_m1_n8 ) ) ;
 NAND2x1 ctmTdsLR_1_118109 ( .A ( tmp_net46923 ) , .B ( tmp_net59783 ) , 
     .Y ( net_aps_10216 ) ) ;
-MUX2x1 ctmTdsLR_2_33197 ( .A ( tmp_net17917 ) , .B ( tmp_net17916 ) , 
+MUXI2x1 ctmTdsLR_2_33197 ( .A ( tmp_net17917 ) , .B ( tmp_net17916 ) , 
     .S ( ins1_ins11_ins7_aa_42__aa_n2 ) , .Y ( tmp_net17918 ) ) ;
 INVx1 gre_INV_15_inst_123583 ( .A ( gre_INV_812_370 ) , 
     .Y ( gre_INV_15_370 ) ) ;
@@ -197718,7 +197718,7 @@ OAI22x1 ctmTdsLR_3_52186 ( .A ( net_aps_10670 ) , .B ( y6_159_ ) ,
     .C ( ZINV_1588_263 ) , .D ( net_aps_325 ) , .Y ( tmp_net28223 ) ) ;
 NOR3x2 ctmTdsLR_4_52187 ( .A ( tmp_net28223 ) , .B ( tmp_net28222 ) , 
     .C ( tmp_net28221 ) , .Y ( ins1_ins11_v8_158_ ) ) ;
-MUX2x1 ctmTdsLR_2_101346 ( .A ( HFSNET_3534 ) , .B ( tmp_net12736 ) , 
+MUXI2x1 ctmTdsLR_2_101346 ( .A ( HFSNET_3534 ) , .B ( tmp_net12736 ) , 
     .S ( tmp_net27542 ) , .Y ( copt_net_53522 ) ) ;
 NAND2x1 ins1_ins11_ins9_aa_56__aa_m1_U9 ( .A ( net_aps_10229 ) , 
     .B ( ins1_ins11_ins9_aa_56__aa_m1_n3 ) , 
@@ -197727,7 +197727,7 @@ INVx1 ctmTdsLR_1_31328 ( .A ( x2_132_ ) , .Y ( tmp_net16831 ) ) ;
 XNOR2x1 ins1_ins11_ins9_aa_56__aa_m1_U7 ( .A ( ins1_ins11_v7_113_ ) , 
     .B ( ins1_ins11_v5_112_ ) , .Y ( ins1_ins11_ins9_aa_56__aa_m1_n8 ) ) ;
 INVx1 ctmTdsLR_2_31329 ( .A ( ZBUF_432_232 ) , .Y ( tmp_net16832 ) ) ;
-MUX2x1 ctmTdsLR_3_31330 ( .A ( tmp_net16831 ) , .B ( tmp_net16832 ) , 
+MUXI2x1 ctmTdsLR_3_31330 ( .A ( tmp_net16831 ) , .B ( tmp_net16832 ) , 
     .S ( ZINV_518_287 ) , .Y ( tmp_net16833 ) ) ;
 BUFx5 gre_d_BUF_105_inst_123836 ( .A ( HFSNET_4944 ) , 
     .Y ( gre_d_BUF_105_416 ) ) ;
@@ -198164,7 +198164,7 @@ NOR2x1 ins1_ins11_ins9_aa_74__aa_m1_U1 ( .A ( ins1_ins11_v5_148_ ) ,
 BUFx1 copt_h_inst_122806 ( .A ( ins1_ins11_v5_157_ ) , .Y ( copt_net_62542 ) ) ;
 INVx1 ZINV_45_inst_44142 ( .A ( ins1_ins11_ins5_z1_140_ ) , 
     .Y ( ZINV_45_244 ) ) ;
-MUX2x1 ctmTdsLR_1_118114 ( .A ( net_aps_209 ) , .B ( HFSNET_4104 ) , 
+MUXI2x1 ctmTdsLR_1_118114 ( .A ( net_aps_209 ) , .B ( HFSNET_4104 ) , 
     .S ( ins1_ins11_ins1_aa_41__aa_m1_n8 ) , .Y ( tmp_net47240 ) ) ;
 NAND2x1 ins1_ins11_ins9_aa_75__aa_m1_U9 ( .A ( ZINV_173_320 ) , 
     .B ( ins1_ins11_ins9_aa_75__aa_m1_n3 ) , 
@@ -198187,7 +198187,7 @@ NOR2x1 ins1_ins11_ins9_aa_75__aa_m1_U1 ( .A ( ins1_ins11_v5_151_ ) ,
     .B ( ins1_ins11_v5_150_ ) , .Y ( ins1_ins11_ins9_aa_75__aa_m1_n3 ) ) ;
 NOR2x1 ctmTdsLR_3_67028 ( .A ( ins1_ins10_ins2_ins2_aa_28__aa_n2 ) , 
     .B ( ZBUF_17_27 ) , .Y ( tmp_net37923 ) ) ;
-MUX2x1 ctmTdsLR_3_81492 ( .A ( tmp_net46774 ) , .B ( tmp_net46775 ) , 
+MUXI2x1 ctmTdsLR_3_81492 ( .A ( tmp_net46774 ) , .B ( tmp_net46775 ) , 
     .S ( net_aps_2998 ) , .Y ( tmp_net17294 ) ) ;
 BUFx1 copt_h_inst_122807 ( .A ( ins1_ins10_v2_180_ ) , .Y ( copt_net_62543 ) ) ;
 INVx1 ctmTdsLR_1_85631 ( .A ( HFSNET_6139 ) , .Y ( tmp_net48856 ) ) ;
@@ -198238,7 +198238,7 @@ OAI21x1 ctmTdsLR_1_118115 ( .A ( HFSNET_4046 ) , .B ( net_aps_1312 ) ,
 NAND2x1 ins1_ins11_ins9_aa_78__aa_m1_U9 ( 
     .A ( ins1_ins11_ins9_aa_78__aa_m1_n3 ) , .B ( ZINV_95_274 ) , 
     .Y ( ins1_ins11_ins9_aa_78__aa_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_2_118116 ( .A ( tmp_net59786 ) , .B ( ropt_net_64868 ) , 
+MUXI2x1 ctmTdsLR_2_118116 ( .A ( tmp_net59786 ) , .B ( ropt_net_64868 ) , 
     .S ( gre_d_BUF_89_386 ) , .Y ( tmp_net59787 ) ) ;
 NAND2x1 ctmTdsLR_2_116906 ( .A ( HFSNET_3367 ) , .B ( tmp_net31227 ) , 
     .Y ( tmp_net59232 ) ) ;
@@ -198250,7 +198250,7 @@ AOI22x1 ctmTdsLR_3_61045 ( .A ( ZBUF_630_272 ) , .B ( ins1_x3b_192_ ) ,
     .C ( ins1_x3c_192_ ) , .D ( HFSNET_4838 ) , .Y ( tmp_net33990 ) ) ;
 NAND2x1 ctmTdsLR_3_33274 ( .A ( net_aps_1443 ) , .B ( net_aps_1441 ) , 
     .Y ( tmp_net17971 ) ) ;
-MUX2x1 ctmTdsLR_1_105926 ( .A ( y6_68_ ) , .B ( y2_68_ ) , 
+MUXI2x1 ctmTdsLR_1_105926 ( .A ( y6_68_ ) , .B ( y2_68_ ) , 
     .S ( copt_net_54997 ) , .Y ( n1900 ) ) ;
 NOR2x1 ins1_ins11_ins9_aa_78__aa_m1_U1 ( .A ( copt_gre_net_63718 ) , 
     .B ( copt_net_62539 ) , .Y ( ins1_ins11_ins9_aa_78__aa_m1_n3 ) ) ;
@@ -198328,7 +198328,7 @@ OAI21x1 ctmTdsLR_1_31467 ( .A ( net_aps_6437 ) , .B ( net_aps_6429 ) ,
     .C ( net_aps_6438 ) , .Y ( tmp_net16934 ) ) ;
 NOR2x1 ins1_ins11_ins9_aa_81__aa_m1_U1 ( .A ( ins1_ins11_v5_162_ ) , 
     .B ( ins1_ins11_v5_163_ ) , .Y ( ins1_ins11_ins9_aa_81__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_73607 ( .A ( net_aps_315 ) , .B ( HFSNET_4564 ) , 
+MUXI2x1 ctmTdsLR_1_73607 ( .A ( net_aps_315 ) , .B ( HFSNET_4564 ) , 
     .S ( ins1_ins11_ins2_aa_84__aa_m1_n8 ) , .Y ( tmp_net42146 ) ) ;
 INVx2 ctmTdsLR_1_117568 ( .A ( tmp_net59523 ) , .Y ( HFSNET_3910 ) ) ;
 OAI21x1 ctmTdsLR_2_54932 ( .A ( ins1_y3c_190_ ) , .B ( HFSNET_6179 ) , 
@@ -198427,7 +198427,7 @@ BUFx1 copt_gre_h_inst_125887 ( .A ( ins1_ins10_ins2_z_169_ ) ,
     .Y ( copt_gre_net_63751 ) ) ;
 NOR2x1 ctmTdsLR_3_50633 ( .A ( tmp_net27242 ) , .B ( tmp_net27243 ) , 
     .Y ( ins1_ins11_v7_117_ ) ) ;
-MUX2x1 ctmTdsLR_1_103127 ( .A ( y2_175_ ) , .B ( y6_175_ ) , 
+MUXI2x1 ctmTdsLR_1_103127 ( .A ( y2_175_ ) , .B ( y6_175_ ) , 
     .S ( ZBUF_765_68 ) , .Y ( n2145 ) ) ;
 BUFx1 copt_gre_h_inst_125888 ( .A ( ins1_ins10_ins2_z_2_ ) , 
     .Y ( copt_gre_net_63752 ) ) ;
@@ -198490,7 +198490,7 @@ OR2x1 ctmTdsLR_1_48247 ( .A ( tmp_net18198 ) , .B ( tmp_net18199 ) ,
     .Y ( net_aps_8700 ) ) ;
 INVx1 ZINV_34_inst_44148 ( .A ( ins1_ins10_ins2_z1_178_ ) , 
     .Y ( ZINV_34_245 ) ) ;
-MUX2x1 ctmTdsLR_1_113832 ( .A ( y2_163_ ) , .B ( y6_163_ ) , 
+MUXI2x1 ctmTdsLR_1_113832 ( .A ( y2_163_ ) , .B ( y6_163_ ) , 
     .S ( HFSNET_5012 ) , .Y ( n1824 ) ) ;
 XOR2x1 ctmTdsLR_2_113833 ( .A ( gre_d_BUF_94_386 ) , .B ( ropt_net_64376 ) , 
     .Y ( ins1_ins11_ins2_aa_81__aa_m1_n8 ) ) ;
@@ -198811,7 +198811,7 @@ NOR2x1 ins1_ins11_ins10_aa_3__aa_m1_U1 ( .A ( ins1_ins11_v8_6_ ) ,
     .B ( ins1_ins11_v8_7_ ) , .Y ( ins1_ins11_ins10_aa_3__aa_m1_n3 ) ) ;
 NAND3x1 ctmTdsLR_2_79288 ( .A ( ins1_ins11_ins4_ins2_aa_34__aa_n1 ) , 
     .B ( HFSNET_5937 ) , .C ( tmp_net45806 ) , .Y ( ins1_ins11_ins4_n952 ) ) ;
-MUX2x1 ctmTdsLR_1_85799 ( .A ( HFSNET_3480 ) , .B ( tmp_net12719 ) , 
+MUXI2x1 ctmTdsLR_1_85799 ( .A ( HFSNET_3480 ) , .B ( tmp_net12719 ) , 
     .S ( ins1_ins11_ins5_ins1_w523_1_ ) , .Y ( tmp_net11539 ) ) ;
 BUFx1 copt_gre_h_inst_125894 ( .A ( ins1_ins11_ins3_S_45_ ) , 
     .Y ( copt_gre_net_63758 ) ) ;
@@ -198907,7 +198907,7 @@ BUFx1 copt_gre_h_inst_125898 ( .A ( copt_net_62063 ) ,
 INVx1 ZINV_61_inst_44156 ( .A ( ins1_ins11_v8_146_ ) , .Y ( ZINV_61_245 ) ) ;
 AOI21x1 ctmTdsLR_4_36401 ( .A ( net_aps_5455 ) , .B ( HFSNET_3105 ) , 
     .C ( net_aps_5454 ) , .Y ( tmp_net20066 ) ) ;
-MUX2x1 ctmTdsLR_1_38026 ( .A ( tmp_net21073 ) , .B ( tmp_net21074 ) , 
+MUXI2x1 ctmTdsLR_1_38026 ( .A ( tmp_net21073 ) , .B ( tmp_net21074 ) , 
     .S ( ZINV_1361_280 ) , .Y ( ins1_ins11_ins7_aa_42__aa_n8 ) ) ;
 OR2x1 ctmTdsLR_1_87117 ( .A ( net_aps_8979 ) , .B ( HFSNET_3448 ) , 
     .Y ( tmp_net49892 ) ) ;
@@ -198958,7 +198958,7 @@ NOR2x1 ins1_ins11_ins10_aa_9__aa_m1_U1 ( .A ( ins1_ins11_v8_18_ ) ,
 INVx1 ctmTdsLR_3_117574 ( .A ( net_aps_7612 ) , .Y ( tmp_net59525 ) ) ;
 BUFx3 gre_BUF_1173_inst_123515 ( .A ( HFSNET_4921 ) , 
     .Y ( gre_BUF_1173_363 ) ) ;
-MUX2x1 ctmTdsLR_2_110677 ( .A ( ins1_ins11_ins3_V_169_ ) , 
+MUXI2x1 ctmTdsLR_2_110677 ( .A ( ins1_ins11_ins3_V_169_ ) , 
     .B ( copt_net_56609 ) , .S ( HFSNET_3108 ) , .Y ( tmp_net20072 ) ) ;
 BUFx1 copt_gre_h_inst_125902 ( .A ( copt_gre_net_63767 ) , 
     .Y ( copt_gre_net_63766 ) ) ;
@@ -198971,7 +198971,7 @@ NOR2x2 ctmTdsLR_3_41362 ( .A ( tmp_net23347 ) , .B ( tmp_net17448 ) ,
 NOR3x1 ctmTdsLR_2_49238 ( .A ( tmp_net26367 ) , 
     .B ( ins1_ins11_ins5_ins1_w947_0_ ) , 
     .C ( ins1_ins11_ins5_ins1_w949_0_ ) , .Y ( tmp_net26368 ) ) ;
-MUX2x1 ctmTdsLR_1_85657 ( .A ( tmp_net48871 ) , .B ( tmp_net48872 ) , 
+MUXI2x1 ctmTdsLR_1_85657 ( .A ( tmp_net48871 ) , .B ( tmp_net48872 ) , 
     .S ( ins1_ins11_ins5_ins1_w297_1_ ) , .Y ( tmp_net48743 ) ) ;
 NOR2x1 ctmTdsLR_1_116919 ( .A ( tmp_net51099 ) , .B ( tmp_net59241 ) , 
     .Y ( ins1_ins11_ins3_S2_86_ ) ) ;
@@ -199173,7 +199173,7 @@ AND3x1 ins1_ins11_ins10_aa_19__aa_m1_U10 (
 NAND2x1 ins1_ins11_ins10_aa_19__aa_m1_U9 ( .A ( net_aps_9890 ) , 
     .B ( ins1_ins11_ins10_aa_19__aa_m1_n3 ) , 
     .Y ( ins1_ins11_ins10_aa_19__aa_m1_n4 ) ) ;
-MUX2x1 ctmTdsLR_4_116924 ( .A ( net_aps_1460 ) , 
+MUXI2x1 ctmTdsLR_4_116924 ( .A ( net_aps_1460 ) , 
     .B ( ins1_ins10_ins1_S_112_ ) , .S ( ins1_ins10_ins1_ins1_t_113_ ) , 
     .Y ( tmp_net46554 ) ) ;
 XNOR2x1 ins1_ins11_ins10_aa_19__aa_m1_U7 ( .A ( ins1_ins11_v6_39_ ) , 
@@ -199231,7 +199231,7 @@ BUFx3 ctmTdsLR_1_31656 ( .A ( ins1_ins11_ins3_R_194_ ) , .Y ( HFSNET_5705 ) ) ;
 OAI21x1 ctmTdsLR_2_66701 ( .A ( ins1_ins11_ins4_ins1_m84_n6 ) , 
     .B ( ZINV_1783_228 ) , .C ( HFSNET_5500 ) , .Y ( tmp_net37709 ) ) ;
 INVx1 ctmTdsLR_3_73894 ( .A ( copt_net_62409 ) , .Y ( tmp_net42336 ) ) ;
-MUX2x1 ctmTdsLR_3_41369 ( .A ( x2_68_ ) , .B ( ZBUF_717_37 ) , 
+MUXI2x1 ctmTdsLR_3_41369 ( .A ( x2_68_ ) , .B ( ZBUF_717_37 ) , 
     .S ( ZBUF_1759_280 ) , .Y ( tmp_net23353 ) ) ;
 AOI222x1 ctmTdsLR_1_118132 ( .A ( n1983 ) , .B ( net_aps_217 ) , 
     .C ( n1983 ) , .D ( HFSNET_3924 ) , .E ( net_aps_217 ) , 
@@ -199295,7 +199295,7 @@ XNOR2x1 ins1_ins11_ins10_aa_24__aa_m1_U7 ( .A ( ins1_ins11_v8_48_ ) ,
     .B ( gre_BUF_36_369 ) , .Y ( ins1_ins11_ins10_aa_24__aa_m1_n8 ) ) ;
 AND2x1 ctmTdsLR_3_66702 ( .A ( tmp_net37708 ) , .B ( tmp_net37709 ) , 
     .Y ( ins1_ins11_ins4_ins1_w83_0_ ) ) ;
-MUX2x1 ctmTdsLR_2_49062 ( .A ( tmp_net26250 ) , .B ( tmp_net26251 ) , 
+MUXI2x1 ctmTdsLR_2_49062 ( .A ( tmp_net26250 ) , .B ( tmp_net26251 ) , 
     .S ( HFSNET_5032 ) , .Y ( tmp_net26252 ) ) ;
 NAND2x1 ctmTdsLR_1_66703 ( .A ( ZBUF_391_232 ) , .B ( ins1_ins10_v2_74_ ) , 
     .Y ( tmp_net37710 ) ) ;
@@ -199319,7 +199319,7 @@ NAND2x1 ctmTdsLR_1_86945 ( .A ( tmp_net49778 ) , .B ( tmp_net49776 ) ,
 OAI21x1 ctmTdsLR_2_33357 ( .A ( ZBUF_352_624 ) , 
     .B ( ins1_ins10_ins1_ins2_f_label_76__m_n6 ) , .C ( HFSNET_6552 ) , 
     .Y ( tmp_net18009 ) ) ;
-MUX2x1 ctmTdsLR_2_86946 ( .A ( tmp_net49773 ) , .B ( tmp_net49775 ) , 
+MUXI2x1 ctmTdsLR_2_86946 ( .A ( tmp_net49773 ) , .B ( tmp_net49775 ) , 
     .S ( tmp_net49513 ) , .Y ( tmp_net49776 ) ) ;
 AND2x1 ctmTdsLR_3_33358 ( .A ( tmp_net18008 ) , .B ( tmp_net18009 ) , 
     .Y ( ins1_ins10_ins1_ins2_t_77_ ) ) ;
@@ -199444,7 +199444,7 @@ AND2x1 ctmTdsLR_1_104951 ( .A ( ins1_ins11_ins3_ins1_label_36__s1_m1_n8 ) ,
     .B ( copt_net_54729 ) , .Y ( tmp_net28260 ) ) ;
 OR2x1 ctmTdsLR_1_33385 ( .A ( HFSNET_6572 ) , 
     .B ( ins1_ins10_ins1_ins2_f_label_126__m_n6 ) , .Y ( tmp_net18027 ) ) ;
-MUX2x1 ctmTdsLR_1_107187 ( .A ( ins1_ins10_v2_137_ ) , 
+MUXI2x1 ctmTdsLR_1_107187 ( .A ( ins1_ins10_v2_137_ ) , 
     .B ( ins1_ins10_ins2_z_137_ ) , .S ( ZBUF_2348_257 ) , 
     .Y ( ins1_ins10_ins2_n59 ) ) ;
 OAI21x1 ctmTdsLR_1_33387 ( .A ( HFSNET_6503 ) , 
@@ -199879,7 +199879,7 @@ OAI21x1 ctmTdsLR_1_33486 ( .A ( net_aps_3976 ) , .B ( HFSNET_2948 ) ,
     .C ( ins1_ins10_ins2_ins1_a966_n8 ) , .Y ( tmp_net18094 ) ) ;
 AND2x1 ctmTdsLR_2_33487 ( .A ( ins1_ins10_ins2_ins1_a966_n3 ) , 
     .B ( HFSNET_2948 ) , .Y ( tmp_net18095 ) ) ;
-MUX2x1 ctmTdsLR_1_117579 ( .A ( gre_INV_473_359 ) , .B ( ropt_net_64527 ) , 
+MUXI2x1 ctmTdsLR_1_117579 ( .A ( gre_INV_473_359 ) , .B ( ropt_net_64527 ) , 
     .S ( ins1_ins11_ins7_aa_66__aa_n8 ) , .Y ( tmp_net59528 ) ) ;
 OAI21x1 ctmTdsLR_2_117580 ( .A ( net_aps_158 ) , .B ( gre_BUF_322_359 ) , 
     .C ( tmp_net30555 ) , .Y ( tmp_net59529 ) ) ;
@@ -199952,7 +199952,7 @@ NAND2x1 ctmTdsLR_5_109241 ( .A ( ZBUF_3997_259 ) , .B ( HFSNET_6697 ) ,
 BUFx1 copt_h_inst_122902 ( .A ( copt_net_62637 ) , .Y ( copt_net_62638 ) ) ;
 XOR2x1 ctmTdsLR_1_33503 ( .A ( ins1_ins11_ins3_ins1_t_49_ ) , 
     .B ( ins1_ins11_ins3_S_48_ ) , .Y ( HFSNET_1017 ) ) ;
-MUX2x1 ctmTdsLR_1_106940 ( .A ( ins1_ins10_ins2_z4_26_ ) , 
+MUXI2x1 ctmTdsLR_1_106940 ( .A ( ins1_ins10_ins2_z4_26_ ) , 
     .B ( ins1_ins10_v3_78_ ) , .S ( HFSNET_5925 ) , 
     .Y ( ins1_ins10_ins2_n223 ) ) ;
 XOR2x1 ctmTdsLR_1_33505 ( .A ( ins1_ins11_ins3_ins1_t_53_ ) , 
@@ -200470,7 +200470,7 @@ NOR2x1 ins1_ins11_ins10_aa_72__aa_m1_U1 ( .A ( ins1_ins11_v8_144_ ) ,
 AOI21x1 ctmTdsLR_1_41412 ( .A ( ins1_ins10_ins2_ins1_a8_n8 ) , 
     .B ( tmp_net11993 ) , .C ( tmp_net11994 ) , 
     .Y ( ins1_ins10_ins2_ins1_w7_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_41413 ( .A ( tmp_net14697 ) , .B ( tmp_net14698 ) , 
+MUXI2x1 ctmTdsLR_1_41413 ( .A ( tmp_net14697 ) , .B ( tmp_net14698 ) , 
     .S ( HFSNET_5033 ) , .Y ( ZBUF_463_65 ) ) ;
 BUFx1 copt_h_inst_122926 ( .A ( ins1_ins11_ins3_S_134_ ) , 
     .Y ( copt_net_62662 ) ) ;
@@ -200501,7 +200501,7 @@ XNOR2x1 ctmTdsLR_2_109245 ( .A ( gre_d_BUF_240_416 ) , .B ( ZBUF_327_98 ) ,
     .Y ( ins1_ins10_ins3_a87_n8 ) ) ;
 NAND2x1 ctmTdsLR_4_36475 ( .A ( net_aps_8352 ) , .B ( tmp_net20119 ) , 
     .Y ( tmp_net20120 ) ) ;
-MUX2x1 ctmTdsLR_1_73103 ( .A ( HFSNET_2887 ) , .B ( tmp_net14585 ) , 
+MUXI2x1 ctmTdsLR_1_73103 ( .A ( HFSNET_2887 ) , .B ( tmp_net14585 ) , 
     .S ( ins1_ins10_ins2_ins1_w713_1_ ) , .Y ( tmp_net13249 ) ) ;
 BUFx1 copt_h_inst_122927 ( .A ( ins1_ins10_v4_22_ ) , .Y ( copt_net_62663 ) ) ;
 BUFx5 ZBUF_2775_inst_44179 ( .A ( tmp_net24123 ) , .Y ( ZBUF_2775_245 ) ) ;
@@ -200643,7 +200643,7 @@ OAI22x1 ctmTdsLR_2_54361 ( .A ( HFSNET_951 ) ,
     .B ( ins1_ins11_ins3_ins1_t_102_ ) , .C ( ins1_ins11_ins3_S_103_ ) , 
     .D ( HFSNET_2956 ) , .Y ( tmp_net29632 ) ) ;
 INVx1 ctmTdsLR_5_36476 ( .A ( ins1_ins11_ins5_z_86_ ) , .Y ( tmp_net20119 ) ) ;
-MUX2x1 ctmTdsLR_1_41415 ( .A ( HFSNET_2086 ) , 
+MUXI2x1 ctmTdsLR_1_41415 ( .A ( HFSNET_2086 ) , 
     .B ( ins1_ins10_ins2_ins1_w319_1_ ) , 
     .S ( ins1_ins10_ins2_ins1_a324_n9 ) , .Y ( tmp_net23384 ) ) ;
 NAND2x1 ctmTdsLR_1_54492 ( .A ( ins1_ins11_ins4_ins1_a696_n8 ) , 
@@ -200667,7 +200667,7 @@ NAND2x1 ctmTdsLR_1_82171 ( .A ( tmp_net29085 ) , .B ( tmp_net28662 ) ,
     .Y ( tmp_net29087 ) ) ;
 NOR2x1 ins1_ins11_ins10_aa_80__aa_m1_U1 ( .A ( ins1_ins11_v8_160_ ) , 
     .B ( ins1_ins11_v8_161_ ) , .Y ( ins1_ins11_ins10_aa_80__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_4_86129 ( .A ( ins1_ins11_ins4_z_59_ ) , .B ( tmp_net49181 ) , 
+MUXI2x1 ctmTdsLR_4_86129 ( .A ( ins1_ins11_ins4_z_59_ ) , .B ( tmp_net49181 ) , 
     .S ( tmp_net49300 ) , .Y ( tmp_net49183 ) ) ;
 OAI21x1 ctmTdsLR_2_67335 ( .A ( ins1_ins10_ins2_ins1_m550_n6 ) , 
     .B ( HFSNET_5446 ) , .C ( ZBUF_1398_58 ) , .Y ( tmp_net38124 ) ) ;
@@ -200726,7 +200726,7 @@ NAND2x1 ins1_ins11_ins10_aa_83__aa_m1_U9 ( .A ( net_aps_10034 ) ,
     .Y ( ins1_ins11_ins10_aa_83__aa_m1_n4 ) ) ;
 NOR2x1 ctmTdsLR_3_33675 ( .A ( tmp_net18200 ) , .B ( tmp_net18201 ) , 
     .Y ( ins1_ins11_ins5_z1_51_ ) ) ;
-MUX2x1 ctmTdsLR_2_115154 ( .A ( net_aps_1341 ) , .B ( ZBUF_273_201 ) , 
+MUXI2x1 ctmTdsLR_2_115154 ( .A ( net_aps_1341 ) , .B ( ZBUF_273_201 ) , 
     .S ( ins1_ins10_ins3_a24_n8 ) , .Y ( copt_net_58526 ) ) ;
 NAND2x1 ctmTdsLR_1_117155 ( .A ( ZBUF_457_603 ) , 
     .B ( ins1_ins10_ins1_S_195_ ) , .Y ( tmp_net50455 ) ) ;
@@ -200818,7 +200818,7 @@ AOI31x1 ctmTdsLR_3_82182 ( .A ( tmp_net47100 ) , .B ( tmp_net47101 ) ,
 OAI22x1 ctmTdsLR_1_49421 ( .A ( gre_INV_166_520 ) , .B ( tmp_net27160 ) , 
     .C ( gre_INV_6_520 ) , .D ( HFSNET_3342 ) , .Y ( tmp_net26484 ) ) ;
 INVx1 ctmTdsLR_1_49243 ( .A ( ins1_ins10_ins2_z_84_ ) , .Y ( tmp_net26371 ) ) ;
-MUX2x1 ctmTdsLR_1_100463 ( .A ( x6_82_ ) , .B ( x2_82_ ) , 
+MUXI2x1 ctmTdsLR_1_100463 ( .A ( x6_82_ ) , .B ( x2_82_ ) , 
     .S ( copt_net_53095 ) , .Y ( n1975 ) ) ;
 INVx1 ctmTdsLR_2_100464 ( .A ( ZINV_347_229 ) , .Y ( copt_net_53095 ) ) ;
 NAND2x1 ctmTdsLR_1_33695 ( .A ( ins1_ins11_ins5_ins1_a896_n9 ) , 
@@ -200875,7 +200875,7 @@ NAND2x1 ctmTdsLR_2_33705 ( .A ( ins1_ins11_ins6_a20_n8 ) ,
     .B ( ins1_ins11_ins6_a20_n4 ) , .Y ( tmp_net18222 ) ) ;
 XNOR2x1 ins1_ins11_ins10_aa_89__aa_m1_U7 ( .A ( ins1_ins11_v6_179_ ) , 
     .B ( ins1_ins11_v8_178_ ) , .Y ( ins1_ins11_ins10_aa_89__aa_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_100465 ( .A ( ZBUF_513_141 ) , .B ( y2_124_ ) , 
+MUXI2x1 ctmTdsLR_1_100465 ( .A ( ZBUF_513_141 ) , .B ( y2_124_ ) , 
     .S ( copt_net_53096 ) , .Y ( ZBUF_17_234 ) ) ;
 NOR2x1 ctmTdsLR_1_82183 ( .A ( ins1_ins11_ins3_ins1_label_108__s1_m1_n8 ) , 
     .B ( net_aps_5327 ) , .Y ( tmp_net47102 ) ) ;
@@ -200887,7 +200887,7 @@ NOR2x2 ctmTdsLR_3_33709 ( .A ( tmp_net18223 ) , .B ( tmp_net18224 ) ,
     .Y ( ins1_ins11_v6_27_ ) ) ;
 NOR2x1 ins1_ins11_ins10_aa_89__aa_m1_U1 ( .A ( ins1_ins11_v8_178_ ) , 
     .B ( ins1_ins11_v8_179_ ) , .Y ( ins1_ins11_ins10_aa_89__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_2_82184 ( .A ( ins1_ins11_ins3_S_109_ ) , .B ( HFSNET_954 ) , 
+MUXI2x1 ctmTdsLR_2_82184 ( .A ( ins1_ins11_ins3_S_109_ ) , .B ( HFSNET_954 ) , 
     .S ( HFSNET_2959 ) , .Y ( tmp_net47103 ) ) ;
 NOR2x2 ctmTdsLR_1_98728 ( .A ( copt_net_52297 ) , .B ( tmp_net34783 ) , 
     .Y ( ins1_ins11_v2_69_ ) ) ;
@@ -200913,7 +200913,7 @@ OAI222x1 ctmTdsLR_1_117160 ( .A ( net_aps_170 ) , .B ( HFSNET_4263 ) ,
     .Y ( ins1_ins11_ins7_aa_60__aa_n2 ) ) ;
 NOR2x1 ins1_ins11_ins10_aa_90__aa_m1_U1 ( .A ( ins1_ins11_v8_180_ ) , 
     .B ( ins1_ins11_v8_181_ ) , .Y ( ins1_ins11_ins10_aa_90__aa_m1_n3 ) ) ;
-MUX2x1 ctmTdsLR_1_109955 ( .A ( ZBUF_115_344 ) , 
+MUXI2x1 ctmTdsLR_1_109955 ( .A ( ZBUF_115_344 ) , 
     .B ( ins1_ins11_ins5_z4_1_ ) , .S ( HFSNET_5995 ) , 
     .Y ( ins1_ins11_ins5_n1473 ) ) ;
 AND2x1 ctmTdsLR_2_45780 ( .A ( ZBUF_367_67 ) , .B ( ZBUF_1199_108 ) , 
@@ -200994,11 +200994,11 @@ NAND2x1 ctmTdsLR_3_33731 ( .A ( tmp_net18239 ) , .B ( tmp_net18240 ) ,
     .Y ( tmp_net18241 ) ) ;
 NAND2x1 ctmTdsLR_2_56899 ( .A ( HFSNET_4790 ) , .B ( ins1_x3b_18_ ) , 
     .Y ( tmp_net31292 ) ) ;
-MUX2x1 ctmTdsLR_4_33732 ( .A ( HFSNET_3950 ) , .B ( gre_BUF_198_521 ) , 
+MUXI2x1 ctmTdsLR_4_33732 ( .A ( HFSNET_3950 ) , .B ( gre_BUF_198_521 ) , 
     .S ( ins1_ins11_ins7_aa_19__aa_n8 ) , .Y ( tmp_net18242 ) ) ;
 NOR2x1 ctmTdsLR_5_33733 ( .A ( tmp_net18242 ) , .B ( tmp_net18241 ) , 
     .Y ( ins1_ins11_v7_38_ ) ) ;
-MUX2x1 ctmTdsLR_1_33734 ( .A ( HFSNET_3944 ) , .B ( ZBUF_132_15 ) , 
+MUXI2x1 ctmTdsLR_1_33734 ( .A ( HFSNET_3944 ) , .B ( ZBUF_132_15 ) , 
     .S ( ins1_ins11_ins7_aa_22__aa_n8 ) , .Y ( tmp_net18244 ) ) ;
 BUFx1 copt_h_inst_122938 ( .A ( x6_149_ ) , .Y ( copt_net_62674 ) ) ;
 BUFx1 copt_gre_h_inst_125918 ( .A ( HFSNET_6300 ) , 
@@ -201036,7 +201036,7 @@ NAND3x1 ctmTdsLR_1_98116 ( .A ( ins1_ins10_ins2_ins1_a884_n4 ) ,
     .Y ( net_aps_3880 ) ) ;
 NOR2x1 ctmTdsLR_1_98117 ( .A ( tmp_net21763 ) , .B ( copt_net_52094 ) , 
     .Y ( tmp_net21764 ) ) ;
-MUX2x1 ctmTdsLR_3_33740 ( .A ( HFSNET_3942 ) , .B ( copt_gre_net_63284 ) , 
+MUXI2x1 ctmTdsLR_3_33740 ( .A ( HFSNET_3942 ) , .B ( copt_gre_net_63284 ) , 
     .S ( ins1_ins11_ins7_aa_24__aa_n8 ) , .Y ( tmp_net18248 ) ) ;
 OAI21x1 ctmTdsLR_2_98118 ( .A ( net_aps_9132 ) , .B ( net_aps_8343 ) , 
     .C ( HFSNET_6022 ) , .Y ( copt_net_52094 ) ) ;
@@ -201071,7 +201071,7 @@ NAND2x1 ins1_ins11_ins12_U6 ( .A ( ins1_ins11_done2 ) , .B ( ZBUF_944_321 ) ,
     .Y ( ins1_ins11_ins12_n6 ) ) ;
 NOR2x1 ctmTdsLR_4_66706 ( .A ( tmp_net37711 ) , .B ( tmp_net37712 ) , 
     .Y ( ins1_ins10_v4_74_ ) ) ;
-MUX2x1 ctmTdsLR_2_114452 ( .A ( copt_net_58181 ) , .B ( copt_net_58182 ) , 
+MUXI2x1 ctmTdsLR_2_114452 ( .A ( copt_net_58181 ) , .B ( copt_net_58182 ) , 
     .S ( ZINV_1404_246 ) , .Y ( tmp_net50708 ) ) ;
 BUFx1 copt_h_inst_122941 ( .A ( copt_net_62676 ) , .Y ( copt_net_62677 ) ) ;
 DFFHQNx1 ins1_ins11_ins12_reg2_reg ( .D ( ins1_ins11_ins12_n4 ) , 
@@ -201177,10 +201177,10 @@ NOR2x2 ctmTdsLR_6_33792 ( .A ( tmp_net38433 ) , .B ( tmp_net38434 ) ,
     .Y ( ins1_ins11_v8_176_ ) ) ;
 NAND2x1 ctmTdsLR_1_33793 ( .A ( HFSNET_4666 ) , .B ( y6_190_ ) , 
     .Y ( tmp_net18288 ) ) ;
-MUX2x1 ctmTdsLR_7_86147 ( .A ( HFSNET_3237 ) , .B ( tmp_net12660 ) , 
+MUXI2x1 ctmTdsLR_7_86147 ( .A ( HFSNET_3237 ) , .B ( tmp_net12660 ) , 
     .S ( ins1_ins11_ins4_ins1_w343_1_ ) , .Y ( tmp_net49195 ) ) ;
 BUFx1 copt_h_inst_122947 ( .A ( copt_net_62682 ) , .Y ( copt_net_62683 ) ) ;
-MUX2x1 ctmTdsLR_4_33796 ( .A ( HFSNET_4436 ) , .B ( y6_191_ ) , 
+MUXI2x1 ctmTdsLR_4_33796 ( .A ( HFSNET_4436 ) , .B ( y6_191_ ) , 
     .S ( ins1_ins11_ins8_aa_95__aa_n8 ) , .Y ( tmp_net18291 ) ) ;
 NOR2x2 ctmTdsLR_5_33797 ( .A ( tmp_net18291 ) , .B ( tmp_net18290 ) , 
     .Y ( ins1_ins11_v8_190_ ) ) ;
@@ -201430,7 +201430,7 @@ NAND2x1 ctmTdsLR_3_33913 ( .A ( tmp_net18367 ) , .B ( tmp_net18368 ) ,
     .Y ( tmp_net18369 ) ) ;
 AND2x1 ctmTdsLR_1_56608 ( .A ( ZBUF_1115_120 ) , 
     .B ( ins1_ins11_ins3_S_75_ ) , .Y ( tmp_net31100 ) ) ;
-MUX2x1 ctmTdsLR_1_86165 ( .A ( tmp_net49209 ) , .B ( tmp_net49210 ) , 
+MUXI2x1 ctmTdsLR_1_86165 ( .A ( tmp_net49209 ) , .B ( tmp_net49210 ) , 
     .S ( ZINV_698_50 ) , .Y ( ins1_ins11_ins7_aa_1__aa_n8 ) ) ;
 XOR2x1 ctmTdsLR_2_86166 ( .A ( x6_2_ ) , .B ( tmp_net18455 ) , 
     .Y ( tmp_net49209 ) ) ;
@@ -201597,7 +201597,7 @@ INVx1 ctmTdsLR_4_114454 ( .A ( copt_net_54062 ) , .Y ( copt_net_58182 ) ) ;
 OAI31x1 ctmTdsLR_1_117171 ( .A ( HFSNET_4150 ) , .B ( HFSNET_4014 ) , 
     .C ( tmp_net39541 ) , .D ( ins1_ins11_ins7_aa_92__aa_n8 ) , 
     .Y ( tmp_net18264 ) ) ;
-MUX2x1 ctmTdsLR_1_117172 ( .A ( x2_183_ ) , .B ( x6_183_ ) , 
+MUXI2x1 ctmTdsLR_1_117172 ( .A ( x2_183_ ) , .B ( x6_183_ ) , 
     .S ( ZBUF_89_624 ) , .Y ( HFSNET_4011 ) ) ;
 INVx1 ctmTdsLR_2_34005 ( .A ( ZBUF_57_55 ) , .Y ( tmp_net18430 ) ) ;
 BUFx1 copt_h_inst_122971 ( .A ( copt_net_62709 ) , .Y ( copt_net_62707 ) ) ;
@@ -201615,11 +201615,11 @@ AND2x1 ctmTdsLR_1_34013 ( .A ( ins1_ins11_ins4_ins1_a404_n9 ) ,
     .B ( ZBUF_185_250 ) , .Y ( tmp_net18436 ) ) ;
 NOR2x2 ctmTdsLR_2_34014 ( .A ( tmp_net18436 ) , .B ( tmp_net13638 ) , 
     .Y ( ZINV_29_166 ) ) ;
-MUX2x1 ctmTdsLR_1_34015 ( .A ( tmp_net12438 ) , .B ( tmp_net12439 ) , 
+MUXI2x1 ctmTdsLR_1_34015 ( .A ( tmp_net12438 ) , .B ( tmp_net12439 ) , 
     .S ( ZINV_1361_280 ) , .Y ( ZBUF_294_66 ) ) ;
 INVx1 ctmTdsLR_1_34016 ( .A ( x2_6_ ) , .Y ( tmp_net18437 ) ) ;
 INVx1 ctmTdsLR_2_34017 ( .A ( x6_6_ ) , .Y ( tmp_net18438 ) ) ;
-MUX2x1 ctmTdsLR_3_34018 ( .A ( tmp_net18437 ) , .B ( tmp_net18438 ) , 
+MUXI2x1 ctmTdsLR_3_34018 ( .A ( tmp_net18437 ) , .B ( tmp_net18438 ) , 
     .S ( HFSNET_5033 ) , .Y ( ZBUF_424_67 ) ) ;
 BUFx3 ZBUF_59_inst_45443 ( .A ( ZINV_807_257 ) , .Y ( ZBUF_59_323 ) ) ;
 AOI21x1 ctmTdsLR_3_117586 ( .A ( ins1_ins11_ins4_ins2_aa_45__aa_n8 ) , 
@@ -201630,7 +201630,7 @@ NAND2x1 ctmTdsLR_3_98129 ( .A ( ins1_ins11_ins5_ins1_a846_n8 ) ,
     .B ( ins1_ins11_ins5_ins1_a846_n4 ) , .Y ( copt_net_52097 ) ) ;
 NOR2x2 ctmTdsLR_2_34023 ( .A ( tmp_net11708 ) , .B ( tmp_net18441 ) , 
     .Y ( HFSNET_1713 ) ) ;
-MUX2x1 ctmTdsLR_1_34024 ( .A ( x2_52_ ) , .B ( gre_d_BUF_617_410 ) , 
+MUXI2x1 ctmTdsLR_1_34024 ( .A ( x2_52_ ) , .B ( gre_d_BUF_617_410 ) , 
     .S ( ZBUF_1067_64 ) , .Y ( tmp_net18442 ) ) ;
 BUFx1 copt_h_inst_122973 ( .A ( copt_net_62708 ) , .Y ( copt_net_62709 ) ) ;
 NOR3x1 ctmTdsLR_1_98130 ( .A ( copt_net_52098 ) , .B ( copt_net_52099 ) , 
@@ -201660,10 +201660,10 @@ NOR2x1 ctmTdsLR_3_101377 ( .A ( ins1_ins11_v8_8_ ) , .B ( ins1_ins11_v8_9_ ) ,
 INVx1 ctmTdsLR_1_34042 ( .A ( tmp_net14665 ) , .Y ( tmp_net18455 ) ) ;
 AOI22x1 ctmTdsLR_2_104415 ( .A ( ZBUF_370_56 ) , .B ( ins1_x3b_111_ ) , 
     .C ( ins1_x3c_111_ ) , .D ( HFSNET_4831 ) , .Y ( copt_net_54570 ) ) ;
-MUX2x1 ctmTdsLR_3_34044 ( .A ( tmp_net18455 ) , .B ( x6_2_ ) , 
+MUXI2x1 ctmTdsLR_3_34044 ( .A ( tmp_net18455 ) , .B ( x6_2_ ) , 
     .S ( ZINV_698_50 ) , .Y ( tmp_net18457 ) ) ;
 INVx2 ctmTdsLR_4_34045 ( .A ( tmp_net18457 ) , .Y ( ZBUF_431_66 ) ) ;
-MUX2x1 ctmTdsLR_1_34046 ( .A ( x2_78_ ) , .B ( ZBUF_431_166 ) , 
+MUXI2x1 ctmTdsLR_1_34046 ( .A ( x2_78_ ) , .B ( ZBUF_431_166 ) , 
     .S ( ZBUF_1759_280 ) , .Y ( tmp_net18458 ) ) ;
 AOI21x1 ctmTdsLR_1_45783 ( .A ( HFSNET_1238 ) , .B ( HFSNET_2250 ) , 
     .C ( HFSNET_3611 ) , .Y ( ins1_ins11_ins4_ins1_a28_n8 ) ) ;
@@ -201826,18 +201826,18 @@ NAND2x1 ctmTdsLR_2_117181 ( .A ( y6_75_ ) , .B ( ZBUF_306_23 ) ,
 BUFx1 copt_h_inst_122982 ( .A ( ins1_ins11_v1_145_ ) , .Y ( copt_net_62718 ) ) ;
 AND2x1 ctmTdsLR_1_117182 ( .A ( HFSNET_6295 ) , .B ( ins1_ins10_ins1_S_96_ ) , 
     .Y ( tmp_net31712 ) ) ;
-MUX2x1 ctmTdsLR_2_101379 ( .A ( ins1_ins10_ins1_S_193_ ) , 
+MUXI2x1 ctmTdsLR_2_101379 ( .A ( ins1_ins10_ins1_S_193_ ) , 
     .B ( copt_net_53539 ) , .S ( HFSNET_2581 ) , .Y ( tmp_net34793 ) ) ;
-MUX2x1 ctmTdsLR_2_34129 ( .A ( tmp_net18516 ) , .B ( tmp_net18517 ) , 
+MUXI2x1 ctmTdsLR_2_34129 ( .A ( tmp_net18516 ) , .B ( tmp_net18517 ) , 
     .S ( ZINV_1029_287 ) , .Y ( tmp_net18518 ) ) ;
 INVx1 ctmTdsLR_3_34130 ( .A ( y2_145_ ) , .Y ( tmp_net18516 ) ) ;
 INVx1 ctmTdsLR_4_34131 ( .A ( y6_145_ ) , .Y ( tmp_net18517 ) ) ;
 INVx2 ctmTdsLR_1_34132 ( .A ( tmp_net18521 ) , .Y ( HFSNET_3900 ) ) ;
-MUX2x1 ctmTdsLR_2_34133 ( .A ( tmp_net18519 ) , .B ( tmp_net18520 ) , 
+MUXI2x1 ctmTdsLR_2_34133 ( .A ( tmp_net18519 ) , .B ( tmp_net18520 ) , 
     .S ( HFSNET_5032 ) , .Y ( tmp_net18521 ) ) ;
 INVx1 ctmTdsLR_3_34134 ( .A ( x2_9_ ) , .Y ( tmp_net18519 ) ) ;
 INVx1 ctmTdsLR_4_34135 ( .A ( x6_9_ ) , .Y ( tmp_net18520 ) ) ;
-MUX2x1 ctmTdsLR_1_34136 ( .A ( tmp_net18522 ) , .B ( tmp_net18523 ) , 
+MUXI2x1 ctmTdsLR_1_34136 ( .A ( tmp_net18522 ) , .B ( tmp_net18523 ) , 
     .S ( ZINV_1361_280 ) , .Y ( HFSNET_3828 ) ) ;
 INVx1 ctmTdsLR_2_34137 ( .A ( x2_97_ ) , .Y ( tmp_net18522 ) ) ;
 INVx1 ctmTdsLR_3_34138 ( .A ( x6_97_ ) , .Y ( tmp_net18523 ) ) ;
@@ -201845,7 +201845,7 @@ INVx2 ctmTdsLR_1_115161 ( .A ( copt_net_58531 ) ,
     .Y ( ins1_ins11_ins3_ins1_t_181_ ) ) ;
 INVx1 ctmTdsLR_2_34140 ( .A ( x2_85_ ) , .Y ( tmp_net18524 ) ) ;
 INVx1 ctmTdsLR_3_34141 ( .A ( ropt_net_64371 ) , .Y ( tmp_net18525 ) ) ;
-MUX2x1 ctmTdsLR_1_34142 ( .A ( tmp_net18526 ) , .B ( tmp_net18527 ) , 
+MUXI2x1 ctmTdsLR_1_34142 ( .A ( tmp_net18526 ) , .B ( tmp_net18527 ) , 
     .S ( ZBUF_583_229 ) , .Y ( HFSNET_3838 ) ) ;
 OAI21x1 ctmTdsLR_2_106950 ( .A ( net_aps_5590 ) , .B ( net_aps_5589 ) , 
     .C ( HFSNET_3166 ) , .Y ( copt_net_55258 ) ) ;
@@ -202013,7 +202013,7 @@ AND2x1 ctmTdsLR_1_117184 ( .A ( ZBUF_94_50 ) , .B ( tmp_net36811 ) ,
     .Y ( tmp_net36813 ) ) ;
 NOR2x2 ctmTdsLR_3_34231 ( .A ( tmp_net18589 ) , .B ( tmp_net18590 ) , 
     .Y ( ins1_ins11_ins4_ins1_w203_1_ ) ) ;
-MUX2x1 ctmTdsLR_1_86436 ( .A ( HFSNET_3249 ) , .B ( tmp_net12662 ) , 
+MUXI2x1 ctmTdsLR_1_86436 ( .A ( HFSNET_3249 ) , .B ( tmp_net12662 ) , 
     .S ( ins1_ins11_ins4_ins1_w383_1_ ) , .Y ( tmp_net11367 ) ) ;
 NAND2x1 ctmTdsLR_1_86309 ( .A ( ZBUF_530_278 ) , 
     .B ( ins1_ins11_ins5_ins1_m960_n5 ) , .Y ( tmp_net49320 ) ) ;
@@ -202232,7 +202232,7 @@ BUFx1 copt_gre_h_inst_125932 ( .A ( copt_net_63106 ) ,
     .Y ( copt_gre_net_63796 ) ) ;
 NAND2x1 ctmTdsLR_2_34351 ( .A ( ins1_ins11_ins5_ins1_a874_n3 ) , 
     .B ( tmp_net18677 ) , .Y ( tmp_net18678 ) ) ;
-MUX2x1 ctmTdsLR_1_104421 ( .A ( y6_49_ ) , .B ( y2_49_ ) , 
+MUXI2x1 ctmTdsLR_1_104421 ( .A ( y6_49_ ) , .B ( y2_49_ ) , 
     .S ( ZBUF_53_606 ) , .Y ( n1840 ) ) ;
 NOR2x1 ctmTdsLR_4_34353 ( .A ( tmp_net18678 ) , .B ( tmp_net18679 ) , 
     .Y ( ins1_ins11_ins5_ins1_w873_1_ ) ) ;
@@ -202260,7 +202260,7 @@ NAND2x1 ctmTdsLR_1_34364 ( .A ( ZBUF_114_119 ) , .B ( ins1_ins11_v4_170_ ) ,
     .Y ( tmp_net18686 ) ) ;
 OAI21x1 ctmTdsLR_2_34365 ( .A ( net_aps_6433 ) , .B ( ins1_ins11_v4_163_ ) , 
     .C ( tmp_net18686 ) , .Y ( tmp_net18687 ) ) ;
-MUX2x1 ctmTdsLR_3_34366 ( .A ( net_aps_6441 ) , .B ( ins1_ins11_v4_171_ ) , 
+MUXI2x1 ctmTdsLR_3_34366 ( .A ( net_aps_6441 ) , .B ( ins1_ins11_v4_171_ ) , 
     .S ( ins1_ins11_ins6_a8_n8 ) , .Y ( tmp_net18688 ) ) ;
 NOR2x2 ctmTdsLR_4_34367 ( .A ( tmp_net18688 ) , .B ( tmp_net18687 ) , 
     .Y ( ins1_ins11_ins6_w8_0_ ) ) ;
@@ -202405,7 +202405,7 @@ OAI21x1 ctmTdsLR_2_86352 ( .A ( tmp_net49352 ) ,
     .Y ( tmp_net49353 ) ) ;
 INVx1 ctmTdsLR_1_36512 ( .A ( ins1_ins11_ins4_ins1_w139_1_ ) , 
     .Y ( tmp_net20149 ) ) ;
-MUX2x1 ctmTdsLR_2_36513 ( .A ( tmp_net13406 ) , .B ( tmp_net20149 ) , 
+MUXI2x1 ctmTdsLR_2_36513 ( .A ( tmp_net13406 ) , .B ( tmp_net20149 ) , 
     .S ( net_aps_6956 ) , .Y ( tmp_net20150 ) ) ;
 NOR2x1 ctmTdsLR_4_65685 ( .A ( tmp_net37025 ) , .B ( tmp_net37026 ) , 
     .Y ( tmp_net37028 ) ) ;
@@ -202449,7 +202449,7 @@ INVx1 ctmTdsLR_2_36533 ( .A ( HFSNET_3721 ) , .Y ( tmp_net20164 ) ) ;
 AOI21x1 ctmTdsLR_3_36534 ( .A ( ZINV_126_254 ) , .B ( tmp_net20163 ) , 
     .C ( tmp_net20164 ) , .Y ( tmp_net17499 ) ) ;
 INVx2 ctmTdsLR_1_36535 ( .A ( ZBUF_300_25 ) , .Y ( ZINV_515_5 ) ) ;
-MUX2x1 ctmTdsLR_1_36536 ( .A ( x2_121_ ) , .B ( x6_121_ ) , 
+MUXI2x1 ctmTdsLR_1_36536 ( .A ( x2_121_ ) , .B ( x6_121_ ) , 
     .S ( gre_BUF_241_369 ) , .Y ( tmp_net20165 ) ) ;
 INVx2 ctmTdsLR_2_36537 ( .A ( tmp_net20165 ) , .Y ( ZBUF_283_61 ) ) ;
 OAI21x1 ctmTdsLR_3_56781 ( .A ( ins1_ins11_ins1_aa_56__aa_m1_n8 ) , 
@@ -202462,7 +202462,7 @@ NOR2x2 ctmTdsLR_1_101381 ( .A ( tmp_net23216 ) , .B ( tmp_net23215 ) ,
     .Y ( ins1_ins11_v8_74_ ) ) ;
 INVx1 ctmTdsLR_2_36542 ( .A ( y2_29_ ) , .Y ( tmp_net20168 ) ) ;
 INVx1 ctmTdsLR_2_117596 ( .A ( net_aps_9365 ) , .Y ( tmp_net59537 ) ) ;
-MUX2x1 ctmTdsLR_1_36544 ( .A ( tmp_net20170 ) , .B ( tmp_net20171 ) , 
+MUXI2x1 ctmTdsLR_1_36544 ( .A ( tmp_net20170 ) , .B ( tmp_net20171 ) , 
     .S ( ZBUF_390_68 ) , .Y ( HFSNET_4415 ) ) ;
 INVx1 ctmTdsLR_2_36545 ( .A ( y2_31_ ) , .Y ( tmp_net20170 ) ) ;
 INVx1 ctmTdsLR_3_36546 ( .A ( ropt_net_64116 ) , .Y ( tmp_net20171 ) ) ;
@@ -202583,11 +202583,11 @@ OAI21x1 ctmTdsLR_3_48071 ( .A ( ins1_ins11_ins4_ins1_w713_0_ ) ,
     .B ( tmp_net25624 ) , .C ( tmp_net11452 ) , .Y ( tmp_net25625 ) ) ;
 OAI21x1 ctmTdsLR_2_36607 ( .A ( ins1_ins11_ins4_ins1_m630_n6 ) , 
     .B ( ZBUF_518_289 ) , .C ( HFSNET_5207 ) , .Y ( tmp_net20209 ) ) ;
-MUX2x1 ctmTdsLR_4_102046 ( .A ( net_aps_1299 ) , .B ( ZBUF_540_280 ) , 
+MUXI2x1 ctmTdsLR_4_102046 ( .A ( net_aps_1299 ) , .B ( ZBUF_540_280 ) , 
     .S ( ins1_ins10_ins3_a35_n8 ) , .Y ( copt_net_53915 ) ) ;
 XOR2x1 ctmTdsLR_1_109974 ( .A ( n2163 ) , .B ( x6_182_ ) , 
     .Y ( ins1_ins11_ins1_aa_91__aa_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_5_86609 ( .A ( tmp_net49535 ) , .B ( tmp_net49536 ) , 
+MUXI2x1 ctmTdsLR_5_86609 ( .A ( tmp_net49535 ) , .B ( tmp_net49536 ) , 
     .S ( ZINV_1473_229 ) , .Y ( tmp_net49537 ) ) ;
 OAI21x1 ctmTdsLR_3_36611 ( .A ( ins1_ins11_ins4_ins1_m710_n6 ) , 
     .B ( ZINV_801_612 ) , .C ( HFSNET_5498 ) , .Y ( tmp_net20211 ) ) ;
@@ -202672,7 +202672,7 @@ BUFx1 ctmTdsLR_1_36652 ( .A ( ZINV_107_289 ) , .Y ( ZBUF_1399_28 ) ) ;
 INVx2 ctmTdsLR_4_59922 ( .A ( tmp_net33256 ) , .Y ( HFSNET_4622 ) ) ;
 OAI21x1 ctmTdsLR_1_36654 ( .A ( ins1_ins10_ins2_ins1_m14_n8 ) , 
     .B ( ZBUF_1360_20 ) , .C ( HFSNET_5455 ) , .Y ( tmp_net20237 ) ) ;
-MUX2x1 ctmTdsLR_1_101385 ( .A ( copt_net_53541 ) , .B ( x6_112_ ) , 
+MUXI2x1 ctmTdsLR_1_101385 ( .A ( copt_net_53541 ) , .B ( x6_112_ ) , 
     .S ( HFSNET_5031 ) , .Y ( HFSNET_4099 ) ) ;
 OAI31x1 ctmTdsLR_1_36656 ( .A ( HFSNET_5235 ) , .B ( net_aps_2824 ) , 
     .C ( ins1_ins10_ins2_z3_33_ ) , .D ( HFSNET_5348 ) , .Y ( tmp_net20238 ) ) ;
@@ -202759,7 +202759,7 @@ NAND2x1 ctmTdsLR_2_39486 ( .A ( ins1_ins11_ins5_ins2_aa_65__aa_n2 ) ,
 NAND4x1 ctmTdsLR_3_39487 ( .A ( tmp_net22032 ) , .B ( tmp_net22033 ) , 
     .C ( ins1_ins11_ins5_ins2_aa_65__aa_n1 ) , .D ( ZBUF_890_278 ) , 
     .Y ( ins1_ins11_ins5_n1022 ) ) ;
-MUX2x1 ctmTdsLR_1_38074 ( .A ( tmp_net21111 ) , .B ( tmp_net21112 ) , 
+MUXI2x1 ctmTdsLR_1_38074 ( .A ( tmp_net21111 ) , .B ( tmp_net21112 ) , 
     .S ( ZBUF_293_218 ) , .Y ( HFSNET_4664 ) ) ;
 INVx1 ctmTdsLR_2_38075 ( .A ( y2_170_ ) , .Y ( tmp_net21111 ) ) ;
 INVx1 ctmTdsLR_3_38076 ( .A ( ZBUF_153_108 ) , .Y ( tmp_net21112 ) ) ;
@@ -202866,7 +202866,7 @@ NOR3x1 ctmTdsLR_1_117191 ( .A ( HFSNET_3884 ) , .B ( tmp_net59352 ) ,
     .C ( HFSNET_4154 ) , .Y ( tmp_net39624 ) ) ;
 OAI21x1 ctmTdsLR_1_38129 ( .A ( HFSNET_2387 ) , .B ( tmp_net25152 ) , 
     .C ( ins1_ins11_ins5_ins1_a28_n8 ) , .Y ( tmp_net21149 ) ) ;
-MUX2x1 ctmTdsLR_2_102053 ( .A ( net_aps_1269 ) , .B ( gre_d_BUF_522_437 ) , 
+MUXI2x1 ctmTdsLR_2_102053 ( .A ( net_aps_1269 ) , .B ( gre_d_BUF_522_437 ) , 
     .S ( ins1_ins10_ins3_a69_n8 ) , .Y ( copt_net_53918 ) ) ;
 NOR2x1 ctmTdsLR_3_38131 ( .A ( tmp_net21149 ) , .B ( tmp_net21150 ) , 
     .Y ( ins1_ins11_ins5_ins1_w27_1_ ) ) ;
@@ -202928,7 +202928,7 @@ OR2x1 ctmTdsLR_1_38160 ( .A ( HFSNET_2447 ) , .B ( HFSNET_3494 ) ,
     .Y ( tmp_net21169 ) ) ;
 NAND2x1 ctmTdsLR_2_38161 ( .A ( ins1_ins11_ins5_ins1_a614_n9 ) , 
     .B ( tmp_net21169 ) , .Y ( tmp_net21170 ) ) ;
-MUX2x1 ctmTdsLR_1_86498 ( .A ( HFSNET_3511 ) , .B ( tmp_net15541 ) , 
+MUXI2x1 ctmTdsLR_1_86498 ( .A ( HFSNET_3511 ) , .B ( tmp_net15541 ) , 
     .S ( ins1_ins11_ins5_ins1_w67_1_ ) , .Y ( tmp_net11949 ) ) ;
 NOR2x2 ctmTdsLR_4_38163 ( .A ( tmp_net21170 ) , .B ( tmp_net21171 ) , 
     .Y ( ins1_ins11_ins5_ins1_w613_1_ ) ) ;
@@ -203033,7 +203033,7 @@ INVx1 ctmTdsLR_1_39535 ( .A ( ins1_ins10_ins1_ins2_t_4_ ) ,
 OAI22x1 ctmTdsLR_2_39536 ( .A ( tmp_net32615 ) , .B ( tmp_net33407 ) , 
     .C ( HFSNET_2719 ) , .D ( ins1_ins10_ins1_V_5_ ) , .Y ( tmp_net22067 ) ) ;
 INVx2 ctmTdsLR_1_45811 ( .A ( tmp_net24438 ) , .Y ( HFSNET_1994 ) ) ;
-MUX2x1 ctmTdsLR_3_71663 ( .A ( tmp_net40820 ) , .B ( tmp_net40821 ) , 
+MUXI2x1 ctmTdsLR_3_71663 ( .A ( tmp_net40820 ) , .B ( tmp_net40821 ) , 
     .S ( ZBUF_120_68 ) , .Y ( tmp_net40822 ) ) ;
 NAND2x2 ctmTdsLR_2_45812 ( .A ( tmp_net24436 ) , .B ( tmp_net24437 ) , 
     .Y ( tmp_net24438 ) ) ;
@@ -203062,7 +203062,7 @@ NOR2x1 ctmTdsLR_1_39543 ( .A ( net_aps_1814 ) ,
     .B ( ins1_ins10_ins1_ins2_label_12__s1_m1_n8 ) , .Y ( tmp_net22074 ) ) ;
 NOR3x1 ctmTdsLR_1_75517 ( .A ( HFSNET_6045 ) , .B ( HFSNET_3983 ) , 
     .C ( ins1_ins10_ins4_aa_65__aa_n8 ) , .Y ( tmp_net43433 ) ) ;
-MUX2x1 ctmTdsLR_2_113855 ( .A ( copt_net_57897 ) , .B ( ZBUF_389_213 ) , 
+MUXI2x1 ctmTdsLR_2_113855 ( .A ( copt_net_57897 ) , .B ( ZBUF_389_213 ) , 
     .S ( HFSNET_4280 ) , .Y ( copt_net_57898 ) ) ;
 BUFx3 ZBUF_287_inst_44234 ( .A ( HFSNET_5911 ) , .Y ( ZBUF_287_247 ) ) ;
 NOR3x1 ctmTdsLR_1_39546 ( .A ( tmp_net22076 ) , 
@@ -203090,7 +203090,7 @@ NAND2x1 ctmTdsLR_5_39556 ( .A ( HFSNET_6756 ) ,
     .B ( ins1_ins10_ins1_U3_23_ ) , .Y ( tmp_net22082 ) ) ;
 NAND2x1 ctmTdsLR_1_39557 ( .A ( ins1_ins10_ins1_ins2_label_24__s1_m1_n8 ) , 
     .B ( ins1_ins10_ins1_ins2_label_24__s1_m1_n4 ) , .Y ( tmp_net22084 ) ) ;
-MUX2x1 ctmTdsLR_3_108290 ( .A ( HFSNET_3482 ) , .B ( copt_net_55521 ) , 
+MUXI2x1 ctmTdsLR_3_108290 ( .A ( HFSNET_3482 ) , .B ( copt_net_55521 ) , 
     .S ( ins1_ins11_ins5_ins1_w533_1_ ) , .Y ( copt_net_55522 ) ) ;
 BUFx1 copt_h_inst_123061 ( .A ( copt_net_62169 ) , .Y ( copt_net_62797 ) ) ;
 OAI22x1 ctmTdsLR_1_39560 ( .A ( HFSNET_908 ) , 
@@ -203253,7 +203253,7 @@ OAI31x1 ctmTdsLR_1_109272 ( .A ( ZBUF_283_61 ) , .B ( copt_net_56008 ) ,
     .Y ( tmp_net27514 ) ) ;
 OAI21x1 ctmTdsLR_1_118162 ( .A ( tmp_net59811 ) , .B ( net_aps_299 ) , 
     .C ( tmp_net35559 ) , .Y ( tmp_net35561 ) ) ;
-MUX2x1 ctmTdsLR_1_100497 ( .A ( ins1_ins11_v4_191_ ) , 
+MUXI2x1 ctmTdsLR_1_100497 ( .A ( ins1_ins11_v4_191_ ) , 
     .B ( ins1_ins11_ins5_z3_191_ ) , .S ( ZBUF_814_40 ) , 
     .Y ( ins1_ins11_ins5_n1284 ) ) ;
 INVx1 ctmTdsLR_1_39644 ( .A ( ins1_ins10_ins1_ins2_t_80_ ) , 
@@ -203758,7 +203758,7 @@ BUFx1 copt_h_inst_123085 ( .A ( ins1_ins11_ins3_S_114_ ) ,
 AND2x1 ctmTdsLR_1_39909 ( .A ( ins1_ins11_ins5_ins1_a134_n2 ) , 
     .B ( HFSNET_3694 ) , .Y ( tmp_net22354 ) ) ;
 INVx1 ctmTdsLR_2_39910 ( .A ( HFSNET_3695 ) , .Y ( tmp_net22353 ) ) ;
-MUX2x1 ctmTdsLR_3_39911 ( .A ( ZINV_443_267 ) , .B ( tmp_net22353 ) , 
+MUXI2x1 ctmTdsLR_3_39911 ( .A ( ZINV_443_267 ) , .B ( tmp_net22353 ) , 
     .S ( net_aps_8661 ) , .Y ( tmp_net22355 ) ) ;
 NOR2x2 ctmTdsLR_4_39912 ( .A ( tmp_net22355 ) , .B ( tmp_net22354 ) , 
     .Y ( ins1_ins11_ins5_z1_24_ ) ) ;
@@ -203767,7 +203767,7 @@ OAI21x1 ctmTdsLR_2_39914 ( .A ( tmp_net20419 ) , .B ( tmp_net16163 ) ,
     .C ( tmp_net22356 ) , .Y ( tmp_net22357 ) ) ;
 INVx1 ctmTdsLR_3_39915 ( .A ( ins1_ins11_ins5_z_26_ ) , .Y ( tmp_net22356 ) ) ;
 BUFx1 copt_h_inst_123087 ( .A ( ins1_ins11_v5_100_ ) , .Y ( copt_net_62823 ) ) ;
-MUX2x1 ctmTdsLR_1_39917 ( .A ( tmp_net22359 ) , .B ( tmp_net22360 ) , 
+MUXI2x1 ctmTdsLR_1_39917 ( .A ( tmp_net22359 ) , .B ( tmp_net22360 ) , 
     .S ( HFSNET_5006 ) , .Y ( ins1_ins11_ins2_aa_55__aa_m1_n8 ) ) ;
 XNOR2x1 ctmTdsLR_2_39918 ( .A ( ZBUF_522_257 ) , .B ( tmp_net20172 ) , 
     .Y ( tmp_net22359 ) ) ;
@@ -203859,7 +203859,7 @@ OAI21x1 ctmTdsLR_2_39960 ( .A ( HFSNET_6555 ) , .B ( tmp_net22388 ) ,
     .C ( HFSNET_6494 ) , .Y ( tmp_net22389 ) ) ;
 OAI21x1 ctmTdsLR_3_39961 ( .A ( ins1_ins10_ins1_ins2_f_label_86__m_n6 ) , 
     .B ( HFSNET_6553 ) , .C ( HFSNET_6497 ) , .Y ( tmp_net22390 ) ) ;
-MUX2x1 ctmTdsLR_2_114466 ( .A ( net_aps_1289 ) , .B ( ZBUF_377_283 ) , 
+MUXI2x1 ctmTdsLR_2_114466 ( .A ( net_aps_1289 ) , .B ( ZBUF_377_283 ) , 
     .S ( copt_net_58190 ) , .Y ( copt_net_58191 ) ) ;
 NOR2x1 ctmTdsLR_3_114467 ( .A ( ZBUF_469_332 ) , .B ( ZBUF_326_243 ) , 
     .Y ( copt_net_58190 ) ) ;
@@ -204195,7 +204195,7 @@ NAND2x1 ctmTdsLR_1_100503 ( .A ( tmp_net14417 ) , .B ( tmp_net14418 ) ,
     .Y ( HFSNET_3156 ) ) ;
 AOI21x1 ctmTdsLR_3_73298 ( .A ( net_aps_10163 ) , .B ( tmp_net41931 ) , 
     .C ( tmp_net41932 ) , .Y ( tmp_net37615 ) ) ;
-MUX2x1 ctmTdsLR_2_117219 ( .A ( net_aps_6776 ) , .B ( gre_INV_989_512 ) , 
+MUXI2x1 ctmTdsLR_2_117219 ( .A ( net_aps_6776 ) , .B ( gre_INV_989_512 ) , 
     .S ( ins1_ins11_ins4_ins3_a0_n8 ) , .Y ( tmp_net59367 ) ) ;
 INVx1 ctmTdsLR_1_40138 ( .A ( ins1_ins11_ins5_ins1_w571_1_ ) , 
     .Y ( tmp_net22511 ) ) ;
@@ -204294,7 +204294,7 @@ AND2x1 ctmTdsLR_2_40185 ( .A ( ins1_ins11_ins5_ins1_a976_n8 ) ,
     .B ( tmp_net22542 ) , .Y ( tmp_net11988 ) ) ;
 BUFx1 copt_gre_h_inst_125964 ( .A ( copt_net_62315 ) , 
     .Y ( copt_gre_net_63828 ) ) ;
-MUX2x1 ctmTdsLR_2_117602 ( .A ( tmp_net59334 ) , 
+MUXI2x1 ctmTdsLR_2_117602 ( .A ( tmp_net59334 ) , 
     .B ( ins1_ins11_ins4_ins2_aa_8__aa_n3 ) , .S ( net_aps_6672 ) , 
     .Y ( tmp_net59541 ) ) ;
 OAI21x1 ctmTdsLR_1_117603 ( .A ( copt_net_54135 ) , .B ( ZBUF_202_219 ) , 
@@ -204311,7 +204311,7 @@ BUFx1 copt_h_inst_123124 ( .A ( ins1_x3b_137_ ) , .Y ( copt_net_62860 ) ) ;
 INVx1 ctmTdsLR_2_40195 ( .A ( x2_55_ ) , .Y ( tmp_net22547 ) ) ;
 BUFx1 copt_h_inst_123125 ( .A ( copt_net_62860 ) , .Y ( copt_net_62861 ) ) ;
 BUFx5 ZBUF_2067_inst_44252 ( .A ( HFSNET_6283 ) , .Y ( ZBUF_2067_248 ) ) ;
-MUX2x1 ctmTdsLR_1_106960 ( .A ( y2_189_ ) , .B ( y6_189_ ) , 
+MUXI2x1 ctmTdsLR_1_106960 ( .A ( y2_189_ ) , .B ( y6_189_ ) , 
     .S ( ZBUF_293_218 ) , .Y ( n2141 ) ) ;
 BUFx3 ZBUF_266_inst_44254 ( .A ( HFSNET_6297 ) , .Y ( ZBUF_266_248 ) ) ;
 NAND2x2 ctmTdsLR_1_40200 ( .A ( tmp_net22550 ) , .B ( tmp_net22551 ) , 
@@ -204449,7 +204449,7 @@ NAND2x1 ctmTdsLR_1_40270 ( .A ( tmp_net13678 ) , .B ( tmp_net13679 ) ,
 INVx1 ctmTdsLR_2_86811 ( .A ( tmp_net21889 ) , .Y ( tmp_net49678 ) ) ;
 OAI21x1 ctmTdsLR_3_86812 ( .A ( ins1_ins11_v8_50_ ) , .B ( tmp_net49677 ) , 
     .C ( tmp_net49678 ) , .Y ( tmp_net49681 ) ) ;
-MUX2x1 ctmTdsLR_4_93540 ( .A ( tmp_net51056 ) , .B ( tmp_net51057 ) , 
+MUXI2x1 ctmTdsLR_4_93540 ( .A ( tmp_net51056 ) , .B ( tmp_net51057 ) , 
     .S ( HFSNET_3049 ) , .Y ( tmp_net51059 ) ) ;
 BUFx1 copt_h_inst_123132 ( .A ( ins1_ins11_ins3_S_8_ ) , 
     .Y ( copt_net_62868 ) ) ;
@@ -204472,7 +204472,7 @@ NOR2x1 ctmTdsLR_4_40283 ( .A ( tmp_net22595 ) , .B ( tmp_net22596 ) ,
     .Y ( tmp_net11802 ) ) ;
 OAI21x1 ctmTdsLR_1_40284 ( .A ( HFSNET_3385 ) , .B ( ZINV_30_302 ) , 
     .C ( ins1_ins11_ins5_ins1_a142_n2 ) , .Y ( tmp_net12920 ) ) ;
-MUX2x1 ctmTdsLR_1_98166 ( .A ( gre_BUF_1756_373 ) , .B ( x2_157_ ) , 
+MUXI2x1 ctmTdsLR_1_98166 ( .A ( gre_BUF_1756_373 ) , .B ( x2_157_ ) , 
     .S ( copt_net_52116 ) , .Y ( n2098 ) ) ;
 OAI21x1 ctmTdsLR_2_40286 ( .A ( ins1_ins11_ins4_ins1_m490_n6 ) , 
     .B ( ZBUF_836_1 ) , .C ( HFSNET_5516 ) , .Y ( tmp_net22598 ) ) ;
@@ -204603,7 +204603,7 @@ OAI21x1 ctmTdsLR_1_41489 ( .A ( HFSNET_5067 ) ,
 OAI31x1 ctmTdsLR_2_41490 ( .A ( ZBUF_1508_56 ) , .B ( net_aps_8407 ) , 
     .C ( ins1_ins11_ins5_z3_189_ ) , .D ( HFSNET_5074 ) , 
     .Y ( tmp_net23435 ) ) ;
-MUX2x1 ctmTdsLR_2_100504 ( .A ( ins1_ins11_ins3_V_61_ ) , 
+MUXI2x1 ctmTdsLR_2_100504 ( .A ( ins1_ins11_ins3_V_61_ ) , 
     .B ( copt_net_53115 ) , .S ( HFSNET_3156 ) , .Y ( copt_net_52346 ) ) ;
 OR2x1 ctmTdsLR_1_41492 ( .A ( ins1_ins10_ins2_ins1_m170_n6 ) , 
     .B ( HFSNET_5399 ) , .Y ( tmp_net23436 ) ) ;
@@ -204701,7 +204701,7 @@ AND2x1 ctmTdsLR_4_41537 ( .A ( tmp_net23465 ) , .B ( tmp_net23466 ) ,
     .Y ( ins1_ins11_ins5_ins1_w427_1_ ) ) ;
 NOR2x1 ctmTdsLR_13_86989 ( .A ( HFSNET_6138 ) , .B ( tmp_net49802 ) , 
     .Y ( tmp_net49804 ) ) ;
-MUX2x1 ctmTdsLR_14_86990 ( .A ( tmp_net49803 ) , .B ( tmp_net49804 ) , 
+MUXI2x1 ctmTdsLR_14_86990 ( .A ( tmp_net49803 ) , .B ( tmp_net49804 ) , 
     .S ( ins1_ins11_v8_10_ ) , .Y ( tmp_net49807 ) ) ;
 OAI311x1 ctmTdsLR_15_86991 ( .A ( tmp_net49805 ) , .B ( HFSNET_6138 ) , 
     .C ( tmp_net25632 ) , .D ( tmp_net49806 ) , .E ( tmp_net49807 ) , 
@@ -204802,7 +204802,7 @@ OAI21x1 ctmTdsLR_2_41588 ( .A ( HFSNET_5278 ) , .B ( tmp_net23501 ) ,
     .C ( ZBUF_1004_19 ) , .Y ( tmp_net23502 ) ) ;
 OAI21x1 ctmTdsLR_3_41589 ( .A ( ins1_ins11_ins4_ins1_m938_n6 ) , 
     .B ( ZINV_2078_228 ) , .C ( ZBUF_1619_1 ) , .Y ( tmp_net23503 ) ) ;
-MUX2x1 ctmTdsLR_2_110725 ( .A ( ins1_ins11_ins5_z3_1_ ) , 
+MUXI2x1 ctmTdsLR_2_110725 ( .A ( ins1_ins11_ins5_z3_1_ ) , 
     .B ( ZBUF_115_344 ) , .S ( ZINV_1109_244 ) , 
     .Y ( ins1_ins11_ins5_n1094 ) ) ;
 BUFx1 copt_h_inst_123164 ( .A ( HFSNET_6826 ) , .Y ( copt_net_62900 ) ) ;
@@ -204833,7 +204833,7 @@ NOR2x1 ctmTdsLR_1_87007 ( .A ( tmp_net48656 ) , .B ( net_aps_8241 ) ,
     .Y ( tmp_net49821 ) ) ;
 NOR2x1 ctmTdsLR_2_87008 ( .A ( tmp_net48656 ) , .B ( ins1_ins11_v7_56_ ) , 
     .Y ( tmp_net49822 ) ) ;
-MUX2x1 ctmTdsLR_3_87009 ( .A ( tmp_net49821 ) , .B ( tmp_net49822 ) , 
+MUXI2x1 ctmTdsLR_3_87009 ( .A ( tmp_net49821 ) , .B ( tmp_net49822 ) , 
     .S ( ins1_ins11_ins9_aa_28__aa_m1_n8 ) , .Y ( tmp_net49450 ) ) ;
 INVx1 ctmTdsLR_1_49860 ( .A ( ZBUF_17_66 ) , .Y ( tmp_net26771 ) ) ;
 OAI21x1 ctmTdsLR_2_41607 ( .A ( ins1_ins11_ins5_ins1_m530_n6 ) , 
@@ -205111,7 +205111,7 @@ OAI21x1 ctmTdsLR_2_46203 ( .A ( tmp_net19310 ) , .B ( tmp_net19311 ) ,
 INVx1 ctmTdsLR_3_46204 ( .A ( ins1_ins11_v6_23_ ) , .Y ( tmp_net24677 ) ) ;
 OR3x1 ctmTdsLR_4_46205 ( .A ( tmp_net19311 ) , .B ( tmp_net19310 ) , 
     .C ( tmp_net24677 ) , .Y ( tmp_net24679 ) ) ;
-MUX2x1 ctmTdsLR_3_117234 ( .A ( net_aps_5350 ) , 
+MUXI2x1 ctmTdsLR_3_117234 ( .A ( net_aps_5350 ) , 
     .B ( ins1_ins11_ins3_S_132_ ) , .S ( ins1_ins11_ins3_ins1_t_133_ ) , 
     .Y ( tmp_net48200 ) ) ;
 NOR2x1 ctmTdsLR_2_46207 ( .A ( net_aps_9087 ) , .B ( tmp_net12843 ) , 
@@ -205127,7 +205127,7 @@ NAND2x1 ctmTdsLR_2_87154 ( .A ( tmp_net15336 ) , .B ( tmp_net49917 ) ,
     .Y ( tmp_net49918 ) ) ;
 NAND2x1 ctmTdsLR_3_87155 ( .A ( ins1_ins11_ins5_z_80_ ) , 
     .B ( tmp_net15336 ) , .Y ( tmp_net49919 ) ) ;
-MUX2x1 ctmTdsLR_4_87156 ( .A ( tmp_net49918 ) , .B ( tmp_net49919 ) , 
+MUXI2x1 ctmTdsLR_4_87156 ( .A ( tmp_net49918 ) , .B ( tmp_net49919 ) , 
     .S ( ins1_ins11_ins5_z1_80_ ) , .Y ( tmp_net49920 ) ) ;
 NOR2x1 ctmTdsLR_5_87157 ( .A ( net_aps_8995 ) , .B ( tmp_net49917 ) , 
     .Y ( tmp_net49921 ) ) ;
@@ -205174,7 +205174,7 @@ NOR3x1 ctmTdsLR_5_87166 ( .A ( tmp_net49925 ) , .B ( HFSNET_3758 ) ,
     .C ( ins1_ins11_v8_139_ ) , .Y ( tmp_net49926 ) ) ;
 NOR2x2 ctmTdsLR_4_73610 ( .A ( tmp_net42147 ) , .B ( tmp_net42146 ) , 
     .Y ( ins1_ins11_v2_168_ ) ) ;
-MUX2x1 ctmTdsLR_1_76431 ( .A ( HFSNET_3904 ) , .B ( copt_net_62223 ) , 
+MUXI2x1 ctmTdsLR_1_76431 ( .A ( HFSNET_3904 ) , .B ( copt_net_62223 ) , 
     .S ( ins1_ins11_ins7_aa_3__aa_n8 ) , .Y ( tmp_net43996 ) ) ;
 BUFx1 copt_h_inst_123188 ( .A ( copt_net_62923 ) , .Y ( copt_net_62924 ) ) ;
 XOR2x1 ctmTdsLR_1_46347 ( .A ( ins1_ins11_v8_16_ ) , .B ( ZBUF_181_128 ) , 
@@ -205198,7 +205198,7 @@ AND2x1 ctmTdsLR_3_87174 ( .A ( tmp_net49932 ) , .B ( tmp_net49933 ) ,
     .Y ( ins1_ins11_ins5_ins1_w181_0_ ) ) ;
 INVx1 ctmTdsLR_1_46249 ( .A ( y2_122_ ) , .Y ( tmp_net24706 ) ) ;
 INVx1 ctmTdsLR_2_46250 ( .A ( y6_122_ ) , .Y ( tmp_net24707 ) ) ;
-MUX2x1 ctmTdsLR_3_46251 ( .A ( tmp_net24706 ) , .B ( tmp_net24707 ) , 
+MUXI2x1 ctmTdsLR_3_46251 ( .A ( tmp_net24706 ) , .B ( tmp_net24707 ) , 
     .S ( ZBUF_376_287 ) , .Y ( tmp_net24708 ) ) ;
 NAND2x1 ctmTdsLR_1_117238 ( .A ( tmp_net59377 ) , 
     .B ( ins1_ins11_ins3_n303 ) , .Y ( tmp_net39779 ) ) ;
@@ -205290,7 +205290,7 @@ NAND2x1 ctmTdsLR_2_46387 ( .A ( HFSNET_5079 ) ,
 NAND2x1 ctmTdsLR_3_46388 ( .A ( HFSNET_5079 ) , .B ( HFSNET_5058 ) , 
     .Y ( tmp_net24792 ) ) ;
 BUFx1 copt_h_inst_123193 ( .A ( copt_net_62928 ) , .Y ( copt_net_62929 ) ) ;
-MUX2x1 ctmTdsLR_2_87188 ( .A ( tmp_net49942 ) , .B ( HFSNET_742 ) , 
+MUXI2x1 ctmTdsLR_2_87188 ( .A ( tmp_net49942 ) , .B ( HFSNET_742 ) , 
     .S ( ins1_ins11_ins4_ins1_w483_0_ ) , .Y ( tmp_net49945 ) ) ;
 NAND2x1 ctmTdsLR_3_87189 ( .A ( HFSNET_742 ) , .B ( tmp_net11392 ) , 
     .Y ( tmp_net49942 ) ) ;
@@ -205316,7 +205316,7 @@ INVx1 ctmTdsLR_2_46798 ( .A ( ins1_ins11_ins5_ins1_w631_0_ ) ,
     .Y ( tmp_net25058 ) ) ;
 OR2x1 ctmTdsLR_2_102075 ( .A ( net_aps_5701 ) , .B ( ins1_ins11_ins3_U_3_ ) , 
     .Y ( copt_net_53930 ) ) ;
-MUX2x1 ctmTdsLR_1_98185 ( .A ( ZBUF_88_118 ) , .B ( x2_136_ ) , 
+MUXI2x1 ctmTdsLR_1_98185 ( .A ( ZBUF_88_118 ) , .B ( x2_136_ ) , 
     .S ( copt_net_52122 ) , .Y ( n2074 ) ) ;
 OAI21x1 ctmTdsLR_1_117617 ( .A ( ins1_ins11_ins4_z1_63_ ) , 
     .B ( ins1_ins11_ins4_z1_62_ ) , .C ( tmp_net26325 ) , .Y ( ZINV_4_143 ) ) ;
@@ -205327,7 +205327,7 @@ NAND2x1 ctmTdsLR_2_117619 ( .A ( ZBUF_413_98 ) , .B ( ZINV_1029_287 ) ,
 NOR3x1 ctmTdsLR_1_117620 ( .A ( ins1_ins10_ins2_z1_34_ ) , 
     .B ( ins1_ins10_ins2_z1_35_ ) , .C ( tmp_net59551 ) , 
     .Y ( tmp_net14018 ) ) ;
-MUX2x1 ctmTdsLR_1_46409 ( .A ( HFSNET_3403 ) , .B ( tmp_net12700 ) , 
+MUXI2x1 ctmTdsLR_1_46409 ( .A ( HFSNET_3403 ) , .B ( tmp_net12700 ) , 
     .S ( ins1_ins11_ins5_ins1_w233_1_ ) , .Y ( tmp_net11489 ) ) ;
 AOI21x1 ctmTdsLR_1_46410 ( .A ( HFSNET_2380 ) , .B ( HFSNET_1378 ) , 
     .C ( HFSNET_3633 ) , .Y ( ins1_ins11_ins5_ins1_a204_n8 ) ) ;
@@ -205337,7 +205337,7 @@ INVx1 ctmTdsLR_2_46412 ( .A ( net_aps_6605 ) , .Y ( tmp_net24809 ) ) ;
 OAI21x1 ctmTdsLR_3_46413 ( .A ( ins1_ins11_ins4_z1_150_ ) , 
     .B ( ins1_ins11_ins4_z1_151_ ) , .C ( tmp_net24809 ) , 
     .Y ( tmp_net24810 ) ) ;
-MUX2x1 ctmTdsLR_2_46415 ( .A ( tmp_net24811 ) , .B ( HFSNET_747 ) , 
+MUXI2x1 ctmTdsLR_2_46415 ( .A ( tmp_net24811 ) , .B ( HFSNET_747 ) , 
     .S ( ins1_ins11_ins4_ins1_w903_0_ ) , .Y ( tmp_net24814 ) ) ;
 NAND2x1 ctmTdsLR_3_46416 ( .A ( HFSNET_747 ) , .B ( tmp_net20423 ) , 
     .Y ( tmp_net24811 ) ) ;
@@ -205644,7 +205644,7 @@ OAI22x1 ctmTdsLR_2_46861 ( .A ( tmp_net25099 ) , .B ( HFSNET_2166 ) ,
 AOI21x1 ctmTdsLR_3_46862 ( .A ( ins1_ins10_ins2_ins1_a714_n8 ) , 
     .B ( tmp_net13783 ) , .C ( tmp_net25100 ) , 
     .Y ( ins1_ins10_ins2_ins1_w713_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_77348 ( .A ( tmp_net44632 ) , .B ( tmp_net44633 ) , 
+MUXI2x1 ctmTdsLR_1_77348 ( .A ( tmp_net44632 ) , .B ( tmp_net44633 ) , 
     .S ( ZBUF_218_24 ) , .Y ( ins1_ins10_ins4_aa_12__aa_n8 ) ) ;
 XNOR2x1 ctmTdsLR_2_77349 ( .A ( tmp_net14699 ) , .B ( ins1_ins10_v2_24_ ) , 
     .Y ( tmp_net44632 ) ) ;
@@ -205695,12 +205695,12 @@ OAI21x1 ctmTdsLR_1_117628 ( .A ( tmp_net32237 ) , .B ( tmp_net32236 ) ,
     .C ( tmp_net59554 ) , .Y ( net_aps_5132 ) ) ;
 NAND2x1 ctmTdsLR_2_46891 ( .A ( ZBUF_484_339 ) , .B ( tmp_net25120 ) , 
     .Y ( tmp_net25121 ) ) ;
-MUX2x1 ctmTdsLR_3_46892 ( .A ( HFSNET_3979 ) , .B ( copt_net_61773 ) , 
+MUXI2x1 ctmTdsLR_3_46892 ( .A ( HFSNET_3979 ) , .B ( copt_net_61773 ) , 
     .S ( ZBUF_461_103 ) , .Y ( tmp_net25120 ) ) ;
 NAND2x1 ctmTdsLR_4_46893 ( .A ( tmp_net25122 ) , .B ( tmp_net25124 ) , 
     .Y ( tmp_net25125 ) ) ;
 INVx1 ctmTdsLR_5_46894 ( .A ( ZBUF_484_339 ) , .Y ( tmp_net25122 ) ) ;
-MUX2x1 ctmTdsLR_6_46895 ( .A ( copt_net_61773 ) , .B ( HFSNET_3979 ) , 
+MUXI2x1 ctmTdsLR_6_46895 ( .A ( copt_net_61773 ) , .B ( HFSNET_3979 ) , 
     .S ( ZBUF_461_103 ) , .Y ( tmp_net25124 ) ) ;
 INVx1 ctmTdsLR_3_98766 ( .A ( ZBUF_765_68 ) , .Y ( copt_net_52308 ) ) ;
 OAI22x1 ctmTdsLR_1_98206 ( .A ( HFSNET_2118 ) , .B ( tmp_net12502 ) , 
@@ -205803,7 +205803,7 @@ INVx1 ctmTdsLR_1_47897 ( .A ( ins1_ins11_ins4_ins1_w851_0_ ) ,
 AOI221x1 ctmTdsLR_4_110730 ( .A ( HFSNET_4387 ) , .B ( ZINV_103_82 ) , 
     .C ( gre_d_BUF_36_483 ) , .D ( copt_net_56629 ) , .E ( tmp_net36504 ) , 
     .Y ( ins1_ins10_ins1_n1247 ) ) ;
-MUX2x1 ctmTdsLR_1_48075 ( .A ( tmp_net25627 ) , .B ( tmp_net25628 ) , 
+MUXI2x1 ctmTdsLR_1_48075 ( .A ( tmp_net25627 ) , .B ( tmp_net25628 ) , 
     .S ( ZBUF_376_287 ) , .Y ( HFSNET_4341 ) ) ;
 AOI21x1 ctmTdsLR_1_98216 ( .A ( tmp_net16596 ) , 
     .B ( ins1_ins10_ins2_ins1_a446_n8 ) , .C ( tmp_net16597 ) , 
@@ -205911,7 +205911,7 @@ AOI22x1 ctmTdsLR_2_47794 ( .A ( HFSNET_5372 ) , .B ( tmp_net25448 ) ,
     .Y ( ins1_ins10_ins2_ins1_w557_1_ ) ) ;
 BUFx1 ZBUF_17_inst_91645 ( .A ( ins1_ins11_ins4_ins1_w893_0_ ) , 
     .Y ( ZBUF_17_3 ) ) ;
-MUX2x1 ctmTdsLR_1_98780 ( .A ( x6_36_ ) , .B ( x2_36_ ) , 
+MUXI2x1 ctmTdsLR_1_98780 ( .A ( x6_36_ ) , .B ( x2_36_ ) , 
     .S ( copt_net_52316 ) , .Y ( n2023 ) ) ;
 XOR2x1 ctmTdsLR_1_47797 ( .A ( ins1_ins11_v7_79_ ) , 
     .B ( ins1_ins11_v5_78_ ) , .Y ( net_aps_10818 ) ) ;
@@ -206102,7 +206102,7 @@ BUFx1 copt_h_inst_123257 ( .A ( copt_net_62237 ) , .Y ( copt_net_62993 ) ) ;
 AOI31x1 ctmTdsLR_1_73759 ( .A ( ins1_ins11_ins3_ins2_label_118__s1_m1_n4 ) , 
     .B ( ins1_ins11_ins3_ins2_label_118__s1_m1_n8 ) , .C ( tmp_net42257 ) , 
     .D ( tmp_net42260 ) , .Y ( ins1_ins11_ins3_n935 ) ) ;
-MUX2x1 ctmTdsLR_2_101410 ( .A ( net_aps_1218 ) , 
+MUXI2x1 ctmTdsLR_2_101410 ( .A ( net_aps_1218 ) , 
     .B ( ins1_ins10_ins3_w3_1_ ) , .S ( ins1_ins10_ins3_a46_n8 ) , 
     .Y ( copt_net_53557 ) ) ;
 NAND2x1 ctmTdsLR_4_115172 ( .A ( HFSNET_4786 ) , .B ( ins1_x3b_80_ ) , 
@@ -206117,7 +206117,7 @@ NAND2x1 ctmTdsLR_3_103174 ( .A ( ZBUF_5_17 ) , .B ( ins1_ins10_ins1_R_6_ ) ,
     .Y ( copt_net_54186 ) ) ;
 NOR2x1 ctmTdsLR_2_74916 ( .A ( HFSNET_6671 ) , .B ( tmp_net18147 ) , 
     .Y ( tmp_net43031 ) ) ;
-MUX2x1 ctmTdsLR_1_103175 ( .A ( tmp_net20562 ) , .B ( tmp_net20563 ) , 
+MUXI2x1 ctmTdsLR_1_103175 ( .A ( tmp_net20562 ) , .B ( tmp_net20563 ) , 
     .S ( ZINV_3602_292 ) , .Y ( tmp_net20564 ) ) ;
 BUFx1 copt_h_inst_123258 ( .A ( ins1_ins11_ins3_S_115_ ) , 
     .Y ( copt_net_62994 ) ) ;
@@ -206126,7 +206126,7 @@ INVx1 ctmTdsLR_2_117638 ( .A ( ins1_ins11_ins8_aa_88__aa_n8 ) ,
 AND3x1 ctmTdsLR_1_110732 ( .A ( ins1_ins11_ins3_ins1_label_138__s1_m1_n8 ) , 
     .B ( ZINV_4_503 ) , .C ( ins1_ins11_ins3_ins1_label_138__s1_m1_n4 ) , 
     .Y ( ins1_ins11_ins3_S2_141_ ) ) ;
-MUX2x1 ctmTdsLR_1_101412 ( .A ( ZBUF_442_137 ) , .B ( x2_60_ ) , 
+MUXI2x1 ctmTdsLR_1_101412 ( .A ( ZBUF_442_137 ) , .B ( x2_60_ ) , 
     .S ( copt_net_53559 ) , .Y ( tmp_net28148 ) ) ;
 INVx1 ctmTdsLR_1_48119 ( .A ( y6_16_ ) , .Y ( tmp_net25653 ) ) ;
 INVx1 ctmTdsLR_2_48120 ( .A ( y6_17_ ) , .Y ( tmp_net25654 ) ) ;
@@ -206481,7 +206481,7 @@ NAND2x1 ctmTdsLR_2_93131 ( .A ( HFSNET_4806 ) , .B ( ins1_y3b_188_ ) ,
 AOI22x1 ctmTdsLR_2_48621 ( .A ( tmp_net25967 ) , .B ( ZBUF_990_11 ) , 
     .C ( ins1_ins11_ins4_ins1_m44_n2 ) , .D ( HFSNET_5142 ) , 
     .Y ( ins1_ins11_ins4_ins1_w43_0_ ) ) ;
-MUX2x1 ctmTdsLR_1_110001 ( .A ( ZBUF_747_2 ) , 
+MUXI2x1 ctmTdsLR_1_110001 ( .A ( ZBUF_747_2 ) , 
     .B ( ins1_ins10_ins2_z3_148_ ) , .S ( HFSNET_5893 ) , 
     .Y ( ins1_ins10_ins2_n430 ) ) ;
 AOI21x1 ctmTdsLR_1_48623 ( .A ( ins1_ins11_ins4_ins1_w973_0_ ) , 
@@ -206507,7 +206507,7 @@ AND2x1 ctmTdsLR_3_98301 ( .A ( ins1_ins11_ins6_a34_n4 ) ,
     .B ( ins1_ins11_ins6_a34_n8 ) , .Y ( copt_net_52147 ) ) ;
 INVx1 ctmTdsLR_1_48633 ( .A ( ins1_ins11_ins4_ins1_w671_0_ ) , 
     .Y ( tmp_net25973 ) ) ;
-MUX2x1 ctmTdsLR_1_98302 ( .A ( HFSNET_2835 ) , .B ( tmp_net14574 ) , 
+MUXI2x1 ctmTdsLR_1_98302 ( .A ( HFSNET_2835 ) , .B ( tmp_net14574 ) , 
     .S ( ins1_ins10_ins2_ins1_w463_1_ ) , .Y ( tmp_net13223 ) ) ;
 NAND2x1 ctmTdsLR_4_99380 ( .A ( ins1_ins11_ins5_ins1_m552_n6 ) , 
     .B ( ZBUF_706_250 ) , .Y ( copt_net_52539 ) ) ;
@@ -206532,7 +206532,7 @@ NOR2x1 ctmTdsLR_1_98811 ( .A ( tmp_net32372 ) , .B ( copt_net_52329 ) ,
     .Y ( ins1_ins10_ins1_S2_18_ ) ) ;
 AOI21x1 ctmTdsLR_1_98310 ( .A ( HFSNET_1528 ) , .B ( HFSNET_2074 ) , 
     .C ( HFSNET_2782 ) , .Y ( ins1_ins10_ins2_ins1_a244_n2 ) ) ;
-MUX2x1 ctmTdsLR_2_98812 ( .A ( HFSNET_795 ) , .B ( ins1_ins10_ins1_S_17_ ) , 
+MUXI2x1 ctmTdsLR_2_98812 ( .A ( HFSNET_795 ) , .B ( ins1_ins10_ins1_S_17_ ) , 
     .S ( ZBUF_92_311 ) , .Y ( copt_net_52329 ) ) ;
 NAND2x1 ctmTdsLR_2_48730 ( .A ( tmp_net21846 ) , .B ( tmp_net26037 ) , 
     .Y ( ins1_ins11_n152 ) ) ;
@@ -206550,7 +206550,7 @@ BUFx1 copt_gre_h_inst_126006 ( .A ( ropt_net_65156 ) ,
     .Y ( copt_gre_net_63870 ) ) ;
 AND2x1 ctmTdsLR_3_118196 ( .A ( HFSNET_3972 ) , .B ( ZBUF_2682_223 ) , 
     .Y ( tmp_net59828 ) ) ;
-MUX2x1 ctmTdsLR_2_94611 ( .A ( tmp_net39862 ) , .B ( tmp_net39863 ) , 
+MUXI2x1 ctmTdsLR_2_94611 ( .A ( tmp_net39862 ) , .B ( tmp_net39863 ) , 
     .S ( ZBUF_573_229 ) , .Y ( tmp_net51832 ) ) ;
 NOR2x1 ctmTdsLR_1_94612 ( .A ( tmp_net51835 ) , .B ( tmp_net51836 ) , 
     .Y ( tmp_net51837 ) ) ;
@@ -206675,7 +206675,7 @@ OAI22x1 ctmTdsLR_4_99385 ( .A ( net_aps_8828 ) , .B ( copt_net_52543 ) ,
 INVx1 ctmTdsLR_3_104426 ( .A ( tmp_net46919 ) , .Y ( copt_net_54574 ) ) ;
 INVx1 ctmTdsLR_1_48803 ( .A ( y2_37_ ) , .Y ( tmp_net26084 ) ) ;
 INVx1 ctmTdsLR_2_48804 ( .A ( y6_37_ ) , .Y ( tmp_net26085 ) ) ;
-MUX2x1 ctmTdsLR_3_48805 ( .A ( tmp_net26084 ) , .B ( tmp_net26085 ) , 
+MUXI2x1 ctmTdsLR_3_48805 ( .A ( tmp_net26084 ) , .B ( tmp_net26085 ) , 
     .S ( ZBUF_285_23 ) , .Y ( tmp_net26086 ) ) ;
 INVx2 ctmTdsLR_4_48806 ( .A ( tmp_net26086 ) , .Y ( ZBUF_32_263 ) ) ;
 BUFx1 copt_h_inst_123280 ( .A ( ropt_net_65425 ) , .Y ( copt_net_63016 ) ) ;
@@ -206767,7 +206767,7 @@ OR2x1 ctmTdsLR_2_107206 ( .A ( net_aps_96 ) , .B ( net_aps_1 ) ,
     .Y ( copt_net_55301 ) ) ;
 INVx1 ctmTdsLR_1_48952 ( .A ( x2_112_ ) , .Y ( tmp_net26175 ) ) ;
 INVx1 ctmTdsLR_2_48953 ( .A ( x6_112_ ) , .Y ( tmp_net26176 ) ) ;
-MUX2x1 ctmTdsLR_3_48954 ( .A ( tmp_net26175 ) , .B ( tmp_net26176 ) , 
+MUXI2x1 ctmTdsLR_3_48954 ( .A ( tmp_net26175 ) , .B ( tmp_net26176 ) , 
     .S ( HFSNET_5031 ) , .Y ( tmp_net26177 ) ) ;
 INVx2 ctmTdsLR_4_48955 ( .A ( tmp_net26177 ) , .Y ( ZBUF_17_230 ) ) ;
 INVx1 ctmTdsLR_2_117649 ( .A ( ins1_ins11_ins8_aa_41__aa_n8 ) , 
@@ -206991,7 +206991,7 @@ BUFx1 copt_h_inst_123305 ( .A ( copt_net_61253 ) , .Y ( copt_net_63041 ) ) ;
 BUFx1 copt_gre_h_inst_126012 ( .A ( copt_gre_net_63877 ) , 
     .Y ( copt_gre_net_63876 ) ) ;
 INVx1 ctmTdsLR_1_49429 ( .A ( x2_124_ ) , .Y ( tmp_net26489 ) ) ;
-MUX2x1 ctmTdsLR_1_100539 ( .A ( x2_145_ ) , .B ( x6_145_ ) , 
+MUXI2x1 ctmTdsLR_1_100539 ( .A ( x2_145_ ) , .B ( x6_145_ ) , 
     .S ( HFSNET_4995 ) , .Y ( n2080 ) ) ;
 INVx1 ctmTdsLR_2_49273 ( .A ( net_aps_2650 ) , .Y ( tmp_net26391 ) ) ;
 OAI21x1 ctmTdsLR_1_117654 ( .A ( copt_net_55793 ) , .B ( HFSNET_5006 ) , 
@@ -206999,7 +206999,7 @@ OAI21x1 ctmTdsLR_1_117654 ( .A ( copt_net_55793 ) , .B ( HFSNET_5006 ) ,
 AOI21x1 ctmTdsLR_1_49275 ( .A ( net_aps_10653 ) , .B ( net_aps_10652 ) , 
     .C ( HFSNET_3764 ) , .Y ( ins1_ins11_ins10_aa_75__aa_m1_n2 ) ) ;
 INVx1 ctmTdsLR_2_49430 ( .A ( ZBUF_439_153 ) , .Y ( tmp_net26490 ) ) ;
-MUX2x1 ctmTdsLR_3_49431 ( .A ( tmp_net26489 ) , .B ( tmp_net26490 ) , 
+MUXI2x1 ctmTdsLR_3_49431 ( .A ( tmp_net26489 ) , .B ( tmp_net26490 ) , 
     .S ( HFSNET_5033 ) , .Y ( tmp_net26491 ) ) ;
 NAND2x1 ctmTdsLR_1_49278 ( .A ( ins1_ins11_ins5_z_51_ ) , 
     .B ( net_aps_8821 ) , .Y ( tmp_net26394 ) ) ;
@@ -207031,7 +207031,7 @@ AOI21x1 ctmTdsLR_1_103185 ( .A ( ins1_ins11_ins2_aa_14__aa_m1_n8 ) ,
     .B ( copt_net_52797 ) , .C ( tmp_net26876 ) , .Y ( ins1_ins11_v2_28_ ) ) ;
 NAND2x1 ctmTdsLR_3_98847 ( .A ( HFSNET_6329 ) , .B ( ins1_ins11_ins3_U_80_ ) , 
     .Y ( copt_net_52339 ) ) ;
-MUX2x1 ctmTdsLR_1_98361 ( .A ( ropt_net_64300 ) , .B ( y2_26_ ) , 
+MUXI2x1 ctmTdsLR_1_98361 ( .A ( ropt_net_64300 ) , .B ( y2_26_ ) , 
     .S ( copt_net_52164 ) , .Y ( n1933 ) ) ;
 NOR2x1 ctmTdsLR_1_49295 ( .A ( ins1_ins11_ins3_ins1_f_label_34__m_n6 ) , 
     .B ( ZBUF_719_240 ) , .Y ( tmp_net26404 ) ) ;
@@ -207086,7 +207086,7 @@ NOR3x1 ctmTdsLR_1_117659 ( .A ( k_81_ ) , .B ( k_82_ ) , .C ( k_80_ ) ,
     .Y ( copt_net_54275 ) ) ;
 NAND3x1 ctmTdsLR_2_118205 ( .A ( HFSNET_4851 ) , .B ( HFSNET_4028 ) , 
     .C ( ZBUF_626_403 ) , .Y ( tmp_net59833 ) ) ;
-MUX2x1 ctmTdsLR_1_105448 ( .A ( ins1_ins11_ins3_U2_52_ ) , 
+MUXI2x1 ctmTdsLR_1_105448 ( .A ( ins1_ins11_ins3_U2_52_ ) , 
     .B ( ins1_ins11_v3_52_ ) , .S ( ZINV_1594_255 ) , 
     .Y ( ins1_ins11_ins3_n545 ) ) ;
 INVx1 ctmTdsLR_2_49329 ( .A ( HFSNET_2917 ) , .Y ( tmp_net26428 ) ) ;
@@ -207281,7 +207281,7 @@ NAND2x1 ctmTdsLR_1_49746 ( .A ( ZBUF_9_593 ) , .B ( net_aps_255 ) ,
     .Y ( tmp_net26697 ) ) ;
 INVx1 ctmTdsLR_1_49625 ( .A ( y2_118_ ) , .Y ( tmp_net26622 ) ) ;
 INVx1 ctmTdsLR_2_49626 ( .A ( ZBUF_443_0 ) , .Y ( tmp_net26623 ) ) ;
-MUX2x1 ctmTdsLR_3_49627 ( .A ( tmp_net26622 ) , .B ( tmp_net26623 ) , 
+MUXI2x1 ctmTdsLR_3_49627 ( .A ( tmp_net26622 ) , .B ( tmp_net26623 ) , 
     .S ( ZBUF_1581_292 ) , .Y ( HFSNET_4486 ) ) ;
 BUFx1 copt_h_inst_123344 ( .A ( copt_gre_net_64010 ) , .Y ( copt_net_63080 ) ) ;
 INVx1 ctmTdsLR_1_66721 ( .A ( ins1_ins11_v7_152_ ) , .Y ( tmp_net37723 ) ) ;
@@ -207317,7 +207317,7 @@ NAND3x1 ctmTdsLR_1_53435 ( .A ( net_aps_10427 ) ,
     .B ( ins1_ins11_ins8_aa_18__aa_n4 ) , 
     .C ( ins1_ins11_ins8_aa_18__aa_n8 ) , .Y ( net_aps_10425 ) ) ;
 BUFx1 copt_h_inst_123347 ( .A ( ins1_ins10_v2_65_ ) , .Y ( copt_net_63083 ) ) ;
-MUX2x1 ctmTdsLR_3_101422 ( .A ( y6_75_ ) , .B ( HFSNET_4358 ) , 
+MUXI2x1 ctmTdsLR_3_101422 ( .A ( y6_75_ ) , .B ( HFSNET_4358 ) , 
     .S ( tmp_net12416 ) , .Y ( tmp_net23213 ) ) ;
 INVx1 ctmTdsLR_2_110004 ( .A ( net_aps_1316 ) , .Y ( copt_net_56319 ) ) ;
 BUFx1 copt_gre_h_inst_126016 ( .A ( ropt_net_65256 ) , 
@@ -207359,7 +207359,7 @@ AOI221x1 ctmTdsLR_3_49758 ( .A ( HFSNET_6244 ) ,
     .Y ( ins1_ins11_ins3_n685 ) ) ;
 NAND2x1 ctmTdsLR_3_98396 ( .A ( HFSNET_4000 ) , .B ( ZBUF_122_251 ) , 
     .Y ( copt_net_52174 ) ) ;
-MUX2x1 ctmTdsLR_2_49761 ( .A ( tmp_net26704 ) , .B ( tmp_net26705 ) , 
+MUXI2x1 ctmTdsLR_2_49761 ( .A ( tmp_net26704 ) , .B ( tmp_net26705 ) , 
     .S ( HFSNET_5005 ) , .Y ( tmp_net26706 ) ) ;
 INVx1 ctmTdsLR_3_49762 ( .A ( y2_60_ ) , .Y ( tmp_net26704 ) ) ;
 INVx1 ctmTdsLR_4_49763 ( .A ( y6_60_ ) , .Y ( tmp_net26705 ) ) ;
@@ -207374,7 +207374,7 @@ NOR2x1 ctmTdsLR_3_49767 ( .A ( tmp_net26707 ) , .B ( tmp_net26708 ) ,
     .Y ( ins1_ins11_v9_114_ ) ) ;
 INVx1 ctmTdsLR_1_49768 ( .A ( y2_109_ ) , .Y ( tmp_net26709 ) ) ;
 INVx1 ctmTdsLR_2_49769 ( .A ( y6_109_ ) , .Y ( tmp_net26710 ) ) ;
-MUX2x1 ctmTdsLR_3_49770 ( .A ( tmp_net26709 ) , .B ( tmp_net26710 ) , 
+MUXI2x1 ctmTdsLR_3_49770 ( .A ( tmp_net26709 ) , .B ( tmp_net26710 ) , 
     .S ( ZINV_4215_292 ) , .Y ( tmp_net26711 ) ) ;
 INVx1 ctmTdsLR_4_49771 ( .A ( tmp_net26711 ) , .Y ( HFSNET_4075 ) ) ;
 NAND3x1 ctmTdsLR_1_49863 ( .A ( ins1_ins11_ins4_ins1_a30_n8 ) , 
@@ -207424,13 +207424,13 @@ NOR2x1 ctmTdsLR_5_49881 ( .A ( copt_net_63127 ) , .B ( tmp_net26784 ) ,
     .Y ( ins1_ins11_v2_88_ ) ) ;
 NAND2x1 ctmTdsLR_3_50011 ( .A ( tmp_net26863 ) , .B ( tmp_net26864 ) , 
     .Y ( net_aps_8055 ) ) ;
-MUX2x1 ctmTdsLR_1_98398 ( .A ( copt_net_52178 ) , .B ( copt_net_52179 ) , 
+MUXI2x1 ctmTdsLR_1_98398 ( .A ( copt_net_52178 ) , .B ( copt_net_52179 ) , 
     .S ( ZBUF_316_551 ) , .Y ( tmp_net12098 ) ) ;
-MUX2x1 ctmTdsLR_2_98399 ( .A ( copt_net_52176 ) , .B ( copt_net_52177 ) , 
+MUXI2x1 ctmTdsLR_2_98399 ( .A ( copt_net_52176 ) , .B ( copt_net_52177 ) , 
     .S ( gre_d_BUF_568_387 ) , .Y ( copt_net_52178 ) ) ;
 INVx1 ctmTdsLR_3_98400 ( .A ( ZBUF_20_267 ) , .Y ( copt_net_52176 ) ) ;
 INVx2 ctmTdsLR_4_98401 ( .A ( net_aps_1206 ) , .Y ( copt_net_52177 ) ) ;
-MUX2x1 ctmTdsLR_5_98402 ( .A ( copt_net_52177 ) , .B ( copt_net_52176 ) , 
+MUXI2x1 ctmTdsLR_5_98402 ( .A ( copt_net_52177 ) , .B ( copt_net_52176 ) , 
     .S ( gre_d_BUF_568_387 ) , .Y ( copt_net_52179 ) ) ;
 BUFx1 copt_h_inst_123355 ( .A ( ZINV_30_221 ) , .Y ( copt_net_63091 ) ) ;
 INVx1 ctmTdsLR_2_99394 ( .A ( ins1_ins11_ins4_ins1_w459_0_ ) , 
@@ -207660,7 +207660,7 @@ XNOR2x1 ctmTdsLR_1_98873 ( .A ( ins1_ins10_ins1_ins2_t_137_ ) ,
 NOR3x1 ctmTdsLR_1_117680 ( .A ( ins1_ins10_ins1_S_182_ ) , 
     .B ( ins1_ins10_ins1_ins1_t_182_ ) , .C ( ins1_ins10_ins1_S_183_ ) , 
     .Y ( tmp_net23674 ) ) ;
-MUX2x1 ctmTdsLR_5_50184 ( .A ( tmp_net26965 ) , .B ( tmp_net26966 ) , 
+MUXI2x1 ctmTdsLR_5_50184 ( .A ( tmp_net26965 ) , .B ( tmp_net26966 ) , 
     .S ( ins1_ins11_ins5_z1_8_ ) , .Y ( tmp_net26967 ) ) ;
 BUFx1 copt_gre_h_inst_126025 ( .A ( gre_INV_462_511 ) , 
     .Y ( copt_gre_net_63889 ) ) ;
@@ -207750,7 +207750,7 @@ NAND2x1 ctmTdsLR_1_50326 ( .A ( ZINV_1338_287 ) , .B ( x6_18_ ) ,
 BUFx3 gre_d_BUF_106_inst_123958 ( .A ( n1832 ) , .Y ( gre_d_BUF_106_447 ) ) ;
 OAI21x1 ctmTdsLR_1_52012 ( .A ( net_aps_1716 ) , .B ( net_aps_1717 ) , 
     .C ( HFSNET_2738 ) , .Y ( tmp_net28119 ) ) ;
-MUX2x1 ctmTdsLR_4_108301 ( .A ( HFSNET_3517 ) , .B ( tmp_net23430 ) , 
+MUXI2x1 ctmTdsLR_4_108301 ( .A ( HFSNET_3517 ) , .B ( tmp_net23430 ) , 
     .S ( ins1_ins11_ins5_ins1_w687_1_ ) , .Y ( tmp_net13906 ) ) ;
 NAND2x1 ctmTdsLR_2_54364 ( .A ( net_aps_8114 ) , .B ( net_aps_8113 ) , 
     .Y ( tmp_net29634 ) ) ;
@@ -207857,7 +207857,7 @@ OAI21x1 ctmTdsLR_2_73618 ( .A ( ins1_ins10_ins2_ins1_m662_n6 ) ,
     .B ( ZBUF_670_11 ) , .C ( HFSNET_5422 ) , .Y ( tmp_net42152 ) ) ;
 NAND2x1 ctmTdsLR_1_50498 ( .A ( ins1_ins11_ins10_aa_61__aa_m1_n4 ) , 
     .B ( ins1_ins11_ins10_aa_61__aa_m1_n8 ) , .Y ( tmp_net27161 ) ) ;
-MUX2x1 ctmTdsLR_1_107209 ( .A ( ropt_net_64233 ) , 
+MUXI2x1 ctmTdsLR_1_107209 ( .A ( ropt_net_64233 ) , 
     .B ( ins1_ins10_ins1_U2_84_ ) , .S ( HFSNET_4674 ) , 
     .Y ( ins1_ins10_ins1_n513 ) ) ;
 INVx1 ctmTdsLR_1_50500 ( .A ( HFSNET_6144 ) , .Y ( tmp_net27162 ) ) ;
@@ -208066,7 +208066,7 @@ XNOR2x1 ctmTdsLR_2_105450 ( .A ( ins1_ins10_ins1_ins2_t_45_ ) ,
     .B ( tmp_net40604 ) , .Y ( copt_net_54865 ) ) ;
 NAND2x1 ctmTdsLR_3_98466 ( .A ( ins1_ins10_ins1_ins1_label_136__s1_m1_n3 ) , 
     .B ( HFSNET_2538 ) , .Y ( copt_net_52206 ) ) ;
-MUX2x1 ctmTdsLR_1_98467 ( .A ( HFSNET_2862 ) , .B ( tmp_net23404 ) , 
+MUXI2x1 ctmTdsLR_1_98467 ( .A ( HFSNET_2862 ) , .B ( tmp_net23404 ) , 
     .S ( ins1_ins10_ins2_ins1_w587_1_ ) , .Y ( tmp_net13768 ) ) ;
 NAND4x1 ctmTdsLR_2_50820 ( .A ( tmp_net27359 ) , 
     .B ( ins1_ins11_ins4_ins2_aa_64__aa_n4 ) , 
@@ -208147,7 +208147,7 @@ XOR2x1 ctmTdsLR_1_50943 ( .A ( ins1_ins11_ins3_ins1_t_45_ ) ,
     .B ( ins1_ins11_ins3_S_44_ ) , .Y ( HFSNET_1015 ) ) ;
 INVx1 ctmTdsLR_1_50944 ( .A ( y2_31_ ) , .Y ( tmp_net27441 ) ) ;
 INVx1 ctmTdsLR_2_50945 ( .A ( ropt_net_64116 ) , .Y ( tmp_net27442 ) ) ;
-MUX2x1 ctmTdsLR_3_50946 ( .A ( tmp_net27441 ) , .B ( tmp_net27442 ) , 
+MUXI2x1 ctmTdsLR_3_50946 ( .A ( tmp_net27441 ) , .B ( tmp_net27442 ) , 
     .S ( ZBUF_390_68 ) , .Y ( tmp_net27443 ) ) ;
 INVx2 ctmTdsLR_4_50947 ( .A ( tmp_net27443 ) , .Y ( HFSNET_4416 ) ) ;
 AOI22x1 ctmTdsLR_1_50948 ( .A ( tmp_net26292 ) , .B ( ZBUF_811_302 ) , 
@@ -208190,7 +208190,7 @@ AOI221x1 ctmTdsLR_1_104971 ( .A ( HFSNET_6208 ) ,
     .B ( ins1_ins10_ins1_R_106_ ) , .C ( HFSNET_6740 ) , 
     .D ( ins1_ins10_ins1_S2_106_ ) , .E ( copt_net_54735 ) , 
     .Y ( ins1_ins10_ins1_n701 ) ) ;
-MUX2x1 ctmTdsLR_1_103499 ( .A ( x2_182_ ) , .B ( x6_182_ ) , 
+MUXI2x1 ctmTdsLR_1_103499 ( .A ( x2_182_ ) , .B ( x6_182_ ) , 
     .S ( ropt_net_65020 ) , .Y ( n2162 ) ) ;
 NOR3x1 ctmTdsLR_2_51128 ( .A ( tmp_net12446 ) , .B ( ZBUF_583_229 ) , 
     .C ( tmp_net27559 ) , .Y ( tmp_net27560 ) ) ;
@@ -208291,7 +208291,7 @@ OAI221x1 ctmTdsLR_2_51017 ( .A ( net_aps_10474 ) , .B ( y6_61_ ) ,
     .E ( tmp_net27489 ) , .Y ( ins1_ins11_ins8_aa_30__aa_n10 ) ) ;
 BUFx1 copt_h_inst_123405 ( .A ( copt_net_62481 ) , .Y ( copt_net_63141 ) ) ;
 INVx2 ctmTdsLR_1_98893 ( .A ( copt_net_52354 ) , .Y ( HFSNET_4131 ) ) ;
-MUX2x1 ctmTdsLR_2_98894 ( .A ( copt_net_52352 ) , .B ( copt_net_52353 ) , 
+MUXI2x1 ctmTdsLR_2_98894 ( .A ( copt_net_52352 ) , .B ( copt_net_52353 ) , 
     .S ( HFSNET_5033 ) , .Y ( copt_net_52354 ) ) ;
 INVx2 ctmTdsLR_1_98489 ( .A ( HFSNET_6614 ) , .Y ( HFSNET_6608 ) ) ;
 NOR2x1 ctmTdsLR_1_98490 ( .A ( HFSNET_3925 ) , .B ( copt_net_52215 ) , 
@@ -208680,7 +208680,7 @@ BUFx5 gre_BUF_2282_inst_123589 ( .A ( HFSNET_6219 ) ,
     .Y ( gre_BUF_2282_370 ) ) ;
 NOR2x1 ctmTdsLR_2_51710 ( .A ( tmp_net41794 ) , .B ( tmp_net41795 ) , 
     .Y ( ins1_ins11_v1_86_ ) ) ;
-MUX2x1 ctmTdsLR_1_98524 ( .A ( x2_192_ ) , .B ( x6_192_ ) , 
+MUXI2x1 ctmTdsLR_1_98524 ( .A ( x2_192_ ) , .B ( x6_192_ ) , 
     .S ( ZINV_1014_287 ) , .Y ( n2184 ) ) ;
 NOR2x1 ctmTdsLR_2_51712 ( .A ( net_aps_10621 ) , .B ( net_aps_10001 ) , 
     .Y ( tmp_net27929 ) ) ;
@@ -208830,7 +208830,7 @@ INVx1 gre_INV_71_inst_123560 ( .A ( gre_BUF_163_369 ) ,
 BUFx3 ctmTdsLR_1_100555 ( .A ( HFSNET_6488 ) , .Y ( ZBUF_400_29 ) ) ;
 NOR2x1 ctmTdsLR_1_98915 ( .A ( tmp_net45696 ) , .B ( copt_net_52359 ) , 
     .Y ( tmp_net22313 ) ) ;
-MUX2x1 ctmTdsLR_1_66904 ( .A ( net_aps_203 ) , .B ( HFSNET_4199 ) , 
+MUXI2x1 ctmTdsLR_1_66904 ( .A ( net_aps_203 ) , .B ( HFSNET_4199 ) , 
     .S ( ins1_ins11_ins1_aa_44__aa_m1_n8 ) , .Y ( tmp_net37838 ) ) ;
 INVx2 ctmTdsLR_1_103925 ( .A ( x6_56_ ) , .Y ( tmp_net12449 ) ) ;
 INVx1 ctmTdsLR_1_66363 ( .A ( ins1_ins11_ins4_ins1_w43_0_ ) , 
@@ -208872,7 +208872,7 @@ XOR2x1 ctmTdsLR_1_51906 ( .A ( ins1_ins11_ins3_ins1_t_103_ ) ,
     .B ( ins1_ins11_ins3_S_102_ ) , .Y ( HFSNET_951 ) ) ;
 OR2x1 ctmTdsLR_2_98916 ( .A ( ins1_ins11_ins3_V_161_ ) , 
     .B ( ins1_ins11_ins3_V_160_ ) , .Y ( copt_net_52359 ) ) ;
-MUX2x1 ctmTdsLR_1_100556 ( .A ( gre_d_BUF_823_497 ) , .B ( x2_58_ ) , 
+MUXI2x1 ctmTdsLR_1_100556 ( .A ( gre_d_BUF_823_497 ) , .B ( x2_58_ ) , 
     .S ( copt_net_53138 ) , .Y ( n2000 ) ) ;
 BUFx3 gre_BUF_310_inst_123566 ( .A ( n1987 ) , .Y ( gre_BUF_310_369 ) ) ;
 NAND2x1 ctmTdsLR_1_55588 ( .A ( HFSNET_6728 ) , 
@@ -209504,7 +209504,7 @@ NAND2x1 ctmTdsLR_1_52850 ( .A ( tmp_net28646 ) , .B ( tmp_net28647 ) ,
 OR3x1 ctmTdsLR_2_52851 ( .A ( tmp_net18076 ) , .B ( tmp_net18075 ) , 
     .C ( tmp_net28645 ) , .Y ( tmp_net28646 ) ) ;
 INVx1 ctmTdsLR_3_52852 ( .A ( ins1_ins10_ins2_z_74_ ) , .Y ( tmp_net28645 ) ) ;
-MUX2x1 ctmTdsLR_2_99454 ( .A ( ZBUF_278_141 ) , .B ( x2_155_ ) , 
+MUXI2x1 ctmTdsLR_2_99454 ( .A ( ZBUF_278_141 ) , .B ( x2_155_ ) , 
     .S ( copt_net_52575 ) , .Y ( n2087 ) ) ;
 INVx1 ctmTdsLR_1_52854 ( .A ( ins1_ins10_ins2_z_162_ ) , .Y ( tmp_net28648 ) ) ;
 INVx1 ctmTdsLR_3_99455 ( .A ( gre_d_BUF_159_416 ) , .Y ( copt_net_52575 ) ) ;
@@ -209541,7 +209541,7 @@ INVx1 gre_INV_47_inst_123656 ( .A ( gre_INV_263_379 ) ,
     .Y ( gre_INV_47_379 ) ) ;
 INVx1 gre_INV_34_inst_123657 ( .A ( gre_INV_263_379 ) , 
     .Y ( gre_INV_34_379 ) ) ;
-MUX2x1 ctmTdsLR_1_107218 ( .A ( ZBUF_228_167 ) , 
+MUXI2x1 ctmTdsLR_1_107218 ( .A ( ZBUF_228_167 ) , 
     .B ( ins1_ins11_ins5_z3_85_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1178 ) ) ;
 NAND2x1 ctmTdsLR_1_52875 ( .A ( ZBUF_823_10 ) , 
@@ -209630,7 +209630,7 @@ NOR2x2 ctmTdsLR_2_53000 ( .A ( ins1_ins11_ins8_aa_21__aa_n10 ) ,
     .B ( tmp_net28741 ) , .Y ( ins1_ins11_v8_42_ ) ) ;
 AND2x1 ctmTdsLR_2_99003 ( .A ( ins1_ins10_ins1_ins2_t_177_ ) , 
     .B ( ins1_ins10_ins1_V_176_ ) , .Y ( copt_net_52376 ) ) ;
-MUX2x1 ctmTdsLR_1_105461 ( .A ( y6_105_ ) , .B ( y2_105_ ) , 
+MUXI2x1 ctmTdsLR_1_105461 ( .A ( y6_105_ ) , .B ( y2_105_ ) , 
     .S ( copt_net_54869 ) , .Y ( n1860 ) ) ;
 AND2x1 ctmTdsLR_1_53003 ( .A ( HFSNET_6320 ) , .B ( ins1_ins11_ins3_S_77_ ) , 
     .Y ( tmp_net28743 ) ) ;
@@ -209761,7 +209761,7 @@ NAND2x1 ctmTdsLR_1_53151 ( .A ( net_aps_8138 ) , .B ( net_aps_8137 ) ,
     .Y ( tmp_net28840 ) ) ;
 OAI21x1 ctmTdsLR_2_53152 ( .A ( net_aps_8137 ) , .B ( net_aps_8138 ) , 
     .C ( net_aps_10301 ) , .Y ( tmp_net28841 ) ) ;
-MUX2x1 ctmTdsLR_1_101448 ( .A ( x2_178_ ) , .B ( ZBUF_388_230 ) , 
+MUXI2x1 ctmTdsLR_1_101448 ( .A ( x2_178_ ) , .B ( ZBUF_388_230 ) , 
     .S ( ZBUF_1235_287 ) , .Y ( tmp_net45416 ) ) ;
 XOR2x1 ctmTdsLR_1_53154 ( .A ( ins1_ins10_ins1_ins2_t_85_ ) , 
     .B ( ins1_ins10_ins1_V_84_ ) , .Y ( HFSNET_940 ) ) ;
@@ -209806,7 +209806,7 @@ XOR2x1 ctmTdsLR_1_53175 ( .A ( ZINV_140_186 ) , .B ( ins1_ins10_v2_34_ ) ,
     .Y ( net_aps_4473 ) ) ;
 INVx1 ctmTdsLR_1_53176 ( .A ( x2_150_ ) , .Y ( tmp_net28855 ) ) ;
 INVx1 ctmTdsLR_2_53177 ( .A ( x6_150_ ) , .Y ( tmp_net28856 ) ) ;
-MUX2x1 ctmTdsLR_3_53178 ( .A ( tmp_net28855 ) , .B ( tmp_net28856 ) , 
+MUXI2x1 ctmTdsLR_3_53178 ( .A ( tmp_net28855 ) , .B ( tmp_net28856 ) , 
     .S ( ZINV_1014_287 ) , .Y ( tmp_net28857 ) ) ;
 INVx1 ctmTdsLR_4_53179 ( .A ( tmp_net28857 ) , .Y ( ZBUF_69_234 ) ) ;
 OAI22x1 ctmTdsLR_2_77478 ( .A ( ZINV_243_214 ) , .B ( ZBUF_118_25 ) , 
@@ -210056,7 +210056,7 @@ OAI21x1 ctmTdsLR_2_56374 ( .A ( net_aps_208 ) , .B ( net_aps_207 ) ,
     .C ( HFSNET_4103 ) , .Y ( tmp_net30951 ) ) ;
 BUFx1 copt_gre_h_inst_126062 ( .A ( ins1_ins11_ins3_ins1_t_160_ ) , 
     .Y ( copt_gre_net_63926 ) ) ;
-MUX2x1 ctmTdsLR_3_99478 ( .A ( copt_net_52587 ) , .B ( ZBUF_225_324 ) , 
+MUXI2x1 ctmTdsLR_3_99478 ( .A ( copt_net_52587 ) , .B ( ZBUF_225_324 ) , 
     .S ( ZBUF_551_144 ) , .Y ( copt_net_52588 ) ) ;
 OR2x1 ctmTdsLR_1_53592 ( .A ( ins1_ins10_ins2_ins1_m868_n6 ) , 
     .B ( HFSNET_5422 ) , .Y ( tmp_net29129 ) ) ;
@@ -210101,7 +210101,7 @@ OAI21x1 ctmTdsLR_2_53612 ( .A ( ins1_ins10_ins2_ins1_m650_n6 ) ,
     .B ( HFSNET_5362 ) , .C ( HFSNET_5396 ) , .Y ( tmp_net29140 ) ) ;
 NAND2x1 ctmTdsLR_3_53613 ( .A ( tmp_net29139 ) , .B ( tmp_net29140 ) , 
     .Y ( tmp_net29141 ) ) ;
-MUX2x1 ctmTdsLR_1_100583 ( .A ( copt_net_53151 ) , .B ( HFSNET_4355 ) , 
+MUXI2x1 ctmTdsLR_1_100583 ( .A ( copt_net_53151 ) , .B ( HFSNET_4355 ) , 
     .S ( ZBUF_55_32 ) , .Y ( tmp_net30666 ) ) ;
 BUFx1 ZBUF_246_inst_91728 ( .A ( y6_32_ ) , .Y ( ZBUF_246_15 ) ) ;
 BUFx1 ZBUF_245_inst_91730 ( .A ( ins1_ins10_ins1_U_71_ ) , 
@@ -210250,7 +210250,7 @@ INVx2 gre_d_INV_82_inst_123988 ( .A ( ins1_ins11_v6_126_ ) ,
     .Y ( gre_d_INV_82_451 ) ) ;
 OAI21x1 ctmTdsLR_5_102117 ( .A ( copt_net_53949 ) , .B ( HFSNET_6687 ) , 
     .C ( HFSNET_6632 ) , .Y ( copt_net_53950 ) ) ;
-MUX2x1 ctmTdsLR_2_100586 ( .A ( ropt_net_65160 ) , .B ( copt_net_53152 ) , 
+MUXI2x1 ctmTdsLR_2_100586 ( .A ( ropt_net_65160 ) , .B ( copt_net_53152 ) , 
     .S ( HFSNET_2601 ) , .Y ( copt_net_52357 ) ) ;
 NAND3x1 ctmTdsLR_3_99486 ( .A ( tmp_net59695 ) , .B ( tmp_net59697 ) , 
     .C ( copt_net_52592 ) , .Y ( ins1_ins11_ins4_n895 ) ) ;
@@ -210376,7 +210376,7 @@ AOI21x1 ctmTdsLR_2_53956 ( .A ( tmp_net23337 ) , .B ( tmp_net23338 ) ,
     .C ( tmp_net29367 ) , .Y ( tmp_net29368 ) ) ;
 BUFx2 copt_gre_h_inst_126066 ( .A ( HFSNET_6405 ) , 
     .Y ( copt_gre_net_63930 ) ) ;
-MUX2x1 ctmTdsLR_1_59612 ( .A ( HFSNET_1014 ) , .B ( ins1_ins11_ins3_S_43_ ) , 
+MUXI2x1 ctmTdsLR_1_59612 ( .A ( HFSNET_1014 ) , .B ( ins1_ins11_ins3_S_43_ ) , 
     .S ( ins1_ins11_ins3_ins1_t_42_ ) , .Y ( tmp_net29911 ) ) ;
 NAND2x1 ctmTdsLR_1_53959 ( .A ( net_aps_8149 ) , .B ( net_aps_8150 ) , 
     .Y ( tmp_net29369 ) ) ;
@@ -210396,7 +210396,7 @@ NAND2x1 ctmTdsLR_1_54057 ( .A ( net_aps_345 ) , .B ( net_aps_346 ) ,
 OAI21x1 ctmTdsLR_2_54058 ( .A ( net_aps_346 ) , .B ( net_aps_345 ) , 
     .C ( HFSNET_4461 ) , .Y ( tmp_net29433 ) ) ;
 BUFx2 ZBUF_130_inst_91764 ( .A ( ZBUF_272_18 ) , .Y ( ZBUF_130_18 ) ) ;
-MUX2x1 ctmTdsLR_2_110021 ( .A ( tmp_net50125 ) , .B ( HFSNET_5745 ) , 
+MUXI2x1 ctmTdsLR_2_110021 ( .A ( tmp_net50125 ) , .B ( HFSNET_5745 ) , 
     .S ( ZINV_3171_246 ) , .Y ( copt_net_56324 ) ) ;
 NAND2x1 ctmTdsLR_2_54061 ( .A ( ins1_ins11_ins7_aa_74__aa_n8 ) , 
     .B ( ins1_ins11_ins7_aa_74__aa_n4 ) , .Y ( tmp_net29435 ) ) ;
@@ -210568,7 +210568,7 @@ NOR2x1 ctmTdsLR_1_54235 ( .A ( ZINV_1552_230 ) , .B ( y6_17_ ) ,
 BUFx1 ZBUF_9_inst_91776 ( .A ( y2_139_ ) , .Y ( ZBUF_9_19 ) ) ;
 BUFx2 gre_d_BUF_626_inst_124058 ( .A ( HFSNET_5946 ) , 
     .Y ( gre_d_BUF_626_471 ) ) ;
-MUX2x1 ctmTdsLR_4_73780 ( .A ( tmp_net42266 ) , .B ( tmp_net42267 ) , 
+MUXI2x1 ctmTdsLR_4_73780 ( .A ( tmp_net42266 ) , .B ( tmp_net42267 ) , 
     .S ( net_aps_5272 ) , .Y ( tmp_net42268 ) ) ;
 BUFx1 copt_gre_h_inst_126071 ( .A ( copt_gre_net_63933 ) , 
     .Y ( copt_gre_net_63935 ) ) ;
@@ -210767,7 +210767,7 @@ NOR2x2 ctmTdsLR_1_113277 ( .A ( copt_net_57601 ) , .B ( copt_net_57602 ) ,
     .Y ( ins1_ins10_ins2_z1_56_ ) ) ;
 OAI21x1 ctmTdsLR_3_54533 ( .A ( net_aps_168 ) , .B ( HFSNET_3971 ) , 
     .C ( ZBUF_1324_234 ) , .Y ( tmp_net29745 ) ) ;
-MUX2x1 ctmTdsLR_2_113278 ( .A ( HFSNET_2797 ) , .B ( tmp_net14569 ) , 
+MUXI2x1 ctmTdsLR_2_113278 ( .A ( HFSNET_2797 ) , .B ( tmp_net14569 ) , 
     .S ( ins1_ins10_ins2_ins1_w293_1_ ) , .Y ( copt_net_57601 ) ) ;
 BUFx1 ZBUF_87_inst_91795 ( .A ( y6_165_ ) , .Y ( ZBUF_87_25 ) ) ;
 BUFx1 gre_d_BUF_32_inst_124096 ( .A ( ZBUF_70_427 ) , 
@@ -210973,7 +210973,7 @@ AOI221x1 ctmTdsLR_2_54815 ( .A ( HFSNET_6247 ) ,
 INVx1 ctmTdsLR_1_54816 ( .A ( ins1_ins10_ins2_z_36_ ) , .Y ( tmp_net29924 ) ) ;
 INVx1 ctmTdsLR_1_54817 ( .A ( gre_BUF_310_369 ) , .Y ( tmp_net29925 ) ) ;
 INVx1 ctmTdsLR_2_54818 ( .A ( x6_73_ ) , .Y ( tmp_net29926 ) ) ;
-MUX2x1 ctmTdsLR_3_54819 ( .A ( tmp_net29925 ) , .B ( tmp_net29926 ) , 
+MUXI2x1 ctmTdsLR_3_54819 ( .A ( tmp_net29925 ) , .B ( tmp_net29926 ) , 
     .S ( ins1_ins11_ins7_aa_36__aa_n8 ) , .Y ( tmp_net29927 ) ) ;
 OAI21x1 ctmTdsLR_4_54820 ( .A ( HFSNET_3925 ) , .B ( net_aps_219 ) , 
     .C ( tmp_net29927 ) , .Y ( ins1_ins11_ins7_aa_36__aa_n10 ) ) ;
@@ -211027,7 +211027,7 @@ BUFx1 copt_gre_h_inst_126085 ( .A ( ins1_ins11_ins5_n1654 ) ,
 OR2x1 ctmTdsLR_1_54947 ( .A ( ins1_ins11_ins3_S_143_ ) , .B ( HFSNET_2979 ) , 
     .Y ( tmp_net22869 ) ) ;
 BUFx1 ZBUF_17_inst_91827 ( .A ( y2_15_ ) , .Y ( ZBUF_17_36 ) ) ;
-MUX2x1 ctmTdsLR_2_102120 ( .A ( copt_net_53951 ) , .B ( copt_net_61979 ) , 
+MUXI2x1 ctmTdsLR_2_102120 ( .A ( copt_net_53951 ) , .B ( copt_net_61979 ) , 
     .S ( HFSNET_4272 ) , .Y ( copt_net_53952 ) ) ;
 NOR2x1 ctmTdsLR_3_102121 ( .A ( copt_net_61979 ) , .B ( gre_d_BUF_351_496 ) , 
     .Y ( copt_net_53951 ) ) ;
@@ -211718,11 +211718,11 @@ AOI21x1 ctmTdsLR_1_62256 ( .A ( tmp_net34797 ) , .B ( tmp_net34799 ) ,
 BUFx6 ccd_setup_inst_124464 ( .A ( ccd_setup_221 ) , .Y ( ccd_setup_91 ) ) ;
 BUFx1 ccd_setup_inst_124484 ( .A ( ccd_setup_186 ) , .Y ( ccd_setup_109 ) ) ;
 BUFx1 ccd_setup_inst_124485 ( .A ( ZCTSNET_349 ) , .Y ( ccd_setup_110 ) ) ;
-MUX2x1 ctmTdsLR_1_68165 ( .A ( HFSNET_2763 ) , .B ( tmp_net14557 ) , 
+MUXI2x1 ctmTdsLR_1_68165 ( .A ( HFSNET_2763 ) , .B ( tmp_net14557 ) , 
     .S ( ins1_ins10_ins2_ins1_w17_1_ ) , .Y ( tmp_net13182 ) ) ;
 OAI21x1 ctmTdsLR_1_68166 ( .A ( HFSNET_2650 ) , .B ( ropt_net_64485 ) , 
     .C ( tmp_net38676 ) , .Y ( tmp_net22073 ) ) ;
-MUX2x1 ctmTdsLR_1_68056 ( .A ( HFSNET_2706 ) , 
+MUXI2x1 ctmTdsLR_1_68056 ( .A ( HFSNET_2706 ) , 
     .B ( ins1_ins10_ins1_ins2_label_28__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_29_ ) , .Y ( tmp_net22092 ) ) ;
 BUFx1 ccd_setup_inst_124467 ( .A ( ccd_setup_93 ) , .Y ( ccd_setup_92 ) ) ;
@@ -211753,7 +211753,7 @@ NAND2x1 ctmTdsLR_2_55891 ( .A ( HFSNET_6798 ) , .B ( ins1_ins11_ins3_U_48_ ) ,
     .Y ( tmp_net30630 ) ) ;
 NAND2x1 ctmTdsLR_3_55892 ( .A ( tmp_net30629 ) , .B ( tmp_net30630 ) , 
     .Y ( tmp_net30631 ) ) ;
-MUX2x1 ctmTdsLR_1_107228 ( .A ( ropt_net_64115 ) , 
+MUXI2x1 ctmTdsLR_1_107228 ( .A ( ropt_net_64115 ) , 
     .B ( ins1_ins10_ins1_U2_85_ ) , .S ( HFSNET_4675 ) , 
     .Y ( ins1_ins10_ins1_n512 ) ) ;
 NOR2x1 ctmTdsLR_1_55894 ( .A ( HFSNET_4196 ) , .B ( ZINV_231_273 ) , 
@@ -212362,7 +212362,7 @@ NAND2x1 ctmTdsLR_2_56670 ( .A ( net_aps_5556 ) , .B ( net_aps_5557 ) ,
     .Y ( tmp_net31144 ) ) ;
 INVx1 ctmTdsLR_2_114507 ( .A ( ZINV_3171_246 ) , .Y ( copt_net_58215 ) ) ;
 BUFx1 ccd_setup_inst_124609 ( .A ( ZCTSNET_427 ) , .Y ( ccd_setup_205 ) ) ;
-MUX2x1 ctmTdsLR_2_77754 ( .A ( net_aps_164 ) , .B ( HFSNET_4270 ) , 
+MUXI2x1 ctmTdsLR_2_77754 ( .A ( net_aps_164 ) , .B ( HFSNET_4270 ) , 
     .S ( ins1_ins11_ins1_aa_63__aa_m1_n8 ) , .Y ( tmp_net44894 ) ) ;
 NAND2x1 ctmTdsLR_4_67644 ( .A ( tmp_net38326 ) , .B ( tmp_net38327 ) , 
     .Y ( ZINV_174_272 ) ) ;
@@ -212482,7 +212482,7 @@ NAND2x1 ctmTdsLR_5_93717 ( .A ( tmp_net51178 ) , .B ( tmp_net51179 ) ,
     .Y ( tmp_net51181 ) ) ;
 INVx1 ctmTdsLR_1_56822 ( .A ( y2_106_ ) , .Y ( tmp_net31243 ) ) ;
 INVx1 ctmTdsLR_2_56823 ( .A ( ZBUF_769_87 ) , .Y ( tmp_net31244 ) ) ;
-MUX2x1 ctmTdsLR_3_56824 ( .A ( tmp_net31243 ) , .B ( tmp_net31244 ) , 
+MUXI2x1 ctmTdsLR_3_56824 ( .A ( tmp_net31243 ) , .B ( tmp_net31244 ) , 
     .S ( ZINV_1061_292 ) , .Y ( HFSNET_4489 ) ) ;
 OR2x1 ctmTdsLR_1_56907 ( .A ( HFSNET_6489 ) , 
     .B ( ins1_ins10_ins1_ins1_f_label_84__m_n6 ) , .Y ( tmp_net31297 ) ) ;
@@ -212585,7 +212585,7 @@ INVx1 ctmTdsLR_1_92030 ( .A ( gre_d_BUF_568_387 ) , .Y ( tmp_net50142 ) ) ;
 NAND4x1 ctmTdsLR_3_56953 ( .A ( ins1_ins10_ins2_ins2_aa_86__aa_n8 ) , 
     .B ( tmp_net31325 ) , .C ( ins1_ins10_ins2_ins2_aa_86__aa_n4 ) , 
     .D ( tmp_net31326 ) , .Y ( ins1_ins10_ins2_n607 ) ) ;
-MUX2x1 ctmTdsLR_2_92031 ( .A ( tmp_net50142 ) , .B ( HFSNET_5746 ) , 
+MUXI2x1 ctmTdsLR_2_92031 ( .A ( tmp_net50142 ) , .B ( HFSNET_5746 ) , 
     .S ( ZINV_1822_246 ) , .Y ( tmp_net50144 ) ) ;
 NOR2x2 ctmTdsLR_2_56955 ( .A ( tmp_net32387 ) , .B ( tmp_net32388 ) , 
     .Y ( ins1_ins11_v2_66_ ) ) ;
@@ -212824,7 +212824,7 @@ OAI21x1 ctmTdsLR_3_74400 ( .A ( ins1_ins10_ins1_ins2_f_label_92__m_n6 ) ,
 NAND2x1 ctmTdsLR_1_57234 ( .A ( HFSNET_6673 ) , .B ( ZBUF_895_3 ) , 
     .Y ( tmp_net31505 ) ) ;
 BUFx1 ccd_setup_inst_124665 ( .A ( ctosc_gls_27 ) , .Y ( ccd_setup_247 ) ) ;
-MUX2x1 ctmTdsLR_1_113309 ( .A ( x2_156_ ) , .B ( x6_156_ ) , 
+MUXI2x1 ctmTdsLR_1_113309 ( .A ( x2_156_ ) , .B ( x6_156_ ) , 
     .S ( ZBUF_262_615 ) , .Y ( n2097 ) ) ;
 OR2x1 ctmTdsLR_1_57319 ( .A ( ins1_ins10_ins2_ins1_m158_n6 ) , 
     .B ( HFSNET_5399 ) , .Y ( tmp_net31561 ) ) ;
@@ -213098,7 +213098,7 @@ NAND2x1 ctmTdsLR_2_57553 ( .A ( net_aps_1749 ) , .B ( net_aps_1750 ) ,
 OAI22x1 ctmTdsLR_2_92051 ( .A ( net_aps_6775 ) , .B ( gre_d_BUF_1037_488 ) , 
     .C ( tmp_net50156 ) , .D ( net_aps_6774 ) , 
     .Y ( ins1_ins11_ins4_ins3_a1_n2 ) ) ;
-MUX2x1 ctmTdsLR_3_99512 ( .A ( net_aps_1240 ) , .B ( ins1_ins10_v1_139_ ) , 
+MUXI2x1 ctmTdsLR_3_99512 ( .A ( net_aps_1240 ) , .B ( ins1_ins10_v1_139_ ) , 
     .S ( ins1_ins10_ins3_a0_n8 ) , .Y ( tmp_net14865 ) ) ;
 NOR2x1 ctmTdsLR_2_57556 ( .A ( HFSNET_4426 ) , 
     .B ( ins1_ins10_ins5_aa_50__aa_n8 ) , .Y ( tmp_net31718 ) ) ;
@@ -213181,7 +213181,7 @@ NOR2x1 ctmTdsLR_1_57697 ( .A ( ins1_ins11_ins4_ins1_a884_n9 ) ,
     .B ( ins1_ins11_ins4_ins1_w879_1_ ) , .Y ( tmp_net16944 ) ) ;
 INVx1 ctmTdsLR_1_57843 ( .A ( y2_28_ ) , .Y ( tmp_net31906 ) ) ;
 INVx1 ctmTdsLR_2_57844 ( .A ( ropt_net_64099 ) , .Y ( tmp_net31907 ) ) ;
-MUX2x1 ctmTdsLR_3_57845 ( .A ( tmp_net31906 ) , .B ( tmp_net31907 ) , 
+MUXI2x1 ctmTdsLR_3_57845 ( .A ( tmp_net31906 ) , .B ( tmp_net31907 ) , 
     .S ( ZINV_1061_292 ) , .Y ( tmp_net31908 ) ) ;
 INVx2 ctmTdsLR_4_57846 ( .A ( tmp_net31908 ) , .Y ( HFSNET_4620 ) ) ;
 OAI21x1 ctmTdsLR_1_57702 ( .A ( net_aps_1373 ) , .B ( net_aps_1374 ) , 
@@ -213312,7 +213312,7 @@ NAND2x1 ctmTdsLR_3_57872 ( .A ( tmp_net31921 ) , .B ( tmp_net31922 ) ,
     .Y ( net_aps_6010 ) ) ;
 XOR2x1 ctmTdsLR_1_92120 ( .A ( ins1_ins11_ins4_ins1_w183_0_ ) , 
     .B ( tmp_net50198 ) , .Y ( ins1_ins11_ins4_ins1_a186_n8 ) ) ;
-MUX2x1 ctmTdsLR_3_99515 ( .A ( HFSNET_3543 ) , .B ( ZBUF_79_35 ) , 
+MUXI2x1 ctmTdsLR_3_99515 ( .A ( HFSNET_3543 ) , .B ( ZBUF_79_35 ) , 
     .S ( ins1_ins11_ins5_ins1_w767_1_ ) , .Y ( copt_net_52604 ) ) ;
 OAI21x1 ctmTdsLR_2_57960 ( .A ( ins1_x3b_98_ ) , .B ( HFSNET_6054 ) , 
     .C ( HFSNET_6866 ) , .Y ( tmp_net31978 ) ) ;
@@ -213563,7 +213563,7 @@ OAI21x1 ctmTdsLR_3_113332 ( .A ( copt_net_57623 ) ,
     .Y ( copt_net_57625 ) ) ;
 AND2x1 ctmTdsLR_4_68872 ( .A ( tmp_net39145 ) , .B ( tmp_net39146 ) , 
     .Y ( ins1_ins10_ins2_ins1_w917_1_ ) ) ;
-MUX2x1 ctmTdsLR_1_68873 ( .A ( copt_net_62381 ) , .B ( HFSNET_816 ) , 
+MUXI2x1 ctmTdsLR_1_68873 ( .A ( copt_net_62381 ) , .B ( HFSNET_816 ) , 
     .S ( ZINV_333_434 ) , .Y ( tmp_net23559 ) ) ;
 INVx1 ctmTdsLR_3_58179 ( .A ( HFSNET_4485 ) , .Y ( tmp_net32131 ) ) ;
 BUFx2 ccd_setup_inst_124749 ( .A ( ZCTSNET_641 ) , .Y ( ccd_setup_318 ) ) ;
@@ -213670,7 +213670,7 @@ AOI21x1 ctmTdsLR_1_58319 ( .A ( HFSNET_1534 ) , .B ( HFSNET_2080 ) ,
     .C ( HFSNET_2796 ) , .Y ( ins1_ins10_ins2_ins1_a294_n2 ) ) ;
 NAND2x1 ctmTdsLR_1_58320 ( .A ( net_aps_198 ) , .B ( net_aps_199 ) , 
     .Y ( tmp_net32223 ) ) ;
-MUX2x1 ctmTdsLR_2_109338 ( .A ( ins1_ins10_ins1_V_131_ ) , 
+MUXI2x1 ctmTdsLR_2_109338 ( .A ( ins1_ins10_ins1_V_131_ ) , 
     .B ( copt_net_56033 ) , .S ( HFSNET_2664 ) , .Y ( tmp_net18799 ) ) ;
 NAND2x1 ctmTdsLR_2_92140 ( .A ( ropt_net_64311 ) , .B ( tmp_net32541 ) , 
     .Y ( tmp_net50209 ) ) ;
@@ -213778,7 +213778,7 @@ AOI22x1 ctmTdsLR_1_58541 ( .A ( ZBUF_1328_221 ) , .B ( HFSNET_6561 ) ,
     .Y ( tmp_net32369 ) ) ;
 NOR2x1 ctmTdsLR_3_63987 ( .A ( tmp_net35916 ) , .B ( tmp_net35917 ) , 
     .Y ( ins1_ins10_ins1_S2_184_ ) ) ;
-MUX2x1 ctmTdsLR_1_108335 ( .A ( tmp_net40333 ) , .B ( tmp_net40334 ) , 
+MUXI2x1 ctmTdsLR_1_108335 ( .A ( tmp_net40333 ) , .B ( tmp_net40334 ) , 
     .S ( ins1_ins11_ins4_ins1_w573_1_ ) , .Y ( tmp_net11421 ) ) ;
 INVx1 ctmTdsLR_4_58544 ( .A ( tmp_net32371 ) , .Y ( ZBUF_40_317 ) ) ;
 NOR2x1 ctmTdsLR_1_58545 ( .A ( net_aps_1364 ) , 
@@ -214386,7 +214386,7 @@ NOR3x1 ctmTdsLR_1_93365 ( .A ( tmp_net17092 ) , .B ( net_aps_6408 ) ,
 AOI22x1 ctmTdsLR_3_59369 ( .A ( tmp_net32899 ) , .B ( HFSNET_5114 ) , 
     .C ( ropt_net_64781 ) , .D ( ZINV_2097_286 ) , 
     .Y ( ins1_ins10_ins2_ins1_w23_0_ ) ) ;
-MUX2x1 ctmTdsLR_2_110043 ( .A ( net_aps_16 ) , .B ( HFSNET_4584 ) , 
+MUXI2x1 ctmTdsLR_2_110043 ( .A ( net_aps_16 ) , .B ( HFSNET_4584 ) , 
     .S ( ins1_ins11_ins2_aa_40__aa_m1_n8 ) , .Y ( copt_net_56336 ) ) ;
 BUFx1 copt_gre_h_inst_126091 ( .A ( HFSNET_6309 ) , 
     .Y ( copt_gre_net_63955 ) ) ;
@@ -214515,7 +214515,7 @@ NAND2x1 ctmTdsLR_2_59516 ( .A ( net_aps_5345 ) , .B ( net_aps_5344 ) ,
     .Y ( tmp_net32997 ) ) ;
 NAND2x1 ctmTdsLR_3_59517 ( .A ( tmp_net32996 ) , .B ( tmp_net32997 ) , 
     .Y ( net_aps_6038 ) ) ;
-MUX2x1 ctmTdsLR_2_92269 ( .A ( tmp_net50284 ) , .B ( ZINV_137_212 ) , 
+MUXI2x1 ctmTdsLR_2_92269 ( .A ( tmp_net50284 ) , .B ( ZINV_137_212 ) , 
     .S ( ZINV_1822_246 ) , .Y ( tmp_net50288 ) ) ;
 BUFx1 ccd_setup_inst_124865 ( .A ( ZCTSNET_329 ) , .Y ( ccd_setup_411 ) ) ;
 BUFx1 ccd_setup_inst_124866 ( .A ( ccd_setup_339 ) , .Y ( ccd_setup_412 ) ) ;
@@ -214568,7 +214568,7 @@ OAI221x1 ctmTdsLR_2_59619 ( .A ( net_aps_4945 ) , .B ( HFSNET_4248 ) ,
 NAND3x1 ctmTdsLR_2_92277 ( .A ( tmp_net33882 ) , .B ( tmp_net33883 ) , 
     .C ( tmp_net50291 ) , .Y ( tmp_net50293 ) ) ;
 INVx1 ctmTdsLR_2_59621 ( .A ( net_aps_2670 ) , .Y ( tmp_net33065 ) ) ;
-MUX2x1 ctmTdsLR_3_92278 ( .A ( ZBUF_204_187 ) , 
+MUXI2x1 ctmTdsLR_3_92278 ( .A ( ZBUF_204_187 ) , 
     .B ( ins1_ins11_ins2_aa_15__aa_m1_n8 ) , .S ( tmp_net50291 ) , 
     .Y ( tmp_net50292 ) ) ;
 NAND2x1 ctmTdsLR_1_105973 ( .A ( copt_net_55012 ) , .B ( copt_net_55013 ) , 
@@ -214732,7 +214732,7 @@ XOR2x1 ctmTdsLR_1_59800 ( .A ( ins1_ins10_ins2_z1_192_ ) ,
     .B ( ZBUF_17_228 ) , .Y ( net_aps_4167 ) ) ;
 NAND2x1 ctmTdsLR_1_59801 ( .A ( ZBUF_1612_4 ) , .B ( HFSNET_4306 ) , 
     .Y ( tmp_net33177 ) ) ;
-MUX2x1 ctmTdsLR_1_71668 ( .A ( ins1_ins10_ins1_V_171_ ) , .B ( HFSNET_893 ) , 
+MUXI2x1 ctmTdsLR_1_71668 ( .A ( ins1_ins10_ins1_V_171_ ) , .B ( HFSNET_893 ) , 
     .S ( ZINV_202_276 ) , .Y ( tmp_net18830 ) ) ;
 INVx1 ctmTdsLR_1_62685 ( .A ( ins1_ins10_ins1_n173 ) , .Y ( tmp_net35078 ) ) ;
 NOR2x1 ctmTdsLR_1_59804 ( .A ( x6_133_ ) , .B ( gre_INV_462_511 ) , 
@@ -214764,7 +214764,7 @@ XNOR2x1 ctmTdsLR_1_103567 ( .A ( ins1_ins11_v7_29_ ) , .B ( ropt_net_64888 ) ,
     .Y ( ins1_ins11_ins9_aa_14__aa_m1_n8 ) ) ;
 NOR2x2 ctmTdsLR_1_103958 ( .A ( copt_net_54429 ) , .B ( copt_net_54430 ) , 
     .Y ( ins1_ins11_v7_45_ ) ) ;
-MUX2x1 ctmTdsLR_4_114538 ( .A ( net_aps_1740 ) , 
+MUXI2x1 ctmTdsLR_4_114538 ( .A ( net_aps_1740 ) , 
     .B ( ins1_ins10_ins1_ins2_t_60_ ) , .S ( ins1_ins10_ins1_V_60_ ) , 
     .Y ( tmp_net42843 ) ) ;
 INVx1 gre_INV_32_inst_124918 ( .A ( ins1_ins11_ins5_ins1_w853_1_ ) , 
@@ -214819,7 +214819,7 @@ NOR2x2 ctmTdsLR_3_59844 ( .A ( tmp_net42690 ) , .B ( tmp_net45009 ) ,
     .Y ( ins1_ins11_v2_21_ ) ) ;
 XOR2x1 ctmTdsLR_1_59845 ( .A ( ZBUF_343_67 ) , .B ( ins1_ins10_v2_6_ ) , 
     .Y ( net_aps_4445 ) ) ;
-MUX2x1 ctmTdsLR_1_68877 ( .A ( ins1_ins10_ins1_S_59_ ) , .B ( HFSNET_830 ) , 
+MUXI2x1 ctmTdsLR_1_68877 ( .A ( ins1_ins10_ins1_S_59_ ) , .B ( HFSNET_830 ) , 
     .S ( ZINV_326_474 ) , .Y ( tmp_net23567 ) ) ;
 INVx2 gre_INV_1312_inst_124924 ( .A ( ins1_ins11_ins4_z3_0_ ) , 
     .Y ( gre_INV_1312_512 ) ) ;
@@ -215267,7 +215267,7 @@ NAND2x1 ctmTdsLR_2_60497 ( .A ( ZBUF_1563_601 ) ,
     .B ( ins1_ins10_ins1_ins2_f_label_188__m_n2 ) , .Y ( tmp_net33636 ) ) ;
 OAI21x1 ctmTdsLR_3_60498 ( .A ( ins1_ins10_ins1_ins2_f_label_188__m_n6 ) , 
     .B ( ZBUF_1076_17 ) , .C ( ZBUF_1328_221 ) , .Y ( tmp_net33637 ) ) ;
-MUX2x1 ctmTdsLR_2_102144 ( .A ( ZINV_205_474 ) , .B ( ins1_ins10_v1_159_ ) , 
+MUXI2x1 ctmTdsLR_2_102144 ( .A ( ZINV_205_474 ) , .B ( ins1_ins10_v1_159_ ) , 
     .S ( copt_net_53966 ) , .Y ( tmp_net14634 ) ) ;
 NOR3x1 ctmTdsLR_4_74819 ( .A ( tmp_net18745 ) , .B ( tmp_net18746 ) , 
     .C ( tmp_net42965 ) , .Y ( tmp_net42967 ) ) ;
@@ -215487,7 +215487,7 @@ NOR3x1 ctmTdsLR_5_60766 ( .A ( tmp_net33806 ) , .B ( tmp_net33807 ) ,
     .C ( tmp_net33808 ) , .Y ( ins1_ins10_v4_42_ ) ) ;
 XNOR2x1 ctmTdsLR_3_102145 ( .A ( ZBUF_297_57 ) , .B ( ZBUF_561_191 ) , 
     .Y ( copt_net_53966 ) ) ;
-MUX2x1 ctmTdsLR_4_113370 ( .A ( HFSNET_2773 ) , .B ( tmp_net32539 ) , 
+MUXI2x1 ctmTdsLR_4_113370 ( .A ( HFSNET_2773 ) , .B ( tmp_net32539 ) , 
     .S ( ins1_ins10_ins2_ins1_w197_1_ ) , .Y ( tmp_net13722 ) ) ;
 XOR2x1 ctmTdsLR_1_60769 ( .A ( ins1_ins10_ins1_ins1_t_3_ ) , 
     .B ( ins1_ins10_ins1_S_2_ ) , .Y ( HFSNET_814 ) ) ;
@@ -215619,7 +215619,7 @@ OAI21x1 ctmTdsLR_2_60922 ( .A ( net_aps_172 ) , .B ( net_aps_173 ) ,
     .C ( HFSNET_4261 ) , .Y ( tmp_net33912 ) ) ;
 NAND2x1 ctmTdsLR_3_60923 ( .A ( tmp_net33911 ) , .B ( tmp_net33912 ) , 
     .Y ( net_aps_4950 ) ) ;
-MUX2x1 ctmTdsLR_3_69848 ( .A ( tmp_net39762 ) , .B ( ZINV_544_90 ) , 
+MUXI2x1 ctmTdsLR_3_69848 ( .A ( tmp_net39762 ) , .B ( ZINV_544_90 ) , 
     .S ( ZBUF_202_219 ) , .Y ( tmp_net39764 ) ) ;
 NAND2x1 ctmTdsLR_2_60925 ( .A ( net_aps_1483 ) , .B ( net_aps_1482 ) , 
     .Y ( tmp_net33914 ) ) ;
@@ -215725,7 +215725,7 @@ NAND2x1 ctmTdsLR_1_61069 ( .A ( net_aps_368 ) , .B ( net_aps_367 ) ,
 OAI22x1 ctmTdsLR_2_78438 ( .A ( net_aps_111 ) , .B ( net_aps_110 ) , 
     .C ( HFSNET_4153 ) , .D ( tmp_net45336 ) , 
     .Y ( ins1_ins11_ins1_aa_90__aa_m1_n2 ) ) ;
-MUX2x1 ctmTdsLR_3_64207 ( .A ( tmp_net36056 ) , .B ( tmp_net36057 ) , 
+MUXI2x1 ctmTdsLR_3_64207 ( .A ( tmp_net36056 ) , .B ( tmp_net36057 ) , 
     .S ( HFSNET_5032 ) , .Y ( tmp_net36058 ) ) ;
 NAND2x1 ctmTdsLR_1_61072 ( .A ( net_aps_1392 ) , .B ( net_aps_1391 ) , 
     .Y ( tmp_net34009 ) ) ;
@@ -216297,11 +216297,11 @@ INVx1 ctmTdsLR_1_61876 ( .A ( ins1_ins11_ins3_n400 ) , .Y ( tmp_net34546 ) ) ;
 AOI221x1 ctmTdsLR_2_61877 ( .A ( ins1_ins11_v1_137_ ) , .B ( HFSNET_6831 ) , 
     .C ( ins1_ins11_ins3_S2_137_ ) , .D ( HFSNET_6228 ) , 
     .E ( ropt_net_65084 ) , .Y ( ins1_ins11_ins3_n1221 ) ) ;
-MUX2x1 ctmTdsLR_1_102148 ( .A ( x6_74_ ) , .B ( x2_74_ ) , 
+MUXI2x1 ctmTdsLR_1_102148 ( .A ( x6_74_ ) , .B ( x2_74_ ) , 
     .S ( copt_net_53967 ) , .Y ( n1983 ) ) ;
 INVx1 ctmTdsLR_1_61746 ( .A ( y2_71_ ) , .Y ( tmp_net34463 ) ) ;
 INVx1 ctmTdsLR_2_61747 ( .A ( ropt_net_64539 ) , .Y ( tmp_net34464 ) ) ;
-MUX2x1 ctmTdsLR_3_61748 ( .A ( tmp_net34463 ) , .B ( tmp_net34464 ) , 
+MUXI2x1 ctmTdsLR_3_61748 ( .A ( tmp_net34463 ) , .B ( tmp_net34464 ) , 
     .S ( ZBUF_65_11 ) , .Y ( tmp_net34465 ) ) ;
 INVx2 ctmTdsLR_4_61749 ( .A ( tmp_net34465 ) , .Y ( ZBUF_32_262 ) ) ;
 NOR2x1 ctmTdsLR_1_61750 ( .A ( ins1_ins10_ins2_ins2_aa_96__aa_n8 ) , 
@@ -216487,7 +216487,7 @@ AOI21x1 ctmTdsLR_1_62017 ( .A ( ins1_ins10_ins1_ins1_label_48__s1_m1_n8 ) ,
     .B ( tmp_net34410 ) , .C ( tmp_net29659 ) , 
     .Y ( ins1_ins10_ins1_S2_50_ ) ) ;
 INVx1 ctmTdsLR_1_62018 ( .A ( ins1_ins11_ins3_S_164_ ) , .Y ( tmp_net34637 ) ) ;
-MUX2x1 ctmTdsLR_2_113382 ( .A ( copt_net_57648 ) , .B ( copt_net_57649 ) , 
+MUXI2x1 ctmTdsLR_2_113382 ( .A ( copt_net_57648 ) , .B ( copt_net_57649 ) , 
     .S ( HFSNET_3535 ) , .Y ( copt_net_57650 ) ) ;
 AND2x1 ctmTdsLR_3_62020 ( .A ( ZBUF_648_4 ) , .B ( tmp_net34637 ) , 
     .Y ( tmp_net34638 ) ) ;
@@ -216504,7 +216504,7 @@ INVx1 ctmTdsLR_4_113384 ( .A ( ins1_ins11_ins5_ins1_w759_1_ ) ,
     .Y ( copt_net_57649 ) ) ;
 NAND2x1 ctmTdsLR_1_62027 ( .A ( net_aps_356 ) , .B ( net_aps_355 ) , 
     .Y ( tmp_net34644 ) ) ;
-MUX2x1 ctmTdsLR_1_105979 ( .A ( ZBUF_79_276 ) , 
+MUXI2x1 ctmTdsLR_1_105979 ( .A ( ZBUF_79_276 ) , 
     .B ( ins1_ins11_ins5_z3_70_ ) , .S ( HFSNET_6030 ) , 
     .Y ( ins1_ins11_ins5_n1163 ) ) ;
 BUFx3 gre_BUF_368_inst_125089 ( .A ( ZBUF_262_4 ) , .Y ( gre_BUF_368_533 ) ) ;
@@ -216699,7 +216699,7 @@ INVx1 ctmTdsLR_1_75435 ( .A ( x2_7_ ) , .Y ( tmp_net43376 ) ) ;
 INVx1 ctmTdsLR_2_113388 ( .A ( ins1_ins10_ins2_ins1_w391_1_ ) , 
     .Y ( HFSNET_2823 ) ) ;
 INVx1 ctmTdsLR_2_75436 ( .A ( x6_7_ ) , .Y ( tmp_net43377 ) ) ;
-MUX2x1 ctmTdsLR_3_113389 ( .A ( HFSNET_2823 ) , .B ( copt_net_57651 ) , 
+MUXI2x1 ctmTdsLR_3_113389 ( .A ( HFSNET_2823 ) , .B ( copt_net_57651 ) , 
     .S ( ins1_ins10_ins2_ins1_w393_1_ ) , .Y ( copt_net_55687 ) ) ;
 OAI21x1 ctmTdsLR_2_62286 ( .A ( ZINV_243_311 ) , 
     .B ( ins1_ins10_ins1_S_41_ ) , .C ( tmp_net31872 ) , .Y ( tmp_net34817 ) ) ;
@@ -216846,7 +216846,7 @@ NOR2x1 ctmTdsLR_2_62409 ( .A ( HFSNET_3905 ) , .B ( net_aps_2582 ) ,
     .Y ( tmp_net34899 ) ) ;
 NAND2x1 ctmTdsLR_2_113984 ( .A ( tmp_net28773 ) , .B ( tmp_net28774 ) , 
     .Y ( copt_net_57963 ) ) ;
-MUX2x1 ctmTdsLR_1_113398 ( .A ( x2_163_ ) , .B ( x6_163_ ) , 
+MUXI2x1 ctmTdsLR_1_113398 ( .A ( x2_163_ ) , .B ( x6_163_ ) , 
     .S ( ZBUF_202_219 ) , .Y ( n2100 ) ) ;
 NOR2x1 ctmTdsLR_5_62412 ( .A ( tmp_net34901 ) , .B ( tmp_net34902 ) , 
     .Y ( ins1_ins10_v4_110_ ) ) ;
@@ -217062,7 +217062,7 @@ NAND2x2 ctmTdsLR_1_99538 ( .A ( tmp_net35722 ) , .B ( tmp_net12365 ) ,
     .Y ( ins1_ins10_ins2_ins1_a50_n10 ) ) ;
 XOR2x1 ctmTdsLR_2_99539 ( .A ( ins1_ins10_ins2_ins1_a50_n10 ) , 
     .B ( ins1_ins10_ins2_z_8_ ) , .Y ( ins1_ins10_ins2_ins2_aa_4__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_3_62711 ( .A ( x2_1_ ) , .B ( ZBUF_362_212 ) , 
+MUXI2x1 ctmTdsLR_3_62711 ( .A ( x2_1_ ) , .B ( ZBUF_362_212 ) , 
     .S ( ZBUF_817_64 ) , .Y ( tmp_net35095 ) ) ;
 INVx2 ctmTdsLR_4_62712 ( .A ( tmp_net35095 ) , .Y ( ZBUF_400_552 ) ) ;
 AND2x1 ctmTdsLR_1_62713 ( .A ( net_aps_94 ) , .B ( net_aps_95 ) , 
@@ -217226,7 +217226,7 @@ BUFx1 copt_gre_h_inst_126172 ( .A ( copt_gre_net_64037 ) ,
 NOR2x1 ctmTdsLR_2_62863 ( .A ( HFSNET_2719 ) , .B ( tmp_net33353 ) , 
     .Y ( tmp_net35199 ) ) ;
 INVx2 ctmTdsLR_1_104483 ( .A ( gre_d_BUF_587_541 ) , .Y ( tmp_net18529 ) ) ;
-MUX2x1 ctmTdsLR_2_99541 ( .A ( y2_156_ ) , .B ( y6_156_ ) , 
+MUXI2x1 ctmTdsLR_2_99541 ( .A ( y2_156_ ) , .B ( y6_156_ ) , 
     .S ( ZBUF_40_64 ) , .Y ( n1916 ) ) ;
 NAND4x1 ctmTdsLR_2_62866 ( .A ( ins1_ins10_ins2_ins2_aa_19__aa_n4 ) , 
     .B ( ins1_ins10_ins2_ins2_aa_19__aa_n8 ) , .C ( ZINV_1432_8 ) , 
@@ -217434,7 +217434,7 @@ NAND2x1 ctmTdsLR_2_63124 ( .A ( ZBUF_380_223 ) , .B ( tmp_net16059 ) ,
     .Y ( tmp_net35364 ) ) ;
 NAND2x2 ctmTdsLR_3_63125 ( .A ( tmp_net35363 ) , .B ( tmp_net35364 ) , 
     .Y ( ZINV_145_273 ) ) ;
-MUX2x1 ctmTdsLR_3_75437 ( .A ( tmp_net43376 ) , .B ( tmp_net43377 ) , 
+MUXI2x1 ctmTdsLR_3_75437 ( .A ( tmp_net43376 ) , .B ( tmp_net43377 ) , 
     .S ( HFSNET_5033 ) , .Y ( tmp_net43378 ) ) ;
 NOR2x1 ctmTdsLR_2_63127 ( .A ( gre_d_BUF_99_544 ) , .B ( tmp_net34183 ) , 
     .Y ( tmp_net35366 ) ) ;
@@ -217560,7 +217560,7 @@ NOR2x1 ctmTdsLR_4_63337 ( .A ( ins1_ins10_ins5_aa_78__aa_n8 ) ,
     .B ( HFSNET_4047 ) , .Y ( tmp_net35503 ) ) ;
 NOR2x1 ctmTdsLR_5_63338 ( .A ( tmp_net35502 ) , .B ( tmp_net35503 ) , 
     .Y ( ins1_ins10_v6_157_ ) ) ;
-MUX2x1 ctmTdsLR_3_101492 ( .A ( HFSNET_2937 ) , .B ( copt_net_53598 ) , 
+MUXI2x1 ctmTdsLR_3_101492 ( .A ( HFSNET_2937 ) , .B ( copt_net_53598 ) , 
     .S ( ins1_ins10_ins2_ins1_w917_1_ ) , .Y ( copt_net_52219 ) ) ;
 BUFx1 copt_gre_h_inst_126224 ( .A ( HFSNET_6026 ) , 
     .Y ( copt_gre_net_64088 ) ) ;
@@ -217599,7 +217599,7 @@ NAND4x1 ctmTdsLR_1_78123 ( .A ( net_aps_4970 ) ,
     .C ( ins1_ins11_ins1_aa_69__aa_m1_n4 ) , .D ( HFSNET_6831 ) , 
     .Y ( tmp_net32745 ) ) ;
 INVx1 ctmTdsLR_1_78124 ( .A ( tmp_net45133 ) , .Y ( HFSNET_4612 ) ) ;
-MUX2x1 ctmTdsLR_2_78125 ( .A ( tmp_net21436 ) , .B ( tmp_net21437 ) , 
+MUXI2x1 ctmTdsLR_2_78125 ( .A ( tmp_net21436 ) , .B ( tmp_net21437 ) , 
     .S ( ZBUF_682_218 ) , .Y ( tmp_net45133 ) ) ;
 INVx1 ctmTdsLR_1_63357 ( .A ( HFSNET_6637 ) , .Y ( tmp_net35516 ) ) ;
 BUFx1 copt_gre_h_inst_126225 ( .A ( ropt_net_65553 ) , 
@@ -217627,7 +217627,7 @@ BUFx1 copt_gre_h_inst_126231 ( .A ( net_aps_8460 ) ,
 AOI21x1 ctmTdsLR_1_63431 ( .A ( ins1_ins11_ins3_ins2_label_136__s1_m1_n8 ) , 
     .B ( tmp_net35455 ) , .C ( tmp_net18993 ) , 
     .Y ( ins1_ins11_ins3_V1_136_ ) ) ;
-MUX2x1 ctmTdsLR_1_63432 ( .A ( ins1_ins10_ins1_S_55_ ) , .B ( HFSNET_828 ) , 
+MUXI2x1 ctmTdsLR_1_63432 ( .A ( ins1_ins10_ins1_S_55_ ) , .B ( HFSNET_828 ) , 
     .S ( ZINV_289_311 ) , .Y ( tmp_net33563 ) ) ;
 AND2x1 ctmTdsLR_1_63433 ( .A ( net_aps_1469 ) , .B ( net_aps_1468 ) , 
     .Y ( tmp_net35567 ) ) ;
@@ -217794,7 +217794,7 @@ AOI221x1 ctmTdsLR_3_63642 ( .A ( ZINV_332_599 ) ,
     .B ( ins1_ins10_ins1_U_166_ ) , .C ( HFSNET_6727 ) , 
     .D ( ins1_ins10_ins1_V1_166_ ) , .E ( tmp_net35704 ) , 
     .Y ( ins1_ins10_ins1_n844 ) ) ;
-MUX2x1 ctmTdsLR_1_79329 ( .A ( net_aps_9971 ) , 
+MUXI2x1 ctmTdsLR_1_79329 ( .A ( net_aps_9971 ) , 
     .B ( ins1_ins11_ins10_aa_52__aa_m1_n8 ) , .S ( ins1_ins11_v8_105_ ) , 
     .Y ( tmp_net25909 ) ) ;
 NAND2x1 ctmTdsLR_2_92879 ( .A ( ZBUF_99_615 ) , .B ( y6_137_ ) , 
@@ -218400,7 +218400,7 @@ NOR2x1 ctmTdsLR_4_64487 ( .A ( ins1_ins10_ins1_ins7_label_8__m_n6 ) ,
     .B ( ZBUF_449_120 ) , .Y ( tmp_net36243 ) ) ;
 NOR2x1 ctmTdsLR_5_64488 ( .A ( tmp_net36242 ) , .B ( tmp_net36243 ) , 
     .Y ( tmp_net36245 ) ) ;
-MUX2x1 ctmTdsLR_6_64489 ( .A ( tmp_net36244 ) , .B ( tmp_net36245 ) , 
+MUXI2x1 ctmTdsLR_6_64489 ( .A ( tmp_net36244 ) , .B ( tmp_net36245 ) , 
     .S ( ZINV_495_600 ) , .Y ( tmp_net36247 ) ) ;
 NAND2x1 ctmTdsLR_7_64490 ( .A ( tmp_net36246 ) , .B ( tmp_net36247 ) , 
     .Y ( ins1_ins10_ins1_n589 ) ) ;
@@ -219042,7 +219042,7 @@ AND2x1 ctmTdsLR_3_65365 ( .A ( tmp_net36806 ) , .B ( tmp_net36807 ) ,
     .Y ( ins1_ins11_ins5_ins1_w209_1_ ) ) ;
 BUFx3 ropt_d_inst_126630 ( .A ( HFSNET_6030 ) , .Y ( ropt_net_64373 ) ) ;
 BUFx2 ropt_d_inst_126631 ( .A ( ZBUF_2965_215 ) , .Y ( ropt_net_64374 ) ) ;
-MUX2x1 ctmTdsLR_3_65368 ( .A ( tmp_net36808 ) , .B ( HFSNET_3629 ) , 
+MUXI2x1 ctmTdsLR_3_65368 ( .A ( tmp_net36808 ) , .B ( HFSNET_3629 ) , 
     .S ( ins1_ins11_ins5_ins1_w141_1_ ) , .Y ( tmp_net36810 ) ) ;
 NOR2x2 ctmTdsLR_4_65369 ( .A ( tmp_net36810 ) , .B ( tmp_net24379 ) , 
     .Y ( ins1_ins11_ins5_ins1_w143_1_ ) ) ;
@@ -219120,7 +219120,7 @@ NAND2x2 ctmTdsLR_1_114574 ( .A ( tmp_net18037 ) , .B ( tmp_net18038 ) ,
     .Y ( HFSNET_2672 ) ) ;
 OAI21x1 ctmTdsLR_2_65410 ( .A ( net_aps_8459 ) , .B ( ZBUF_264_247 ) , 
     .C ( gre_BUF_1209_355 ) , .Y ( tmp_net36839 ) ) ;
-MUX2x1 ctmTdsLR_2_114575 ( .A ( ins1_ins10_ins1_V_147_ ) , 
+MUXI2x1 ctmTdsLR_2_114575 ( .A ( ins1_ins10_ins1_V_147_ ) , 
     .B ( copt_net_58255 ) , .S ( HFSNET_2672 ) , .Y ( tmp_net19913 ) ) ;
 XOR2x1 ctmTdsLR_3_114576 ( .A ( ins1_ins10_ins1_ins2_t_147_ ) , 
     .B ( ins1_ins10_ins1_V_146_ ) , .Y ( copt_net_58255 ) ) ;
@@ -219263,7 +219263,7 @@ AND2x1 ctmTdsLR_2_65602 ( .A ( ins1_ins11_ins1_aa_30__aa_m1_n8 ) ,
     .B ( tmp_net36967 ) , .Y ( tmp_net26581 ) ) ;
 NOR2x1 ctmTdsLR_1_65603 ( .A ( copt_gre_net_63305 ) , 
     .B ( copt_gre_net_63812 ) , .Y ( tmp_net36968 ) ) ;
-MUX2x1 ctmTdsLR_2_65604 ( .A ( ropt_net_65394 ) , .B ( ropt_net_65424 ) , 
+MUXI2x1 ctmTdsLR_2_65604 ( .A ( ropt_net_65394 ) , .B ( ropt_net_65424 ) , 
     .S ( HFSNET_4586 ) , .Y ( tmp_net36969 ) ) ;
 NAND2x1 ctmTdsLR_5_93282 ( .A ( tmp_net50877 ) , .B ( tmp_net50878 ) , 
     .Y ( ins1_ins10_ins1_n430 ) ) ;
@@ -219284,7 +219284,7 @@ INVx1 ctmTdsLR_1_65754 ( .A ( net_aps_8539 ) , .Y ( tmp_net37072 ) ) ;
 INVx1 ctmTdsLR_2_65755 ( .A ( net_aps_8393 ) , .Y ( tmp_net37073 ) ) ;
 OAI21x1 ctmTdsLR_3_65756 ( .A ( tmp_net37072 ) , 
     .B ( ins1_ins11_ins5_z1_4_ ) , .C ( tmp_net37073 ) , .Y ( net_aps_9653 ) ) ;
-MUX2x1 ctmTdsLR_1_65757 ( .A ( net_aps_10304 ) , 
+MUXI2x1 ctmTdsLR_1_65757 ( .A ( net_aps_10304 ) , 
     .B ( ins1_ins11_ins9_aa_81__aa_m1_n8 ) , .S ( ins1_ins11_v5_163_ ) , 
     .Y ( tmp_net25730 ) ) ;
 NAND4x1 ctmTdsLR_2_66040 ( .A ( ins1_ins10_ins2_ins2_aa_33__aa_n2 ) , 
@@ -219315,7 +219315,7 @@ AOI22x1 ctmTdsLR_1_93426 ( .A ( ZBUF_378_323 ) , .B ( tmp_net24977 ) ,
     .Y ( HFSNET_2305 ) ) ;
 INVx1 ctmTdsLR_1_94572 ( .A ( ZINV_474_229 ) , .Y ( tmp_net51802 ) ) ;
 INVx1 ctmTdsLR_1_94573 ( .A ( HFSNET_6426 ) , .Y ( tmp_net51803 ) ) ;
-MUX2x1 ctmTdsLR_3_65907 ( .A ( ins1_ins11_ins5_z_139_ ) , 
+MUXI2x1 ctmTdsLR_3_65907 ( .A ( ins1_ins11_ins5_z_139_ ) , 
     .B ( ins1_ins11_ins5_z_138_ ) , .S ( ins1_ins11_ins5_z1_139_ ) , 
     .Y ( tmp_net37170 ) ) ;
 BUFx1 ropt_h_inst_126668 ( .A ( ZINV_1381_228 ) , .Y ( ropt_net_64411 ) ) ;
@@ -219394,7 +219394,7 @@ NAND2x1 ctmTdsLR_3_66220 ( .A ( tmp_net37381 ) , .B ( tmp_net37382 ) ,
     .Y ( net_aps_10220 ) ) ;
 BUFx1 ropt_h_inst_126673 ( .A ( ins1_ins11_ins5_n1354 ) , 
     .Y ( ropt_net_64416 ) ) ;
-MUX2x1 ctmTdsLR_4_109375 ( .A ( HFSNET_3023 ) , 
+MUXI2x1 ctmTdsLR_4_109375 ( .A ( HFSNET_3023 ) , 
     .B ( ins1_ins11_ins3_ins1_label_34__s1_m1_n8 ) , 
     .S ( ins1_ins11_ins3_S_35_ ) , .Y ( tmp_net27704 ) ) ;
 BUFx1 ropt_h_inst_126674 ( .A ( ZINV_3044_278 ) , .Y ( ropt_net_64417 ) ) ;
@@ -219455,7 +219455,7 @@ OAI21x1 ctmTdsLR_2_66390 ( .A ( HFSNET_6523 ) , .B ( tmp_net37499 ) ,
 OAI21x1 ctmTdsLR_3_66391 ( .A ( ins1_ins10_ins1_ins1_f_label_104__m_n6 ) , 
     .B ( HFSNET_6526 ) , .C ( HFSNET_6586 ) , .Y ( tmp_net37501 ) ) ;
 INVx1 ctmTdsLR_5_73465 ( .A ( tmp_net42046 ) , .Y ( ins1_ins11_ins3_n848 ) ) ;
-MUX2x1 ctmTdsLR_1_66393 ( .A ( net_aps_10301 ) , 
+MUXI2x1 ctmTdsLR_1_66393 ( .A ( net_aps_10301 ) , 
     .B ( ins1_ins11_ins9_aa_80__aa_m1_n8 ) , .S ( ins1_ins11_v5_161_ ) , 
     .Y ( tmp_net26377 ) ) ;
 BUFx1 ropt_h_inst_126675 ( .A ( ropt_net_64417 ) , .Y ( ropt_net_64418 ) ) ;
@@ -219477,7 +219477,7 @@ NAND2x1 ctmTdsLR_3_113439 ( .A ( copt_net_52164 ) , .B ( y2_26_ ) ,
 AOI21x1 ctmTdsLR_2_93298 ( .A ( net_aps_7423 ) , 
     .B ( ins1_ins11_ins4_z_105_ ) , .C ( tmp_net50889 ) , 
     .Y ( tmp_net50890 ) ) ;
-MUX2x1 ctmTdsLR_1_66404 ( .A ( HFSNET_3845 ) , .B ( gre_d_BUF_497_538 ) , 
+MUXI2x1 ctmTdsLR_1_66404 ( .A ( HFSNET_3845 ) , .B ( gre_d_BUF_497_538 ) , 
     .S ( ins1_ins11_ins7_aa_23__aa_n8 ) , .Y ( tmp_net37508 ) ) ;
 OAI21x1 ctmTdsLR_2_66405 ( .A ( HFSNET_3844 ) , .B ( net_aps_245 ) , 
     .C ( tmp_net28411 ) , .Y ( tmp_net37509 ) ) ;
@@ -219495,7 +219495,7 @@ NAND2x1 ctmTdsLR_2_66411 ( .A ( ins1_ins11_ins3_n289 ) , .B ( tmp_net37512 ) ,
     .Y ( tmp_net37513 ) ) ;
 NOR2x1 ctmTdsLR_3_66412 ( .A ( tmp_net28734 ) , .B ( tmp_net37513 ) , 
     .Y ( ins1_ins11_ins3_n1272 ) ) ;
-MUX2x1 ctmTdsLR_2_109377 ( .A ( copt_net_56047 ) , 
+MUXI2x1 ctmTdsLR_2_109377 ( .A ( copt_net_56047 ) , 
     .B ( ins1_ins10_ins1_V_183_ ) , .S ( copt_net_56048 ) , 
     .Y ( copt_net_54590 ) ) ;
 XOR2x1 ctmTdsLR_3_109378 ( .A ( ins1_ins10_ins1_ins2_t_183_ ) , 
@@ -219679,7 +219679,7 @@ NAND2x1 ctmTdsLR_2_67387 ( .A ( ins1_ins10_ins2_ins1_w283_1_ ) ,
     .B ( tmp_net18501 ) , .Y ( tmp_net38160 ) ) ;
 NAND2x1 ctmTdsLR_1_67777 ( .A ( HFSNET_6757 ) , .B ( ins1_ins10_ins1_U_30_ ) , 
     .Y ( tmp_net38416 ) ) ;
-MUX2x1 ctmTdsLR_1_71626 ( .A ( ZINV_216_224 ) , 
+MUXI2x1 ctmTdsLR_1_71626 ( .A ( ZINV_216_224 ) , 
     .B ( ins1_ins10_ins1_ins2_label_116__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_117_ ) , .Y ( tmp_net22199 ) ) ;
 INVx1 ctmTdsLR_3_67779 ( .A ( HFSNET_6211 ) , .Y ( tmp_net38417 ) ) ;
@@ -220004,7 +220004,7 @@ OR2x1 ctmTdsLR_2_105994 ( .A ( HFSNET_5745 ) ,
     .B ( ins1_ins10_ins1_ins7_label_166__m_n6 ) , .Y ( copt_net_55018 ) ) ;
 OR2x1 ctmTdsLR_1_68499 ( .A ( tmp_net20819 ) , .B ( tmp_net20820 ) , 
     .Y ( HFSNET_3068 ) ) ;
-MUX2x1 ctmTdsLR_2_68500 ( .A ( ins1_ins11_ins3_V_105_ ) , .B ( HFSNET_1049 ) , 
+MUXI2x1 ctmTdsLR_2_68500 ( .A ( ins1_ins11_ins3_V_105_ ) , .B ( HFSNET_1049 ) , 
     .S ( HFSNET_3068 ) , .Y ( tmp_net18963 ) ) ;
 AND2x1 ctmTdsLR_1_68501 ( .A ( ins1_ins11_ins3_ins1_label_170__s1_m1_n8 ) , 
     .B ( tmp_net23723 ) , .Y ( tmp_net38896 ) ) ;
@@ -220025,7 +220025,7 @@ NAND2x2 ctmTdsLR_1_99567 ( .A ( copt_net_52631 ) , .B ( copt_net_52630 ) ,
     .Y ( HFSNET_3986 ) ) ;
 NOR2x1 ctmTdsLR_1_68637 ( .A ( ins1_ins10_v2_159_ ) , .B ( copt_net_62496 ) , 
     .Y ( tmp_net38987 ) ) ;
-MUX2x1 ctmTdsLR_2_68638 ( .A ( copt_net_62635 ) , .B ( copt_net_62496 ) , 
+MUXI2x1 ctmTdsLR_2_68638 ( .A ( copt_net_62635 ) , .B ( copt_net_62496 ) , 
     .S ( HFSNET_4290 ) , .Y ( tmp_net38988 ) ) ;
 NAND2x1 ctmTdsLR_4_93437 ( .A ( tmp_net50986 ) , 
     .B ( ins1_ins11_ins6_a4_n8 ) , .Y ( tmp_net50989 ) ) ;
@@ -220130,7 +220130,7 @@ XOR2x1 ctmTdsLR_7_68783 ( .A ( ins1_ins10_ins2_ins1_w973_0_ ) ,
     .B ( tmp_net39083 ) , .Y ( ins1_ins10_ins2_ins1_a976_n8 ) ) ;
 NAND2x1 ctmTdsLR_1_68960 ( .A ( tmp_net20982 ) , .B ( tmp_net20983 ) , 
     .Y ( HFSNET_2628 ) ) ;
-MUX2x1 ctmTdsLR_2_68961 ( .A ( ins1_ins10_ins1_S_81_ ) , .B ( HFSNET_842 ) , 
+MUXI2x1 ctmTdsLR_2_68961 ( .A ( ins1_ins10_ins1_S_81_ ) , .B ( HFSNET_842 ) , 
     .S ( HFSNET_2628 ) , .Y ( tmp_net23592 ) ) ;
 INVx1 ctmTdsLR_1_68962 ( .A ( tmp_net33278 ) , .Y ( tmp_net39203 ) ) ;
 AOI22x1 ctmTdsLR_1_69084 ( .A ( ZBUF_907_82 ) , .B ( ZBUF_137_24 ) , 
@@ -220142,7 +220142,7 @@ NAND2x1 ctmTdsLR_3_69086 ( .A ( tmp_net39281 ) , .B ( tmp_net39282 ) ,
 AOI21x1 ctmTdsLR_4_69087 ( .A ( ins1_ins10_ins1_S2_167_ ) , 
     .B ( gre_d_BUF_609_472 ) , .C ( tmp_net39283 ) , 
     .Y ( ins1_ins10_ins1_n1251 ) ) ;
-MUX2x1 ctmTdsLR_1_68967 ( .A ( HFSNET_3088 ) , 
+MUXI2x1 ctmTdsLR_1_68967 ( .A ( HFSNET_3088 ) , 
     .B ( ins1_ins11_ins3_ins2_label_136__s1_m1_n8 ) , 
     .S ( ins1_ins11_ins3_V_137_ ) , .Y ( tmp_net18993 ) ) ;
 INVx1 ctmTdsLR_1_69088 ( .A ( HFSNET_6724 ) , .Y ( tmp_net39284 ) ) ;
@@ -220206,7 +220206,7 @@ BUFx1 ropt_h_inst_126729 ( .A ( HFSNET_6652 ) , .Y ( ropt_net_64472 ) ) ;
 BUFx1 ropt_h_inst_126730 ( .A ( HFSNET_6652 ) , .Y ( ropt_net_64473 ) ) ;
 INVx1 ctmTdsLR_1_69005 ( .A ( tmp_net12403 ) , .Y ( tmp_net39228 ) ) ;
 BUFx1 ropt_h_inst_126731 ( .A ( HFSNET_6652 ) , .Y ( ropt_net_64474 ) ) ;
-MUX2x1 ctmTdsLR_3_69007 ( .A ( tmp_net39228 ) , .B ( x6_8_ ) , 
+MUXI2x1 ctmTdsLR_3_69007 ( .A ( tmp_net39228 ) , .B ( x6_8_ ) , 
     .S ( HFSNET_5032 ) , .Y ( tmp_net39230 ) ) ;
 INVx2 ctmTdsLR_4_69008 ( .A ( tmp_net39230 ) , .Y ( ZBUF_430_220 ) ) ;
 AND2x1 ctmTdsLR_1_69245 ( .A ( tmp_net32668 ) , .B ( tmp_net32667 ) , 
@@ -220251,7 +220251,7 @@ BUFx1 ropt_h_inst_126739 ( .A ( ins1_ins10_ins2_z4_81_ ) ,
 AOI21x1 ctmTdsLR_3_69364 ( .A ( tmp_net39451 ) , 
     .B ( ins1_ins11_ins2_aa_60__aa_m1_n8 ) , .C ( tmp_net35475 ) , 
     .Y ( ins1_ins11_ins4_n1206 ) ) ;
-MUX2x1 ctmTdsLR_3_69472 ( .A ( tmp_net39518 ) , .B ( tmp_net39519 ) , 
+MUXI2x1 ctmTdsLR_3_69472 ( .A ( tmp_net39518 ) , .B ( tmp_net39519 ) , 
     .S ( ZBUF_489_218 ) , .Y ( tmp_net39520 ) ) ;
 NAND2x1 ctmTdsLR_1_69134 ( .A ( tmp_net50714 ) , .B ( tmp_net50716 ) , 
     .Y ( tmp_net39311 ) ) ;
@@ -220418,7 +220418,7 @@ OR2x1 ctmTdsLR_1_69862 ( .A ( net_aps_1736 ) , .B ( ZBUF_480_185 ) ,
     .Y ( tmp_net39769 ) ) ;
 OR3x1 ctmTdsLR_2_93634 ( .A ( tmp_net33181 ) , .B ( tmp_net51123 ) , 
     .C ( tmp_net33182 ) , .Y ( tmp_net51124 ) ) ;
-MUX2x1 ctmTdsLR_1_69615 ( .A ( HFSNET_802 ) , .B ( ins1_ins10_ins1_S_183_ ) , 
+MUXI2x1 ctmTdsLR_1_69615 ( .A ( HFSNET_802 ) , .B ( ins1_ins10_ins1_S_183_ ) , 
     .S ( ins1_ins10_ins1_ins1_t_182_ ) , .Y ( tmp_net35916 ) ) ;
 NAND2x1 ctmTdsLR_3_93635 ( .A ( tmp_net51124 ) , 
     .B ( ins1_ins11_ins3_n1778 ) , .Y ( tmp_net51125 ) ) ;
@@ -220619,12 +220619,12 @@ AND2x1 ctmTdsLR_3_93998 ( .A ( tmp_net51373 ) , .B ( tmp_net51372 ) ,
 OAI21x1 ctmTdsLR_1_71057 ( .A ( HFSNET_4179 ) , 
     .B ( ins1_ins11_ins8_aa_18__aa_n8 ) , .C ( tmp_net40451 ) , 
     .Y ( ins1_ins11_ins8_aa_18__aa_n10 ) ) ;
-MUX2x1 ctmTdsLR_2_71058 ( .A ( ins1_ins11_ins8_aa_18__aa_n8 ) , 
+MUXI2x1 ctmTdsLR_2_71058 ( .A ( ins1_ins11_ins8_aa_18__aa_n8 ) , 
     .B ( ZBUF_32_263 ) , .S ( ropt_net_64131 ) , .Y ( tmp_net40451 ) ) ;
 NAND2x1 ctmTdsLR_1_70977 ( .A ( ZBUF_147_232 ) , .B ( ZBUF_431_66 ) , 
     .Y ( tmp_net40398 ) ) ;
 BUFx1 ropt_h_inst_126799 ( .A ( gre_BUF_319_527 ) , .Y ( ropt_net_64542 ) ) ;
-MUX2x1 ctmTdsLR_1_76450 ( .A ( ins1_ins11_ins5_z_96_ ) , .B ( tmp_net15341 ) , 
+MUXI2x1 ctmTdsLR_1_76450 ( .A ( ins1_ins11_ins5_z_96_ ) , .B ( tmp_net15341 ) , 
     .S ( ins1_ins11_ins5_z1_96_ ) , .Y ( tmp_net44008 ) ) ;
 AOI21x1 ctmTdsLR_1_70923 ( .A ( ZBUF_944_0 ) , 
     .B ( ins1_ins11_ins5_ins1_m820_n1 ) , .C ( tmp_net40365 ) , 
@@ -220882,7 +220882,7 @@ NOR2x1 ctmTdsLR_5_71316 ( .A ( tmp_net40614 ) , .B ( net_aps_10310 ) ,
     .Y ( tmp_net40616 ) ) ;
 NOR3x1 ctmTdsLR_6_71317 ( .A ( tmp_net40615 ) , .B ( tmp_net40616 ) , 
     .C ( tmp_net28421 ) , .Y ( tmp_net28422 ) ) ;
-MUX2x1 ctmTdsLR_4_71364 ( .A ( tmp_net40643 ) , .B ( tmp_net40644 ) , 
+MUXI2x1 ctmTdsLR_4_71364 ( .A ( tmp_net40643 ) , .B ( tmp_net40644 ) , 
     .S ( ins1_ins10_ins1_ins2_label_36__s1_m1_n8 ) , 
     .Y ( ins1_ins10_ins1_V1_36_ ) ) ;
 AOI22x1 ctmTdsLR_3_71395 ( .A ( ZBUF_1102_250 ) , .B ( tmp_net40664 ) , 
@@ -220899,7 +220899,7 @@ AOI21x1 ctmTdsLR_4_71324 ( .A ( ZBUF_391_232 ) , .B ( tmp_net40619 ) ,
 AOI221x1 ctmTdsLR_2_71397 ( .A ( ins1_ins10_ins1_V1_38_ ) , 
     .B ( HFSNET_6206 ) , .C ( HFSNET_6293 ) , .D ( ZBUF_31_212 ) , 
     .E ( tmp_net40665 ) , .Y ( ins1_ins10_ins1_n1097 ) ) ;
-MUX2x1 ctmTdsLR_2_93904 ( .A ( tmp_net51306 ) , .B ( ZINV_137_212 ) , 
+MUXI2x1 ctmTdsLR_2_93904 ( .A ( tmp_net51306 ) , .B ( ZINV_137_212 ) , 
     .S ( ZINV_1404_246 ) , .Y ( tmp_net51310 ) ) ;
 AND2x1 ctmTdsLR_1_71399 ( .A ( ZBUF_2067_248 ) , .B ( ins1_ins10_ins1_V_4_ ) , 
     .Y ( tmp_net40666 ) ) ;
@@ -221013,7 +221013,7 @@ OAI21x1 ctmTdsLR_3_71686 ( .A ( net_aps_2629 ) , .B ( HFSNET_4257 ) ,
 NAND2x1 ctmTdsLR_2_110090 ( .A ( copt_net_56358 ) , .B ( gre_d_BUF_929_483 ) , 
     .Y ( copt_net_56359 ) ) ;
 INVx3 ctmTdsLR_1_71647 ( .A ( tmp_net38809 ) , .Y ( HFSNET_6272 ) ) ;
-MUX2x1 ctmTdsLR_1_71648 ( .A ( ZINV_327_317 ) , 
+MUXI2x1 ctmTdsLR_1_71648 ( .A ( ZINV_327_317 ) , 
     .B ( ins1_ins10_ins1_ins2_label_6__s1_m1_n8 ) , .S ( ropt_net_64685 ) , 
     .Y ( tmp_net22069 ) ) ;
 AOI21x1 ctmTdsLR_1_94011 ( .A ( tmp_net51382 ) , .B ( tmp_net51384 ) , 
@@ -221223,7 +221223,7 @@ BUFx1 ropt_h_inst_126883 ( .A ( y2_94_ ) , .Y ( ropt_net_64626 ) ) ;
 BUFx1 ropt_h_inst_126884 ( .A ( copt_net_57978 ) , .Y ( ropt_net_64627 ) ) ;
 NOR2x2 ctmTdsLR_1_72106 ( .A ( tmp_net41104 ) , .B ( tmp_net41107 ) , 
     .Y ( ins1_ins11_ins5_z1_82_ ) ) ;
-MUX2x1 ctmTdsLR_2_72107 ( .A ( tmp_net41102 ) , .B ( tmp_net49442 ) , 
+MUXI2x1 ctmTdsLR_2_72107 ( .A ( tmp_net41102 ) , .B ( tmp_net49442 ) , 
     .S ( ins1_ins11_ins5_ins1_w423_0_ ) , .Y ( tmp_net41104 ) ) ;
 AND2x1 ctmTdsLR_1_94196 ( .A ( ins1_ins10_ins1_ins1_label_52__s1_m1_n3 ) , 
     .B ( ZINV_340_311 ) , .Y ( tmp_net51515 ) ) ;
@@ -221284,7 +221284,7 @@ BUFx1 ropt_h_inst_126889 ( .A ( x6_82_ ) , .Y ( ropt_net_64632 ) ) ;
 INVx1 ctmTdsLR_3_109397 ( .A ( HFSNET_4654 ) , .Y ( copt_net_56057 ) ) ;
 OAI21x1 ctmTdsLR_1_109398 ( .A ( copt_net_56058 ) , .B ( copt_net_56059 ) , 
     .C ( tmp_net31144 ) , .Y ( ZINV_4_422 ) ) ;
-MUX2x1 ctmTdsLR_1_72868 ( .A ( tmp_net41631 ) , .B ( tmp_net41632 ) , 
+MUXI2x1 ctmTdsLR_1_72868 ( .A ( tmp_net41631 ) , .B ( tmp_net41632 ) , 
     .S ( HFSNET_5006 ) , .Y ( ins1_ins11_ins2_aa_10__aa_m1_n8 ) ) ;
 INVx1 ctmTdsLR_1_94206 ( .A ( HFSNET_3274 ) , .Y ( tmp_net51521 ) ) ;
 NAND2x1 ctmTdsLR_1_72142 ( .A ( tmp_net19483 ) , .B ( tmp_net19484 ) , 
@@ -221317,7 +221317,7 @@ BUFx1 ropt_h_inst_126895 ( .A ( HFSNET_6698 ) , .Y ( ropt_net_64638 ) ) ;
 XOR2x1 ctmTdsLR_3_72870 ( .A ( gre_BUF_1230_526 ) , .B ( y6_21_ ) , 
     .Y ( tmp_net41632 ) ) ;
 BUFx1 ropt_h_inst_126896 ( .A ( HFSNET_6698 ) , .Y ( ropt_net_64639 ) ) ;
-MUX2x1 ctmTdsLR_1_72488 ( .A ( HFSNET_3218 ) , .B ( tmp_net14600 ) , 
+MUXI2x1 ctmTdsLR_1_72488 ( .A ( HFSNET_3218 ) , .B ( tmp_net14600 ) , 
     .S ( ins1_ins11_ins4_ins1_w27_1_ ) , .Y ( tmp_net13396 ) ) ;
 BUFx1 ropt_h_inst_126897 ( .A ( HFSNET_6698 ) , .Y ( ropt_net_64640 ) ) ;
 BUFx1 ropt_h_inst_126898 ( .A ( ins1_ins10_v2_24_ ) , .Y ( ropt_net_64641 ) ) ;
@@ -221389,7 +221389,7 @@ BUFx1 ropt_h_inst_126910 ( .A ( copt_net_62112 ) , .Y ( ropt_net_64653 ) ) ;
 BUFx1 ropt_h_inst_126911 ( .A ( copt_net_62242 ) , .Y ( ropt_net_64654 ) ) ;
 AOI22x1 ctmTdsLR_3_94448 ( .A ( ZBUF_294_17 ) , .B ( tmp_net51708 ) , 
     .C ( tmp_net51432 ) , .D ( ZBUF_292_604 ) , .Y ( tmp_net51710 ) ) ;
-MUX2x1 ctmTdsLR_1_72681 ( .A ( HFSNET_3314 ) , .B ( tmp_net18466 ) , 
+MUXI2x1 ctmTdsLR_1_72681 ( .A ( HFSNET_3314 ) , .B ( tmp_net18466 ) , 
     .S ( ins1_ins11_ins4_ins1_w683_1_ ) , .Y ( tmp_net15877 ) ) ;
 BUFx1 ropt_h_inst_126912 ( .A ( ropt_net_64656 ) , .Y ( ropt_net_64655 ) ) ;
 BUFx1 ropt_h_inst_126913 ( .A ( ZBUF_503_228 ) , .Y ( ropt_net_64656 ) ) ;
@@ -221418,7 +221418,7 @@ XOR2x1 ctmTdsLR_3_72310 ( .A ( tmp_net41242 ) , .B ( ins1_ins11_v5_48_ ) ,
 BUFx1 ropt_h_inst_126916 ( .A ( ins1_ins11_v6_156_ ) , .Y ( ropt_net_64659 ) ) ;
 NOR2x1 ctmTdsLR_3_72313 ( .A ( ZINV_1193_230 ) , .B ( ZBUF_355_118 ) , 
     .Y ( tmp_net41243 ) ) ;
-MUX2x1 ctmTdsLR_4_72314 ( .A ( tmp_net41246 ) , .B ( tmp_net41247 ) , 
+MUXI2x1 ctmTdsLR_4_72314 ( .A ( tmp_net41246 ) , .B ( tmp_net41247 ) , 
     .S ( ZINV_1193_230 ) , .Y ( tmp_net41248 ) ) ;
 BUFx1 ropt_h_inst_126918 ( .A ( ins1_ins11_v4_163_ ) , .Y ( ropt_net_64661 ) ) ;
 INVx1 ctmTdsLR_1_94224 ( .A ( ins1_ins10_ins1_R_162_ ) , .Y ( tmp_net51534 ) ) ;
@@ -221427,7 +221427,7 @@ OR2x1 ctmTdsLR_1_72318 ( .A ( ZBUF_836_624 ) , .B ( tmp_net41249 ) ,
     .Y ( ins1_ins11_ins7_aa_38__aa_n8 ) ) ;
 XNOR2x1 ctmTdsLR_2_72319 ( .A ( ZBUF_294_144 ) , .B ( x2_76_ ) , 
     .Y ( tmp_net41249 ) ) ;
-MUX2x1 ctmTdsLR_3_77766 ( .A ( tmp_net12448 ) , .B ( tmp_net12449 ) , 
+MUXI2x1 ctmTdsLR_3_77766 ( .A ( tmp_net12448 ) , .B ( tmp_net12449 ) , 
     .S ( ZINV_1361_280 ) , .Y ( ZBUF_271_208 ) ) ;
 OAI21x1 ctmTdsLR_1_77767 ( .A ( ins1_ins10_ins1_ins1_t_70_ ) , 
     .B ( tmp_net40684 ) , .C ( tmp_net28865 ) , .Y ( net_aps_2112 ) ) ;
@@ -221481,7 +221481,7 @@ NOR2x1 ctmTdsLR_2_72542 ( .A ( net_aps_7643 ) , .B ( HFSNET_3322 ) ,
     .Y ( tmp_net41403 ) ) ;
 NOR2x2 ctmTdsLR_3_72543 ( .A ( tmp_net41402 ) , .B ( tmp_net41403 ) , 
     .Y ( ins1_ins11_ins4_z1_143_ ) ) ;
-MUX2x1 ctmTdsLR_3_72697 ( .A ( HFSNET_3908 ) , .B ( ZBUF_152_169 ) , 
+MUXI2x1 ctmTdsLR_3_72697 ( .A ( HFSNET_3908 ) , .B ( ZBUF_152_169 ) , 
     .S ( ins1_ins11_ins7_aa_56__aa_n8 ) , .Y ( tmp_net41513 ) ) ;
 XOR2x1 ctmTdsLR_1_72351 ( .A ( tmp_net50092 ) , .B ( tmp_net41274 ) , 
     .Y ( ins1_ins11_ins4_ins1_a904_n9 ) ) ;
@@ -221523,7 +221523,7 @@ INVx1 ctmTdsLR_4_72368 ( .A ( ins1_ins11_ins5_ins1_w269_0_ ) ,
 OAI21x1 ctmTdsLR_1_103614 ( .A ( HFSNET_2714 ) , .B ( net_aps_1768 ) , 
     .C ( net_aps_1767 ) , .Y ( tmp_net22117 ) ) ;
 BUFx1 ropt_h_inst_126926 ( .A ( copt_net_61947 ) , .Y ( ropt_net_64669 ) ) ;
-MUX2x1 ctmTdsLR_2_72371 ( .A ( tmp_net15432 ) , .B ( HFSNET_3485 ) , 
+MUXI2x1 ctmTdsLR_2_72371 ( .A ( tmp_net15432 ) , .B ( HFSNET_3485 ) , 
     .S ( net_aps_9150 ) , .Y ( tmp_net11544 ) ) ;
 NAND2x1 ctmTdsLR_2_101509 ( .A ( copt_net_53602 ) , .B ( copt_net_53603 ) , 
     .Y ( copt_net_53604 ) ) ;
@@ -221576,7 +221576,7 @@ NOR2x2 ctmTdsLR_1_104498 ( .A ( copt_net_54595 ) , .B ( tmp_net19281 ) ,
 NOR2x1 ctmTdsLR_2_109399 ( .A ( net_aps_5557 ) , .B ( net_aps_5556 ) , 
     .Y ( copt_net_56058 ) ) ;
 INVx1 ctmTdsLR_3_109400 ( .A ( HFSNET_3178 ) , .Y ( copt_net_56059 ) ) ;
-MUX2x1 ctmTdsLR_1_72984 ( .A ( HFSNET_3047 ) , 
+MUXI2x1 ctmTdsLR_1_72984 ( .A ( HFSNET_3047 ) , 
     .B ( ins1_ins11_ins3_ins1_label_6__s1_m1_n8 ) , 
     .S ( ins1_ins11_ins3_S_7_ ) , .Y ( tmp_net12819 ) ) ;
 OR3x1 ctmTdsLR_4_103991 ( .A ( copt_net_52796 ) , .B ( copt_net_54440 ) , 
@@ -221601,7 +221601,7 @@ INVx1 ctmTdsLR_1_72994 ( .A ( tmp_net31515 ) , .Y ( tmp_net41721 ) ) ;
 AOI311x1 ctmTdsLR_2_72995 ( .A ( tmp_net41721 ) , .B ( HFSNET_4953 ) , 
     .C ( copt_net_61979 ) , .D ( tmp_net31175 ) , .E ( tmp_net31517 ) , 
     .Y ( ins1_n1664 ) ) ;
-MUX2x1 ctmTdsLR_1_110098 ( .A ( ZBUF_170_506 ) , .B ( ZBUF_80_9 ) , 
+MUXI2x1 ctmTdsLR_1_110098 ( .A ( ZBUF_170_506 ) , .B ( ZBUF_80_9 ) , 
     .S ( ZINV_478_118 ) , .Y ( ins1_ins10_ins2_n441 ) ) ;
 NAND3x1 ctmTdsLR_1_72737 ( .A ( ins1_ins10_ins5_aa_26__aa_n8 ) , 
     .B ( tmp_net28934 ) , .C ( tmp_net37237 ) , .Y ( tmp_net37240 ) ) ;
@@ -221787,7 +221787,7 @@ AOI31x1 ctmTdsLR_5_73514 ( .A ( tmp_net48093 ) ,
     .D ( tmp_net42085 ) , .Y ( ins1_ins11_n165 ) ) ;
 BUFx1 ropt_h_inst_126956 ( .A ( ins1_ins11_ins4_z3_96_ ) , 
     .Y ( ropt_net_64699 ) ) ;
-MUX2x1 ctmTdsLR_1_73516 ( .A ( HFSNET_4063 ) , .B ( ZBUF_106_13 ) , 
+MUXI2x1 ctmTdsLR_1_73516 ( .A ( HFSNET_4063 ) , .B ( ZBUF_106_13 ) , 
     .S ( ins1_ins11_ins8_aa_83__aa_n8 ) , .Y ( tmp_net42087 ) ) ;
 OAI311x1 ctmTdsLR_1_101515 ( .A ( copt_net_53607 ) , 
     .B ( ins1_ins11_ins9_aa_36__aa_m1_n8 ) , .C ( net_aps_8225 ) , 
@@ -221812,7 +221812,7 @@ INVx1 ctmTdsLR_5_73672 ( .A ( ins1_ins11_ins3_ins1_t_69_ ) ,
 NOR2x1 ctmTdsLR_6_73673 ( .A ( HFSNET_3046 ) , .B ( ins1_ins11_ins3_S_69_ ) , 
     .Y ( tmp_net42191 ) ) ;
 INVx1 ctmTdsLR_5_94520 ( .A ( ZBUF_2206_249 ) , .Y ( tmp_net51766 ) ) ;
-MUX2x1 ctmTdsLR_8_73675 ( .A ( net_aps_5286 ) , 
+MUXI2x1 ctmTdsLR_8_73675 ( .A ( net_aps_5286 ) , 
     .B ( ins1_ins11_ins3_ins1_t_68_ ) , .S ( ins1_ins11_ins3_S_68_ ) , 
     .Y ( tmp_net42193 ) ) ;
 NAND2x1 ctmTdsLR_3_94614 ( .A ( net_aps_2705 ) , .B ( tmp_net51833 ) , 
@@ -221977,7 +221977,7 @@ NAND2x1 ctmTdsLR_6_74837 ( .A ( tmp_net42980 ) , .B ( tmp_net42981 ) ,
     .Y ( tmp_net42982 ) ) ;
 NAND2x1 ctmTdsLR_7_74838 ( .A ( ZBUF_2067_248 ) , 
     .B ( ins1_ins10_ins1_U_10_ ) , .Y ( tmp_net42980 ) ) ;
-MUX2x1 ctmTdsLR_1_74419 ( .A ( HFSNET_2708 ) , 
+MUXI2x1 ctmTdsLR_1_74419 ( .A ( HFSNET_2708 ) , 
     .B ( ins1_ins10_ins1_ins2_label_30__s1_m1_n8 ) , 
     .S ( ins1_ins10_ins1_V_31_ ) , .Y ( tmp_net22096 ) ) ;
 OAI21x1 ctmTdsLR_1_74558 ( .A ( ins1_ins10_ins2_ins1_m22_n6 ) , 
@@ -222155,7 +222155,7 @@ NOR3x2 ctmTdsLR_4_75200 ( .A ( tmp_net43225 ) , .B ( tmp_net43224 ) ,
     .C ( ins1_ins11_ins2_aa_95__aa_m1_n2 ) , .Y ( tmp_net43226 ) ) ;
 INVx1 ctmTdsLR_1_75039 ( .A ( x2_63_ ) , .Y ( tmp_net43120 ) ) ;
 INVx1 ctmTdsLR_2_75040 ( .A ( x6_63_ ) , .Y ( tmp_net43121 ) ) ;
-MUX2x1 ctmTdsLR_3_75041 ( .A ( tmp_net43120 ) , .B ( tmp_net43121 ) , 
+MUXI2x1 ctmTdsLR_3_75041 ( .A ( tmp_net43120 ) , .B ( tmp_net43121 ) , 
     .S ( ZINV_1394_229 ) , .Y ( tmp_net43122 ) ) ;
 INVx2 ctmTdsLR_4_75042 ( .A ( tmp_net43122 ) , .Y ( n1997 ) ) ;
 AOI21x1 ctmTdsLR_5_75201 ( .A ( ins1_ins11_ins4_z3_191_ ) , 
@@ -222291,7 +222291,7 @@ OR2x1 ctmTdsLR_2_113484 ( .A ( tmp_net20717 ) , .B ( tmp_net19277 ) ,
     .Y ( copt_net_57698 ) ) ;
 AND2x1 ctmTdsLR_3_113485 ( .A ( ins1_ins10_ins2_ins1_a516_n8 ) , 
     .B ( copt_net_57699 ) , .Y ( copt_net_57700 ) ) ;
-MUX2x1 ctmTdsLR_3_99595 ( .A ( HFSNET_3401 ) , .B ( copt_net_52646 ) , 
+MUXI2x1 ctmTdsLR_3_99595 ( .A ( HFSNET_3401 ) , .B ( copt_net_52646 ) , 
     .S ( ins1_ins11_ins5_ins1_w223_1_ ) , .Y ( copt_net_52647 ) ) ;
 NAND2x1 ctmTdsLR_1_75107 ( .A ( HFSNET_6715 ) , 
     .B ( ins1_ins11_ins3_ins1_f_label_46__m_n6 ) , .Y ( tmp_net43162 ) ) ;
@@ -222319,7 +222319,7 @@ NOR2x1 ctmTdsLR_3_114036 ( .A ( tmp_net45109 ) , .B ( tmp_net22078 ) ,
     .Y ( copt_net_57990 ) ) ;
 OR2x1 ctmTdsLR_1_75550 ( .A ( net_aps_5730 ) , .B ( ins1_ins11_ins3_R_139_ ) , 
     .Y ( tmp_net43454 ) ) ;
-MUX2x1 ctmTdsLR_1_75330 ( .A ( tmp_net34323 ) , 
+MUXI2x1 ctmTdsLR_1_75330 ( .A ( tmp_net34323 ) , 
     .B ( ins1_ins11_ins4_z3_152_ ) , .S ( HFSNET_5976 ) , 
     .Y ( tmp_net43314 ) ) ;
 BUFx1 ropt_h_inst_127000 ( .A ( copt_gre_net_63368 ) , .Y ( ropt_net_64743 ) ) ;
@@ -222341,7 +222341,7 @@ INVx1 ctmTdsLR_2_108437 ( .A ( ins1_ins11_ins5_ins1_w201_1_ ) ,
 NAND2x1 ctmTdsLR_4_114037 ( .A ( copt_net_57991 ) , .B ( tmp_net45112 ) , 
     .Y ( copt_net_57992 ) ) ;
 INVx2 ctmTdsLR_4_75679 ( .A ( tmp_net43544 ) , .Y ( n2158 ) ) ;
-MUX2x1 ctmTdsLR_1_75680 ( .A ( HFSNET_2903 ) , .B ( tmp_net12622 ) , 
+MUXI2x1 ctmTdsLR_1_75680 ( .A ( HFSNET_2903 ) , .B ( tmp_net12622 ) , 
     .S ( ins1_ins10_ins2_ins1_w77_1_ ) , .Y ( tmp_net43545 ) ) ;
 INVx1 ctmTdsLR_1_75556 ( .A ( HFSNET_6572 ) , .Y ( tmp_net43459 ) ) ;
 NOR2x2 ctmTdsLR_2_75557 ( .A ( tmp_net33504 ) , .B ( tmp_net43459 ) , 
@@ -222381,7 +222381,7 @@ OAI31x1 ctmTdsLR_1_75359 ( .A ( net_aps_5516 ) , .B ( ZBUF_1590_24 ) ,
 OAI21x1 ctmTdsLR_2_75360 ( .A ( ZBUF_895_3 ) , 
     .B ( ins1_ins11_ins3_ins2_f_label_124__m_n6 ) , .C ( HFSNET_6673 ) , 
     .Y ( tmp_net39293 ) ) ;
-MUX2x1 ctmTdsLR_1_75563 ( .A ( copt_net_62846 ) , .B ( HFSNET_787 ) , 
+MUXI2x1 ctmTdsLR_1_75563 ( .A ( copt_net_62846 ) , .B ( HFSNET_787 ) , 
     .S ( HFSNET_2550 ) , .Y ( tmp_net23636 ) ) ;
 NAND2x1 ctmTdsLR_1_75564 ( .A ( gre_d_BUF_787_544 ) , .B ( ZBUF_237_348 ) , 
     .Y ( tmp_net43465 ) ) ;
@@ -222485,7 +222485,7 @@ BUFx1 ropt_h_inst_127014 ( .A ( ZINV_2661_215 ) , .Y ( ropt_net_64757 ) ) ;
 BUFx1 ropt_h_inst_127015 ( .A ( ZINV_2661_215 ) , .Y ( ropt_net_64758 ) ) ;
 NOR2x2 ctmTdsLR_1_99617 ( .A ( copt_net_52659 ) , .B ( copt_net_52660 ) , 
     .Y ( ZINV_4_116 ) ) ;
-MUX2x1 ctmTdsLR_2_99618 ( .A ( net_aps_1244 ) , .B ( ins1_ins10_ins3_w2_1_ ) , 
+MUXI2x1 ctmTdsLR_2_99618 ( .A ( net_aps_1244 ) , .B ( ins1_ins10_ins3_w2_1_ ) , 
     .S ( ins1_ins10_ins3_a31_n8 ) , .Y ( copt_net_52659 ) ) ;
 OAI22x1 ctmTdsLR_1_76323 ( .A ( net_aps_8932 ) , .B ( tmp_net12707 ) , 
     .C ( ins1_ins11_ins5_ins1_w363_0_ ) , .D ( tmp_net41175 ) , 
@@ -222618,7 +222618,7 @@ BUFx1 ropt_h_inst_127024 ( .A ( ins1_y3c_4_ ) , .Y ( ropt_net_64767 ) ) ;
 AND2x1 ctmTdsLR_1_76393 ( .A ( ZBUF_551_284 ) , .B ( ZINV_476_239 ) , 
     .Y ( tmp_net43973 ) ) ;
 INVx1 ctmTdsLR_2_76394 ( .A ( ZBUF_551_284 ) , .Y ( tmp_net43971 ) ) ;
-MUX2x1 ctmTdsLR_3_108438 ( .A ( HFSNET_3396 ) , .B ( tmp_net12696 ) , 
+MUXI2x1 ctmTdsLR_3_108438 ( .A ( HFSNET_3396 ) , .B ( tmp_net12696 ) , 
     .S ( ins1_ins11_ins5_ins1_w203_1_ ) , .Y ( tmp_net11482 ) ) ;
 AOI21x1 ctmTdsLR_4_108439 ( .A ( ropt_net_65513 ) , 
     .B ( ins1_ins11_ins5_ins1_a206_n8 ) , .C ( tmp_net11482 ) , 
@@ -222639,7 +222639,7 @@ NAND2x1 ctmTdsLR_6_77004 ( .A ( HFSNET_6245 ) , .B ( ZBUF_85_11 ) ,
     .Y ( tmp_net44395 ) ) ;
 OAI21x1 ctmTdsLR_1_99637 ( .A ( tmp_net13496 ) , .B ( tmp_net13495 ) , 
     .C ( copt_net_52669 ) , .Y ( tmp_net24652 ) ) ;
-MUX2x1 ctmTdsLR_1_76701 ( .A ( HFSNET_3555 ) , .B ( tmp_net14623 ) , 
+MUXI2x1 ctmTdsLR_1_76701 ( .A ( HFSNET_3555 ) , .B ( tmp_net14623 ) , 
     .S ( ins1_ins11_ins5_ins1_w803_1_ ) , .Y ( tmp_net44182 ) ) ;
 AOI21x1 ctmTdsLR_2_76702 ( .A ( ins1_ins11_ins5_ins1_w803_0_ ) , 
     .B ( tmp_net44183 ) , .C ( tmp_net44184 ) , .Y ( tmp_net44185 ) ) ;
@@ -222710,7 +222710,7 @@ NAND2x1 ctmTdsLR_5_76548 ( .A ( HFSNET_5336 ) , .B ( HFSNET_5240 ) ,
     .Y ( tmp_net44075 ) ) ;
 BUFx1 ropt_h_inst_127026 ( .A ( x6_165_ ) , .Y ( ropt_net_64769 ) ) ;
 INVx2 ctmTdsLR_1_108440 ( .A ( ZINV_32_118 ) , .Y ( ZBUF_67_83 ) ) ;
-MUX2x1 ctmTdsLR_1_77005 ( .A ( HFSNET_3327 ) , .B ( tmp_net12689 ) , 
+MUXI2x1 ctmTdsLR_1_77005 ( .A ( HFSNET_3327 ) , .B ( tmp_net12689 ) , 
     .S ( ins1_ins11_ins4_ins1_w743_1_ ) , .Y ( tmp_net11462 ) ) ;
 INVx1 ctmTdsLR_1_76552 ( .A ( net_aps_8233 ) , .Y ( tmp_net44079 ) ) ;
 NAND2x1 ctmTdsLR_2_76553 ( .A ( tmp_net28699 ) , .B ( tmp_net44079 ) , 
@@ -222754,13 +222754,13 @@ OAI21x1 ctmTdsLR_2_76829 ( .A ( ins1_ins11_ins4_ins1_m680_n6 ) ,
     .B ( ZINV_312_218 ) , .C ( ZINV_1535_250 ) , .Y ( tmp_net44274 ) ) ;
 NAND2x2 ctmTdsLR_3_76830 ( .A ( tmp_net44273 ) , .B ( tmp_net44274 ) , 
     .Y ( HFSNET_3622 ) ) ;
-MUX2x1 ctmTdsLR_1_77370 ( .A ( HFSNET_2878 ) , .B ( tmp_net12635 ) , 
+MUXI2x1 ctmTdsLR_1_77370 ( .A ( HFSNET_2878 ) , .B ( tmp_net12635 ) , 
     .S ( ins1_ins10_ins2_ins1_w663_1_ ) , .Y ( tmp_net44647 ) ) ;
 AOI21x1 ctmTdsLR_2_77371 ( .A ( ins1_ins10_ins2_ins1_w663_0_ ) , 
     .B ( tmp_net44648 ) , .C ( tmp_net44649 ) , .Y ( tmp_net44650 ) ) ;
 AOI21x1 ctmTdsLR_1_76577 ( .A ( ins1_ins11_ins1_aa_4__aa_m1_n8 ) , 
     .B ( tmp_net27378 ) , .C ( tmp_net27967 ) , .Y ( ins1_ins11_v1_8_ ) ) ;
-MUX2x1 ctmTdsLR_1_77268 ( .A ( HFSNET_4049 ) , .B ( ZBUF_164_175 ) , 
+MUXI2x1 ctmTdsLR_1_77268 ( .A ( HFSNET_4049 ) , .B ( ZBUF_164_175 ) , 
     .S ( ins1_ins11_ins8_aa_74__aa_n8 ) , .Y ( tmp_net44579 ) ) ;
 OAI22x1 ctmTdsLR_1_76834 ( .A ( HFSNET_4123 ) , .B ( tmp_net44278 ) , 
     .C ( tmp_net44279 ) , .D ( HFSNET_3853 ) , .Y ( tmp_net44280 ) ) ;
@@ -222889,7 +222889,7 @@ OAI21x1 ctmTdsLR_3_77780 ( .A ( HFSNET_4138 ) , .B ( net_aps_2570 ) ,
 AOI22x1 ctmTdsLR_2_99671 ( .A ( ins1_ins10_ins2_z1_58_ ) , 
     .B ( ins1_ins10_ins2_z_58_ ) , .C ( net_aps_3202 ) , 
     .D ( ins1_ins10_ins2_z_59_ ) , .Y ( copt_net_52682 ) ) ;
-MUX2x1 ctmTdsLR_2_100677 ( .A ( x2_24_ ) , .B ( ropt_net_64268 ) , 
+MUXI2x1 ctmTdsLR_2_100677 ( .A ( x2_24_ ) , .B ( ropt_net_64268 ) , 
     .S ( HFSNET_5034 ) , .Y ( n2132 ) ) ;
 AND2x1 ctmTdsLR_1_77782 ( .A ( ZBUF_204_81 ) , .B ( ins1_ins11_ins3_S_89_ ) , 
     .Y ( tmp_net44912 ) ) ;
@@ -223005,7 +223005,7 @@ OAI21x1 ctmTdsLR_1_78345 ( .A ( HFSNET_2090 ) , .B ( HFSNET_2811 ) ,
 AOI21x1 ctmTdsLR_2_99684 ( .A ( tmp_net34099 ) , 
     .B ( ins1_ins10_ins2_ins1_w203_0_ ) , .C ( tmp_net34100 ) , 
     .Y ( copt_net_52685 ) ) ;
-MUX2x1 ctmTdsLR_3_99685 ( .A ( HFSNET_2774 ) , .B ( copt_net_52686 ) , 
+MUXI2x1 ctmTdsLR_3_99685 ( .A ( HFSNET_2774 ) , .B ( copt_net_52686 ) , 
     .S ( ins1_ins10_ins2_ins1_w203_1_ ) , .Y ( copt_net_52687 ) ) ;
 INVx1 ctmTdsLR_4_99686 ( .A ( ins1_ins10_ins2_ins1_w201_0_ ) , 
     .Y ( copt_net_52686 ) ) ;
@@ -223224,7 +223224,7 @@ NAND2x1 ctmTdsLR_2_79414 ( .A ( tmp_net17095 ) , .B ( tmp_net45874 ) ,
 NOR2x1 ctmTdsLR_1_79415 ( .A ( tmp_net41780 ) , .B ( tmp_net41781 ) , 
     .Y ( tmp_net23617 ) ) ;
 BUFx1 ropt_h_inst_127091 ( .A ( x6_130_ ) , .Y ( ropt_net_64834 ) ) ;
-MUX2x1 ctmTdsLR_1_79418 ( .A ( ins1_ins10_ins1_S_157_ ) , .B ( HFSNET_788 ) , 
+MUXI2x1 ctmTdsLR_1_79418 ( .A ( ins1_ins10_ins1_S_157_ ) , .B ( HFSNET_788 ) , 
     .S ( ZINV_151_295 ) , .Y ( tmp_net18757 ) ) ;
 NOR2x1 ctmTdsLR_1_79419 ( .A ( net_aps_5381 ) , .B ( net_aps_5380 ) , 
     .Y ( tmp_net45876 ) ) ;
@@ -223239,7 +223239,7 @@ NAND3x1 ctmTdsLR_3_108443 ( .A ( copt_net_55587 ) ,
 OAI22x1 ctmTdsLR_1_79423 ( .A ( HFSNET_794 ) , 
     .B ( ins1_ins10_ins1_ins1_t_168_ ) , .C ( HFSNET_2561 ) , 
     .D ( ins1_ins10_ins1_S_169_ ) , .Y ( tmp_net18769 ) ) ;
-MUX2x1 ctmTdsLR_2_100696 ( .A ( copt_net_53202 ) , .B ( copt_net_53203 ) , 
+MUXI2x1 ctmTdsLR_2_100696 ( .A ( copt_net_53202 ) , .B ( copt_net_53203 ) , 
     .S ( HFSNET_4537 ) , .Y ( copt_net_53204 ) ) ;
 BUFx1 ropt_h_inst_127092 ( .A ( ropt_net_64834 ) , .Y ( ropt_net_64835 ) ) ;
 BUFx1 ropt_h_inst_127093 ( .A ( x6_130_ ) , .Y ( ropt_net_64836 ) ) ;
@@ -223264,7 +223264,7 @@ BUFx3 ctmTdsLR_1_99722 ( .A ( HFSNET_5602 ) , .Y ( ZBUF_1006_228 ) ) ;
 OAI31x1 ctmTdsLR_2_99723 ( .A ( ZINV_1997_249 ) , .B ( net_aps_8425 ) , 
     .C ( ins1_ins11_ins5_z3_153_ ) , .D ( HFSNET_5602 ) , 
     .Y ( tmp_net17241 ) ) ;
-MUX2x1 ctmTdsLR_1_99724 ( .A ( y2_20_ ) , .B ( gre_BUF_1230_526 ) , 
+MUXI2x1 ctmTdsLR_1_99724 ( .A ( y2_20_ ) , .B ( gre_BUF_1230_526 ) , 
     .S ( HFSNET_5006 ) , .Y ( n2051 ) ) ;
 BUFx1 ropt_h_inst_127095 ( .A ( net_aps_8182 ) , .Y ( ropt_net_64838 ) ) ;
 NOR2x2 ctmTdsLR_1_99726 ( .A ( copt_net_52707 ) , .B ( copt_net_52708 ) , 
@@ -223273,7 +223273,7 @@ OAI21x1 ctmTdsLR_2_99727 ( .A ( net_aps_1252 ) , .B ( ZBUF_341_106 ) ,
     .C ( copt_net_52706 ) , .Y ( copt_net_52707 ) ) ;
 NAND2x1 ctmTdsLR_3_99728 ( .A ( gre_d_BUF_522_437 ) , .B ( ZBUF_343_168 ) , 
     .Y ( copt_net_52706 ) ) ;
-MUX2x1 ctmTdsLR_4_99729 ( .A ( net_aps_1261 ) , .B ( ZBUF_306_21 ) , 
+MUXI2x1 ctmTdsLR_4_99729 ( .A ( net_aps_1261 ) , .B ( ZBUF_306_21 ) , 
     .S ( ins1_ins10_ins3_a77_n8 ) , .Y ( copt_net_52708 ) ) ;
 INVx2 ctmTdsLR_1_99730 ( .A ( copt_net_52712 ) , .Y ( HFSNET_4153 ) ) ;
 NOR2x1 ctmTdsLR_2_99731 ( .A ( copt_net_52709 ) , .B ( copt_net_52711 ) , 
@@ -223426,7 +223426,7 @@ BUFx1 ropt_h_inst_127105 ( .A ( ins1_ins10_v2_8_ ) , .Y ( ropt_net_64848 ) ) ;
 BUFx1 ropt_h_inst_127106 ( .A ( ins1_ins11_ins3_i_18_ ) , 
     .Y ( ropt_net_64849 ) ) ;
 BUFx1 ropt_h_inst_127107 ( .A ( y2_3_ ) , .Y ( ropt_net_64850 ) ) ;
-MUX2x1 ctmTdsLR_1_100724 ( .A ( ins1_ins10_v2_131_ ) , 
+MUXI2x1 ctmTdsLR_1_100724 ( .A ( ins1_ins10_v2_131_ ) , 
     .B ( ins1_ins10_ins2_z_131_ ) , .S ( ZINV_996_257 ) , 
     .Y ( ins1_ins10_ins2_n65 ) ) ;
 AOI21x1 ctmTdsLR_3_101549 ( .A ( ZBUF_155_284 ) , .B ( ZBUF_403_153 ) , 
@@ -223455,7 +223455,7 @@ NAND2x1 ctmTdsLR_3_102195 ( .A ( ZBUF_204_81 ) ,
     .B ( ins1_ins11_ins3_S_68_ ) , .Y ( copt_net_53991 ) ) ;
 NOR2x2 ctmTdsLR_1_99828 ( .A ( copt_net_52763 ) , .B ( copt_net_52765 ) , 
     .Y ( ins1_ins11_v7_12_ ) ) ;
-MUX2x1 ctmTdsLR_2_99829 ( .A ( HFSNET_3898 ) , .B ( ZBUF_374_303 ) , 
+MUXI2x1 ctmTdsLR_2_99829 ( .A ( HFSNET_3898 ) , .B ( ZBUF_374_303 ) , 
     .S ( ins1_ins11_ins7_aa_6__aa_n8 ) , .Y ( copt_net_52763 ) ) ;
 OAI21x1 ctmTdsLR_3_99830 ( .A ( net_aps_279 ) , .B ( HFSNET_3897 ) , 
     .C ( copt_net_52764 ) , .Y ( copt_net_52765 ) ) ;
@@ -223483,7 +223483,7 @@ INVx1 ctmTdsLR_1_100736 ( .A ( HFSNET_3001 ) ,
     .Y ( ins1_ins11_ins3_ins1_t_174_ ) ) ;
 NAND2x2 ctmTdsLR_2_100737 ( .A ( tmp_net13378 ) , .B ( tmp_net13377 ) , 
     .Y ( HFSNET_3001 ) ) ;
-MUX2x1 ctmTdsLR_3_100738 ( .A ( ins1_ins11_ins3_S_175_ ) , 
+MUXI2x1 ctmTdsLR_3_100738 ( .A ( ins1_ins11_ins3_S_175_ ) , 
     .B ( copt_net_53218 ) , .S ( HFSNET_3001 ) , .Y ( copt_net_52374 ) ) ;
 INVx1 ctmTdsLR_1_99844 ( .A ( copt_net_52772 ) , 
     .Y ( ins1_ins11_ins5_ins1_a754_n8 ) ) ;
@@ -223522,7 +223522,7 @@ INVx1 ctmTdsLR_9_99864 ( .A ( ins1_ins11_ins8_aa_2__aa_n8 ) ,
 BUFx1 ropt_h_inst_127115 ( .A ( ins1_ins10_ins2_z3_32_ ) , 
     .Y ( ropt_net_64858 ) ) ;
 INVx1 ctmTdsLR_2_99866 ( .A ( HFSNET_4621 ) , .Y ( copt_net_52780 ) ) ;
-MUX2x1 ctmTdsLR_1_99867 ( .A ( ZBUF_353_166 ) , .B ( x2_87_ ) , 
+MUXI2x1 ctmTdsLR_1_99867 ( .A ( ZBUF_353_166 ) , .B ( x2_87_ ) , 
     .S ( copt_net_52781 ) , .Y ( n1970 ) ) ;
 INVx1 ctmTdsLR_2_99868 ( .A ( ZINV_347_229 ) , .Y ( copt_net_52781 ) ) ;
 OAI22x1 ctmTdsLR_1_99869 ( .A ( net_aps_315 ) , .B ( net_aps_316 ) , 
@@ -223577,7 +223577,7 @@ NAND2x2 ctmTdsLR_3_99894 ( .A ( ins1_ins10_ins3_a9_n8 ) ,
 AND2x1 ctmTdsLR_4_99895 ( .A ( ins1_ins10_ins3_a9_n4 ) , .B ( net_aps_4204 ) , 
     .Y ( copt_net_52792 ) ) ;
 BUFx1 ctmTdsLR_5_99896 ( .A ( ins1_ins10_v1_157_ ) , .Y ( ZBUF_109_237 ) ) ;
-MUX2x1 ctmTdsLR_6_99897 ( .A ( ins1_ins10_ins3_a66_n8 ) , 
+MUXI2x1 ctmTdsLR_6_99897 ( .A ( ins1_ins10_ins3_a66_n8 ) , 
     .B ( net_aps_4202 ) , .S ( net_aps_1214 ) , .Y ( tmp_net15812 ) ) ;
 NAND2x2 ctmTdsLR_2_102198 ( .A ( ins1_ins11_ins3_U_147_ ) , 
     .B ( net_aps_5483 ) , .Y ( ins1_ins11_ins3_ins2_f_label_146__m_n6 ) ) ;
@@ -223605,7 +223605,7 @@ BUFx3 ctmTdsLR_1_99909 ( .A ( ins1_ins10_v1_186_ ) , .Y ( ZBUF_421_561 ) ) ;
 OAI221x1 ctmTdsLR_1_106020 ( .A ( y2_189_ ) , .B ( HFSNET_6377 ) , 
     .C ( ZBUF_98_42 ) , .D ( y7_189_ ) , .E ( HFSNET_6459 ) , .Y ( n1224 ) ) ;
 INVx1 ctmTdsLR_2_99911 ( .A ( ZBUF_513_211 ) , .Y ( copt_net_52797 ) ) ;
-MUX2x1 ctmTdsLR_1_99912 ( .A ( y6_99_ ) , .B ( y2_99_ ) , 
+MUXI2x1 ctmTdsLR_1_99912 ( .A ( y6_99_ ) , .B ( y2_99_ ) , 
     .S ( copt_net_52798 ) , .Y ( n1864 ) ) ;
 INVx2 ctmTdsLR_2_99913 ( .A ( ZINV_418_23 ) , .Y ( copt_net_52798 ) ) ;
 NOR2x1 ctmTdsLR_1_106021 ( .A ( ins1_ins11_ins3_ins2_label_142__s1_m1_n8 ) , 
@@ -223693,9 +223693,9 @@ NOR2x1 ctmTdsLR_4_102213 ( .A ( tmp_net36914 ) , .B ( tmp_net36913 ) ,
     .Y ( copt_net_54004 ) ) ;
 NAND2x2 ctmTdsLR_1_102214 ( .A ( tmp_net34139 ) , .B ( tmp_net34138 ) , 
     .Y ( tmp_net34140 ) ) ;
-MUX2x1 ctmTdsLR_2_102215 ( .A ( ins1_ins10_ins1_S_47_ ) , 
+MUXI2x1 ctmTdsLR_2_102215 ( .A ( ins1_ins10_ins1_S_47_ ) , 
     .B ( copt_net_54005 ) , .S ( tmp_net34140 ) , .Y ( tmp_net31826 ) ) ;
-MUX2x1 ctmTdsLR_1_100769 ( .A ( y6_38_ ) , .B ( y2_38_ ) , 
+MUXI2x1 ctmTdsLR_1_100769 ( .A ( y6_38_ ) , .B ( y2_38_ ) , 
     .S ( copt_net_53233 ) , .Y ( HFSNET_4512 ) ) ;
 INVx1 ctmTdsLR_2_100770 ( .A ( ZBUF_285_23 ) , .Y ( copt_net_53233 ) ) ;
 OAI21x1 ctmTdsLR_3_100771 ( .A ( net_aps_58 ) , .B ( net_aps_59 ) , 
@@ -223751,7 +223751,7 @@ OR3x1 ctmTdsLR_3_102235 ( .A ( net_aps_5588 ) , .B ( ZBUF_94_79 ) ,
 NAND2x1 ctmTdsLR_1_102236 ( .A ( tmp_net18258 ) , .B ( copt_net_54019 ) , 
     .Y ( tmp_net47376 ) ) ;
 BUFx1 ropt_h_inst_127131 ( .A ( ins1_ins11_v4_16_ ) , .Y ( ropt_net_64874 ) ) ;
-MUX2x1 ctmTdsLR_3_102238 ( .A ( copt_net_54018 ) , .B ( ZBUF_216_271 ) , 
+MUXI2x1 ctmTdsLR_3_102238 ( .A ( copt_net_54018 ) , .B ( ZBUF_216_271 ) , 
     .S ( HFSNET_4294 ) , .Y ( copt_net_54019 ) ) ;
 NOR2x1 ctmTdsLR_4_102239 ( .A ( x6_153_ ) , .B ( ZBUF_216_271 ) , 
     .Y ( copt_net_54018 ) ) ;
@@ -223771,12 +223771,12 @@ INVx1 ctmTdsLR_3_102248 ( .A ( HFSNET_5940 ) , .Y ( copt_net_54023 ) ) ;
 AOI31x1 ctmTdsLR_4_102249 ( .A ( HFSNET_4530 ) , .B ( copt_net_54023 ) , 
     .C ( ins1_ins11_ins2_aa_48__aa_m1_n3 ) , .D ( copt_net_54025 ) , 
     .Y ( copt_net_54026 ) ) ;
-MUX2x1 ctmTdsLR_5_102250 ( .A ( ins1_ins11_ins2_aa_48__aa_m1_n8 ) , 
+MUXI2x1 ctmTdsLR_5_102250 ( .A ( ins1_ins11_ins2_aa_48__aa_m1_n8 ) , 
     .B ( ins1_ins11_ins4_z3_97_ ) , .S ( HFSNET_5940 ) , 
     .Y ( copt_net_54025 ) ) ;
 NAND2x1 ctmTdsLR_1_102251 ( .A ( tmp_net48049 ) , .B ( tmp_net48050 ) , 
     .Y ( HFSNET_3079 ) ) ;
-MUX2x1 ctmTdsLR_2_102252 ( .A ( ins1_ins11_ins3_V_123_ ) , 
+MUXI2x1 ctmTdsLR_2_102252 ( .A ( ins1_ins11_ins3_V_123_ ) , 
     .B ( copt_net_54027 ) , .S ( HFSNET_3079 ) , .Y ( tmp_net18981 ) ) ;
 XOR2x1 ctmTdsLR_3_102253 ( .A ( ins1_ins11_ins3_ins2_t_123_ ) , 
     .B ( ins1_ins11_ins3_V_122_ ) , .Y ( copt_net_54027 ) ) ;
@@ -223894,7 +223894,7 @@ OR2x1 ctmTdsLR_4_104518 ( .A ( net_aps_5591 ) , .B ( ZBUF_277_303 ) ,
     .Y ( copt_net_54600 ) ) ;
 XNOR2x1 ctmTdsLR_1_104018 ( .A ( y6_60_ ) , .B ( y2_60_ ) , 
     .Y ( tmp_net14683 ) ) ;
-MUX2x1 ctmTdsLR_1_104019 ( .A ( copt_net_54451 ) , .B ( copt_net_54452 ) , 
+MUXI2x1 ctmTdsLR_1_104019 ( .A ( copt_net_54451 ) , .B ( copt_net_54452 ) , 
     .S ( ins1_ins10_ins1_ins2_label_106__s1_m1_n8 ) , 
     .Y ( ins1_ins10_ins1_V1_106_ ) ) ;
 NOR2x1 ctmTdsLR_4_113517 ( .A ( ins1_ins11_ins6_a56_n8 ) , 
@@ -224019,7 +224019,7 @@ AOI31x1 ctmTdsLR_1_104082 ( .A ( tmp_net44534 ) ,
     .C ( ins1_ins11_ins3_ins2_label_154__s1_m1_n4 ) , .D ( tmp_net44537 ) , 
     .Y ( ins1_ins11_ins3_n863 ) ) ;
 BUFx1 ropt_h_inst_127170 ( .A ( x6_67_ ) , .Y ( ropt_net_64913 ) ) ;
-MUX2x1 ctmTdsLR_1_104084 ( .A ( y2_9_ ) , .B ( y6_9_ ) , 
+MUXI2x1 ctmTdsLR_1_104084 ( .A ( y2_9_ ) , .B ( y6_9_ ) , 
     .S ( ZBUF_1238_218 ) , .Y ( n1777 ) ) ;
 NAND2x1 ctmTdsLR_1_104538 ( .A ( copt_net_54610 ) , .B ( copt_net_54611 ) , 
     .Y ( net_aps_10291 ) ) ;
@@ -224033,7 +224033,7 @@ OAI21x1 ctmTdsLR_1_105531 ( .A ( copt_net_54887 ) , .B ( copt_net_54888 ) ,
     .C ( tmp_net27752 ) , .Y ( net_aps_4906 ) ) ;
 NOR3x1 ctmTdsLR_1_105063 ( .A ( tmp_net17908 ) , .B ( net_aps_5646 ) , 
     .C ( tmp_net17907 ) , .Y ( tmp_net14103 ) ) ;
-MUX2x1 ctmTdsLR_1_104091 ( .A ( ropt_net_64125 ) , .B ( x2_83_ ) , 
+MUXI2x1 ctmTdsLR_1_104091 ( .A ( ropt_net_64125 ) , .B ( x2_83_ ) , 
     .S ( copt_net_54480 ) , .Y ( n1976 ) ) ;
 INVx1 ctmTdsLR_2_104092 ( .A ( ZINV_347_229 ) , .Y ( copt_net_54480 ) ) ;
 NOR2x1 ctmTdsLR_2_105532 ( .A ( net_aps_218 ) , .B ( net_aps_217 ) , 
@@ -224043,7 +224043,7 @@ NOR3x1 ctmTdsLR_1_104544 ( .A ( tmp_net23635 ) ,
     .Y ( ins1_ins10_ins1_S2_151_ ) ) ;
 OAI21x1 ctmTdsLR_1_104095 ( .A ( copt_net_54482 ) , .B ( copt_net_54484 ) , 
     .C ( copt_net_54485 ) , .Y ( ins1_ins11_ins3_n406 ) ) ;
-MUX2x1 ctmTdsLR_2_104096 ( .A ( copt_net_54481 ) , .B ( ZBUF_493_24 ) , 
+MUXI2x1 ctmTdsLR_2_104096 ( .A ( copt_net_54481 ) , .B ( ZBUF_493_24 ) , 
     .S ( ZINV_353_168 ) , .Y ( copt_net_54482 ) ) ;
 INVx1 ctmTdsLR_3_104097 ( .A ( ins1_ins11_v3_191_ ) , .Y ( copt_net_54481 ) ) ;
 NOR3x1 ctmTdsLR_4_104098 ( .A ( ins1_ins11_ins3_ins7_label_190__m_n6 ) , 
@@ -224054,7 +224054,7 @@ NAND3x1 ctmTdsLR_6_104100 ( .A ( ZINV_353_168 ) , .B ( ZBUF_1221_224 ) ,
 NOR3x1 ctmTdsLR_2_104545 ( .A ( tmp_net47106 ) , 
     .B ( ins1_ins10_ins1_S_148_ ) , .C ( ins1_ins10_ins1_S_149_ ) , 
     .Y ( copt_net_54613 ) ) ;
-MUX2x1 ctmTdsLR_1_104102 ( .A ( tmp_net19395 ) , .B ( tmp_net19396 ) , 
+MUXI2x1 ctmTdsLR_1_104102 ( .A ( tmp_net19395 ) , .B ( tmp_net19396 ) , 
     .S ( ZBUF_1581_292 ) , .Y ( HFSNET_4056 ) ) ;
 OAI21x1 ctmTdsLR_1_105065 ( .A ( ins1_ins10_ins1_ins1_f_label_162__m_n6 ) , 
     .B ( ZBUF_412_221 ) , .C ( gre_d_INV_293_438 ) , .Y ( tmp_net18343 ) ) ;
@@ -224120,7 +224120,7 @@ AOI21x1 ctmTdsLR_1_104557 ( .A ( tmp_net38122 ) ,
     .Y ( ins1_ins11_ins3_V1_78_ ) ) ;
 NAND2x1 ctmTdsLR_1_104132 ( .A ( tmp_net50708 ) , .B ( tmp_net50707 ) , 
     .Y ( ins1_ins10_ins1_n442 ) ) ;
-MUX2x1 ctmTdsLR_2_104558 ( .A ( ins1_ins11_ins3_ins2_label_78__s1_m1_n8 ) , 
+MUXI2x1 ctmTdsLR_2_104558 ( .A ( ins1_ins11_ins3_ins2_label_78__s1_m1_n8 ) , 
     .B ( HFSNET_3168 ) , .S ( net_aps_5583 ) , .Y ( copt_net_54616 ) ) ;
 INVx1 ctmTdsLR_3_110115 ( .A ( tmp_net19918 ) , .Y ( copt_net_56368 ) ) ;
 XNOR2x1 ctmTdsLR_1_104135 ( .A ( ins1_ins11_v7_1_ ) , 
@@ -224153,7 +224153,7 @@ NAND2x1 ctmTdsLR_2_106034 ( .A ( HFSNET_6320 ) ,
     .B ( ins1_ins11_ins3_R_69_ ) , .Y ( copt_net_55031 ) ) ;
 NAND2x1 ctmTdsLR_3_106035 ( .A ( ZBUF_453_29 ) , 
     .B ( ins1_ins11_ins3_R_71_ ) , .Y ( copt_net_55032 ) ) ;
-MUX2x1 ctmTdsLR_1_106036 ( .A ( ins1_ins10_ins2_z_192_ ) , 
+MUXI2x1 ctmTdsLR_1_106036 ( .A ( ins1_ins10_ins2_z_192_ ) , 
     .B ( copt_net_62423 ) , .S ( ZINV_398_7 ) , .Y ( ins1_ins10_ins2_n4 ) ) ;
 XNOR2x1 ctmTdsLR_1_104570 ( .A ( ZINV_4_222 ) , .B ( ZBUF_722_289 ) , 
     .Y ( tmp_net33694 ) ) ;
@@ -224204,7 +224204,7 @@ AND2x1 ctmTdsLR_3_104595 ( .A ( net_aps_52 ) , .B ( net_aps_53 ) ,
     .Y ( copt_net_54627 ) ) ;
 AOI21x1 ctmTdsLR_1_104596 ( .A ( ZBUF_484_289 ) , .B ( y6_24_ ) , 
     .C ( tmp_net28822 ) , .Y ( tmp_net28823 ) ) ;
-MUX2x1 ctmTdsLR_1_104597 ( .A ( tmp_net45264 ) , .B ( tmp_net40756 ) , 
+MUXI2x1 ctmTdsLR_1_104597 ( .A ( tmp_net45264 ) , .B ( tmp_net40756 ) , 
     .S ( ins1_ins10_ins1_ins2_t_145_ ) , .Y ( tmp_net45265 ) ) ;
 NOR3x1 ctmTdsLR_1_105089 ( .A ( copt_net_53707 ) , .B ( copt_net_54758 ) , 
     .C ( copt_net_54759 ) , .Y ( copt_net_53709 ) ) ;
@@ -224237,7 +224237,7 @@ OAI311x1 ctmTdsLR_1_113529 ( .A ( net_aps_11094 ) , .B ( HFSNET_6160 ) ,
     .Y ( ins1_ins11_n367 ) ) ;
 AOI21x1 ctmTdsLR_2_113530 ( .A ( tmp_net19195 ) , .B ( copt_net_57718 ) , 
     .C ( copt_net_57719 ) , .Y ( copt_net_57720 ) ) ;
-MUX2x1 ctmTdsLR_1_105101 ( .A ( x6_188_ ) , .B ( x2_188_ ) , 
+MUXI2x1 ctmTdsLR_1_105101 ( .A ( x6_188_ ) , .B ( x2_188_ ) , 
     .S ( ZBUF_17_13 ) , .Y ( n2169 ) ) ;
 BUFx1 ropt_h_inst_127181 ( .A ( HFSNET_6666 ) , .Y ( ropt_net_64924 ) ) ;
 AOI22x1 ctmTdsLR_1_106040 ( .A ( ZBUF_295_25 ) , .B ( tmp_net18138 ) , 
@@ -224350,7 +224350,7 @@ NAND2x1 ctmTdsLR_1_105572 ( .A ( HFSNET_4222 ) , .B ( copt_net_62562 ) ,
     .Y ( tmp_net46954 ) ) ;
 NAND2x1 ctmTdsLR_1_105573 ( .A ( tmp_net34982 ) , .B ( tmp_net34981 ) , 
     .Y ( net_aps_4990 ) ) ;
-MUX2x1 ctmTdsLR_1_105132 ( .A ( gre_d_BUF_584_567 ) , .B ( y2_85_ ) , 
+MUXI2x1 ctmTdsLR_1_105132 ( .A ( gre_d_BUF_584_567 ) , .B ( y2_85_ ) , 
     .S ( copt_net_54771 ) , .Y ( n1788 ) ) ;
 INVx1 ctmTdsLR_2_105133 ( .A ( ZBUF_57_23 ) , .Y ( copt_net_54771 ) ) ;
 BUFx1 ropt_h_inst_127205 ( .A ( x6_99_ ) , .Y ( ropt_net_64948 ) ) ;
@@ -224368,10 +224368,10 @@ NOR2x1 ctmTdsLR_2_113535 ( .A ( tmp_net14726 ) , .B ( tmp_net14727 ) ,
 XNOR2x1 ctmTdsLR_1_105577 ( .A ( ins1_ins11_ins3_ins1_t_17_ ) , 
     .B ( ins1_ins11_ins3_S_16_ ) , 
     .Y ( ins1_ins11_ins3_ins1_label_16__s1_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_105578 ( .A ( ins1_ins11_v4_74_ ) , 
+MUXI2x1 ctmTdsLR_1_105578 ( .A ( ins1_ins11_v4_74_ ) , 
     .B ( ins1_ins11_ins5_z3_74_ ) , .S ( HFSNET_6031 ) , 
     .Y ( ins1_ins11_ins5_n1167 ) ) ;
-MUX2x1 ctmTdsLR_1_105579 ( .A ( ins1_ins10_ins2_z4_21_ ) , 
+MUXI2x1 ctmTdsLR_1_105579 ( .A ( ins1_ins10_ins2_z4_21_ ) , 
     .B ( ins1_ins10_v1_21_ ) , .S ( ZINV_229_8 ) , 
     .Y ( ins1_ins10_ins2_n218 ) ) ;
 OR3x1 ctmTdsLR_1_106046 ( .A ( HFSNET_3925 ) , .B ( HFSNET_4213 ) , 
@@ -224421,7 +224421,7 @@ NAND3x1 ctmTdsLR_2_110120 ( .A ( tmp_net31905 ) , .B ( tmp_net31904 ) ,
     .C ( tmp_net42491 ) , .Y ( copt_net_56372 ) ) ;
 NOR2x1 ctmTdsLR_1_105604 ( .A ( copt_net_54907 ) , .B ( tmp_net43450 ) , 
     .Y ( ins1_ins11_v2_140_ ) ) ;
-MUX2x1 ctmTdsLR_2_105605 ( .A ( net_aps_343 ) , .B ( ZINV_1013_289 ) , 
+MUXI2x1 ctmTdsLR_2_105605 ( .A ( net_aps_343 ) , .B ( ZINV_1013_289 ) , 
     .S ( ins1_ins11_ins2_aa_70__aa_m1_n8 ) , .Y ( copt_net_54907 ) ) ;
 BUFx3 ctmTdsLR_1_105606 ( .A ( HFSNET_5910 ) , .Y ( ZBUF_54_211 ) ) ;
 AND3x1 ctmTdsLR_1_106057 ( .A ( ins1_ins10_ins4_aa_45__aa_n8 ) , 
@@ -224446,9 +224446,9 @@ NAND2x1 ctmTdsLR_1_106061 ( .A ( ins1_ins11_ins3_ins1_label_118__s1_m1_n4 ) ,
     .B ( ins1_ins11_ins3_ins1_label_118__s1_m1_n8 ) , .Y ( tmp_net35324 ) ) ;
 AND2x1 ctmTdsLR_1_105616 ( .A ( tmp_net20821 ) , .B ( tmp_net20822 ) , 
     .Y ( ins1_ins11_ins3_ins2_t_138_ ) ) ;
-MUX2x1 ctmTdsLR_1_106062 ( .A ( x2_179_ ) , .B ( gre_d_BUF_601_480 ) , 
+MUXI2x1 ctmTdsLR_1_106062 ( .A ( x2_179_ ) , .B ( gre_d_BUF_601_480 ) , 
     .S ( ZBUF_1235_287 ) , .Y ( n2181 ) ) ;
-MUX2x1 ctmTdsLR_1_105618 ( .A ( ins1_ins11_ins5_z3_13_ ) , 
+MUXI2x1 ctmTdsLR_1_105618 ( .A ( ins1_ins11_ins5_z3_13_ ) , 
     .B ( ZBUF_133_16 ) , .S ( gre_d_BUF_724_450 ) , 
     .Y ( ins1_ins11_ins5_n1106 ) ) ;
 OAI21x1 ctmTdsLR_1_113540 ( .A ( ins1_ins11_ins10_aa_83__aa_m1_n8 ) , 
@@ -224468,7 +224468,7 @@ XOR2x1 ctmTdsLR_1_114067 ( .A ( copt_net_58009 ) , .B ( ZBUF_97_2 ) ,
     .Y ( ins1_ins10_ins5_aa_74__aa_n8 ) ) ;
 NOR2x2 ctmTdsLR_2_114068 ( .A ( tmp_net36291 ) , .B ( copt_net_58008 ) , 
     .Y ( copt_net_58009 ) ) ;
-MUX2x1 ctmTdsLR_3_114069 ( .A ( net_aps_1265 ) , .B ( ZBUF_362_228 ) , 
+MUXI2x1 ctmTdsLR_3_114069 ( .A ( net_aps_1265 ) , .B ( ZBUF_362_228 ) , 
     .S ( ins1_ins10_ins3_a73_n8 ) , .Y ( copt_net_58008 ) ) ;
 NOR2x1 ctmTdsLR_1_108472 ( .A ( ins1_ins11_ins5_ins1_a584_n3 ) , 
     .B ( HFSNET_2441 ) , .Y ( tmp_net13899 ) ) ;
@@ -224494,10 +224494,10 @@ NAND2x1 ctmTdsLR_4_106080 ( .A ( ZBUF_414_166 ) , .B ( HFSNET_4241 ) ,
 INVx3 ctmTdsLR_1_106081 ( .A ( ZINV_624_434 ) , .Y ( ZBUF_77_18 ) ) ;
 AND2x1 ctmTdsLR_1_106082 ( .A ( ZBUF_24_624 ) , .B ( ins1_ins10_ins1_n19 ) , 
     .Y ( HFSNET_6186 ) ) ;
-MUX2x1 ctmTdsLR_1_106083 ( .A ( ZBUF_209_186 ) , 
+MUXI2x1 ctmTdsLR_1_106083 ( .A ( ZBUF_209_186 ) , 
     .B ( ins1_ins11_ins5_z3_77_ ) , .S ( ZINV_112_226 ) , 
     .Y ( ins1_ins11_ins5_n1170 ) ) ;
-MUX2x1 ctmTdsLR_1_110129 ( .A ( ropt_net_65448 ) , .B ( copt_net_62453 ) , 
+MUXI2x1 ctmTdsLR_1_110129 ( .A ( ropt_net_65448 ) , .B ( copt_net_62453 ) , 
     .S ( ZINV_398_7 ) , .Y ( ins1_ins10_ins2_n3 ) ) ;
 BUFx1 ropt_h_inst_127212 ( .A ( tmp_net12364 ) , .Y ( ropt_net_64955 ) ) ;
 BUFx1 ropt_h_inst_127213 ( .A ( gre_d_BUF_775_547 ) , .Y ( ropt_net_64956 ) ) ;
@@ -224516,13 +224516,13 @@ NAND2x1 ctmTdsLR_1_106093 ( .A ( copt_net_55046 ) ,
 NAND2x1 ctmTdsLR_2_106094 ( .A ( ins1_ins11_ins3_ins2_label_106__s1_m1_n3 ) , 
     .B ( HFSNET_3069 ) , .Y ( copt_net_55046 ) ) ;
 INVx1 ctmTdsLR_1_106095 ( .A ( ins1_ins10_v3_103_ ) , .Y ( net_aps_1321 ) ) ;
-MUX2x1 ctmTdsLR_1_106096 ( .A ( ins1_ins11_v4_86_ ) , 
+MUXI2x1 ctmTdsLR_1_106096 ( .A ( ins1_ins11_v4_86_ ) , 
     .B ( ins1_ins11_ins5_z3_86_ ) , .S ( ZINV_1099_226 ) , 
     .Y ( ins1_ins11_ins5_n1179 ) ) ;
 NOR3x1 ctmTdsLR_2_109441 ( .A ( tmp_net22109 ) , .B ( copt_net_56077 ) , 
     .C ( tmp_net22110 ) , .Y ( copt_net_56078 ) ) ;
 INVx1 ctmTdsLR_3_109442 ( .A ( HFSNET_6741 ) , .Y ( copt_net_56077 ) ) ;
-MUX2x1 ctmTdsLR_1_110132 ( .A ( ZBUF_316_551 ) , 
+MUXI2x1 ctmTdsLR_1_110132 ( .A ( ZBUF_316_551 ) , 
     .B ( ins1_ins10_ins2_z3_172_ ) , .S ( ZINV_617_118 ) , 
     .Y ( ins1_ins10_ins2_n406 ) ) ;
 INVx3 ctmTdsLR_1_110133 ( .A ( ZBUF_702_214 ) , .Y ( ZINV_1144_226 ) ) ;
@@ -224601,7 +224601,7 @@ NAND2x1 ctmTdsLR_2_110143 ( .A ( HFSNET_4630 ) ,
     .B ( ins1_ins11_ins2_aa_22__aa_m1_n3 ) , .Y ( copt_net_56378 ) ) ;
 NOR2x2 ctmTdsLR_1_108498 ( .A ( copt_net_55615 ) , .B ( copt_net_55618 ) , 
     .Y ( ins1_ins11_v6_116_ ) ) ;
-MUX2x1 ctmTdsLR_1_106143 ( .A ( ins1_ins10_v2_62_ ) , 
+MUXI2x1 ctmTdsLR_1_106143 ( .A ( ins1_ins10_v2_62_ ) , 
     .B ( ins1_ins10_ins2_z_62_ ) , .S ( ZINV_719_226 ) , 
     .Y ( ins1_ins10_ins2_n134 ) ) ;
 BUFx1 ropt_h_inst_127225 ( .A ( copt_gre_net_63579 ) , .Y ( ropt_net_64968 ) ) ;
@@ -224611,7 +224611,7 @@ NOR2x1 ctmTdsLR_2_108499 ( .A ( ins1_ins11_ins6_a62_n8 ) ,
     .B ( net_aps_6435 ) , .Y ( copt_net_55615 ) ) ;
 OAI21x1 ctmTdsLR_3_108500 ( .A ( net_aps_9818 ) , .B ( ins1_ins11_v4_169_ ) , 
     .C ( copt_net_55617 ) , .Y ( copt_net_55618 ) ) ;
-MUX2x1 ctmTdsLR_1_106148 ( .A ( ZBUF_343_171 ) , 
+MUXI2x1 ctmTdsLR_1_106148 ( .A ( ZBUF_343_171 ) , 
     .B ( ins1_ins10_ins1_U2_138_ ) , .S ( ZINV_2572_246 ) , 
     .Y ( ins1_ins10_ins1_n459 ) ) ;
 NAND2x1 ctmTdsLR_4_108501 ( .A ( copt_net_55616 ) , 
@@ -224692,7 +224692,7 @@ NOR3x1 ctmTdsLR_5_114080 ( .A ( copt_net_58010 ) , .B ( ins1_ins11_v5_39_ ) ,
 BUFx1 ropt_h_inst_127233 ( .A ( y2_166_ ) , .Y ( ropt_net_64976 ) ) ;
 XNOR2x1 ctmTdsLR_1_114081 ( .A ( gre_d_BUF_4_467 ) , .B ( ZBUF_338_80 ) , 
     .Y ( ins1_ins11_ins7_aa_5__aa_n8 ) ) ;
-MUX2x1 ctmTdsLR_2_114637 ( .A ( net_aps_1297 ) , .B ( ZBUF_8_243 ) , 
+MUXI2x1 ctmTdsLR_2_114637 ( .A ( net_aps_1297 ) , .B ( ZBUF_8_243 ) , 
     .S ( ins1_ins10_ins3_a38_n8 ) , .Y ( copt_net_58291 ) ) ;
 BUFx2 ctmTdsLR_1_108543 ( .A ( ins1_ins11_v4_138_ ) , .Y ( ZBUF_399_38 ) ) ;
 BUFx2 ctmTdsLR_2_108544 ( .A ( ins1_ins11_v4_130_ ) , .Y ( ZBUF_80_280 ) ) ;
@@ -224751,7 +224751,7 @@ BUFx1 ropt_h_inst_127242 ( .A ( ins1_ins10_ins2_z3_182_ ) ,
     .Y ( ropt_net_64985 ) ) ;
 BUFx1 ropt_h_inst_127244 ( .A ( ins1_ins11_ins4_z4_35_ ) , 
     .Y ( ropt_net_64987 ) ) ;
-MUX2x1 ctmTdsLR_1_110161 ( .A ( ins1_ins10_ins1_S_111_ ) , 
+MUXI2x1 ctmTdsLR_1_110161 ( .A ( ins1_ins10_ins1_S_111_ ) , 
     .B ( copt_net_56386 ) , .S ( HFSNET_2520 ) , .Y ( copt_net_54881 ) ) ;
 XOR2x1 ctmTdsLR_2_110162 ( .A ( ins1_ins10_ins1_ins1_t_111_ ) , 
     .B ( ins1_ins10_ins1_S_110_ ) , .Y ( copt_net_56386 ) ) ;
@@ -224792,7 +224792,7 @@ AOI21x1 ctmTdsLR_1_108598 ( .A ( ropt_net_64954 ) ,
     .Y ( ins1_ins11_ins5_z1_94_ ) ) ;
 INVx1 ctmTdsLR_2_108599 ( .A ( ins1_ins11_ins5_ins1_w481_1_ ) , 
     .Y ( copt_net_55665 ) ) ;
-MUX2x1 ctmTdsLR_3_108600 ( .A ( HFSNET_3474 ) , .B ( copt_net_55666 ) , 
+MUXI2x1 ctmTdsLR_3_108600 ( .A ( HFSNET_3474 ) , .B ( copt_net_55666 ) , 
     .S ( ins1_ins11_ins5_ins1_w483_1_ ) , .Y ( copt_net_55667 ) ) ;
 INVx1 ctmTdsLR_4_108601 ( .A ( ins1_ins11_ins5_ins1_w481_0_ ) , 
     .Y ( copt_net_55666 ) ) ;
@@ -224888,7 +224888,7 @@ OAI21x1 ctmTdsLR_2_109520 ( .A ( ZINV_307_267 ) , .B ( copt_gre_net_63741 ) ,
     .C ( copt_net_56109 ) , .Y ( copt_net_56110 ) ) ;
 NAND2x1 ctmTdsLR_3_109521 ( .A ( ins1_ins10_v1_12_ ) , .B ( ZBUF_441_137 ) , 
     .Y ( copt_net_56109 ) ) ;
-MUX2x1 ctmTdsLR_4_109522 ( .A ( net_aps_1337 ) , .B ( ZBUF_239_162 ) , 
+MUXI2x1 ctmTdsLR_4_109522 ( .A ( net_aps_1337 ) , .B ( ZBUF_239_162 ) , 
     .S ( ins1_ins10_ins3_a30_n8 ) , .Y ( copt_net_56111 ) ) ;
 OAI31x1 ctmTdsLR_1_108655 ( .A ( copt_net_55698 ) , .B ( tmp_net12233 ) , 
     .C ( tmp_net12234 ) , .D ( copt_net_55699 ) , 
@@ -224943,7 +224943,7 @@ NAND2x2 ctmTdsLR_1_109534 ( .A ( copt_net_56116 ) , .B ( copt_net_56117 ) ,
 BUFx1 ropt_h_inst_127284 ( .A ( ZBUF_2835_250 ) , .Y ( ropt_net_65027 ) ) ;
 OAI21x1 ctmTdsLR_3_109536 ( .A ( ins1_ins10_ins1_ins1_f_label_116__m_n6 ) , 
     .B ( ZBUF_782_3 ) , .C ( HFSNET_6525 ) , .Y ( copt_net_56117 ) ) ;
-MUX2x1 ctmTdsLR_4_109537 ( .A ( ins1_ins10_ins1_S_117_ ) , 
+MUXI2x1 ctmTdsLR_4_109537 ( .A ( ins1_ins10_ins1_S_117_ ) , 
     .B ( copt_net_56118 ) , .S ( HFSNET_2523 ) , .Y ( tmp_net23627 ) ) ;
 XOR2x1 ctmTdsLR_5_109538 ( .A ( ins1_ins10_ins1_ins1_t_117_ ) , 
     .B ( ins1_ins10_ins1_S_116_ ) , .Y ( copt_net_56118 ) ) ;
@@ -224962,7 +224962,7 @@ NAND2x1 ctmTdsLR_2_108689 ( .A ( ZBUF_130_267 ) , .B ( ZBUF_80_35 ) ,
     .Y ( copt_net_55716 ) ) ;
 NAND2x1 ctmTdsLR_1_108690 ( .A ( tmp_net48035 ) , .B ( tmp_net48036 ) , 
     .Y ( HFSNET_2580 ) ) ;
-MUX2x1 ctmTdsLR_2_108691 ( .A ( ins1_ins10_ins1_S_191_ ) , 
+MUXI2x1 ctmTdsLR_2_108691 ( .A ( ins1_ins10_ins1_S_191_ ) , 
     .B ( copt_net_55717 ) , .S ( HFSNET_2580 ) , .Y ( tmp_net35441 ) ) ;
 XOR2x1 ctmTdsLR_3_108692 ( .A ( ins1_ins10_ins1_ins1_t_191_ ) , 
     .B ( ins1_ins10_ins1_S_190_ ) , .Y ( copt_net_55717 ) ) ;
@@ -224976,24 +224976,24 @@ NAND2x1 ctmTdsLR_4_108696 ( .A ( copt_net_55718 ) , .B ( HFSNET_2577 ) ,
     .Y ( tmp_net35788 ) ) ;
 NAND2x1 ctmTdsLR_5_108697 ( .A ( ins1_ins10_ins1_S_188_ ) , 
     .B ( ins1_ins10_ins1_S_189_ ) , .Y ( copt_net_55718 ) ) ;
-MUX2x1 ctmTdsLR_1_108698 ( .A ( copt_net_55721 ) , .B ( copt_net_55722 ) , 
+MUXI2x1 ctmTdsLR_1_108698 ( .A ( copt_net_55721 ) , .B ( copt_net_55722 ) , 
     .S ( ZBUF_2_234 ) , .Y ( tmp_net23195 ) ) ;
-MUX2x1 ctmTdsLR_2_108699 ( .A ( copt_net_55719 ) , .B ( copt_net_55720 ) , 
+MUXI2x1 ctmTdsLR_2_108699 ( .A ( copt_net_55719 ) , .B ( copt_net_55720 ) , 
     .S ( gre_d_BUF_595_424 ) , .Y ( copt_net_55721 ) ) ;
 INVx1 ctmTdsLR_3_108700 ( .A ( n2082 ) , .Y ( copt_net_55719 ) ) ;
 INVx1 ctmTdsLR_4_108701 ( .A ( x6_139_ ) , .Y ( copt_net_55720 ) ) ;
-MUX2x1 ctmTdsLR_5_108702 ( .A ( copt_net_55720 ) , .B ( copt_net_55719 ) , 
+MUXI2x1 ctmTdsLR_5_108702 ( .A ( copt_net_55720 ) , .B ( copt_net_55719 ) , 
     .S ( gre_d_BUF_595_424 ) , .Y ( copt_net_55722 ) ) ;
 BUFx1 ropt_h_inst_127285 ( .A ( ZBUF_2835_250 ) , .Y ( ropt_net_65028 ) ) ;
 BUFx3 ctmTdsLR_1_109544 ( .A ( HFSNET_4056 ) , .Y ( ZBUF_265_349 ) ) ;
 BUFx2 ctmTdsLR_2_109545 ( .A ( HFSNET_4056 ) , .Y ( ZBUF_169_349 ) ) ;
-MUX2x1 ctmTdsLR_1_109546 ( .A ( tmp_net18530 ) , .B ( tmp_net18531 ) , 
+MUXI2x1 ctmTdsLR_1_109546 ( .A ( tmp_net18530 ) , .B ( tmp_net18531 ) , 
     .S ( HFSNET_5034 ) , .Y ( tmp_net18532 ) ) ;
 BUFx1 ropt_h_inst_127286 ( .A ( ropt_net_65026 ) , .Y ( ropt_net_65029 ) ) ;
 BUFx1 ropt_h_inst_127287 ( .A ( ropt_net_65027 ) , .Y ( ropt_net_65030 ) ) ;
 OAI21x1 ctmTdsLR_1_108709 ( .A ( ZINV_817_265 ) , .B ( net_aps_4 ) , 
     .C ( copt_net_55728 ) , .Y ( ins1_ins11_ins8_aa_46__aa_n10 ) ) ;
-MUX2x1 ctmTdsLR_2_108710 ( .A ( ZINV_817_265 ) , .B ( copt_net_55727 ) , 
+MUXI2x1 ctmTdsLR_2_108710 ( .A ( ZINV_817_265 ) , .B ( copt_net_55727 ) , 
     .S ( ins1_ins11_ins8_aa_46__aa_n8 ) , .Y ( copt_net_55728 ) ) ;
 INVx1 ctmTdsLR_3_108711 ( .A ( y6_93_ ) , .Y ( copt_net_55727 ) ) ;
 OAI21x1 ctmTdsLR_1_108712 ( .A ( ins1_ins11_ins8_aa_13__aa_n10 ) , 
@@ -225039,7 +225039,7 @@ AOI221x1 ctmTdsLR_1_108733 ( .A ( ZINV_1490_218 ) , .B ( ZBUF_1868_30 ) ,
     .E ( copt_net_55740 ) , .Y ( ins1_ins11_ins5_ins1_w947_1_ ) ) ;
 BUFx1 ropt_h_inst_127290 ( .A ( HFSNET_4535 ) , .Y ( ropt_net_65033 ) ) ;
 BUFx1 ropt_h_inst_127291 ( .A ( ins1_ins10_n292 ) , .Y ( ropt_net_65034 ) ) ;
-MUX2x1 ctmTdsLR_1_108736 ( .A ( HFSNET_2822 ) , .B ( tmp_net16347 ) , 
+MUXI2x1 ctmTdsLR_1_108736 ( .A ( HFSNET_2822 ) , .B ( tmp_net16347 ) , 
     .S ( ins1_ins10_ins2_ins1_w387_1_ ) , .Y ( copt_net_52652 ) ) ;
 INVx2 ctmTdsLR_1_108737 ( .A ( gre_BUF_277_359 ) , .Y ( HFSNET_5406 ) ) ;
 NOR2x1 ctmTdsLR_1_108738 ( .A ( copt_net_55741 ) , .B ( copt_net_55742 ) , 
@@ -225068,10 +225068,10 @@ AND2x1 ctmTdsLR_4_108750 ( .A ( net_aps_6495 ) , .B ( net_aps_6496 ) ,
     .Y ( copt_net_55747 ) ) ;
 XOR2x1 ctmTdsLR_1_108751 ( .A ( gre_d_BUF_123_579 ) , 
     .B ( gre_d_BUF_819_539 ) , .Y ( ins1_ins11_ins2_aa_67__aa_m1_n8 ) ) ;
-MUX2x1 ctmTdsLR_1_109558 ( .A ( ZBUF_463_474 ) , .B ( copt_net_56126 ) , 
+MUXI2x1 ctmTdsLR_1_109558 ( .A ( ZBUF_463_474 ) , .B ( copt_net_56126 ) , 
     .S ( ZBUF_66_321 ) , .Y ( ins1_ins10_ins1_n446 ) ) ;
 BUFx1 ctmTdsLR_1_108753 ( .A ( HFSNET_5007 ) , .Y ( ZBUF_120_68 ) ) ;
-MUX2x1 ctmTdsLR_2_108754 ( .A ( y6_133_ ) , .B ( y2_133_ ) , 
+MUXI2x1 ctmTdsLR_2_108754 ( .A ( y6_133_ ) , .B ( y2_133_ ) , 
     .S ( copt_net_55749 ) , .Y ( n1806 ) ) ;
 INVx1 ctmTdsLR_3_108755 ( .A ( HFSNET_5007 ) , .Y ( copt_net_55749 ) ) ;
 AND2x1 ctmTdsLR_2_109559 ( .A ( tmp_net51229 ) , .B ( tmp_net51230 ) , 
@@ -225200,7 +225200,7 @@ XNOR2x1 ctmTdsLR_1_110207 ( .A ( ins1_ins11_ins3_ins2_t_191_ ) ,
 INVx4 ctmTdsLR_1_108828 ( .A ( ZBUF_54_295 ) , .Y ( HFSNET_4815 ) ) ;
 NAND2x1 ctmTdsLR_2_108829 ( .A ( HFSNET_4815 ) , .B ( ins1_y3c_88_ ) , 
     .Y ( tmp_net30311 ) ) ;
-MUX2x1 ctmTdsLR_1_108830 ( .A ( x2_146_ ) , .B ( x6_146_ ) , 
+MUXI2x1 ctmTdsLR_1_108830 ( .A ( x2_146_ ) , .B ( x6_146_ ) , 
     .S ( ZBUF_349_23 ) , .Y ( n2105 ) ) ;
 NOR2x1 ctmTdsLR_1_110209 ( .A ( copt_net_56404 ) , .B ( copt_net_56405 ) , 
     .Y ( ins1_n1593 ) ) ;
@@ -225228,7 +225228,7 @@ BUFx1 ropt_h_inst_127321 ( .A ( ins1_ins10_ins1_S_109_ ) ,
 BUFx2 ctmTdsLR_1_114665 ( .A ( ZBUF_70_266 ) , .Y ( HFSNET_6377 ) ) ;
 OAI21x1 ctmTdsLR_1_114666 ( .A ( net_aps_1311 ) , .B ( HFSNET_4387 ) , 
     .C ( copt_net_58308 ) , .Y ( tmp_net35349 ) ) ;
-MUX2x1 ctmTdsLR_2_114667 ( .A ( copt_net_58307 ) , .B ( ZBUF_173_284 ) , 
+MUXI2x1 ctmTdsLR_2_114667 ( .A ( copt_net_58307 ) , .B ( ZBUF_173_284 ) , 
     .S ( HFSNET_4566 ) , .Y ( copt_net_58308 ) ) ;
 NOR2x2 ctmTdsLR_1_114121 ( .A ( copt_net_58028 ) , 
     .B ( ins1_ins10_ins3_a63_n2 ) , .Y ( ins1_ins10_v3_119_ ) ) ;
@@ -225237,7 +225237,7 @@ XNOR2x1 ctmTdsLR_1_108851 ( .A ( ins1_ins10_ins1_ins2_t_9_ ) ,
     .Y ( ins1_ins10_ins1_ins2_label_8__s1_m1_n8 ) ) ;
 NAND2x1 ctmTdsLR_2_114122 ( .A ( ins1_ins10_ins3_a63_n4 ) , 
     .B ( ins1_ins10_ins3_a63_n8 ) , .Y ( copt_net_58028 ) ) ;
-MUX2x1 ctmTdsLR_1_114123 ( .A ( x2_30_ ) , .B ( ZBUF_346_274 ) , 
+MUXI2x1 ctmTdsLR_1_114123 ( .A ( x2_30_ ) , .B ( ZBUF_346_274 ) , 
     .S ( HFSNET_5036 ) , .Y ( tmp_net18445 ) ) ;
 OAI221x1 ctmTdsLR_1_114124 ( .A ( HFSNET_4476 ) , .B ( ropt_net_64131 ) , 
     .C ( ins1_ins11_ins2_aa_18__aa_m1_n8 ) , .D ( net_aps_60 ) , 
@@ -225321,11 +225321,11 @@ XNOR2x1 ctmTdsLR_1_108897 ( .A ( gre_BUF_36_368 ) , .B ( HFSNET_4640 ) ,
 BUFx2 ctmTdsLR_2_108898 ( .A ( n1833 ) , .Y ( HFSNET_4399 ) ) ;
 INVx1 ctmTdsLR_3_108899 ( .A ( ins1_ins10_v3_21_ ) , .Y ( net_aps_4244 ) ) ;
 INVx3 ctmTdsLR_4_108900 ( .A ( n1833 ) , .Y ( HFSNET_4398 ) ) ;
-MUX2x1 ctmTdsLR_5_108901 ( .A ( net_aps_4244 ) , 
+MUXI2x1 ctmTdsLR_5_108901 ( .A ( net_aps_4244 ) , 
     .B ( ins1_ins10_ins5_aa_10__aa_n8 ) , .S ( HFSNET_4398 ) , 
     .Y ( tmp_net23688 ) ) ;
 BUFx1 ropt_h_inst_127332 ( .A ( ropt_net_65563 ) , .Y ( ropt_net_65075 ) ) ;
-MUX2x1 ctmTdsLR_5_114675 ( .A ( copt_net_58313 ) , .B ( HFSNET_5678 ) , 
+MUXI2x1 ctmTdsLR_5_114675 ( .A ( copt_net_58313 ) , .B ( HFSNET_5678 ) , 
     .S ( HFSNET_4674 ) , .Y ( copt_net_58314 ) ) ;
 INVx1 ctmTdsLR_6_114676 ( .A ( gre_d_BUF_601_452 ) , .Y ( copt_net_58313 ) ) ;
 OAI31x1 ctmTdsLR_1_108905 ( .A ( copt_net_55827 ) , .B ( tmp_net31965 ) , 
@@ -225444,7 +225444,7 @@ OAI21x1 ctmTdsLR_3_114730 ( .A ( ins1_ins10_ins1_V_44_ ) ,
     .Y ( copt_net_58334 ) ) ;
 NAND2x1 ctmTdsLR_1_114731 ( .A ( tmp_net13363 ) , .B ( tmp_net13364 ) , 
     .Y ( HFSNET_2995 ) ) ;
-MUX2x1 ctmTdsLR_2_114732 ( .A ( ins1_ins11_ins3_S_167_ ) , 
+MUXI2x1 ctmTdsLR_2_114732 ( .A ( ins1_ins11_ins3_S_167_ ) , 
     .B ( copt_net_58335 ) , .S ( HFSNET_2995 ) , .Y ( tmp_net33396 ) ) ;
 XOR2x1 ctmTdsLR_3_114733 ( .A ( ins1_ins11_ins3_ins1_t_167_ ) , 
     .B ( ins1_ins11_ins3_S_166_ ) , .Y ( copt_net_58335 ) ) ;

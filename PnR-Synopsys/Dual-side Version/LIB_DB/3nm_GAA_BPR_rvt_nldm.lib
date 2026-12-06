@@ -34677,7 +34677,7 @@ library (3nm_GAA_BPR_rvt_nldm) {
       fall_capacitance_range (3.56538, 6.92977);
     }
   }
-  cell (MUX2x1) {
+  cell (MUXI2x1) {
     area : 0;
     cell_leakage_power : 486.135;
     pg_pin (VDD) {
