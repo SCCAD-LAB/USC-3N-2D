@@ -3,7 +3,7 @@
 `3nm_GAA_FSPR_144nm.gds`: 75 standard cells, 6-track, 144 nm cell height
 (57 original cells and 18 cells added in v2.0, see below).
 
-- sha256: `74031293a60f5ecf576d064ba631baf60a46daae5805d1292443bbc98b02ae0b`
+- sha256: `f6729b2196316881f09a1651065517501719de113275039e85f093f4c04b2e2d`
 - Top structures: 75. The names are the LEF `FOREIGN` names.
 - Cell boundary (layer 100) equals the LEF `SIZE` for all 75 cells.
 
@@ -71,19 +71,25 @@ Checks of the 18 new cells:
 ## LEF
 
 The FSPR cell LEF (`PnR-{Cadence,Synopsys,OpenROAD}/Front-side Version/LEF/3nm_GAA_FSPR.lef`,
-three identical copies) is updated with this GDS. For the 18 cells added in v2.0, a PIN has the
-M1 shapes of its net. The other M1 shapes and all V1 and M2 shapes are OBS. The pin and OBS shapes
-now come from this layout. `MACRO` names, `SIZE`, `FOREIGN`, `CLASS`,
-`SITE`, `SYMMETRY`, pin names, `DIRECTION` and `USE` do not change.
+three identical copies) is updated with this GDS. The pin and OBS shapes
+come from this layout. For the 57 original cells, `MACRO` names, `SIZE`,
+`FOREIGN`, `CLASS`, `SITE`, `SYMMETRY`, pin names, `DIRECTION` and `USE`
+do not change. For the 18 cells added in v2.0, a PIN has all M1, M2 and V1
+shapes of its net (as DFFHx1 `CK`). The other shapes are OBS.
 
-- Every LEF PIN rectangle (M1, V1, M2; 671 in the 75 cells: M1 662,
-  V1 6, M2 3; 484 in the 57 original cells) is fully covered by GDS metal
-  on the same layer.
+- Every LEF PIN rectangle (M1, V1, M2; 704 in the 75 cells: M1 662,
+  V1 28, M2 14; 484 in the 57 original cells) is fully covered by GDS
+  metal on the same layer.
 - All GDS M1, V1 and M2 is inside a LEF PIN or OBS rectangle.
 - With the previous LEF, 33 of 436 PIN rectangles in 13 cells were partly
   over empty GDS, and 26 cells had GDS M1 outside every PIN/OBS rectangle.
 - DFFHx1 pin `CK` now includes its M2 strap and two V1 (the layout has
   them; the previous LEF did not show them).
+- Pin access of the 18 new cells: a test design with every pin of the 18
+  cells (and NAND2x2, BUFx10, INVx16, DFFHx1) connected to a top-level
+  port is routed without DRC errors and without open nets in Innovus 25.1
+  (`routeDesign`, via-only access to cell pins) and in ICC2 (`route_auto`,
+  `check_routes`).
 - Clock pins: the new cells use `USE SIGNAL` (DFFHQNx2 `CK`, ICGx1 `CK`
   and `GCLK`), as DFFHQNx1 and DFFHx1. DHLx1 `CK` has `USE CLOCK` (older
   LEF; not changed here).
