@@ -221,9 +221,9 @@ Layer "M1" {
 	color				= "blue"
 	lineStyle			= "solid"
 	pattern				= "backSlash"
-	pitch				= 0.024
+	pitch				= 0.021
 	minArea = 0.000144
-	minSpacing = 0.006
+	minSpacing = 0.012
 	minWidth = 0.012
 	defaultWidth = 0.012
 }
@@ -238,9 +238,9 @@ Layer "M2" {
 	color				= "cyan"
 	lineStyle			= "solid"
 	pattern				= "backSlash"
-	pitch				= 0.024
+	pitch				= 0.030
 	minArea = 0.000144
-	minSpacing = 0.006
+	minSpacing = 0.012
 	minWidth = 0.012
 	defaultWidth = 0.012
 }
@@ -287,9 +287,9 @@ Layer "M3" {
 	color				= "pink"
 	lineStyle			= "solid"
 	pattern				= "backSlash"
-	pitch				= 0.024
+	pitch				= 0.030
 	minArea = 0.000144
-	minSpacing = 0.006
+	minSpacing = 0.012
 	minWidth = 0.012
 	defaultWidth = 0.012
 }

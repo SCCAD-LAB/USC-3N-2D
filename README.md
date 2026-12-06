@@ -85,7 +85,7 @@ Last updated: 2026-12 (v2.0). Please report new issues on GitHub.
 9. **No mask colors** (#30). The technology files do not model multi-patterning colors.
 10. **No backside pad or RDL** below `MB2` in the dual-side (BPR) kit (#31).
 11. **`MBPR_MB1` via is wider than the MBPR rail** (60 nm vs 25 nm) (#29).
-12. **Synopsys TF pitches** for M1–M3 (and MBPR in BPR) differ from the tech LEF.
+12. **Routing rules vs. the DRC deck** (#87). The TF and the tech LEF have the same pitch, width and spacing. For M1–M3 they use the deck width and spacing (12 nm). They do not model the corner spacing (M1.5/M2.5/M3.5, 15 nm), the M2 end-to-end spacing (M2.4, 17 nm) or the minimum length (M2.2/M3.2, 24 nm). Run DRC (ICV) after routing.
 13. **Library cell scope.** FSPR has no tap, filler, tie, clock-gate (ICG) or delay cells. BPR has tie and filler cells (`TIEHIx1`, `TIELOx1`, `FILLx1/2/4/8`) in add-on files named `*_tiefill.*`; load them in addition to the main LEF and Liberty. `FILLx1` alone violates the select minimum-width rule; it is clean when placed between other cells, except next to `INVx1`/`INVx2`/`INVx3` (see item 6). BPR has no tap, ICG or delay cells.
 
 ## Future Plans
