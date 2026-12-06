@@ -60,10 +60,15 @@ Checks of the 18 new cells:
 - DRC (`../DRC/sccad3nm_main.drc.rs`): 18/18 clean, also with all 57
   original cells: 75/75 clean.
 - LVS (`../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`): 75/75 PASS.
-- The LVS deck matches the top-cell ports by topology. A separate script
-  compared each port name: the labelled layout net and the CDL port have
-  the same gate and source/drain connections (18/18). The CDL W and L
-  equal the extracted W and L for all devices of the 75 cells.
+- The LVS deck matches devices and nets by topology and top-cell ports
+  by name. With `texted_zero_connection_ports = KEEP_ALL` (#100), a
+  labelled port that reaches no device (for example a VDD/VSS rail
+  label) stays in the compare and fails LVS. A separate script compared
+  each port name: the labelled layout net and the CDL port have the same
+  gate and source/drain connections (18/18). With the #100 deck, every
+  CDL port of the 75 cells, including VDD and VSS, is on device pins in
+  the extracted layout netlist (75/75). The CDL W and L equal the
+  extracted W and L for all devices of the 75 cells.
 - Abutment: each new cell placed next to itself, its mirror and INVx1,
   in two rows (the second row flipped): no DRC error between the cells.
 - Innovus 25.1: tech LEF + cell LEF load (75 cells).
