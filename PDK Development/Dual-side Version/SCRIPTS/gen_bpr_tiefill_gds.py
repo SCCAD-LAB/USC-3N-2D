@@ -32,8 +32,8 @@ def common(c, w, dummies_mid_cut=True):
     for lay in ("MBPR", "LIG"):
         r(c, lay, -9, -12.5, w + 9, 12.5)
         r(c, lay, -9, 107.5, w + 9, 132.5)
-    # gate cut over the rails: 26 nm (y -13..13 and 107..133), as in 54 of
-    # the 57 BPR cells. INVx1/2/3 use 20 nm; do not copy that value.
+    # gate cut over the rails: 26 nm (y -13..13 and 107..133), as in all
+    # 57 BPR cells. It must cover the 25 nm LIG rail.
     r(c, "GCut", -9, -13, w + 9, 13)
     r(c, "GCut", -9, 107, w + 9, 133)
     lab(c, "MBPR", "VSS", w / 2, 0)
