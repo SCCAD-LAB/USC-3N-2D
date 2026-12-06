@@ -702,6 +702,22 @@ Layer "VB1" {
 }
 
 
+Layer "MB2" {
+	layerNumber			= 123
+	maskName			= "metal1"
+	visible				= 1
+	selectable			= 1
+	blink				= 0
+	color				= "yellow"
+	lineStyle			= "solid"
+	pattern				= "backSlash"
+	pitch				= 0.12
+	minArea = 0.01
+	minSpacing = 0.06
+	minWidth = 0.06
+	defaultWidth = 0.06
+}
+
 Layer "VRDL" {
 	layerNumber			= 124
 	maskName			= "via0"
@@ -747,22 +763,6 @@ Layer "BPAD" {
 	pitch				= 0
 	minSpacing = 21.0
 	minWidth = 15.0
-}
-
-Layer "MB2" {
-	layerNumber			= 123
-	maskName			= "metal1"
-	visible				= 1
-	selectable			= 1
-	blink				= 0
-	color				= "yellow"
-	lineStyle			= "solid"
-	pattern				= "backSlash"
-	pitch				= 0.12
-	minArea = 0.01
-	minSpacing = 0.06
-	minWidth = 0.06
-	defaultWidth = 0.06
 }
 
 

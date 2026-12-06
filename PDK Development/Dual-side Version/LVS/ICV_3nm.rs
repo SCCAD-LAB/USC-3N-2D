@@ -108,13 +108,12 @@ SLVT       = assign({{97}});
 LVT        = assign({{98}});
 SRAMDRC    = assign({{99}});
 SRAMVT     = assign({{110}});
-// Backside RDL and pad (below MB2). BPAD is the pad opening.
-// A pin is text on BRDL (125, 251).
+// Backside RDL (below MB2). A pin is text on BRDL (125, 251).
+// The pad opening BPAD (126) has no connectivity and is not assigned.
 MB2        = assign({{123}});
 VRDL       = assign({{124}});
 BRDL       = assign({{125}});
 BRDL_text  = assign_text({{125, 251}});
-BPAD       = assign({{126}});
 
 
 sub = cell_extent(

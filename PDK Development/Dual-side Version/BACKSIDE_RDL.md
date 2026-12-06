@@ -25,7 +25,7 @@ also in the layer map.
 
 | Item | Value | Basis |
 |---|---|---|
-| `BRDL` resistivity | 0.020 Ω·µm (2.0 µΩ·cm), sheet R about 0.010 Ω/sq | Plated Cu, bulk 1.7 µΩ·cm plus about 20 % for grain and barrier effects. |
+| `BRDL` resistivity | 0.020 Ω·µm (2.0 µΩ·cm), sheet R 0.010 Ω/sq | Plated Cu, bulk 1.7 µΩ·cm plus about 20 % for grain and barrier effects. ITF `RHO=0.020` (Ω·µm); ICT `resistivity 0.010` (the ICT keyword is sheet R in Ω/sq). |
 | `BRDL` TCR | 3.9e-3 /°C | Cu. |
 | `VRDL` resistance | 0.08 Ω per via (0.40 x 0.40 µm, 0.40 µm high) | Cu with barrier, effective resistivity about 0.03 Ω·µm. |
 

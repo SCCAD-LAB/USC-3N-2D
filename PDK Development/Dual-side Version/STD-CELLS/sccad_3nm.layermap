@@ -167,6 +167,22 @@ SRAMVT          drawing         110     0
 SRAMVT          label           110     20
 SRAMVT          pin             110     251
 
+VTSV            drawing         120     0
+VTSV            label           120     20
+VTSV            pin             120     251
+
+MB1             drawing         121     0
+MB1             label           121     20
+MB1             pin             121     251
+
+VB1             drawing         122     0
+VB1             label           122     20
+VB1             pin             122     251
+
+MB2             drawing         123     0
+MB2             label           123     20
+MB2             pin             123     251
+
 VRDL            drawing         124     0
 VRDL            label           124     20
 VRDL            pin             124     251

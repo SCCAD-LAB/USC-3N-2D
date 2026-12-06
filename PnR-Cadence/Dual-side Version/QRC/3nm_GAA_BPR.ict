@@ -45,7 +45,8 @@ conductor "BRDL" {
 	depth	2.000
 	temp_tc1	3.9e-03
 	temp_tc2	0
-	resistivity	0.020
+	# ICT resistivity is sheet R: 0.020 ohm*um / 2.0 um = 0.010 ohm/sq
+	resistivity	0.010
 }
 conductor "MB2" {
 	min_spacing	0.060
