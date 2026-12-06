@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Merge 57 per-cell Liberty files into the FSPR RVT or BPR RVT library, set max_capacitance,
+"""Merge 57 per-cell Liberty files into the FSPR or BPR (RVT or LVT) library, set max_capacitance,
 compare to main.
 
 Header (units, operating conditions, attributes) is copied from the main Liberty. The
-lu_table_template section is rebuilt from the per-cell files. Cell order follows main.
+lu_table_template section is rebuilt from the per-cell files. Cell order and cell area follow main.
 Output pin max_capacitance = min(0.9 * C160_pin, last index_2). C160_pin is the minimum over the
 pin's arcs (worst arc) of the load where max(rise_transition, fall_transition) = 160 ps at the
 160 ps input slew. (C160_table, the maximum over all arcs of the cell, sets k; see scale_rule.py.)
 New templates that no cell uses are dropped; the templates of the main Liberty are kept.
 A timing group of a cell that Liberate could not characterize (values "inf") is replaced by the
 same group of the main Liberty (BPR RVT DFFHx1 RESET removal arc: patched after the original run).
-Usage: merge.py <main.lib> <runs_dir> <out.lib> <compare.md>
+lvt: <main.lib> is the RVT Liberty of the same stack (header, cell order, area). The library name
+gets "_lvt_" instead of "_rvt_". A timing group with "inf" values is omitted (no RVT values are copied).
+The comparison is then LVT (new) against RVT (old).
+Usage: merge.py <main.lib> <runs_dir> <out.lib> <compare.md> [rvt|lvt]   (default: rvt)
 (per-cell files: <runs_dir>/<cell>/LIBRARY/<cell>.lib, written by make_cell_run.py runs)
 """
 import re, sys
@@ -46,6 +49,28 @@ def timing_groups(blk):
 
 
 FAILED = re.compile(r'[" ]inf[,"]')
+
+
+def drop_failed(new_blk, cell):
+    """Omit each timing group with "inf" values (LVT: no values are copied from another library)."""
+    out = new_blk
+    for t in timing_groups(new_blk):
+        if FAILED.search(t):
+            attrs = re.findall(r"^        (related_pin|timing_type|when) : ([^;]*);", t, re.M)
+            print(f"{cell}: omitted timing group with inf values: " + ", ".join(f"{a} {v}" for a, v in attrs))
+            out = out.replace(t, "", 1)
+    if FAILED.search(out):
+        raise SystemExit(f"{cell}: inf values outside a timing group")
+    return out
+
+
+def copy_area(new_blk, main_blk, cell):
+    """Set the cell area to the area of the main Liberty."""
+    m = re.search(r"^    area : [^;]*;\n", main_blk, re.M)
+    n = re.search(r"^    area : [^;]*;\n", new_blk, re.M)
+    if not m or not n:
+        raise SystemExit(f"{cell}: no area")
+    return new_blk[:n.start()] + m.group(0) + new_blk[n.end():]
 
 
 def keep_failed_from_main(new_blk, main_blk, cell):
@@ -130,6 +155,9 @@ def pin_caps(cell):
 
 def main():
     main_lib, runs, out, cmp_md = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4])
+    vt = sys.argv[5] if len(sys.argv) > 5 else "rvt"
+    if vt not in ("rvt", "lvt"):
+        raise SystemExit("vt must be rvt or lvt")
     mtext = main_lib.read_text()
     mblocks = cell_blocks(mtext)
     order = list(mblocks)
@@ -164,7 +192,11 @@ def main():
     old_cells = lib_cells(library(mtext))
     final_blocks = []
     for c in order:
-        blk = newblocks[c] = keep_failed_from_main(newblocks[c], mblocks[c], c)
+        if vt == "lvt":
+            blk = drop_failed(newblocks[c], c)
+        else:
+            blk = keep_failed_from_main(newblocks[c], mblocks[c], c)
+        blk = newblocks[c] = copy_area(blk, mblocks[c], c)
         new_cell = lib_cells(library("library (x) {\n" + blk + "}\n"))[c]
         arcs = table_c160(new_cell)
         last = None
@@ -209,6 +241,10 @@ def main():
     hdr_a = header_a
     if "characterization validity limit" not in hdr_a:
         hdr_a = re.sub(r"(^  default_max_transition : [^\n]*\n)", lambda m: m.group(1) + VALIDITY, hdr_a, count=1, flags=re.M)
+    if vt == "lvt":
+        hdr_a, n = re.subn(r"\A(library \(\S*)_rvt_", r"\1_lvt_", hdr_a)
+        if n != 1:
+            raise SystemExit("library name has no _rvt_")
     tail = mtext[mtext.rfind("\n}") :]
     out.write_text(hdr_a + tpl_text + header_b + "".join(final_blocks) + tail.lstrip("\n"))
 

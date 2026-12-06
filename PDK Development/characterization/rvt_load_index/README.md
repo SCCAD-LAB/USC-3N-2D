@@ -5,7 +5,8 @@ These scripts set the per-cell load index (`index_2`) and the output pin
 (`3nm_GAA_FSPR_rvt_nldm.lib`, v1.2.0, #48) and the BPR RVT Liberty library
 (`3nm_GAA_BPR_rvt_nldm.lib`, v1.3.0, #39). Both libraries use the same rule
 and the same scripts. The FSPR numbers are in the sections below. The BPR
-numbers are in the section "BPR RVT (v1.3.0)".
+numbers are in the section "BPR RVT (v1.3.0)". The FSPR and BPR LVT libraries
+(v1.3.0) use the same rule and scripts. See the section "LVT (v1.3.0)".
 
 This folder was `fspr_rvt_load_index` in v1.2.0. Links to v1.2.0 use that name.
 
@@ -138,16 +139,63 @@ FSPR flow only in the model card and the SKI options (`sim_method=gear`,
 | 8 | 2.88, 5.76, 11.52, 23.04, 46.08, 92.16, 184.32 | BUFx10, INVx10, INVx12, INVx14 |
 | 12 | 4.32, 8.64, 17.28, 34.56, 69.12, 138.24, 276.48 | INVx16 |
 
+## LVT (v1.3.0)
+
+`3nm_GAA_FSPR_lvt_nldm.lib` and `3nm_GAA_BPR_lvt_nldm.lib` use the same flow as
+the RVT libraries of the same stack. The LVT flow differs from the RVT flow only
+in the model card: the v110/geomod=2 converted LVT card. The netlists, SKI
+options, slew index, thresholds and `constraint_output_load` (0.36 fF) are the
+same. The LVT and RVT cards differ only in device parameters (`phig`, gate
+overlap and fringe capacitances, `qmtcencv`). Use
+`make_cell_run.py <src> <run> <cell> <k> fspr|bpr lvt` and
+`merge.py <rvt.lib> <runs> <out.lib> <compare.md> lvt`.
+
+- A replay with the original load index gave cell groups identical to the
+  original LVT Liberate output for `INVx1`, `DFFHQNx1` and `DFFHx1` (FSPR and
+  BPR; BPR `DFFHx1` with the `inf` values, see below).
+- `merge.py ... lvt` takes the header, cell order and cell `area` from the RVT
+  Liberty of the same stack. The library name is `*_lvt_nldm`. FSPR `area` is
+  the LEF `SIZE` (as FSPR RVT). BPR `area` is 0 (as BPR RVT, #15).
+- FSPR: 94 one-cell runs (2 runs crashed and ran again). One cell moved from
+  `k0`: INVx3 (3 to 4). Final headroom 1.33 to 3.88.
+- BPR: 79 one-cell runs. Four cells moved from `k0`: INVx6 (4 to 6), INVx10
+  (6 to 8), INVx16 (8 to 12) and BUFx10 (12 to 8). Final headroom 1.32 to 5.91.
+- For every cell with `k > 1`, the next lower step was characterized and
+  failed.
+- Cells with k = 1 are identical to the original LVT output except
+  `max_capacitance` (and FSPR `area`). Constraint and `min_pulse_width` groups
+  of DFFHx1, DFFHQNx1 and DHLx1 are identical to the original LVT output.
+- BPR `DFFHx1` `removal_rising` from CK to RESET (2 timing groups, one with
+  `when "(!D * !SET)"`): Liberate cannot characterize this arc with the BPR LVT
+  card and writes `inf` (same as BPR RVT). `merge.py ... lvt` omits these two
+  groups. No values are copied from another library. FSPR LVT `DFFHx1` has
+  this arc.
+
+| k | FSPR LVT cells | BPR LVT cells |
+| --- | --- | --- |
+| 1 | AOI21x1, AOI22x1, AOI31x1, AOI221x1, AOI222x1, AOI311x1, MUX2x1, NAND2x1, NAND3x1, NAND4x1, NOR2x1, NOR3x1, NOR3x2, NOR4x1, OAI22x1, OAI221x1, OAI222x1, OAI311x1, XNOR2x1, XNOR3x1, XOR2x1, XOR3x1 | AND2x1, AND3x1, AND4x1, AOI21x1, AOI22x1, AOI31x1, AOI221x1, AOI222x1, AOI311x1, BUFx1, DFFHQNx1, DHLx1, INVx1, MUX2x1, NAND2x1, NAND3x1, NAND3x2, NAND4x1, NOR2x1, NOR2x2, NOR3x1, NOR3x2, NOR4x1, OAI21x1, OAI22x1, OAI31x1, OAI221x1, OAI222x1, OAI311x1, OR2x1, OR3x1, OR4x1, XNOR2x1, XNOR3x1, XOR2x1, XOR3x1 |
+| 1.5 | AND2x1, AND3x1, AND4x1, BUFx1, DFFHQNx1, DHLx1, INVx1, NAND3x2, NOR2x2, OAI21x1, OAI31x1, OR2x1, OR3x1, OR4x1 | DFFHx1, INVx2, NAND2x2 |
+| 2 | DFFHx1, NAND2x2 | BUFx2 |
+| 3 | BUFx2, INVx2 | BUFx3, INVx3, INVx4 |
+| 4 | BUFx3, INVx3, INVx4 | BUFx4, INVx5 |
+| 6 | BUFx4, BUFx5, INVx5, INVx6 | BUFx5, BUFx6, BUFx7, INVx6, INVx7, INVx8 |
+| 8 | BUFx6, BUFx7, INVx7, INVx8 | BUFx8, BUFx10, INVx10, INVx12, INVx14 |
+| 12 | BUFx8, BUFx10, INVx10, INVx12, INVx14, INVx16 | INVx16 |
+
+The LVT `k` is often larger than the RVT `k`, because LVT cells are stronger.
+
 ## Files
 
 | File | Role |
 | --- | --- |
 | `scale_rule.py` | `C160_table`, start estimate `k0` and the pass check |
-| `make_cell_run.py` | Write the one-cell Liberate script with the scaled index (`fspr` or `bpr` flow) |
-| `merge.py` | Merge the per-cell Liberty files, set `max_capacitance`, write an old/new comparison |
+| `make_cell_run.py` | Write the one-cell Liberate script with the scaled index (`fspr` or `bpr` flow, `rvt` or `lvt`) |
+| `merge.py` | Merge the per-cell Liberty files, set `max_capacitance`, write an old/new comparison (`rvt` or `lvt`) |
 | `libparse.py` | Small Liberty reader used by the scripts |
 
 `make_cell_run.py` expects the v1.1.0 characterization inputs of the library
 (`NETLIST/<cell>.spf` and `MODEL/3nm_GAA_FSPR_RVT_v1_v110_with_rvt.sp` or
-`MODEL/3nm_GAA_BPR_RVT_v1_v110_with_rvt.sp`) in its source directory.
+`MODEL/3nm_GAA_BPR_RVT_v1_v110_with_rvt.sp`; LVT:
+`MODEL/3nm_GAA_FSPR_tuned_v3_v110_with_rvt.sp` or
+`MODEL/3nm_GAA_BPR_LVT_v1_v110_with_rvt.sp`) in its source directory.
 These inputs are not in this repository.
