@@ -275,6 +275,26 @@ CONDUCTOR MB2 {
 
 DIELECTRIC ILDVB2 { THICKNESS=0.080   ER=2.9 }
 
+$ Backside RDL and pad level (research-kit assumption, see README)
+$ VRDL: MB2 -> BRDL via. ILDVB2 + ILDVRDL = 0.40 um via height.
+$ BRDL: Cu RDL, 2.0 um thick, W/S 2.0/2.0 um, RHO 0.020 ohm*um.
+$ PIRDL, PASSRDL: polyimide-type RDL dielectric and passivation.
+$ BPAD (pad opening in PASSRDL) is a drawn layer only, not a conductor.
+
+DIELECTRIC ILDVRDL { THICKNESS=0.320   ER=4.2 }
+DIELECTRIC PIRDL   { THICKNESS=2.000   ER=3.2 }
+
+CONDUCTOR BRDL {
+		THICKNESS=2.000
+		WMIN=2.000
+		SMIN=2.000
+		RHO=0.020
+		CRT1=3.9e-03
+		CRT2=0
+}
+
+DIELECTRIC PASSRDL { THICKNESS=5.000   ER=3.2 }
+
 
 
 	$ VIA commands --------------------------------------------------
@@ -282,8 +302,9 @@ DIELECTRIC ILDVB2 { THICKNESS=0.080   ER=2.9 }
 	$ Area: (unit: um^2)
 	$ --------------------------------------------------------------------
 
+VIA VRDL    { FROM=BRDL  TO=MB2  AREA=0.1600    RPV=0.08        CRT1=3.9e-03 CRT2=0}
 VIA VB1	    { FROM=MB2   TO=MB1 AREA=0.0016    RPV=4.04        CRT1=4.0e-03 CRT2=0}
-VIA VTSV    { FROM=MB1  TO=MBPR AREA=0.003600  RPV=5           CRT1=4.0e-03 CRT2=0}
+VIA VTSV    { FROM=MB1  TO=MBPR AREA=0.000900  RPV=20          CRT1=4.0e-03 CRT2=0}
 VIA VBPR    { FROM=MBPR  TO=SDT AREA=0.000240  RPV=74.6        CRT1=4.0e-03 CRT2=0}
 VIA V0LISD  { FROM=LISD  TO=M1  AREA=0.000144  RPV=63.5282407  CRT1=4.0e-03 CRT2=0}
 VIA V0LIG   { FROM=LIG   TO=M1  AREA=0.000144  RPV=63.5282407  CRT1=4.0e-03 CRT2=0}

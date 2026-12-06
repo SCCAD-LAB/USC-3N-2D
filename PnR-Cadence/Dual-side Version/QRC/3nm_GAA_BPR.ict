@@ -37,6 +37,16 @@ conductor "Active" {
 
 
 
+conductor "BRDL" {
+	min_spacing	2.000
+	min_width	2.000
+	gate_forming_layer false
+	height	-1.130
+	depth	2.000
+	temp_tc1	3.9e-03
+	temp_tc2	0
+	resistivity	0.020
+}
 conductor "MB2" {
 	min_spacing	0.060
 	min_width	0.060
@@ -195,6 +205,24 @@ conductor "M9" {
 }
 
 
+dielectric "PASSRDL" {
+	conformal	FALSE
+	height	-3.130
+	depth	5.000
+	dielectric_constant	3.2
+}
+dielectric "PIRDL" {
+	conformal	FALSE
+	height	-1.130
+	depth	2.000
+	dielectric_constant	3.2
+}
+dielectric "ILDVRDL" {
+	conformal	FALSE
+	height	-0.810
+	depth	0.320
+	dielectric_constant	4.2
+}
 dielectric "ILDVB2" {
 	conformal	FALSE
 	height	-0.730
@@ -454,6 +482,15 @@ via "V0LISD" {
 }
 
 
+via "VRDL" {
+	top_layer	MB2
+	bottom_layer	BRDL
+	min_width	0.40
+	min_spacing	0.40
+	contact_resistance	0.08
+	temp_tc1	3.9e-03
+	temp_tc2	0
+}
 via "VB1" {
 	top_layer	MB1
 	bottom_layer	MB2
@@ -468,7 +505,7 @@ via "VTSV" {
 	bottom_layer	MB1
 	min_width	0.025
 	min_spacing	0.025
-	contact_resistance	5
+	contact_resistance	20
 }
 via "VBPR" {
 	top_layer	M1

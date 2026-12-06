@@ -98,6 +98,13 @@ SLVT       = assign({{97}});
 LVT        = assign({{98}});
 SRAMDRC    = assign({{99}});
 SRAMVT     = assign({{110}});
+// Backside RDL and pad (below MB2). BPAD is the pad opening.
+// A pin is text on BRDL (125, 251).
+MB2        = assign({{123}});
+VRDL       = assign({{124}});
+BRDL       = assign({{125}});
+BRDL_text  = assign_text({{125, 251}});
+BPAD       = assign({{126}});
 
 
 sub = cell_extent(
@@ -134,6 +141,7 @@ M6_mark_all    = text_origin(M6_text, cells    = {get_top_cell()}, text = {"*"},
 M7_mark_all    = text_origin(M7_text, cells    = {get_top_cell()}, text = {"*"}, shape_size = 0.002);
 M8_mark_all    = text_origin(M8_text, cells    = {get_top_cell()}, text = {"*"}, shape_size = 0.002);
 M9_mark_all    = text_origin(M9_text, cells    = {get_top_cell()}, text = {"*"}, shape_size = 0.002);
+BRDL_mark_all  = text_origin(BRDL_text, cells  = {get_top_cell()}, text = {"*"}, shape_size = 0.002);
 
 well_mark  = well_mark_all interacting well;
 P_SUB_mark = P_SUB_mark_all interacting P_SUB;
@@ -147,6 +155,7 @@ M6_mark    = M6_mark_all interacting M6;
 M7_mark    = M7_mark_all interacting M7;
 M8_mark    = M8_mark_all interacting M8;
 M9_mark    = M9_mark_all interacting M9;
+BRDL_mark  = BRDL_mark_all interacting BRDL;
 
 well_pin  = well_mark_all and well;
  P_SUB_pin = P_SUB_mark_all and P_SUB;
@@ -160,12 +169,14 @@ M6_pin    = M6_mark_all and M6;
 M7_pin    = M7_mark_all and M7;
 M8_pin    = M8_mark_all and M8;
 M9_pin    = M9_mark_all and M9;
+BRDL_pin  = BRDL_mark_all and BRDL;
 
 V0LIG     = V0_i interacting LIG;
 V0LISD    = V0_i interacting LISD;
 
 input_cdb = connect (
         connect_items = {
+                {{BRDL, MB2}, VRDL},
                 {{M9, M8}, V8},
                 {{M8, M7}, V7},
                 {{M7, M6}, V6},
@@ -195,6 +206,7 @@ input_cdb = connect (
                 {{M6_pin}, M6},
                 {{M7_pin}, M7},
                 {{M8_pin}, M8},
+                {{BRDL_pin}, BRDL},
                 {{M9_pin}, M9}
         }
 );
@@ -214,6 +226,7 @@ netlist_cdb = text_net(
                 {M7_pin, M7_text},
                 {M8_pin, M8_text},
                 {M9_pin, M9_text},
+                {BRDL_pin, BRDL_text},
                 {M1, M1_text},
                 {M2, M2_text},
                 {M3, M3_text},
@@ -223,6 +236,7 @@ netlist_cdb = text_net(
                 {M7, M7_text},
                 {M8, M8_text},
                 {M9, M9_text},
+                {BRDL, BRDL_text},
         },
         attach_text= ALL,
         report_errors = {UNUSED}
@@ -246,7 +260,8 @@ netlist_cdb = create_ports(
         {M6_pin, M6_mark},
         {M7_pin, M7_mark},
         {M8_pin, M8_mark},
-        {M9_pin, M9_mark}
+        {M9_pin, M9_mark},
+        {BRDL_pin, BRDL_mark}
     }
 );
 
@@ -281,6 +296,8 @@ pex_conducting_layer_map(pex_matrix, M3     , "M3"    , tagname = "m3");
 pex_conducting_layer_map(pex_matrix, M2     , "M2"    , tagname = "m2");
 pex_conducting_layer_map(pex_matrix, M1     , "M1"    , tagname = "m1");
 pex_conducting_layer_map(pex_matrix, MBPR   , "MBPR"  , tagname = "mbpr");
+pex_conducting_layer_map(pex_matrix, MB2    , "MB2"   , tagname = "mb2");
+pex_conducting_layer_map(pex_matrix, BRDL   , "BRDL"  , tagname = "brdl");
 pex_conducting_layer_map(pex_matrix, fpoly  , "Gate"  , tagname = "fpoly");
 pex_conducting_layer_map(pex_matrix, ngate  , "Gate"  , tagname = "ngate");
 pex_conducting_layer_map(pex_matrix, pgate  , "Gate"  , tagname = "pgate");
@@ -306,6 +323,7 @@ pex_via_layer_map(pex_matrix, V1    , "V1"    , tagname = "v1");
 pex_via_layer_map(pex_matrix, V0LIG , "V0LIG" , tagname = "v0lig");
 pex_via_layer_map(pex_matrix, V0LISD, "V0LISD", tagname = "v0lisd");
 pex_via_layer_map(pex_matrix, VBPR  , "VBPR"  , tagname = "vbpr");
+pex_via_layer_map(pex_matrix, VRDL  , "VRDL"  , tagname = "vrdl");
 
 pex_marker_layer_map(pex_matrix, well_pin, tagname = "well_pin");
  pex_marker_layer_map(pex_matrix, P_SUB_pin, tagname = "P_SUB_pin");
@@ -319,6 +337,7 @@ pex_marker_layer_map(pex_matrix, M6_pin, tagname = "M6_pin");
 pex_marker_layer_map(pex_matrix, M7_pin, tagname = "M7_pin");
 pex_marker_layer_map(pex_matrix, M8_pin, tagname = "M8_pin");
 pex_marker_layer_map(pex_matrix, M9_pin, tagname = "M9_pin");
+pex_marker_layer_map(pex_matrix, BRDL_pin, tagname = "BRDL_pin");
 
 // pex_process_handle = pex_process_map_file("process_map");
 pex_process_handle = pex_process_map_file("starrcxt.mapping");
