@@ -166,3 +166,15 @@ TEXT            pin             101     251
 SRAMVT          drawing         110     0
 SRAMVT          label           110     20
 SRAMVT          pin             110     251
+
+VRDL            drawing         124     0
+VRDL            label           124     20
+VRDL            pin             124     251
+
+BRDL            drawing         125     0
+BRDL            label           125     20
+BRDL            pin             125     251
+
+BPAD            drawing         126     0
+BPAD            label           126     20
+BPAD            pin             126     251

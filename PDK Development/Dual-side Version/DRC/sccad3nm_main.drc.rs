@@ -37,6 +37,10 @@ tM5         = assign_text({ { 50 } });
 aV5         = assign({ { 55 } }); 
 aM6         = assign({ { 60 } }); 
 tM6         = assign_text({ { 60 } }); 
+aMB2        = assign({ { 123 } });
+aVRDL       = assign({ { 124 } });
+aBRDL       = assign({ { 125 } });
+aBPAD       = assign({ { 126 } });
 
 
 CONNECT_DB : connect_database = NULL_CONNECT_DATABASE;
@@ -48,6 +52,7 @@ CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aM2, aM3 }, aV2, NONE, SHIELDE
 CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aM3, aM4 }, aV3, NONE, SHIELDED_OVERLAP }} );
 CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aM4, aM5 }, aV4, NONE, SHIELDED_OVERLAP }} );
 CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aM5, aM6 }, aV5, NONE, SHIELDED_OVERLAP }} );
+CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aMB2, aBRDL }, aVRDL, NONE, SHIELDED_OVERLAP }} );
 
 
 #include "Include/sccad3nm.act.drc.rs"
@@ -71,5 +76,6 @@ CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aM5, aM6 }, aV5, NONE, SHIELDE
 #include "Include/sccad3nm.m5.drc.rs"
 #include "Include/sccad3nm.v5.drc.rs"
 #include "Include/sccad3nm.m6.drc.rs"
+#include "Include/sccad3nm.brdl.drc.rs"
 
 
