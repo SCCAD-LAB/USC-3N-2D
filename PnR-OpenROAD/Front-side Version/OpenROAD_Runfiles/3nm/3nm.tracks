@@ -1,4 +1,4 @@
-make_tracks M1 -x_offset 0.000 -x_pitch 0.021 -y_offset 0.000 -y_pitch 0.021
+make_tracks M1 -x_offset 0.000 -x_pitch 0.024 -y_offset 0.000 -y_pitch 0.024
 make_tracks M2 -x_offset 0.000 -x_pitch 0.030 -y_offset 0.000 -y_pitch 0.030
 make_tracks M3 -x_offset 0.000 -x_pitch 0.030 -y_offset 0.000 -y_pitch 0.030
 make_tracks M4 -x_offset 0.000 -x_pitch 0.036 -y_offset 0.000 -y_pitch 0.036

@@ -254,7 +254,7 @@ Layer "M1" {
 	color				= "blue"
 	lineStyle			= "solid"
 	pattern				= "backSlash"
-	pitch				= 0.021
+	pitch				= 0.024
 	minArea = 0.000144
 	minSpacing = 0.012
 	minWidth = 0.012
