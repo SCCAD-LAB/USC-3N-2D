@@ -52,7 +52,7 @@ These LEF shapes were changed to match the layout:
 - DHLx1: SIZE 0.504 (was 0.714). The MBPR rails end at x = 0.513. The OBS
   M1 at x = 0.687 (outside the layout) is removed.
 - OAI21x1: the M1 pins A, B, C, Y and the M1 OBS are the layout shapes
-  (they were 3-4 nm longer or shifted by 3 nm).
+  (they were 3-6 nm longer or shifted by 3 nm).
 - DFFHQNx1: one OBS M1 rectangle starts at y = 0.066 (was 0.059), the
   same as the layout.
 
