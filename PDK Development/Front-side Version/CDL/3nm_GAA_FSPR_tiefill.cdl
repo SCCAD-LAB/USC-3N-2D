@@ -1,0 +1,26 @@
+* USC-3N-2D Front-side (FSPR) 144 nm tie and filler cells: LVS source netlist.
+* One .SUBCKT per cell in ../GDS/3nm_GAA_FSPR_144nm_tiefill.gds.
+* Device W and L are the values that ICV extracts from the GDS (LVS/ICV_3nm.rs).
+* 3-terminal devices (drain gate source model), as the LVS deck extracts them.
+
+.SUBCKT TIEHIx1 H VDD VSS
+MMM0 net0 net0 VSS nmos_rvt l=0.012u w=0.040u
+MMM1 H net0 VDD pmos_rvt l=0.012u w=0.040u
+.ENDS TIEHIx1
+
+.SUBCKT TIELOx1 L VDD VSS
+MMM0 L net0 VSS nmos_rvt l=0.012u w=0.040u
+MMM1 net0 net0 VDD pmos_rvt l=0.012u w=0.040u
+.ENDS TIELOx1
+
+.SUBCKT FILLx1 VDD VSS
+.ENDS FILLx1
+
+.SUBCKT FILLx2 VDD VSS
+.ENDS FILLx2
+
+.SUBCKT FILLx4 VDD VSS
+.ENDS FILLx4
+
+.SUBCKT FILLx8 VDD VSS
+.ENDS FILLx8

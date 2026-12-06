@@ -87,8 +87,15 @@ key = "FSPR"
 vt = "RVT"
 corner = "TT"
 name = "Front-side power rail (6-track)"
-liberty = "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_rvt_nldm.lib"
-lef = "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR.lef"
+# Main library first, then the tie/fill add-on library.
+liberty = [
+  "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_rvt_nldm.lib",
+  "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_rvt_tiefill.lib",
+]
+lef = [
+  "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR.lef",
+  "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR_tiefill.lef",
+]
 tech_lef = "PnR-Cadence/Front-side Version/TECH-LEF/3nm_GAA_FSPR.tech.lef"
 cell_views = "PDK Development/Front-side Version/STD-CELLS"
 
