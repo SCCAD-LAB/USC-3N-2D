@@ -664,8 +664,8 @@ Layer "VTSV" {
 	pattern				= "dots"
 	pitch				= 0.480
 	minSpacing = 0.06
-	minWidth = 0.06
-	defaultWidth = 0.06
+	minWidth = 0.015
+	defaultWidth = 0.015
 }
 
 
@@ -921,11 +921,11 @@ ContactCode	"MBPR_MB1" {
 		lowerLayer			= "MB1"
 		upperLayer			= "MBPR"
 		cutWidth			= 0.060
-		cutHeight			= 0.060
-		upperLayerEncWidth		= 0.003
-		upperLayerEncHeight		= 0
+		cutHeight			= 0.015
+		upperLayerEncWidth		= 0.005
+		upperLayerEncHeight		= 0.005
 		lowerLayerEncWidth		= 0
-		lowerLayerEncHeight		= 0.003
+		lowerLayerEncHeight		= 0.0225
 		unitMinResistance		= 0
 		unitNomResistance		= 0
 		unitMaxResistance		= 0
