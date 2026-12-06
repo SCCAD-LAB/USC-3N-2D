@@ -49,4 +49,4 @@ icv -i 3nm_GAA_FSPR_144nm.gds -c INVx1 -f GDSII \
     -s 3nm_GAA_FSPR_144nm.cdl -sf SPICE -stc INVx1 ICV_3nm.rs
 ```
 
-The OpenAccess views in `../STD-CELLS` are older 5-track (120 nm) layouts. Use this GDS with the LEF.
+The OpenAccess layout views in `../STD-CELLS` are imported from this GDS (see `../STD-CELLS/README.md`).

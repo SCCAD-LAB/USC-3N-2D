@@ -76,7 +76,7 @@ Last updated: 2026-12 (v2.0). Please report new issues on GitHub.
 4. **Cell `area` is 0** in the BPR Liberty file (#15). Synthesis area reports are 0. Use the LEF `SIZE` for cell area. FSPR: `area` is the LEF `SIZE` width x height in µm² (#40).
 
 ### Cell views
-5. **FSPR OpenAccess views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout. The LEF and Liberty use 6-track (144 nm) cells. Use the 144 nm GDS and CDL in `PDK Development/Front-side Version/GDS` and `CDL`.
+5. **FSPR OpenAccess abstract views are older 5-track views.** The FSPR OpenAccess layout views in `PDK Development/Front-side Version/STD-CELLS` are 6-track (144 nm) and match the GDS and LEF (#41). The `abstract` views are not updated and use the older 5-track (120 nm) cells. Use the FSPR LEF for place and route.
 6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. The BPR cell LEF matches this GDS for all 57 cells (#34). `INVx1`, `INVx2` and `INVx3` have a 20 nm GCut rail (other cells use 26 nm), so they fail `GCUT.3` when placed next to other cells. Fixes are planned for the next major release.
 7. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
 8. **`MUXI2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`. Before v2.0 it was named `MUX2x1`. Netlists that use `MUX2x1` must change to `MUXI2x1`. The sample netlists and DEFs use `MUXI2x1`. The two OpenROAD sample `.db` files (`Sample Designs/PnR Sample-OpenROAD/*/*.db`) still use `MUX2x1` until they are regenerated.
