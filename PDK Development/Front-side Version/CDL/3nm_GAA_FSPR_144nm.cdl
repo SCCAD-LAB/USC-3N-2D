@@ -606,7 +606,7 @@ MMM0 Y A VSS nmos_rvt l=0.012u w=0.040u
 MMM15 Y A VDD pmos_rvt l=0.012u w=0.040u
 .ENDS INVx8
 
-.SUBCKT MUX2x1 A B S VDD VSS Y
+.SUBCKT MUXI2x1 A B S VDD VSS Y
 MMM9 Y B MM6_DRN nmos_rvt l=0.012u w=0.040u
 MMM3 Y A MM2_DRN pmos_rvt l=0.012u w=0.040u
 MMM8 Y MM0_DRN MM6_DRN nmos_rvt l=0.012u w=0.040u
@@ -617,7 +617,7 @@ MMM4 MM4_DRN B VDD pmos_rvt l=0.012u w=0.040u
 MMM5 Y MM0_DRN MM4_DRN pmos_rvt l=0.012u w=0.040u
 MMM1 MM0_DRN S VDD pmos_rvt l=0.012u w=0.040u
 MMM2 MM2_DRN S VDD pmos_rvt l=0.012u w=0.040u
-.ENDS MUX2x1
+.ENDS MUXI2x1
 
 .SUBCKT NAND2x1 A B VDD VSS Y
 MMM1 Y B MM0_DRN nmos_rvt l=0.012u w=0.040u
