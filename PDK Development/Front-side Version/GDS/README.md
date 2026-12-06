@@ -50,3 +50,50 @@ icv -i 3nm_GAA_FSPR_144nm.gds -c INVx1 -f GDSII \
 ```
 
 The OpenAccess layout views in `../STD-CELLS` are imported from this GDS (see `../STD-CELLS/README.md`).
+
+## Tie and filler cells (add-on)
+
+`3nm_GAA_FSPR_144nm_tiefill.gds` holds six more Front-side cells. They are
+in separate files, so the 57-cell files above do not change.
+
+- sha256: `b69337c02bd19f50be6730195fa851386974d76d1dd16d8d7edcb61ef3fbc159`
+
+| Cell | Width | Contents |
+|------|-------|----------|
+| TIEHIx1 | 0.084 um (2 CPP) | MMM0 net0 net0 VSS (NMOS, diode), MMM1 H net0 VDD (PMOS). Output `H` on M1. |
+| TIELOx1 | 0.084 um (2 CPP) | MMM1 net0 net0 VDD (PMOS, diode), MMM0 L net0 VSS (NMOS). Output `L` on M1. |
+| FILLx1/2/4/8 | 0.042/0.084/0.168/0.336 um | No devices. M1 and LIG rails, well, Nselect/Pselect, a gate on each pitch with a mid-row gate cut, rail gate cut, BOUNDARY. |
+
+- The TIE cells use the INVx1 rules: same rails, well, select, gate pitch,
+  Active, LISD/SDT source ties with V0 to the M1 rail, LIG/V0 gate contact
+  and 12 nm M1 on the same two tracks.
+- The rail gate cut is 20 nm (y -10..10 nm and 134..154 nm), the same as
+  the 57 cells.
+- LVS source netlist: `../CDL/3nm_GAA_FSPR_tiefill.cdl` (device W = 40 nm,
+  L = 12 nm, the values that ICV extracts).
+- Generator: `../SCRIPTS/gen_fspr_tiefill_gds.py` (gdstk). It writes the
+  same bytes each time.
+- LEF: `PnR-{Cadence,Synopsys,OpenROAD}/Front-side Version/LEF/3nm_GAA_FSPR_tiefill.lef`
+  (three identical copies; FILL cells are `CLASS CORE SPACER`). Each SIZE
+  equals the BOUNDARY. The LEF M1 shapes equal the GDS M1 shapes.
+- Liberty: `3nm_GAA_FSPR_rvt_tiefill.lib` in `PnR-Cadence/.../LIB`,
+  `PnR-OpenROAD/.../LIB` and `PnR-Synopsys/.../LIB_DB` (with the `.db`).
+- NDM: `PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR_tiefill.ndm`. The
+  ICC2 scripts read every `*.ndm` in `NDM_DIR`, and the Innovus scripts read
+  every LEF and Liberty file in their directories, so `scripts/setup_pdk_root.sh`
+  and the flows pick up the add-on files with no change.
+
+Verification (ICV, the decks in this directory tree, no deck changes):
+
+- LVS (`../LVS/ICV_3nm.rs`): 6/6 PASS. Negative check: with the TIEHIx1 or
+  TIELOx1 diode gate moved to the output in the CDL, LVS FAILs.
+- DRC (`../DRC/sccad3nm_main.drc.rs`): TIEHIx1, TIELOx1, FILLx2, FILLx4 and
+  FILLx8 are clean. FILLx1 alone gives only `Nsel.2` and `Psel.2` (select
+  minimum width 84 nm; the cell is 42 nm wide).
+- Abutment DRC: 124 rows (R0 and MX, stacked): each new cell between two
+  copies of INVx1, INVx4, NAND2x1, DFFHx1, BUFx2, NOR2x1, AOI21x1, XNOR3x1,
+  DHLx1 and MUXI2x1; one row with all 57 cells and a new cell between each
+  pair; one row of new cells only (with FILLx1 next to FILLx1). Clean.
+
+Note: do not put FILLx1 alone at a row end with no neighbor. When it abuts
+other cells, the select merges with its neighbors and Nsel.2/Psel.2 pass.

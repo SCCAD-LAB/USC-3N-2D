@@ -14,6 +14,7 @@ GDS, a 57-cell flow, or a new library.
 | `recharacterize_cell.py` | Point `run.tcl` at a new work directory and optionally run Liberate for one cell |
 | `hspice_to_spectre_native.py` | Syntax-only HSPICE `LEVEL=72` `.MODEL` to Spectre `bsimcmg` adapter. No fitting |
 | `example_fspr_INVx1/` | FSPR INVx1 example: `run.tcl`, `cells.sp` (DSPF), `model_native.scs` |
+| `fspr_tiefill/` | Inputs of the FSPR TIEHIx1/TIELOx1 tie-cell Liberty (see its `README.md`) |
 
 The example uses the FSPR **RVT** card (`PDK Development/Front-side Version/MODEL/3nm_GAA_FSPR_RVT.sp`)
 and a DSPF extracted from the 144 nm FSPR layout (`PDK Development/Front-side Version/GDS`).
