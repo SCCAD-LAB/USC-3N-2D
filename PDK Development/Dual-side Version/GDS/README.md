@@ -22,8 +22,8 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`.
   are not written. Each one is fully covered by `M1 drawing`, so the M1
   geometry does not change.
 - Each cell has a `BOUNDARY` (100/0) shape at (0,0)-(W,H), where W and H
-  are the LEF SIZE. Exceptions: XNOR3x1 has no BOUNDARY shape in the source
-  layout, and DHLx1 (see below).
+  are the LEF SIZE. The source layout of XNOR3x1 has no BOUNDARY shape.
+  This GDS adds it at (0,0)-(0.63,0.12). No other XNOR3x1 shape changes.
 - Shapes extend past the cell edge (BOUNDARY) by these amounts, measured
   on all cells that have a BOUNDARY:
 
@@ -37,23 +37,27 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`.
   cells. INVx1, INVx2 and INVx3 have a 20 nm rail (y -10..10 nm and
   110..130 nm). See the known issues below.
 
-## Known mismatches with the LEF (not fixed here)
+## LEF alignment
 
-- DHLx1: the layout is 0.504 um wide. The LEF SIZE is 0.714 um. If a
-  placer puts DHLx1 at the LEF width, the merged GDS has a 210 nm gap in
-  the MBPR rails and gates. ICV DRC of NAND2x1 + DHLx1 (at 0.714 um) +
-  NAND2x1 gives `MBPR.3` (2) and `GATE.2` (1). At the layout width
-  (0.504 um) the same row is clean. Recommendation for this release: set
-  DHLx1 `dont_use` for place and route.
-- OAI21x1: the layout M1 pin and OBS shapes differ from the LEF rectangles
-  by 3-6 nm. Pins A, B, C and the vertical part of Y are inset by 3-6 nm
-  at their ends (for example pin A: layout y 0.045-0.098, LEF y
-  0.042-0.102, 7 nm shorter in total). The
-  horizontal part of Y and the M1 OBS are shifted by 3 nm, so 3 nm of
-  layout M1 is outside the LEF shapes (Y horizontal: layout y 0.087-0.099,
-  LEF y 0.090-0.102; OBS: layout y 0.021-0.033, LEF y 0.018-0.030). Along
-  most of these edges the LEF shows free space, so a router wire at minimum
-  spacing from the LEF shape is only 9 nm from the real metal (`M1.4`).
+The two BPR cell LEF copies (`PnR-Cadence/...` and `PnR-Synopsys/...`) have
+the same MACRO geometry. They match this GDS for all 57 cells:
+
+- LEF SIZE equals the BOUNDARY.
+- On M1, M2, V1, MBPR and VBPR, the union of the LEF pin and OBS
+  rectangles equals the union of the GDS shapes.
+- Each pin label is inside a LEF pin rectangle of the same name and layer.
+
+These LEF shapes were changed to match the layout:
+
+- DHLx1: SIZE 0.504 (was 0.714). The MBPR rails end at x = 0.513. The OBS
+  M1 at x = 0.687 (outside the layout) is removed.
+- OAI21x1: the M1 pins A, B, C, Y and the M1 OBS are the layout shapes
+  (they were 3-6 nm longer or shifted by 3 nm).
+- DFFHQNx1: one OBS M1 rectangle starts at y = 0.066 (was 0.059), the
+  same as the layout.
+
+Note: NAND2x1 has one extra `VDD` pin label on `well` (1/251). It has no
+effect on the LEF.
 
 ## Known layout issues (in the source layout, not fixed here)
 
