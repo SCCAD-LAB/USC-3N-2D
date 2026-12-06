@@ -1,15 +1,22 @@
 #!/usr/bin/env python3
-"""Create a one-cell Liberate run that replays the original FSPR RVT flow
+"""Create a one-cell Liberate run that replays the original FSPR RVT or BPR RVT flow
 (configure.tcl settings, SKI simulator, include_TT model, NETLIST/<cell>.spf)
 with a per-cell load index (index_2 = k * base).
 
-Usage: make_cell_run.py <src_dir> <run_dir> <cell> <k>
+The two flows differ only in the model card and the SKI (alspice) options.
+
+Usage: make_cell_run.py <src_dir> <run_dir> <cell> <k> [fspr|bpr]   (default: fspr)
 """
 import sys
 from pathlib import Path
 
 BASE_PF = [0.00036, 0.00072, 0.00144, 0.00288, 0.00576, 0.01152, 0.02304]
 SLEW_NS = "0.0025 0.005 0.010 0.020 0.040 0.080 0.160"
+# flavor -> (label, model card in <src_dir>/MODEL, alspice_option of the original run)
+FLAVORS = {
+    "fspr": ("FSPR RVT", "3nm_GAA_FSPR_RVT_v1_v110_with_rvt.sp", "sim_method=trap sim_gmin=1e-14 sim_step=1e-14"),
+    "bpr": ("BPR RVT", "3nm_GAA_BPR_RVT_v1_v110_with_rvt.sp", "sim_method=gear sim_gmin=1e-15 sim_step=1e-15"),
+}
 
 
 def ktag(k: float) -> str:
@@ -18,14 +25,15 @@ def ktag(k: float) -> str:
 
 def main() -> None:
     src, run, cell, k = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), sys.argv[3], float(sys.argv[4])
+    label, card, alspice = FLAVORS[sys.argv[5] if len(sys.argv) > 5 else "fspr"]
     run.mkdir(parents=True, exist_ok=True)
     for d in ("LDB", "LIBRARY", "DECK"):
         (run / d).mkdir(exist_ok=True)
-    model = src / "MODEL" / "3nm_GAA_FSPR_RVT_v1_v110_with_rvt.sp"
-    (run / "include_TT.sp").write_text("** v110/geomod=2 GAA-converted model (original FSPR RVT flow)\n.LIB '%s' TT\n" % model)
+    model = src / "MODEL" / card
+    (run / "include_TT.sp").write_text("** v110/geomod=2 GAA-converted model (original %s flow)\n.LIB '%s' TT\n" % (label, model))
     idx2 = " ".join("%.6g" % (v * k) for v in BASE_PF)
     tag = ktag(k)
-    tcl = f"""# One-cell replay of the original FSPR RVT Liberate flow; only index_2 is per cell.
+    tcl = f"""# One-cell replay of the original {label} Liberate flow; only index_2 is per cell.
 set_operating_condition -voltage 0.7 -temp 25
 set_var extsim_deck_dir "{run}/DECK"
 set_var extsim_save_failed 1
@@ -40,7 +48,7 @@ set_var measure_slew_lower_fall 0.1
 set_var measure_slew_upper_fall 0.9
 set_var max_transition 0.16e-09
 set_var input_output_voltage 1
-set_var alspice_option "sim_method=trap sim_gmin=1e-14 sim_step=1e-14"
+set_var alspice_option "{alspice}"
 # Constraint and min_pulse_width output load: the first point of the base load index (0.36 fF),
 # the Liberate default (min) of the original run, so constraints do not depend on k.
 set_var constraint_output_load 0.36e-15
@@ -57,7 +65,7 @@ set_var constraint_check_final_state_threshold 0.05
 read_spice -format spectre [list {run}/include_TT.sp {src}/NETLIST/{cell}.spf]
 char_library -cells {{{cell}}}
 write_library -overwrite {run}/LIBRARY/{cell}.lib
-puts FSPR_RVT_CELL_DONE
+puts {label.replace(" ", "_")}_CELL_DONE
 exit
 """
     (run / "run.tcl").write_text(tcl)
