@@ -30,12 +30,12 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`.
   | Layer | X (left/right) | Y (bottom/top) |
   |-------|----------------|----------------|
   | Gate, Dummy | 6 nm | 5 nm |
-  | GCut | 9 nm | 13 nm (10 nm for INVx1/2/3) |
+  | GCut | 9 nm | 13 nm |
   | LIG, MBPR | 9 nm | 12.5 nm |
 
-  The GCut rail is 26 nm (y -13..13 nm and 107..133 nm) in 54 of the 57
-  cells. INVx1, INVx2 and INVx3 have a 20 nm rail (y -10..10 nm and
-  110..130 nm). See the known issues below.
+  The GCut rail is 26 nm (y -13..13 nm and 107..133 nm) in all 57 cells.
+  It covers the 25 nm LIG rail strip (y -12.5..12.5 nm and
+  107.5..132.5 nm), so no gate touches the LIG rail.
 
 ## LEF alignment
 
@@ -59,14 +59,16 @@ These LEF shapes were changed to match the layout:
 Note: NAND2x1 has one extra `VDD` pin label on `well` (1/251). It has no
 effect on the LEF.
 
-## Known layout issues (in the source layout, not fixed here)
+## Rail GCut fix in INVx1, INVx2 and INVx3 (#103)
 
-- INVx1, INVx2 and INVx3: the GCut rail is 20 nm high, but in the other
-  54 cells it is 26 nm. When one of these three cells abuts any other cell,
-  the merged GCut rail has a step, and ICV DRC gives `GCUT.3` (GCUT may not
-  bend). Example: NAND2x1 + INVx1 + NAND2x1 gives `GCUT.3` (2). Rows that
-  use only INVx1/2/3, or only the other 54 cells, are clean. The GDS keeps
-  the source geometry, so this issue is not fixed here.
+The source layouts of INVx1, INVx2 and INVx3 had a 20 nm GCut rail
+(y -10..10 nm and 110..130 nm). The LIG rail strip is 25 nm. So 2.5 nm of
+each gate stripe was not cut and touched the LIG rail. LVS then joined
+the gates of abutted cells through the shared LIG rail, and DRC gave
+`GCUT.3` where the rail met a 26 nm rail of another cell. The rail GCut
+of these three cells is now 26 nm, the same as in the other 54 cells.
+The GDS and the OpenAccess layout views changed. No other shape changed.
+The LEF has no GCut and does not change.
 
 # Tie and filler cells (add-on)
 
@@ -82,9 +84,7 @@ separate files, so the 57-cell files above do not change.
 - The TIE cells use the INVx1 rules: same rails, well, select, gate pitch,
   LISD/SDT/VBPR source ties, LIG/V0 gate contact and 12 nm M1.
 - The GCut rail of all six cells is 26 nm (y -13..13 nm and 107..133 nm),
-  the same as 54 of the 57 cells. It is not the 20 nm INVx1/2/3 rail. So
-  these cells abut the 54 cells cleanly. Next to INVx1/2/3 they give
-  `GCUT.3`, the same as any other cell (see the known layout issues above).
+  the same as the 57 cells. So these cells abut all 57 cells cleanly.
 - LVS source netlist: `3nm_GAA_BPR_tiefill.cdl` (device W = 30 nm, L = 12 nm,
   same as the other cell netlists).
 - Generator: `../SCRIPTS/gen_bpr_tiefill_gds.py` (gdstk). It writes the
