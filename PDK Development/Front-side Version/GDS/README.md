@@ -37,11 +37,19 @@ an M2 strap with V1. No device is drawn again.
 | ICGx1 | 1.008 | OR2x1 (EN + SE) + DHLx1 + AND2x1 + INVx1 (CK to the latch clock) |
 
 HBxN is a delay (hold) buffer. N is the delay step, not the drive
-strength. Its output stage is an INVx1.
+strength. Its input and output stages are INVx1. Target delay (provisional
+characterization, 20 ps input slew, 1.44 fF load): HBx1 about 70 ps, and
+about 55 ps more per step (about 14 ps per inverter stage): HBx2 about
+127 ps, HBx3 about 183 ps, HBx4 about 238 ps.
 
 ICGx1 is a latch-based clock gate: `GCLK = CK · latch(EN + SE)`. The
 latch is DHLx1 with the inverted clock on its `CK` pin, so the latch is
 transparent while `CK` is low.
+
+The 18 new cells are not in the Liberty (`.lib`, `.db`) or the NDM yet.
+They follow in a second step, characterized with the native v111 models
+and the measured table template of #101. Until then, a place-and-route
+flow cannot use them.
 
 The CDL subcircuits of the new cells are the device lists of the parts,
 with the nets joined as in the layout. Their device W and L are the same
@@ -68,38 +76,44 @@ M1 shapes of its net. The other M1 shapes and all V1 and M2 shapes are OBS. The 
 now come from this layout. `MACRO` names, `SIZE`, `FOREIGN`, `CLASS`,
 `SITE`, `SYMMETRY`, pin names, `DIRECTION` and `USE` do not change.
 
-- Every LEF PIN rectangle (M1, V1, M2; 484) is fully covered by GDS metal
+- Every LEF PIN rectangle (M1, V1, M2; 671 in the 75 cells: M1 662,
+  V1 6, M2 3; 484 in the 57 original cells) is fully covered by GDS metal
   on the same layer.
 - All GDS M1, V1 and M2 is inside a LEF PIN or OBS rectangle.
 - With the previous LEF, 33 of 436 PIN rectangles in 13 cells were partly
   over empty GDS, and 26 cells had GDS M1 outside every PIN/OBS rectangle.
 - DFFHx1 pin `CK` now includes its M2 strap and two V1 (the layout has
   them; the previous LEF did not show them).
+- Clock pins: the new cells use `USE SIGNAL` (DFFHQNx2 `CK`, ICGx1 `CK`
+  and `GCLK`), as DFFHQNx1 and DFFHx1. DHLx1 `CK` has `USE CLOCK` (older
+  LEF; not changed here).
 
 The Synopsys NDM (`PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR.ndm`)
-is built from this LEF. Rebuild the NDM after you update the LEF.
+is built from this LEF. Rebuild the NDM after you update the LEF. The
+NDM does not have the 18 cells added in v2.0 yet (see above).
 
 ## LVS netlist
 
 `../CDL/3nm_GAA_FSPR_144nm.cdl`: one `.SUBCKT` per cell. The port order is
 the same as the LEF pin set. Devices are 3-terminal (drain gate source),
 as the LVS deck extracts them. Device W and L are the values that ICV
-extracts from this GDS: L = 12 nm; W = 40 nm (698 devices), 20 nm (41) or
-19 nm (1, in DFFHx1).
+extracts from this GDS: L = 12 nm; W = 40 nm (1004 devices), 20 nm (61) or
+19 nm (1, in DFFHx1). The 57 original cells have 740 devices (698, 41, 1).
 
 The LVS deck does not compare device properties (`check_property = 0`).
-The W/L values were checked separately: for each of the 740 devices, the
+The W/L values were checked separately: for each of the 1066 devices, the
 CDL W and L equal the layout W and L in the ICV cross-reference netlist.
 
-The schematic views in `../STD-CELLS` are generated from this netlist.
+The schematic views in `../STD-CELLS` are generated from this netlist
+(57 original cells; the 18 cells added in v2.0 have no schematic view yet).
 Virtuoso CDL out of each schematic is equal to the cell in this netlist
 (ports, devices, nets, W and L).
 
 ## Verification
 
-- LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 57/57 PASS.
-- DRC: `../DRC/sccad3nm_main.drc.rs` with the layer-number fix in #33: 57/57 clean.
-- Innovus 25.1: tech LEF + cell LEF load with 0 errors (57 cells).
+- LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 75/75 PASS.
+- DRC: `../DRC/sccad3nm_main.drc.rs` with the layer-number fix in #33: 75/75 clean.
+- Innovus 25.1: tech LEF + cell LEF load with 0 errors (75 cells).
 
 Example LVS run (ICV does not accept paths with spaces such as `Front-side Version`; copy the GDS, CDL and `LVS/ICV_3nm.rs` to a directory without spaces first):
 
@@ -114,7 +128,7 @@ The 18 cells added in v2.0 do not have OpenAccess views yet.
 ## Tie and filler cells (add-on)
 
 `3nm_GAA_FSPR_144nm_tiefill.gds` holds six more Front-side cells. They are
-in separate files, so the 57-cell files above do not change.
+in separate files, so the main GDS, CDL and LEF above do not change.
 
 - sha256: `b69337c02bd19f50be6730195fa851386974d76d1dd16d8d7edcb61ef3fbc159`
 
