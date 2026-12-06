@@ -275,7 +275,7 @@ CONDUCTOR MB2 {
 
 DIELECTRIC ILDVB2 { THICKNESS=0.080   ER=2.9 }
 
-$ Backside RDL and pad level (research-kit assumption, see README)
+$ Backside RDL and pad level (research-kit assumption, see BACKSIDE_RDL.md)
 $ VRDL: MB2 -> BRDL via. ILDVB2 + ILDVRDL = 0.40 um via height.
 $ BRDL: Cu RDL, 2.0 um thick, W/S 2.0/2.0 um, RHO 0.020 ohm*um.
 $ PIRDL, PASSRDL: polyimide-type RDL dielectric and passivation.

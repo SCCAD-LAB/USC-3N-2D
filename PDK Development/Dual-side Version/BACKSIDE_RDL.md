@@ -13,8 +13,7 @@ Sources).
 | Layer | Type | GDS layer/datatype | Thickness | Notes |
 |---|---|---|---|---|
 | `PASSRDL` | dielectric | – | 5.0 µm | Passivation, k = 3.2 (polyimide type). `BPAD` opens it. |
-| `BRDL` | conductor (Cu) | 125/0 | 2.0 µm | Backside RDL and pad metal. |
-| `PIRDL` | dielectric | – | 2.0 µm | RDL level dielectric, k = 3.2. |
+| `BRDL` in `PIRDL` | conductor (Cu) in dielectric | 125/0 | 2.0 µm | `BRDL` and `PIRDL` are at the same level. `BRDL` is the RDL and pad metal; `PIRDL` (k = 3.2) fills the space between `BRDL` lines. |
 | `VRDL` | via MB2 -> BRDL | 124/0 | 0.40 µm | Via height = `ILDVB2` (0.08 µm, unchanged) + `ILDVRDL` (0.32 µm). |
 | `ILDVRDL` | dielectric | – | 0.32 µm | k = 4.2 (oxide/nitride). |
 | `BPAD` | drawn layer only | 126/0 | – | Pad opening in the passivation. Not a conductor. |
@@ -47,7 +46,9 @@ also in the layer map.
 
 - Tech LEF (Cadence and Synopsys copies): `BRDL` (routing, vertical, pitch
   4.0 µm), `VRDL` (cut), via `MB2_BRDL` and via rule `VRDLGEN`. Both have the
-  `BACKSIDE` property. `BPAD` is not in the LEF; draw it in GDS.
+  `BACKSIDE` property. `BPAD` is not in the LEF; draw it in GDS. The LEF has
+  no `AREA` statement for `BRDL`, like the other routing layers in this tech
+  LEF. The TF (`minArea = 8.0`) and the DRC deck (`BRDL.A.1`) have it.
 - Synopsys TF (both copies): `VRDL` (124, `via0`), `BRDL` (125, `metal0`),
   `BPAD` (126) and contact code `MB2_BRDL`. The `metal0`/`via0` mask names keep
   all existing mask names unchanged.
@@ -84,4 +85,6 @@ as it was, and the QRC layer map does not list `BRDL` or `VRDL`. Use StarRC
 3. "A Review of Polymer Dielectrics for Redistribution Layers in Interposers
    and Package Substrates," Polymers, vol. 15, 3895, 2023. (Polymer RDL with
    2/2 µm line/space; polyimide k about 3 to 3.6.)
-4. Intel, "Foveros 2.5D" product brief, 2025. (36 µm micro-bump pitch.)
+4. Intel, "Foveros 2.5D" product brief, 2025. (36 µm micro-bump pitch.) This
+   is a product brief, not a peer-reviewed paper. Use the pad pitch as an
+   indicative value only.
