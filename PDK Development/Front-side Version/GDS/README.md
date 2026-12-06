@@ -1,50 +1,125 @@
 # Front-side (FSPR) standard-cell GDS
 
-`3nm_GAA_FSPR_144nm.gds`: 57 standard cells, 6-track, 144 nm cell height.
+`3nm_GAA_FSPR_144nm.gds`: 75 standard cells, 6-track, 144 nm cell height
+(57 original cells and 18 cells added in v2.0, see below).
 
-- sha256: `016fd13516b7b580610ef282860fb315251e688cfec776a353c655d32a938b7e`
-- Top structures: 57. The names are the LEF `FOREIGN` names.
-- Cell boundary (layer 100) equals the LEF `SIZE` for all 57 cells.
+- sha256: `f6729b2196316881f09a1651065517501719de113275039e85f093f4c04b2e2d`
+- Top structures: 75. The names are the LEF `FOREIGN` names.
+- Cell boundary (layer 100) equals the LEF `SIZE` for all 75 cells.
+
+## Cells added in v2.0
+
+18 cells are added at the end of the GDS. The bytes of the 57 original
+structures do not change. Each new cell is made from flattened copies of
+original cells of this GDS. The copies abut on the 42 nm gate pitch. Some
+copies are mirrored in x. The nets between the copies use an M1 bridge or
+an M2 strap with V1. No device is drawn again.
+
+| Cell | Width (um) | Made from |
+| --- | --- | --- |
+| AND2x2 | 0.252 | NAND2x1 + INVx2 |
+| AND2x4 | 0.336 | NAND2x1 + INVx4 |
+| AND3x2 | 0.294 | NAND3x1 + INVx2 |
+| OR2x2 | 0.252 | NOR2x1 + INVx2 |
+| OR2x4 | 0.336 | NOR2x1 + INVx4 |
+| OR3x2 | 0.294 | NOR3x1 + INVx2 |
+| NAND2x4 | 0.420 | NAND2x2 + NAND2x2 (mirrored), in parallel |
+| NOR2x4 | 0.420 | NOR2x2 + NOR2x2 (mirrored), in parallel |
+| AOI21x2 | 0.336 | AOI21x1 + AOI21x1 (mirrored), in parallel |
+| OAI21x2 | 0.336 | OAI21x1 + OAI21x1 (mirrored), in parallel |
+| BUFx12 | 0.714 | INVx3 + INVx12 |
+| BUFx16 | 0.924 | INVx4 + INVx16 |
+| DFFHQNx2 | 0.924 | DFFHQNx1 + INVx1 + INVx2 (QN is buffered; the function does not change) |
+| HBx1 | 0.336 | 4 x INVx1 in series |
+| HBx2 | 0.672 | 8 x INVx1 in series |
+| HBx3 | 1.008 | 12 x INVx1 in series |
+| HBx4 | 1.344 | 16 x INVx1 in series |
+| ICGx1 | 1.008 | OR2x1 (EN + SE) + DHLx1 + AND2x1 + INVx1 (CK to the latch clock) |
+
+HBxN is a delay (hold) buffer. N is the delay step, not the drive
+strength. Its input and output stages are INVx1. Target delay (provisional
+characterization, 20 ps input slew, 1.44 fF load): HBx1 about 70 ps, and
+about 55 ps more per step (about 14 ps per inverter stage): HBx2 about
+127 ps, HBx3 about 183 ps, HBx4 about 238 ps.
+
+ICGx1 is a latch-based clock gate: `GCLK = CK · latch(EN + SE)`. The
+latch is DHLx1 with the inverted clock on its `CK` pin, so the latch is
+transparent while `CK` is low.
+
+The 18 new cells are not in the Liberty (`.lib`, `.db`) or the NDM yet.
+They follow in a second step, characterized with the native v111 models
+and the measured table template of #101. Until then, a place-and-route
+flow cannot use them.
+
+The CDL subcircuits of the new cells are the device lists of the parts,
+with the nets joined as in the layout. Their device W and L are the same
+as in the parts.
+
+Checks of the 18 new cells:
+
+- DRC (`../DRC/sccad3nm_main.drc.rs`): 18/18 clean, also with all 57
+  original cells: 75/75 clean.
+- LVS (`../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`): 75/75 PASS.
+- The LVS deck matches the top-cell ports by topology. A separate script
+  compared each port name: the labelled layout net and the CDL port have
+  the same gate and source/drain connections (18/18). The CDL W and L
+  equal the extracted W and L for all devices of the 75 cells.
+- Abutment: each new cell placed next to itself, its mirror and INVx1,
+  in two rows (the second row flipped): no DRC error between the cells.
+- Innovus 25.1: tech LEF + cell LEF load (75 cells).
 
 ## LEF
 
 The FSPR cell LEF (`PnR-{Cadence,Synopsys,OpenROAD}/Front-side Version/LEF/3nm_GAA_FSPR.lef`,
 three identical copies) is updated with this GDS. The pin and OBS shapes
-now come from this layout. `MACRO` names, `SIZE`, `FOREIGN`, `CLASS`,
-`SITE`, `SYMMETRY`, pin names, `DIRECTION` and `USE` do not change.
+come from this layout. For the 57 original cells, `MACRO` names, `SIZE`,
+`FOREIGN`, `CLASS`, `SITE`, `SYMMETRY`, pin names, `DIRECTION` and `USE`
+do not change. For the 18 cells added in v2.0, a PIN has all M1, M2 and V1
+shapes of its net (as DFFHx1 `CK`). The other shapes are OBS.
 
-- Every LEF PIN rectangle (M1, V1, M2; 484) is fully covered by GDS metal
-  on the same layer.
+- Every LEF PIN rectangle (M1, V1, M2; 704 in the 75 cells: M1 662,
+  V1 28, M2 14; 484 in the 57 original cells) is fully covered by GDS
+  metal on the same layer.
 - All GDS M1, V1 and M2 is inside a LEF PIN or OBS rectangle.
 - With the previous LEF, 33 of 436 PIN rectangles in 13 cells were partly
   over empty GDS, and 26 cells had GDS M1 outside every PIN/OBS rectangle.
 - DFFHx1 pin `CK` now includes its M2 strap and two V1 (the layout has
   them; the previous LEF did not show them).
+- Pin access of the 18 new cells: a test design with every pin of the 18
+  cells (and NAND2x2, BUFx10, INVx16, DFFHx1) connected to a top-level
+  port is routed without DRC errors and without open nets in Innovus 25.1
+  (`routeDesign`, via-only access to cell pins) and in ICC2 (`route_auto`,
+  `check_routes`).
+- Clock pins: the new cells use `USE SIGNAL` (DFFHQNx2 `CK`, ICGx1 `CK`
+  and `GCLK`), as DFFHQNx1 and DFFHx1. DHLx1 `CK` has `USE CLOCK` (older
+  LEF; not changed here).
 
 The Synopsys NDM (`PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR.ndm`)
-is built from this LEF. Rebuild the NDM after you update the LEF.
+is built from this LEF. Rebuild the NDM after you update the LEF. The
+NDM does not have the 18 cells added in v2.0 yet (see above).
 
 ## LVS netlist
 
 `../CDL/3nm_GAA_FSPR_144nm.cdl`: one `.SUBCKT` per cell. The port order is
 the same as the LEF pin set. Devices are 3-terminal (drain gate source),
 as the LVS deck extracts them. Device W and L are the values that ICV
-extracts from this GDS: L = 12 nm; W = 40 nm (698 devices), 20 nm (41) or
-19 nm (1, in DFFHx1).
+extracts from this GDS: L = 12 nm; W = 40 nm (1004 devices), 20 nm (61) or
+19 nm (1, in DFFHx1). The 57 original cells have 740 devices (698, 41, 1).
 
 The LVS deck does not compare device properties (`check_property = 0`).
-The W/L values were checked separately: for each of the 740 devices, the
+The W/L values were checked separately: for each of the 1066 devices, the
 CDL W and L equal the layout W and L in the ICV cross-reference netlist.
 
-The schematic views in `../STD-CELLS` are generated from this netlist.
+The schematic views in `../STD-CELLS` are generated from this netlist
+(57 original cells; the 18 cells added in v2.0 have no schematic view yet).
 Virtuoso CDL out of each schematic is equal to the cell in this netlist
 (ports, devices, nets, W and L).
 
 ## Verification
 
-- LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 57/57 PASS.
-- DRC: `../DRC/sccad3nm_main.drc.rs` with the layer-number fix in #33: 57/57 clean.
-- Innovus 25.1: tech LEF + cell LEF load with 0 errors (57 cells).
+- LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 75/75 PASS.
+- DRC: `../DRC/sccad3nm_main.drc.rs` with the layer-number fix in #33: 75/75 clean.
+- Innovus 25.1: tech LEF + cell LEF load with 0 errors (75 cells).
 
 Example LVS run (ICV does not accept paths with spaces such as `Front-side Version`; copy the GDS, CDL and `LVS/ICV_3nm.rs` to a directory without spaces first):
 
@@ -54,11 +129,12 @@ icv -i 3nm_GAA_FSPR_144nm.gds -c INVx1 -f GDSII \
 ```
 
 The OpenAccess layout views in `../STD-CELLS` are imported from this GDS (see `../STD-CELLS/README.md`).
+The 18 cells added in v2.0 do not have OpenAccess views yet.
 
 ## Tie and filler cells (add-on)
 
 `3nm_GAA_FSPR_144nm_tiefill.gds` holds six more Front-side cells. They are
-in separate files, so the 57-cell files above do not change.
+in separate files, so the main GDS, CDL and LEF above do not change.
 
 - sha256: `b69337c02bd19f50be6730195fa851386974d76d1dd16d8d7edcb61ef3fbc159`
 
