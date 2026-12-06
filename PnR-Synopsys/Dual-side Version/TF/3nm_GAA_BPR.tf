@@ -902,12 +902,12 @@ ContactCode	"M1_MBPR" {
 		cutLayer			= "VBPR"
 		lowerLayer			= "MBPR"
 		upperLayer			= "M1"
-		cutWidth			= 0.012
-		cutHeight			= 0.02
+		cutWidth			= 0.02
+		cutHeight			= 0.012
 		upperLayerEncWidth		= 0
 		upperLayerEncHeight		= 0.003
-		lowerLayerEncWidth		= 0.0065
-		lowerLayerEncHeight		= 0.0025
+		lowerLayerEncWidth		= 0.0025
+		lowerLayerEncHeight		= 0.0065
 		unitMinResistance		= 0
 		unitNomResistance		= 0
 		unitMaxResistance		= 0
