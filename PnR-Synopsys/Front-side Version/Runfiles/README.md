@@ -37,7 +37,7 @@ Total: **11 files** (4 TCL scripts + 4 launchers + 2 pin files + 1 floorplan DEF
 
 ### PDK
 
-- **SCCAD 3 nm GAA FSPR PDK** (Front-Side Power Rail variant). FSPR_RVT is the configuration sanity-verified in this release; FSPR_LVT should work with the same script if the PDK ships the LVT 2d_db.
+- **SCCAD 3 nm GAA FSPR PDK** (Front-Side Power Rail variant). FSPR_RVT is the configuration sanity-verified in this release. FSPR_LVT uses the same scripts with an LVT `PDK_ROOT` (see "LVT" below); it is not tested in this release.
 
 Expected PDK layout under `$PDK_ROOT/`:
 
@@ -71,6 +71,16 @@ export PDK_ROOT=/path/to/sccad_fspr
 ```
 
 The script prints each file and directory that it creates. It stops with an error if a source file is still a Git LFS pointer, or if a destination subdirectory exists and is not empty. If the repository has no `openpiton_mem_L3_256k/2d_hard_ndm/`, the script skips it and prints a note. ICC2 OpenPiton runs then need `HARDNDM` (see §4).
+
+**LVT.** The default is RVT. To use LVT, build a separate `PDK_ROOT` with the `lvt` argument:
+
+```bash
+git lfs pull --include="PnR-Synopsys/Front-side Version/LIB_DB/*.db,openpiton_mem_L3_256k/2d_hard_ndm/**"
+scripts/setup_pdk_root.sh /path/to/sccad_fspr_lvt lvt
+export PDK_ROOT=/path/to/sccad_fspr_lvt
+```
+
+This copies the LVT Liberty (`*_lvt_nldm.lib`, `*_lvt_nldm.db`) to `2d_db` and the LVT NDM (`PnR-Synopsys/Front-side Version/NDM_LVT/`) to `2d_ndm`. All other files are the same as for RVT. Do not put RVT and LVT files in one `PDK_ROOT`: the scripts load every Liberty file in `2d_db` and every NDM in `2d_ndm`, and the RVT and LVT libraries have the same cell names. For ICC2 only, you can also keep an RVT `PDK_ROOT` and set `NDM_DIR` to a directory that contains only the LVT NDM, for example `export NDM_DIR="/path/to/USC-3N-2D/PnR-Synopsys/Front-side Version/NDM_LVT"` (ICC2 accepts paths with spaces). The NDM contains the LVT timing.
 
 **Paths with spaces.** Innovus cannot read a LEF or Liberty file whose path contains a space. This is also true through a symbolic link, because Innovus reads the real path. In this case the Innovus scripts stop with an `[ERROR]` message. Thus, for Innovus, use a `PDK_ROOT` path without spaces. Do not point `PDK_ROOT`, or symbolic links in it, into the repository: the repository directories contain spaces (`Front-side Version`). The ICC2 scripts accept PDK paths with spaces.
 
