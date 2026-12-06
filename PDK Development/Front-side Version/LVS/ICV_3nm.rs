@@ -178,7 +178,10 @@ input_cdb = connect (
                 {{M1, LISD}, V0LISD},
                 {{LISD}, LIG},
                 {{V0LISD, SDT}, LISD},
-                {{MBPR, SDT}, VBPR},
+                // VBPR joins the MBPR power rail to the source/drain
+                // contact over it. Most BPR cells extend LISD over the
+                // rail; some extend SDT. Both must connect.
+                {{MBPR, SDT, LISD}, VBPR},
                 {{V0LIG, ngate, pgate, fpoly}, LIG},
                 {{ngate, pgate}, fpoly},
                 {{LISD, nsd, psd}, SDT},
@@ -325,10 +328,15 @@ pex_process_handle = pex_process_map_file("starrcxt.mapping");
 pex_report_handle = pex_runset_report_file("pex_runset_report");
 mw_handle = milkyway_library("XTROUT");
 
+// KEEP_ALL: a texted port (for example a VDD/VSS rail label) that
+// connects to no device is kept and must match the schematic. With the
+// ICV default (IGNORE), a rail that is not joined to the devices still
+// passes, because the devices match by topology.
 xref = compare(
         state=compare_settings,
         schematic = schematic_netlist_db,
-        layout = layout_netlist_db
+        layout = layout_netlist_db,
+        texted_zero_connection_ports = KEEP_ALL
 );
 
 pex_generate_results(
