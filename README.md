@@ -78,7 +78,7 @@ Last updated: 2026-12 (v2.0). Please report new issues on GitHub.
 ### Cell views
 5. **FSPR OpenAccess views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout. The LEF and Liberty use 6-track (144 nm) cells. Use the 144 nm GDS and CDL in `PDK Development/Front-side Version/GDS` and `CDL`.
 6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. The BPR cell LEF matches this GDS for all 57 cells (#34). `INVx1`, `INVx2` and `INVx3` have a 20 nm GCut rail (other cells use 26 nm), so they fail `GCUT.3` when placed next to other cells. Fixes are planned for the next major release.
-7. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
+7. **Schematic W is the drawn active width.** The schematic views are generated from the LVS netlists in `PDK Development/*/CDL` (#42). Device W and L are the values that ICV extracts from the GDS: L = 12 nm, W = 40 nm (most FSPR devices) or 30 nm (most BPR devices). The SPICE model cards use a sheet width of 30 nm (FSPR) or 20 nm (BPR) with 3 stacked sheets. The LVS decks do not compare W and L.
 8. **`MUXI2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`. Before v2.0 it was named `MUX2x1`. Netlists that use `MUX2x1` must change to `MUXI2x1`. The sample netlists and DEFs use `MUXI2x1`. The two OpenROAD sample `.db` files (`Sample Designs/PnR Sample-OpenROAD/*/*.db`) still use `MUX2x1` until they are regenerated.
 
 ### Technology & library scope

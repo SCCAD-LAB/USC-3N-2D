@@ -36,6 +36,10 @@ The LVS deck does not compare device properties (`check_property = 0`).
 The W/L values were checked separately: for each of the 740 devices, the
 CDL W and L equal the layout W and L in the ICV cross-reference netlist.
 
+The schematic views in `../STD-CELLS` are generated from this netlist.
+Virtuoso CDL out of each schematic is equal to the cell in this netlist
+(ports, devices, nets, W and L).
+
 ## Verification
 
 - LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 57/57 PASS.
