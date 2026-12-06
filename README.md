@@ -67,7 +67,7 @@ We gratefully acknowledge the following contributors:
 
 ## Known Issues
 
-Last updated: 2026-12 (v1.3.0). Please report new issues on GitHub.
+Last updated: 2026-12 (v2.0). Please report new issues on GitHub.
 
 ### Standard-cell timing (Liberty)
 1. **BPR input pin capacitance is ~2x FSPR** (#19). Re-characterization of the BPR Liberty library is in progress.
@@ -79,7 +79,7 @@ Last updated: 2026-12 (v1.3.0). Please report new issues on GitHub.
 5. **FSPR OpenAccess views are older 5-track views.** The OpenAccess views in `PDK Development/Front-side Version/STD-CELLS` use the older 5-track (120 nm) layout. The LEF and Liberty use 6-track (144 nm) cells. Use the 144 nm GDS and CDL in `PDK Development/Front-side Version/GDS` and `CDL`.
 6. **BPR GDS** is in `PDK Development/Dual-side Version/GDS`. Known mismatches with the BPR LEF: `DHLx1` LEF `SIZE` is wider than the layout (0.714 vs 0.504 µm), `OAI21x1` LEF pin and OBS M1 shapes differ from the layout metal by 3–6 nm, and `XNOR3x1` has no boundary shape. Set `DHLx1` as `dont_use` for BPR P&R in this release. `INVx1`, `INVx2` and `INVx3` have a 20 nm GCut rail (other cells use 26 nm), so they fail `GCUT.3` when placed next to other cells. Fixes are planned for the next major release.
 7. **Schematic device sizes do not match the SPICE models.** Use the SPICE model cards as the reference: sheet width 30 nm (FSPR) or 20 nm (BPR), 3 stacked sheets, gate length 12 nm.
-8. **`MUXI2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`. Before v2.0 it was named `MUX2x1`. Netlists that use `MUX2x1` must change to `MUXI2x1`.
+8. **`MUXI2x1` is an inverting multiplexer.** Its logic function is `Y = (!A * !S) + (!B * S)`. Before v2.0 it was named `MUX2x1`. Netlists that use `MUX2x1` must change to `MUXI2x1`. The sample netlists and DEFs use `MUXI2x1`. The two OpenROAD sample `.db` files (`Sample Designs/PnR Sample-OpenROAD/*/*.db`) still use `MUX2x1` until they are regenerated.
 
 ### Technology & library scope
 9. **No mask colors** (#30). The technology files do not model multi-patterning colors.
