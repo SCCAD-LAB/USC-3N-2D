@@ -702,6 +702,53 @@ Layer "VB1" {
 }
 
 
+Layer "VRDL" {
+	layerNumber			= 124
+	maskName			= "via0"
+	visible				= 1
+	selectable			= 1
+	blink				= 0
+	color				= "brown"
+	lineStyle			= "solid"
+	pattern				= "dots"
+	pitch				= 0.8
+	minSpacing = 0.4
+	minWidth = 0.4
+	defaultWidth = 0.4
+}
+
+
+Layer "BRDL" {
+	layerNumber			= 125
+	maskName			= "metal0"
+	visible				= 1
+	selectable			= 1
+	blink				= 0
+	color				= "orange"
+	lineStyle			= "solid"
+	pattern				= "slash"
+	pitch				= 4.0
+	minArea = 8.0
+	minSpacing = 2.0
+	minWidth = 2.0
+	defaultWidth = 2.0
+}
+
+
+Layer "BPAD" {
+	layerNumber			= 126
+	maskName			= ""
+	visible				= 1
+	selectable			= 1
+	blink				= 0
+	color				= "leather"
+	lineStyle			= "solid"
+	pattern				= "blank"
+	pitch				= 0
+	minSpacing = 21.0
+	minWidth = 15.0
+}
+
 Layer "MB2" {
 	layerNumber			= 123
 	maskName			= "metal1"
@@ -948,6 +995,24 @@ ContactCode	"MB1_MB2" {
 		unitNomResistance		= 0
 		unitMaxResistance		= 0
 		minCutSpacing			= 0.040
+}
+
+
+ContactCode	"MB2_BRDL" {
+		contactCodeNumber		= 13
+		cutLayer			= "VRDL"
+		lowerLayer			= "BRDL"
+		upperLayer			= "MB2"
+		cutWidth			= 0.400
+		cutHeight			= 0.400
+		upperLayerEncWidth		= 0.04
+		upperLayerEncHeight		= 0.04
+		lowerLayerEncWidth		= 0.5
+		lowerLayerEncHeight		= 0.5
+		unitMinResistance		= 0
+		unitNomResistance		= 0
+		unitMaxResistance		= 0
+		minCutSpacing			= 0.400
 }
 
 
