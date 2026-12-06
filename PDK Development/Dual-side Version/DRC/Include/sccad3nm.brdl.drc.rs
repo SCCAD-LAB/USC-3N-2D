@@ -1,6 +1,7 @@
 
 // Backside RDL and pad rules (below MB2).
-// The values are assumptions for a research kit. See the BPR README.
+// The values are assumptions for a research kit.
+// See PDK Development/Dual-side Version/BACKSIDE_RDL.md.
 // VRDL: via MB2 -> BRDL. BRDL: backside RDL. BPAD: pad opening.
 
 rVRDL_1 @= { @ "VRDL.W.1 : VRDL width >= 0.40 um";

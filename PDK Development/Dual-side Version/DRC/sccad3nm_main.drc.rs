@@ -40,7 +40,6 @@ tM6         = assign_text({ { 60 } });
 aMB2        = assign({ { 123 } });
 aVRDL       = assign({ { 124 } });
 aBRDL       = assign({ { 125 } });
-tBRDL       = assign_text({ { 125 } });
 aBPAD       = assign({ { 126 } });
 
 
