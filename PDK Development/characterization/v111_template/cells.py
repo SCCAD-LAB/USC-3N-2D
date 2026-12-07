@@ -1,4 +1,4 @@
-"""Cell list and Liberate pin roles for the 57-cell libraries (FSPR and BPR)."""
+"""Cell list and Liberate pin roles: CELLS = the 57 cells of `merge`; NEW_CELLS = the 18 cells added in v2.0."""
 import re
 
 CELLS = [
@@ -40,3 +40,24 @@ SEQUENTIAL = {"DFFHx1", "DFFHQNx1", "DHLx1"}
 def drive(cell):
     """Drive strength from the cell name suffix (x1, x2, ...)."""
     return int(re.search(r"x(\d+)$", cell).group(1))
+# ---- 18 cells added in v2.0 (FSPR and BPR); see README.md, "Cells added in v2.0".
+# CELLS stays the 57 cells that `merge` builds. The new cells are characterized with
+# `stage/run --cells` and the templates template_new_<flavor>_<vt>.json, and added to the
+# merged library with new_cells_add_to_lib.py.
+NEW_CELLS = ["AND2x2", "AND2x4", "AND3x2", "OR2x2", "OR2x4", "OR3x2", "NAND2x4", "NOR2x4",
+             "AOI21x2", "OAI21x2", "BUFx12", "BUFx16", "DFFHQNx2", "HBx1", "HBx2", "HBx3", "HBx4", "ICGx1"]
+for _c in ["AND2x2", "AND2x4", "OR2x2", "OR2x4", "NAND2x4", "NOR2x4"]:
+    DEFINE[_c] = "-input {A B} -output {Y}"
+for _c in ["AND3x2", "OR3x2", "AOI21x2", "OAI21x2"]:
+    DEFINE[_c] = "-input {A B C} -output {Y}"
+for _c in ["BUFx12", "BUFx16", "HBx1", "HBx2", "HBx3", "HBx4"]:
+    DEFINE[_c] = "-input {A} -output {Y}"
+DEFINE["DFFHQNx2"] = "-input {D} -output {QN} -clock {CK}"
+DEFINE["ICGx1"] = "-input {EN SE} -output {GCLK} -clock {CK}"
+NEW_SEQUENTIAL = {"DFFHQNx2", "ICGx1"}
+_drive57 = drive
+
+
+def drive(cell):
+    """HBxN: N is the delay step; the output stage is x1."""
+    return 1 if cell.startswith("HB") else _drive57(cell)

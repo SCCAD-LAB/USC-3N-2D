@@ -597,9 +597,12 @@ def merge(args):
         m = re.search(r"_([0-9p]+)$", name)
         return (k, float(m.group(1).replace("p", ".")) if m else 0.0, name)
 
-    order = sorted(ref)  # main cell order
-    if sorted(order) != sorted(C.CELLS):
-        raise SystemExit("reference cell set differs")
+    # The reference Liberty may also contain the cells added later (cells.NEW_CELLS);
+    # merge builds only C.CELLS, so it needs them to be a subset of the reference.
+    missing = sorted(set(C.CELLS) - set(ref))
+    if missing:
+        raise SystemExit("reference Liberty lacks cells: %s" % ", ".join(missing))
+    order = sorted(C.CELLS)  # name order, as in the reference
     used = "\n".join(bodies.values())
     templates = {k: v for k, v in templates.items() if re.search(r"\(\s*%s\s*\)" % re.escape(k), used)}
     text = header + "".join(templates[k] + "\n" for k in sorted(templates, key=tkey)) + \
