@@ -64,11 +64,14 @@ def attr(chunk, name):
 
 def pin_attr(pin_text, name):
     """Attribute of the pin itself, not of nested groups."""
-    flat = pin_text
-    for kind in ("timing", "internal_power"):
-        for _, s, e in sorted(top_groups(pin_text, kind), key=lambda g: -g[1]):
-            flat = flat[:s] + flat[e:]
-    return attr(flat, name)
+    spans = sorted((s, e) for kind in ("timing", "internal_power") for _, s, e in top_groups(pin_text, kind))
+    flat, last = [], 0
+    for s, e in spans:
+        if s >= last:
+            flat.append(pin_text[last:s])
+            last = e
+    flat.append(pin_text[last:])
+    return attr("".join(flat), name)
 
 
 def transition_tables(pin_text):

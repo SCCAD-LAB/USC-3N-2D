@@ -136,9 +136,16 @@ per library fell below the index. The rule above replaced it.
   0.30 fF (BPR), so the low end is 0.7x the smallest input pin.
 - High end: `C_mt` of the cell, rounded up to the next 2^(n/4) fF step
   (at most +19 %). `C_mt` is the load where max(rise, fall) output transition
-  reaches `max_transition` at the `max_transition` input slew. It is the maximum
-  over all timing arcs of the cell, so every arc reaches `max_transition` inside
-  the table.
+  reaches `max_transition` at the `max_transition` input slew, from the sweep.
+  It is the maximum over all timing arcs of the cell.
+- Check on the final tables: the final `C_mt` of an output pin is 0.14 % lower
+  to 1.15 % higher than the sweep value (all 225 output pins of the four
+  libraries). If no timing arc of an output pin reaches `max_transition` inside
+  the final table (only possible when `C_mt` is just below a 2^(n/4) step),
+  `merge` stops. `analyze --bump <cells>` then moves the high end of these
+  cells one step up, and only these cells are characterized again. This
+  happened for FSPR RVT INVx10 and INVx14 and FSPR LVT INVx6
+  (`"bumped": true` in the template file).
 - 7 points, geometric spacing, rounded to 4 significant digits.
 - Cells with the same high end share one template
   (`delay_template_7x7_<high end in fF, "." -> "p">`).
@@ -151,7 +158,8 @@ template (x1 0.72-46.08 fF, x2 1.44-92.16 fF), but each high end is measured.
 Output pin `max_capacitance` = min(0.9 x `C_mt,pin`, last `index_2` point),
 from the final tables. `C_mt,pin` is the load where max(rise, fall) output
 transition reaches `max_transition` at the `max_transition` input slew, for the
-worst (minimum) timing arc of the pin. This is the rule of v1.2.0 (#51) with the
+worst (minimum) timing arc of the pin that reaches it inside the table (arcs
+that stay below `max_transition` have a larger load). This is the rule of v1.2.0 (#51) with the
 new `max_transition`. The factor 0.9 keeps a margin to `max_transition`.
 
 ### 6. Constraint and power templates
@@ -245,5 +253,6 @@ native v111 LVT run. `merge --drop-inf-removal` removes these RESET removal
 groups (only groups whose values are all `inf`; any other `inf` stops the merge).
 All other DFFHx1 arcs, including the SET removal and both recovery arcs, are in
 the library. Alternatively, run `stage --stage final --removal-only --cells DFFHx1`
-and `run`; `merge` then takes the RESET removal tables from that run, after a
-check that the SET removal tables of both runs agree within 1 ps.
+and `run --cells DFFHx1_removal`; `merge` then takes the RESET removal tables from that run, after a
+check that the SET removal tables (rise and fall constraint) of both runs agree
+within 1 ps.

@@ -405,14 +405,21 @@ def analyze(args):
         raise SystemExit("index_1 low above fastest transition")
     index_1 = geometric(i1_low, mt, 7, 3)
     index_1[-1] = mt
+    bump = set(args.bump.split(",")) if args.bump else set()
     tpl_cells = {}
     for c in names:
         c_mt = report["candidates"][str(mt)][c]["c_table_ff"]
         last = grid_ceil(c_mt)
+        if c in bump:
+            # The final table of this cell did not reach max_transition at its last load
+            # (the sweep estimate of c_mt was slightly low): use the next 2^(1/4) fF step.
+            last = float("%.4g" % (2 ** ((round(math.log2(last) * 4) + 1) / 4.0)))
         idx2 = geometric(c_low, last, 7, 4)
         idx2[0], idx2[-1] = c_low, last
         tag = ("%g" % last).replace(".", "p")
         tpl_cells[c] = {"c_mt_ff": c_mt, "index_2_ff": idx2, "tag": tag}
+        if c in bump:
+            tpl_cells[c]["bumped"] = True
     out = {"flavor": args.flavor, "vt": args.vt, "date": args.date, "cells_measured": len(names),
            "max_transition_ps": mt, "index_1_ps": index_1, "c_low_ff": c_low,
            "cells": tpl_cells, "measured": report}
@@ -440,16 +447,17 @@ def set_max_cap(cell, body, mt, last_load, notes):
             loads, env = arc_envelope(tables, mt)
             vals.append(L.crossing(loads, env, mt))
         reached = [v for v in vals if v is not None]
-        c_pin = min(reached) if reached else None
-        cap = min(0.9 * c_pin, last_load) if c_pin is not None else last_load
-        cap = float("%.4g" % cap)
+        if not reached:
+            raise SystemExit("%s/%s: no timing arc reaches max_transition inside the table; "
+                             "run analyze with --bump %s and characterize the cell again" % (cell, pin, cell))
+        c_pin = min(reached)
+        cap = float("%.4g" % min(0.9 * c_pin, last_load))
         new, n = re.subn(r"(\n\s*max_capacitance\s*:\s*)[0-9.eE+-]+;", lambda m: m.group(1) + "%g;" % cap,
                          chunk, count=1)
         if n != 1:
             raise ValueError("%s/%s: no max_capacitance" % (cell, pin))
-        notes.append("%s/%s c_mt_pin=%s max_capacitance=%g%s" % (
-            cell, pin, "%.4g" % c_pin if c_pin else "not_reached", cap,
-            " (last index_2)" if cap == last_load else ""))
+        notes.append("%s/%s c_mt_pin=%.4g max_capacitance=%g%s" % (
+            cell, pin, c_pin, cap, " (last index_2)" if cap == last_load else ""))
         out.append(body[last:s] + new)
         last = e
     out.append(body[last:])
@@ -464,7 +472,7 @@ def removal_timings(text, pin):
         ch = text[s:e]
         for _, ts, te in L.top_groups(ch, "timing"):
             tm = ch[ts:te]
-            tt = L.attr(tm, "timing_type")
+            tt = L.attr(tm, "timing_type") or ""
             if tt.startswith("removal"):
                 out[(L.attr(tm, "related_pin"), tt, L.attr(tm, "when"))] = (s + ts, s + te, tm)
     return out
@@ -476,11 +484,15 @@ def splice_removal(full, rem):
     if fset.keys() != rset.keys() or not fset:
         raise ValueError("SET removal arcs differ between runs")
     for k in fset:
-        a = L.table(fset[k][2][fset[k][2].find("rise_constraint"):])[2]
-        b = L.table(rset[k][2][rset[k][2].find("rise_constraint"):])[2]
-        d = max(abs(x - y) for ra, rb in zip(a, b) for x, y in zip(ra, rb))
-        if d > 1.0:
-            raise ValueError("SET removal cross-check failed: %g ps" % d)
+        for kind in ("rise_constraint", "fall_constraint"):
+            ta = [L.table(fset[k][2][s:e]) for _, s, e in L.top_groups(fset[k][2], kind)]
+            tb = [L.table(rset[k][2][s:e]) for _, s, e in L.top_groups(rset[k][2], kind)]
+            if len(ta) != len(tb):
+                raise ValueError("SET removal %s: %s tables differ in number" % (k, kind))
+            for (_, _, a), (_, _, b) in zip(ta, tb):
+                d = max(abs(x - y) for ra, rb in zip(a, b) for x, y in zip(ra, rb))
+                if d > 1.0:
+                    raise ValueError("SET removal cross-check failed: %g ps" % d)
     freset, rreset = removal_timings(full, "RESET"), removal_timings(rem, "RESET")
     out, last = [], 0
     for k in sorted(freset, key=lambda k: freset[k][0]):
@@ -588,9 +600,10 @@ def merge(args):
     order = sorted(ref)  # main cell order
     if sorted(order) != sorted(C.CELLS):
         raise SystemExit("reference cell set differs")
+    used = "\n".join(bodies.values())
+    templates = {k: v for k, v in templates.items() if re.search(r"\(\s*%s\s*\)" % re.escape(k), used)}
     text = header + "".join(templates[k] + "\n" for k in sorted(templates, key=tkey)) + \
         "\n".join(bodies[c] for c in order) + "\n}\n"
-    text = re.sub(r"\n(\s*lu_table_template|\s*power_lut_template)", r"\n\1", text)
     if 'function : "0"' in text:
         raise SystemExit('function "0" in merged lib')
     m = re.search(r'(^|[\s"(])/(?:[A-Za-z0-9_.-]+/)+', text, re.M)
@@ -674,6 +687,7 @@ def main():
     a.add_argument("--date", required=True, help="date string written to the Liberty header")
     a.add_argument("--out", required=True)
     a.add_argument("--partial", action="store_true", help="use only the finished cells (early start)")
+    a.add_argument("--bump", help="comma list of cells whose index_2 high end moves up one 2^(1/4) step")
     m = sub.add_parser("merge")
     m.add_argument("--work", required=True, help="final work directory")
     m.add_argument("--template", required=True)
