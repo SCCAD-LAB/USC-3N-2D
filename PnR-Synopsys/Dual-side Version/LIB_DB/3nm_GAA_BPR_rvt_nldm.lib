@@ -87,50 +87,6 @@ library (3nm_GAA_BPR_rvt_nldm) {
     variable_1 : input_transition_time;
     index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
   }
-  power_lut_template (passive_power_template_7x1_19p03) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_22p63) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_32) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_38p05) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_45p25) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_53p82) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_64) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_76p11) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_90p51) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_107p6) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
-  power_lut_template (passive_power_template_7x1_128) {
-    variable_1 : input_transition_time;
-    index_1 ("1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120");
-  }
   lu_table_template (delay_template_7x7_3p364) {
     variable_1 : input_net_transition;
     variable_2 : total_output_net_capacitance;

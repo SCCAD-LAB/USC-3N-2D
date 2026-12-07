@@ -139,13 +139,13 @@ per library fell below the index. The rule above replaced it.
   reaches `max_transition` at the `max_transition` input slew, from the sweep.
   It is the maximum over all timing arcs of the cell.
 - Check on the final tables: the final `C_mt` of an output pin is 0.14 % lower
-  to 1.15 % higher than the sweep value (all 225 output pins of the four
+  to 1.09 % higher than the sweep value (all 114 output pins of the RVT
   libraries). If no timing arc of an output pin reaches `max_transition` inside
   the final table (only possible when `C_mt` is just below a 2^(n/4) step),
   `merge` stops. `analyze --bump <cells>` then moves the high end of these
   cells one step up, and only these cells are characterized again. This
-  happened for FSPR RVT INVx10 and INVx14 and FSPR LVT INVx6
-  (`"bumped": true` in the template file).
+  happened for FSPR RVT INVx10 and INVx14 (`"bumped": true` in the template
+  file).
 - 7 points, geometric spacing, rounded to 4 significant digits.
 - Cells with the same high end share one template
   (`delay_template_7x7_<high end in fF, "." -> "p">`).
@@ -183,7 +183,7 @@ The measured data of each library is in `template_<flavor>_<vt>.json` (`measured
 
 | Library | FO4 slew INVx1 | Fastest transition | Smallest input cap | index_1 (ps) | index_2 low end | index_2 high ends |
 | --- | --- | --- | --- | --- | --- | --- |
-| FSPR RVT | 16.1 ps | 1.48 ps (INVx7) | 0.319 fF (DFFHx1/D) | 1.4, 2.94, 6.17, 13, 27.2, 57.1, 120 | 0.31 fF | 4.757 fF (NAND4x1) to 152.2 fF (INVx16) |
+| FSPR RVT | 16.1 ps | 1.48 ps (INVx7) | 0.319 fF (DFFHx1/D) | 1.4, 2.94, 6.17, 13, 27.2, 57.1, 120 | 0.31 fF | 4.757 fF (NAND4x1) to 152.2 fF (INVx14) |
 | BPR RVT | 15.4 ps | 1.33 ps (INVx7) | 0.226 fF (DFFHx1/D) | 1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120 | 0.22 fF | 3.364 fF (NOR4x1) to 128 fF (INVx16) |
 
 Load (fF) where the output transition reaches the given `max_transition` at that input slew:
@@ -202,12 +202,14 @@ Load (fF) where the output transition reaches the given `max_transition` at that
 ### Libraries
 
 Compared with the v1.3.0 libraries (v110-converted card, old template). Delay: mean of all
-`cell_rise`/`cell_fall` tables of a cell at 13 ps input slew and 1.4 fF load (inside both templates).
+`cell_rise`/`cell_fall` tables of a cell at 13 ps input slew and at the smallest load that is at least
+1.4 fF and inside the load index of both libraries (1.4 fF for most cells; up to 4.32 fF for the
+strongest cells, whose v1.3.0 index starts there). No extrapolation.
 
 | Library | Input pin cap new/old (median) | INVx1 `A` cap new (old) | Delay new/old (median, range) | Leakage new/old (median) | `max_transition` |
 | --- | --- | --- | --- | --- | --- |
-| FSPR RVT | 1.13 | 0.462 fF (0.410 fF) | 1.04 (0.74-1.16) | 1.00 | 120 ps (160 ps) |
-| BPR RVT | 0.36 | 0.323 fF (0.884 fF) | 0.66 (0.45-0.83) | 1.00 | 120 ps (160 ps) |
+| FSPR RVT | 1.13 | 0.462 fF (0.410 fF) | 1.04 (0.97-1.16) | 1.00 | 120 ps (160 ps) |
+| BPR RVT | 0.36 | 0.323 fF (0.884 fF) | 0.67 (0.45-0.83) | 1.00 | 120 ps (160 ps) |
 
 - BPR input pin capacitance: the v110-converted card gave about 2.8x the native
   v111 value (#19). With the native card, BPR is below FSPR (BPR `wgaa` 20 nm,
@@ -215,7 +217,7 @@ Compared with the v1.3.0 libraries (v110-converted card, old template). Delay: m
 - Checks on the final libraries: every output transition in the tables is at or
   above the `index_1` low end (smallest: FSPR 1.48 ps, BPR 1.33 ps); at
   `max_capacitance` every output transition is at or below 120 ps (largest:
-  FSPR 119.8 ps, BPR 111.6 ps). Library Compiler: 0 errors, 98 warnings, the
+  FSPR 111.7 ps, BPR 111.6 ps). Library Compiler: 0 errors, 98 warnings, the
   same warning types as the v1.3.0 libraries.
 - DFFHx1: the two RESET `removal_rising` groups are not in the libraries (all
   `inf`, Liberate LIB-52; see below). The v1.3.0 libraries had them from the
