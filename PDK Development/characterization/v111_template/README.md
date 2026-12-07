@@ -1,6 +1,6 @@
 # Measured table template (native BSIM-CMG v111)
 
-These scripts make the RVT (and later LVT) Liberty libraries of the 57-cell
+These scripts make the RVT and LVT Liberty libraries of the 57-cell
 FSPR and BPR sets. They replace the old table template with a template that
 is derived from measurements of the cells themselves.
 
@@ -139,13 +139,13 @@ per library fell below the index. The rule above replaced it.
   reaches `max_transition` at the `max_transition` input slew, from the sweep.
   It is the maximum over all timing arcs of the cell.
 - Check on the final tables: the final `C_mt` of an output pin is 0.14 % lower
-  to 1.09 % higher than the sweep value (all 114 output pins of the RVT
+  to 1.15 % higher than the sweep value (all 228 output pins of the RVT and LVT
   libraries). If no timing arc of an output pin reaches `max_transition` inside
   the final table (only possible when `C_mt` is just below a 2^(n/4) step),
   `merge` stops. `analyze --bump <cells>` then moves the high end of these
   cells one step up, and only these cells are characterized again. This
-  happened for FSPR RVT INVx10 and INVx14 (`"bumped": true` in the template
-  file).
+  happened for FSPR RVT INVx10 and INVx14 and for FSPR LVT INVx6
+  (`"bumped": true` in the template file).
 - 7 points, geometric spacing, rounded to 4 significant digits.
 - Cells with the same high end share one template
   (`delay_template_7x7_<high end in fF, "." -> "p">`).
@@ -202,6 +202,8 @@ The measured data of each library is in `template_<flavor>_<vt>.json` (`measured
 | --- | --- | --- | --- | --- | --- | --- |
 | FSPR RVT | 16.1 ps | 1.48 ps (INVx7) | 0.319 fF (DFFHx1/D) | 1.4, 2.94, 6.17, 13, 27.2, 57.1, 120 | 0.31 fF | 4.757 fF (NAND4x1) to 152.2 fF (INVx14) |
 | BPR RVT | 15.4 ps | 1.33 ps (INVx7) | 0.226 fF (DFFHx1/D) | 1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120 | 0.22 fF | 3.364 fF (NOR4x1) to 128 fF (INVx16) |
+| FSPR LVT | 14.9 ps | 1.33 ps (INVx7) | 0.332 fF (DFFHx1/D) | 1.3, 2.76, 5.88, 12.5, 26.6, 56.4, 120 | 0.33 fF | 4.757 fF (NOR4x1) to 152.2 fF (INVx14) |
+| BPR LVT | 14.3 ps | 1.19 ps (INVx7) | 0.234 fF (DFFHx1/D) | 1.1, 2.4, 5.26, 11.5, 25.1, 54.9, 120 | 0.23 fF | 3.364 fF (NOR4x1) to 128 fF (INVx16) |
 
 Load (fF) where the output transition reaches the given `max_transition` at that input slew:
 
@@ -215,6 +217,14 @@ Load (fF) where the output transition reaches the given `max_transition` at that
 | BPR RVT | 120 ps | 9.22 | 2.70 (NOR4x1) | 107.8 |
 | BPR RVT | 160 ps | 12.33 | 3.69 (NOR4x1) | 144.2 |
 | BPR RVT | 200 ps | 15.48 | 4.69 (NOR4x1) | 179.0 |
+| FSPR LVT | 80 ps | 9.26 | 2.55 (NOR4x1) | 92.4 |
+| FSPR LVT | 120 ps | 14.06 | 4.04 (NOR4x1) | 140.2 |
+| FSPR LVT | 160 ps | 18.65 | 5.53 (NOR4x1) | 186.1 |
+| FSPR LVT | 200 ps | 23.31 | 7.01 (NOR4x1) | 232.9 |
+| BPR LVT | 80 ps | 6.75 | 1.85 (NOR4x1) | 74.2 |
+| BPR LVT | 120 ps | 10.13 | 2.92 (NOR4x1) | 112.8 |
+| BPR LVT | 160 ps | 13.58 | 4.00 (NOR4x1) | 150.6 |
+| BPR LVT | 200 ps | 16.94 | 5.08 (NOR4x1) | 187.4 |
 
 ### Libraries
 
@@ -227,6 +237,14 @@ strongest cells, whose v1.3.0 index starts there). No extrapolation.
 | --- | --- | --- | --- | --- | --- |
 | FSPR RVT | 1.13 | 0.462 fF (0.410 fF) | 1.04 (0.97-1.16) | 1.00 | 120 ps (160 ps) |
 | BPR RVT | 0.36 | 0.323 fF (0.884 fF) | 0.67 (0.45-0.83) | 1.00 | 120 ps (160 ps) |
+
+LVT compared with RVT (same stack, same netlists, same method; delay at 13 ps
+and a load inside both load indexes): input pin cap 1.02x, delay 0.81x (FSPR
+0.79-0.83, BPR 0.79-0.83), leakage 17x. INVx1 `A`:
+FSPR LVT 0.473 fF, BPR LVT 0.330 fF (the earlier native v111 BPR LVT run, from
+BPR-layout DSPFs, gave 0.330 fF). The checks below pass for the LVT libraries
+too (smallest transition FSPR 1.33 ps, BPR 1.19 ps; largest at
+`max_capacitance` 112.1 ps and 112.2 ps).
 
 - BPR input pin capacitance: the v110-converted card gave about 2.8x the native
   v111 value (#19). With the native card, BPR is below FSPR (BPR `wgaa` 20 nm,
