@@ -153,6 +153,23 @@ per library fell below the index. The rule above replaced it.
 The load range thus scales with the drive of the cell, as in the ASAP7
 template (x1 0.72-46.08 fF, x2 1.44-92.16 fF), but each high end is measured.
 
+### 4a. The rule for the index_2 high end (one rule, also for new cells)
+
+1. Sweep the cell (`stage --stage sweep`, `run`).
+2. `analyze` (function `analyze()` in `template_flow.py`): high end =
+   `grid_ceil(C_mt)`, the smallest 2^(n/4) fF step at or above the sweep
+   `C_mt`. No extra headroom factor.
+3. Characterize the cell (`stage --stage final`, `run`) and `merge`.
+4. `merge` (function `set_max_cap()`) stops with "no timing arc reaches
+   max_transition inside the table; run analyze with --bump CELL" if an output
+   pin stays below `max_transition` at its last load. Then run
+   `analyze --bump CELL[,CELL...]` (high end = the next 2^(n/4) step,
+   `"bumped": true` in the template file), stage and run only these cells
+   again, and merge again.
+
+`merge` also stops if any table needs slew extrapolation. A library that
+passes `merge` thus satisfies both coverage rules.
+
 ### 5. max_capacitance
 
 Output pin `max_capacitance` = min(0.9 x `C_mt,pin`, last `index_2` point),
