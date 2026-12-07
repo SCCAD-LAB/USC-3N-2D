@@ -37,19 +37,18 @@ an M2 strap with V1. No device is drawn again.
 | ICGx1 | 1.008 | OR2x1 (EN + SE) + DHLx1 + AND2x1 + INVx1 (CK to the latch clock) |
 
 HBxN is a delay (hold) buffer. N is the delay step, not the drive
-strength. Its input and output stages are INVx1. Target delay (provisional
-characterization, 20 ps input slew, 1.44 fF load): HBx1 about 70 ps, and
-about 55 ps more per step (about 14 ps per inverter stage): HBx2 about
-127 ps, HBx3 about 183 ps, HBx4 about 238 ps.
+strength. Its input and output stages are INVx1. Delay (RVT library, 20 ps input slew, 1.44 fF load): HBx1 about 24 ps,
+and about 16 ps more per step (about 4 ps per inverter stage); HBx4
+about 72 ps.
 
 ICGx1 is a latch-based clock gate: `GCLK = CK · latch(EN + SE)`. The
 latch is DHLx1 with the inverted clock on its `CK` pin, so the latch is
 transparent while `CK` is low.
 
-The 18 new cells are not in the Liberty (`.lib`, `.db`) or the NDM yet.
-They follow in a second step, characterized with the native v111 models
-and the measured table template of #101. Until then, a place-and-route
-flow cannot use them.
+The 18 new cells are in the FSPR RVT and LVT Liberty (`.lib`, `.db`) and
+NDM files (characterized with the native v111 models and the measured
+table template; see `../../characterization/v111_template/README.md`,
+section "Cells added in v2.0").
 
 The CDL subcircuits of the new cells are the device lists of the parts,
 with the nets joined as in the layout. Their device W and L are the same
@@ -100,8 +99,7 @@ shapes of its net (as DFFHx1 `CK`). The other shapes are OBS.
   LEF; not changed here).
 
 The Synopsys NDM (`PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR.ndm`)
-is built from this LEF. Rebuild the NDM after you update the LEF. The
-NDM does not have the 18 cells added in v2.0 yet (see above).
+is built from this LEF. Rebuild the NDM after you update the LEF.
 
 ## LVS netlist
 

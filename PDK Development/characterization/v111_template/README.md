@@ -293,3 +293,46 @@ the library. Alternatively, run `stage --stage final --removal-only --cells DFFH
 and `run --cells DFFHx1_removal`; `merge` then takes the RESET removal tables from that run, after a
 check that the SET removal tables (rise and fall constraint) of both runs agree
 within 1 ps.
+
+## Cells added in v2.0
+
+18 cells are added to the FSPR and BPR RVT and LVT libraries: AND2x2,
+AND2x4, AND3x2, OR2x2, OR2x4, OR3x2, NAND2x4, NOR2x4, AOI21x2, OAI21x2,
+BUFx12, BUFx16, DFFHQNx2, HBx1, HBx2, HBx3, HBx4, ICGx1. They are in
+`cells.py` (`NEW_CELLS`, Liberate pin roles in `DEFINE`).
+
+Netlists: each new cell is made from copies of existing cells (see
+`../../Front-side Version/GDS/README.md`). Its characterization netlist
+`netlists/<CELL>.spf` has the netlists of its parts (the files in
+`netlists/`, unchanged) and a top subcircuit that connects them as in the
+layout (`../../Front-side Version/SCRIPTS/new_cells/make_netlists.py`). The
+short M1 bridges and M2 straps between the parts are ideal wires.
+
+Flow (the same models, simulator settings and rules as the 57 cells):
+
+1. `stage --stage sweep` and `run` for the new cells (FSPR and BPR, RVT and
+   LVT; `drive()` gives HBxN drive 1).
+2. `new_cells_analyze.py`: index_2 per cell with the rule of
+   section 4a, with `max_transition`, `index_1` and the lowest load of the
+   library template (`template_<flavor>_<vt>.json`). These global values
+   do not change.
+3. `stage --stage final`, `run`. No new cell needed `--bump`: every output
+   pin reaches `max_transition` inside its table.
+4. `new_cells_add_to_lib.py`: adds the cells to the merged library.
+   `max_capacitance` (`set_max_cap()`), cell area (LEF SIZE) and the slew
+   coverage check are the same as in `merge`. New table templates are
+   added next to the existing ones. The 57 original cell groups do not
+   change.
+
+ICGx1: Liberate measures the tables and the setup/hold arcs of `EN` and
+`SE` against the rising edge of `CK`, but writes no function for `GCLK`.
+`icg_attrs.py` adds `clock_gating_integrated_cell :
+"latch_posedge_precontrol"`, a `statetable ("CK EN SE", "IQ")` with the
+internal pin `IQ`, `state_function : "CK * IQ"` on `GCLK` and the
+`clock_gate_*_pin` attributes. Library Compiler derives the ICG type
+`latch_posedge_precontrol`.
+
+Checks: `new_cells_add_to_lib.py` passes for all four libraries (smallest
+output transition of the new cells >= `index_1` low; transition at
+`max_capacitance` <= 120 ps). Library Compiler: 0 errors; the warnings of
+the new cells are the same kinds as those of the 57 cells.

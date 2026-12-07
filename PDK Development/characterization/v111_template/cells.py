@@ -40,3 +40,22 @@ SEQUENTIAL = {"DFFHx1", "DFFHQNx1", "DHLx1"}
 def drive(cell):
     """Drive strength from the cell name suffix (x1, x2, ...)."""
     return int(re.search(r"x(\d+)$", cell).group(1))
+# ---- 18 cells added in v2.0 (FSPR and BPR); see README.md, "Cells added in v2.0"
+NEW_CELLS = ["AND2x2", "AND2x4", "AND3x2", "OR2x2", "OR2x4", "OR3x2", "NAND2x4", "NOR2x4",
+             "AOI21x2", "OAI21x2", "BUFx12", "BUFx16", "DFFHQNx2", "HBx1", "HBx2", "HBx3", "HBx4", "ICGx1"]
+for _c in ["AND2x2", "AND2x4", "OR2x2", "OR2x4", "NAND2x4", "NOR2x4"]:
+    DEFINE[_c] = "-input {A B} -output {Y}"
+for _c in ["AND3x2", "OR3x2", "AOI21x2", "OAI21x2"]:
+    DEFINE[_c] = "-input {A B C} -output {Y}"
+for _c in ["BUFx12", "BUFx16", "HBx1", "HBx2", "HBx3", "HBx4"]:
+    DEFINE[_c] = "-input {A} -output {Y}"
+DEFINE["DFFHQNx2"] = "-input {D} -output {QN} -clock {CK}"
+DEFINE["ICGx1"] = "-input {EN SE} -output {GCLK} -clock {CK}"
+SEQUENTIAL = SEQUENTIAL | {"DFFHQNx2", "ICGx1"}
+CELLS = CELLS + NEW_CELLS
+_drive57 = drive
+
+
+def drive(cell):
+    """HBxN: N is the delay step; the output stage is x1."""
+    return 1 if cell.startswith("HB") else _drive57(cell)
