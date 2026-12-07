@@ -16,7 +16,7 @@ library (3nm_GAA_BPR_rvt_tiefill) {
   voltage_unit : "1V";
   default_cell_leakage_power : 0;
   default_fanout_load : 1;
-  default_max_transition : 160;
+  default_max_transition : 120;
   default_output_pin_cap : 0;
   in_place_swap_mode : match_footprint;
   input_threshold_pct_fall : 50;
