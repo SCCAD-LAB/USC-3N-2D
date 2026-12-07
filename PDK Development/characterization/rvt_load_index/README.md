@@ -1,5 +1,8 @@
 # RVT per-cell load index and max_capacitance
 
+> Superseded in v2.0: the released libraries now use the measured template of
+> `../v111_template` (#101). This folder documents the v1.2.0/v1.3.0 libraries.
+
 These scripts set the per-cell load index (`index_2`) and the output pin
 `max_capacitance` of the FSPR RVT Liberty library
 (`3nm_GAA_FSPR_rvt_nldm.lib`, v1.2.0, #48) and the BPR RVT Liberty library
