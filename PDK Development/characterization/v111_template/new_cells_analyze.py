@@ -24,6 +24,7 @@ data = T.read_cells(Path(a.sweep), cells)
 out = {k: v for k, v in lib.items() if k not in ("cells", "measured")}
 out["cells"], out["measured_new"] = {}, {}
 out["headroom"] = a.headroom
+out["cells_measured"] = len(cells)
 for c in cells:
     cx = T.c_at_transition(data[c], mt)
     vals = [v for lst in cx.values() for v, _ in lst]

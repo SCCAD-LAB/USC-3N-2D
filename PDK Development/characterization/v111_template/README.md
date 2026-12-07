@@ -60,8 +60,9 @@ the same weak drive.
   (FSPR 30 nm, BPR 20 nm). The standard nanosheet is drawn 0.03 um wide in all
   netlists. A device with another drawn width uses a copy of the card model
   with `wgaa` = card `wgaa` x w / 0.03 um. No other parameter changes. This
-  applies only to DFFHx1 (22 devices), DFFHQNx1 (14) and DHLx1 (6), drawn
-  0.014 or 0.015 um.
+  applies to DFFHx1 (22 devices), DFFHQNx1 (14) and DHLx1 (6), drawn
+  0.014 or 0.015 um, and to the new cells DFFHQNx2 and ICGx1, whose netlists
+  are built from the netlists of these cells.
 
 ## Method
 
