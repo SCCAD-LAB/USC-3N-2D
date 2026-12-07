@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""add_to_repo.py <repo> <new.gds> <new.cdl> <new.lef>: add the composed FSPR cells to the repo views.
+"""add_to_repo_bpr.py <repo> <new.gds> <new.cdl> <new.lef>: add the composed BPR cells to the repo views
+(BPR GDS, CDL and both BPR LEF copies).
 Idempotent: existing MACRO / SUBCKT / structure entries with the same name are replaced."""
 import os, re, subprocess, sys
 
@@ -10,7 +11,8 @@ CDL = os.path.join(FS, "CDL", "3nm_GAA_BPR_120nm.cdl")
 LEFS = [os.path.join(repo, "PnR-%s" % t, "Dual-side Version", "LEF", "3nm_GAA_BPR.lef") for t in ("Cadence", "Synopsys")]
 here = os.path.dirname(os.path.abspath(__file__))
 
-subprocess.check_call([sys.executable, os.path.join(here, "gds_append.py"), GDS, ngds, GDS + ".tmp"])
+subprocess.check_call([sys.executable, os.path.join(here, "..", "..", "..", "Front-side Version", "SCRIPTS", "new_cells",
+                                    "gds_append.py"), GDS, ngds, GDS + ".tmp"])
 os.replace(GDS + ".tmp", GDS)
 
 # CDL: replace or append .SUBCKT blocks

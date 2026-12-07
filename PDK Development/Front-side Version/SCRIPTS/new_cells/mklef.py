@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """mklef.py <new.gds> <new.cdl> <out.lef>: LEF MACROs for the composed cells.
-PIN = every M1 shape of the labelled net (M1-V1-M2 connectivity); OBS = other
-M1 shapes plus all M2 and V1. Units: GDS 0.25 nm -> LEF um."""
+PIN = all M1, M2 and V1 shapes of the labelled net (M1-V1-M2 connectivity); OBS = the other
+M1, M2 and V1 shapes. Units: GDS 0.25 nm -> LEF um."""
 import re, sys
 import klayout.db as k
 

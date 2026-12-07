@@ -34,14 +34,14 @@ MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`.
   | GCut | 9 nm | 13 nm |
   | LIG, MBPR | 9 nm | 12.5 nm |
 
-  The GCut rail is 26 nm (y -13..13 nm and 107..133 nm) in all 57 cells.
+  The GCut rail is 26 nm (y -13..13 nm and 107..133 nm) in all 75 cells.
   It covers the 25 nm LIG rail strip (y -12.5..12.5 nm and
   107.5..132.5 nm), so no gate touches the LIG rail.
 
 ## LEF alignment
 
 The two BPR cell LEF copies (`PnR-Cadence/...` and `PnR-Synopsys/...`) have
-the same MACRO geometry. They match this GDS for all 57 cells:
+the same MACRO geometry. They match this GDS for all 75 cells (57 original and 18 added in v2.0):
 
 - LEF SIZE equals the BOUNDARY.
 - On M1, M2, V1, MBPR and VBPR, the union of the LEF pin and OBS
@@ -74,7 +74,7 @@ The LEF has no GCut and does not change.
 # Tie and filler cells (add-on)
 
 `3nm_GAA_BPR_120nm_tiefill.gds` holds six more Dual-side cells. They are in
-separate files, so the 57-cell files above do not change.
+separate files, so the main GDS, CDL and LEF above do not change.
 
 | Cell | Width | Contents |
 |------|-------|----------|
@@ -114,10 +114,15 @@ FSPR versions.
 - The rail GCut of each new cell is one 26 nm rectangle per rail, as in
   the original cells.
 - NAND2x4, NOR2x4, AOI21x2, OAI21x2 and ICGx1 extend some M1 strips
-  (at most to 10 nm from the row edge), so that each M2 strap has a V1
-  site and pin B of NAND2x4 / NOR2x4 has a free V1 site between the
-  straps. The original cells keep their M1 at least 18 nm from the row
-  edge, so two rows still have at least 28 nm M1 tip-to-tip.
+  toward the row edge, so that each M2 strap has a V1 site and pin B of
+  NAND2x4 / NOR2x4 has a free V1 site between the straps. Smallest M1
+  distance to the row edge (measured on the GDS): OAI21x2 7 nm (top),
+  NAND2x4 10 nm (top), NOR2x4 and AOI21x2 10 nm (bottom), ICGx1 14 nm.
+  The original cells keep their M1 at least 18 nm from the row edge.
+  The smallest M1 tip-to-tip across a row edge is therefore 14 nm
+  (OAI21x2 next to a flipped OAI21x2), above the 12 nm of M1.4. DRC of
+  each new cell abutted vertically (both row edges) with itself and with
+  OAI21x2: no M1 error.
 - LEF (both copies): a PIN has all M1, M2 and V1 shapes of its net; the
   other M1, M2, V1 shapes and all VBPR shapes are OBS; VDD and VSS are the
   MBPR rails. The union of the LEF rectangles equals the GDS shapes on

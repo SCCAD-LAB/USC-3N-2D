@@ -349,14 +349,6 @@ library (3nm_GAA_BPR_lvt_nldm) {
     index_1 ("1.1, 2.4, 5.26, 11.5, 25.1, 54.9, 120");
     index_2 ("0.23, 0.679, 2.004, 5.917, 17.47, 51.56, 152.2");
   }
-  power_lut_template (passive_power_template_7x1_128) {
-    variable_1 : input_transition_time;
-    index_1 ("1.1, 2.4, 5.26, 11.5, 25.1, 54.9, 120");
-  }
-  power_lut_template (passive_power_template_7x1_152p2) {
-    variable_1 : input_transition_time;
-    index_1 ("1.1, 2.4, 5.26, 11.5, 25.1, 54.9, 120");
-  }
   power_lut_template (passive_power_template_7x1_22p63) {
     variable_1 : input_transition_time;
     index_1 ("1.1, 2.4, 5.26, 11.5, 25.1, 54.9, 120");

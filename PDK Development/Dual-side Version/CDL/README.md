@@ -4,7 +4,9 @@
 cells in `../GDS/3nm_GAA_BPR_120nm.gds` (57 original cells and 18 cells
 added in v2.0).
 
-- One `.SUBCKT` per cell. The ports are the LEF pins in alphabetical order.
+- One `.SUBCKT` per cell. The port order is the LEF pin order. For the 57
+  original cells this is alphabetical. For the 18 cells added in v2.0 it is
+  the order of the FSPR CDL (for example `AND2x2 A B Y VDD VSS`).
 - Devices are 3-terminal (drain gate source), as the LVS deck extracts them.
 - Device W and L are the values that ICV extracts from the GDS with
   `../LVS/ICV_3nm.rs`: L = 12 nm; W = 30 nm (712 devices), 10 nm (27) or

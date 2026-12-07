@@ -7,7 +7,7 @@ from the LEF SIZE, ICG function attributes (icg_attrs.py) for ICGx1. The new
 lu_table_template / power_lut_template groups are added to the header when the
 library does not have them. The global grid (max_transition, index_1) must be
 the same as the library's."""
-import argparse, json, re, subprocess, sys, tempfile
+import argparse, json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -19,7 +19,7 @@ import template_flow as T  # noqa: E402
 ap = argparse.ArgumentParser()
 ap.add_argument("--lib", required=True)
 ap.add_argument("--work", required=True)
-ap.add_argument("--template", required=True)
+ap.add_argument("--template", required=True, help="template_new_<flavor>_<vt>.json")
 ap.add_argument("--lef", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--cells", default=",".join(C.NEW_CELLS))
@@ -45,10 +45,13 @@ for cell in a.cells.split(","):
         raise SystemExit("%s already in the library" % cell)
     path = Path(a.work) / "runs" / cell / "candidate.lib"
     if cell == "ICGx1":
-        tmp = Path(tempfile.mkdtemp()) / "icg.lib"
+        tmpd = Path(tempfile.mkdtemp())
+        tmp = tmpd / "icg.lib"
         subprocess.check_call([sys.executable, "-I", str(HERE / "icg_attrs.py"), str(path), str(tmp), cell])
-        path = tmp
-    text = path.read_text()
+        text = tmp.read_text()
+        shutil.rmtree(str(tmpd))
+    else:
+        text = path.read_text()
     if re.search(r"\b(inf|nan)\b", text, re.I):
         raise SystemExit("%s: inf/nan in tables" % cell)
     head = text[:re.search(r"^[ \t]*cell\s*\(", text, re.M).start()]
@@ -83,6 +86,12 @@ if lo < tpl["index_1_ps"][0] or hi_cap > mt:
                      % (lo, tpl["index_1_ps"][0], hi_cap))
 notes.append("new cells: smallest output transition %.3f ps >= %g ps; at max_capacitance %.2f ps <= %g ps"
              % (lo, tpl["index_1_ps"][0], hi_cap, mt))
+
+bodies.sort()  # new cells in name order, after the original cells (independent of --cells order)
+
+# keep only the new templates that the new cell groups use (as template_flow.py merge)
+used = "\n".join(b for _, b in bodies)
+new_templates = {k: v for k, v in new_templates.items() if re.search(r"\(\s*%s\s*\)" % re.escape(k), used)}
 
 # insert new templates after the last existing template group, cells before the final "}"
 last_t = max(e for kind in ("lu_table_template", "power_lut_template") for _, _, e in L.groups(lib, kind))

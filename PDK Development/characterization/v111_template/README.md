@@ -1,7 +1,8 @@
 # Measured table template (native BSIM-CMG v111)
 
-These scripts make the RVT and LVT Liberty libraries of the 57-cell
-FSPR and BPR sets. They replace the old table template with a template that
+These scripts make the RVT and LVT Liberty libraries of the FSPR and BPR
+sets: the 57 original cells (`merge`) and the 18 cells added in v2.0
+(section "Cells added in v2.0"). They replace the old table template with a template that
 is derived from measurements of the cells themselves.
 
 ## The old template
@@ -299,7 +300,9 @@ within 1 ps.
 18 cells are added to the FSPR and BPR RVT and LVT libraries: AND2x2,
 AND2x4, AND3x2, OR2x2, OR2x4, OR3x2, NAND2x4, NOR2x4, AOI21x2, OAI21x2,
 BUFx12, BUFx16, DFFHQNx2, HBx1, HBx2, HBx3, HBx4, ICGx1. They are in
-`cells.py` (`NEW_CELLS`, Liberate pin roles in `DEFINE`).
+`cells.py` as `NEW_CELLS` (Liberate pin roles in `DEFINE`). `CELLS` stays
+the 57 cells that `merge` builds; the new cells are added to the merged
+library in a second step.
 
 Netlists: each new cell is made from copies of existing cells (see
 `../../Front-side Version/GDS/README.md`). Its characterization netlist
@@ -315,10 +318,14 @@ Flow (the same models, simulator settings and rules as the 57 cells):
 2. `new_cells_analyze.py`: index_2 per cell with the rule of
    section 4a, with `max_transition`, `index_1` and the lowest load of the
    library template (`template_<flavor>_<vt>.json`). These global values
-   do not change.
-3. `stage --stage final`, `run`. No new cell needed `--bump`: every output
-   pin reaches `max_transition` inside its table.
-4. `new_cells_add_to_lib.py`: adds the cells to the merged library.
+   do not change. Result: `template_new_<flavor>_<vt>.json`.
+3. `stage --stage final --cells <NEW_CELLS> --template
+   template_new_<flavor>_<vt>.json`, `run`. No new cell needed `--bump`:
+   every output pin reaches `max_transition` inside its table.
+4. `merge` (57 cells, as above), then `new_cells_add_to_lib.py --lib
+   <merged lib> --work <final run> --template template_new_<flavor>_<vt>.json
+   --lef <cell LEF> --out <lib>`: adds the cells to the merged library,
+   in name order after the 57 cells.
    `max_capacitance` (`set_max_cap()`), cell area (LEF SIZE) and the slew
    coverage check are the same as in `merge`. New table templates are
    added next to the existing ones. The 57 original cell groups do not
@@ -331,6 +338,12 @@ ICGx1: Liberate measures the tables and the setup/hold arcs of `EN` and
 internal pin `IQ`, `state_function : "CK * IQ"` on `GCLK` and the
 `clock_gate_*_pin` attributes. Library Compiler derives the ICG type
 `latch_posedge_precontrol`.
+
+Reproduction: with the committed scripts and template files, `stage`
+writes the same `run.tcl`, netlist and model files as the runs of the
+committed libraries (72/72), `merge` gives the 57-cell libraries of
+#108/#109 byte for byte, and `new_cells_add_to_lib.py` then gives the
+committed `.lib` files byte for byte (all 10 copies).
 
 Checks: `new_cells_add_to_lib.py` passes for all four libraries (smallest
 output transition of the new cells >= `index_1` low; transition at

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""mklef.py <new.gds> <new.cdl> <out.lef>: LEF MACROs for the composed cells.
-PIN = every M1 shape of the labelled net (M1-V1-M2 connectivity); OBS = other
-M1 shapes plus all M2 and V1. Units: GDS 0.25 nm -> LEF um."""
+"""mklef_bpr.py <new.gds> <new.cdl> <out.lef>: LEF MACROs for the composed cells (BPR: VDD/VSS on MBPR, VBPR in OBS).
+PIN = all M1, M2 and V1 shapes of the labelled net (M1-V1-M2 connectivity); OBS = the other
+M1, M2 and V1 shapes. Units: GDS 0.25 nm -> LEF um."""
 import re, sys
 import klayout.db as k
 HGT = 480  # BPR row 120 nm
@@ -92,10 +92,6 @@ def macro(name):
     obs1 = k.Region()
     for i, (lay, p) in enumerate(polys):
         if lay == "M1" and i not in used:
-            b = p.bbox()
-            if b.bottom <= -24 or b.top >= 600:  # rails
-                if b.top <= 24 or b.bottom >= 552:
-                    continue
             obs1.insert(p)
     obs2 = k.Region()
     for i, (lay, p) in enumerate(polys):

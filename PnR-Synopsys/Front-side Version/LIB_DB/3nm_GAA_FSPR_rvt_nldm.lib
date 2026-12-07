@@ -327,10 +327,6 @@ library (3nm_GAA_FSPR_rvt_nldm) {
     index_1 ("1.4, 2.94, 6.17, 13, 27.2, 57.1, 120");
     index_2 ("0.31, 0.8707, 2.446, 6.869, 19.29, 54.19, 152.2");
   }
-  power_lut_template (passive_power_template_7x1_152p2) {
-    variable_1 : input_transition_time;
-    index_1 ("1.4, 2.94, 6.17, 13, 27.2, 57.1, 120");
-  }
   power_lut_template (passive_power_template_7x1_26p91) {
     variable_1 : input_transition_time;
     index_1 ("1.4, 2.94, 6.17, 13, 27.2, 57.1, 120");
