@@ -9,15 +9,20 @@ cells in `../GDS/3nm_GAA_BPR_120nm.gds`.
   `../LVS/ICV_3nm.rs`: L = 12 nm; W = 30 nm (712 devices), 10 nm (27) or
   12 nm (1). The 10 nm and 12 nm devices are in `DFFHx1` and `DFFHQNx1`.
 - Internal nets are named `net<N>` (the ICV node number).
-- In 52 of the 57 cells, ICV does not attach the `VDD` and `VSS` text to the
-  power nets of the devices. ICV generates the `VDD` and `VSS` ports from
-  the port cross-reference. This netlist uses `VDD` and `VSS` for these nets.
+- The device power nets are `VDD` and `VSS`. The LVS deck joins them to
+  the `VDD`/`VSS` labels on the MBPR rails through VBPR and LISD (or SDT).
+  History: before #100, the deck did not connect VBPR to LISD. In 52 of the
+  57 cells the rail labels did not reach the devices, and LVS passed only
+  by circuit structure. Now every cell has `VDD` and `VSS` on device
+  source/drain pins (57/57), and a rail label that reaches no device is an
+  LVS error.
 
 The schematic views in `../STD-CELLS` are generated from this netlist.
 
 ## Verification
 
-- ICV LVS of the GDS with this netlist: 57/57 PASS.
+- ICV LVS of the GDS with this netlist: 57/57 PASS. Each port name is on
+  device pins in the extracted layout netlist: 57/57.
 - Virtuoso CDL out of the schematic views is equal to this netlist (ports,
   devices, nets, W and L) for all 57 cells.
 

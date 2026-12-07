@@ -40,7 +40,8 @@ tM6         = assign_text({ { 60 } });
 
 
 CONNECT_DB : connect_database = NULL_CONNECT_DATABASE;
-CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aMBPR, aSDT }, aVBPR, NONE, SHIELDED_OVERLAP }} );
+// VBPR joins MBPR to the SDT or LISD contact over the rail (same as LVS).
+CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aMBPR, aSDT, aLISD }, aVBPR, NONE, SHIELDED_OVERLAP }} );
 CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aLIG, aM1 }, aV0, NONE, SHIELDED_OVERLAP }} );
 CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aLISD, aM1 }, aV0, NONE, SHIELDED_OVERLAP }} );
 CONNECT_DB = incremental_connect( CONNECT_DB, {{{ aM1, aM2 }, aV1, NONE, SHIELDED_OVERLAP }} );

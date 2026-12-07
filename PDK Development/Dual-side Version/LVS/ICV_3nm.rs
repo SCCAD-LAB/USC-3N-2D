@@ -13,10 +13,20 @@
 *   - Device properties are not compared (check_property = 0). LVS
 *     does not check device W and L. Check them separately.
 *
-*   Verified on:
-*   - Front-side (FSPR, 144 nm row) GDS with its CDL: 57/57 PASS.
-*   - Dual-side (BPR, 120 nm row) GDS: 57/57 PASS.
-*   - Dual-side (BPR) tie and filler cells with their CDL: PASS.
+*   - Power: VBPR joins the MBPR rails to SDT and LISD. Texted ports
+*     with no connection are kept (KEEP_ALL), so a rail label that
+*     reaches no device fails LVS.
+*
+*   Verified on (each cell; "ports" = every CDL port, including
+*   VDD/VSS, is on device pins in the extracted layout netlist):
+*   - Front-side (FSPR, 144 nm row) GDS with its CDL: 75/75 PASS,
+*     ports 75/75.
+*   - Front-side (FSPR) tie and filler cells with their CDL: 6/6 PASS.
+*   - Dual-side (BPR, 120 nm row) GDS with its CDL: 57/57 PASS,
+*     ports 57/57.
+*   - Dual-side (BPR) tie and filler cells with their CDL: 6/6 PASS.
+*   - Negative test: one rail's VBPR removed (BPR NAND2x1, INVx1,
+*     DFFHQNx1): FAIL (open), as intended.
 *
 *   The library(...) and schematic_netlist_db settings below are
 *   placeholders. Give the GDS, top cell and netlist on the command line:
@@ -178,7 +188,10 @@ input_cdb = connect (
                 {{M1, LISD}, V0LISD},
                 {{LISD}, LIG},
                 {{V0LISD, SDT}, LISD},
-                {{MBPR, SDT}, VBPR},
+                // VBPR joins the MBPR power rail to the source/drain
+                // contact over it. Most BPR cells extend LISD over the
+                // rail; some extend SDT. Both must connect.
+                {{MBPR, SDT, LISD}, VBPR},
                 {{V0LIG, ngate, pgate, fpoly}, LIG},
                 {{ngate, pgate}, fpoly},
                 {{LISD, nsd, psd}, SDT},
@@ -325,10 +338,15 @@ pex_process_handle = pex_process_map_file("starrcxt.mapping");
 pex_report_handle = pex_runset_report_file("pex_runset_report");
 mw_handle = milkyway_library("XTROUT");
 
+// KEEP_ALL: a texted port (for example a VDD/VSS rail label) that
+// connects to no device is kept and must match the schematic. With the
+// ICV default (IGNORE), a rail that is not joined to the devices still
+// passes, because the devices match by topology.
 xref = compare(
         state=compare_settings,
         schematic = schematic_netlist_db,
-        layout = layout_netlist_db
+        layout = layout_netlist_db,
+        texted_zero_connection_ports = KEEP_ALL
 );
 
 pex_generate_results(
