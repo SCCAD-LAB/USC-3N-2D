@@ -6,8 +6,9 @@ Each cell has `layout`, `schematic` and `abstract` views.
 ## Layout views
 
 - The `layout` views are 6-track cells with a 144 nm cell height. They are
-  the same cells as `../GDS/3nm_GAA_FSPR_144nm.gds` and the FSPR LEF.
-- They were imported from that GDS with Cadence XStream In:
+  the same cells as `../GDS/3nm_GAA_FSPR_144nm_rvt.gds` and the FSPR LEF, with the base names
+  (`INVx1`; the GDS and LEF names carry the suffix `_FSPR_RVT` / `_FSPR_LVT`).
+- They were imported from the GDS (before the suffix was added) with Cadence XStream In:
   `strmin -library <lib> -strmFile 3nm_GAA_FSPR_144nm.gds -layerMap sccad_3nm.layermap -case preserve`.
 - The `BOUNDARY` shape of each cell is at (0,0)-(W,H). W and H are the LEF
   `SIZE`.

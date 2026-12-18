@@ -544,7 +544,8 @@ HEADER_NOTE = """  /* Table template: index_1 (input slew) %s ps; max_transition
 def merge(args):
     work = Path(args.work)
     tpl = json.loads(Path(args.template).read_text())
-    ref = L.cells(Path(args.reference).read_text())
+    # the released reference Liberty and LEF use the full names (<base>_<STACK>_<VT>)
+    ref = {L.base_name(k): v for k, v in L.cells(Path(args.reference).read_text()).items()}
     areas = lef_areas(Path(args.lef).read_text())
     mt = tpl["max_transition_ps"]
     header, templates, bodies, notes = None, {}, {}, []
@@ -630,6 +631,8 @@ def merge(args):
                          % (lo, tpl["index_1_ps"][0], hi_cap, mt))
     notes.append("check: smallest output transition %.3f ps >= index_1 low %g ps; largest output transition at "
                  "max_capacitance %.2f ps <= max_transition %g ps" % (lo, tpl["index_1_ps"][0], hi_cap, mt))
+    # released cell names <base>_<STACK>_<VT> and threshold_voltage_group (the runs use base names)
+    text = L.release_cells(text, tpl["flavor"], tpl["vt"])
     Path(args.out).write_text(text)
     if args.notes:
         Path(args.notes).write_text("\n".join(notes) + "\n")
@@ -642,7 +645,7 @@ def lef_areas(text):
     for m in re.finditer(r"^MACRO\s+(\S+)(.*?)^END\s+\1\b", text, re.M | re.S):
         s = re.search(r"SIZE\s+([0-9.]+)\s+BY\s+([0-9.]+)", m.group(2))
         if s:
-            areas[m.group(1)] = round(float(s.group(1)) * float(s.group(2)), 9)
+            areas[L.base_name(m.group(1))] = round(float(s.group(1)) * float(s.group(2)), 9)
     missing = [c for c in C.CELLS if c not in areas]
     if missing:
         raise SystemExit("LEF SIZE missing for " + ",".join(missing))

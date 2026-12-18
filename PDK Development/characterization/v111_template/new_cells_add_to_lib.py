@@ -32,13 +32,13 @@ areas = {}
 for m in re.finditer(r"^MACRO\s+(\S+)(.*?)^END\s+\1\b", Path(a.lef).read_text(), re.M | re.S):
     s = re.search(r"SIZE\s+([0-9.]+)\s+BY\s+([0-9.]+)", m.group(2))
     if s:
-        areas[m.group(1)] = round(float(s.group(1)) * float(s.group(2)), 9)
+        areas[L.base_name(m.group(1))] = round(float(s.group(1)) * float(s.group(2)), 9)
 m = re.search(r"default_max_transition\s*:\s*([0-9.]+)\s*;", lib)
 if not m or abs(float(m.group(1)) - mt) > 1e-9:
     raise SystemExit("library default_max_transition %s != template %g" % (m and m.group(1), mt))
 
 have = {n for kind in ("lu_table_template", "power_lut_template") for n, _, _ in L.groups(lib, kind)}
-existing = set(L.cells(lib))
+existing = {L.base_name(c) for c in L.cells(lib)}
 new_templates, bodies, notes = {}, [], []
 for cell in a.cells.split(","):
     if cell in existing:
@@ -69,6 +69,8 @@ for cell in a.cells.split(","):
     body, n = re.subn(r"(\n\s*area\s*:\s*)[0-9.eE+-]+;", lambda m: m.group(1) + "%g;" % areas[cell], body, count=1)
     if n != 1:
         raise SystemExit("%s: no area" % cell)
+    # released cell name <base>_<STACK>_<VT> and threshold_voltage_group (the runs use base names)
+    body = L.release_cells(body, tpl["flavor"], tpl["vt"])
     bodies.append((cell, body))
 
 # slew coverage check, as template_flow.py merge, on the new cells

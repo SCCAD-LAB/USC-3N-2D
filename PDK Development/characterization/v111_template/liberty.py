@@ -47,6 +47,33 @@ def table(chunk):
     return i1, i2, rows
 
 
+# Cell names. Characterization (Liberate netlists, cells.py) uses the base name (INVx1).
+# The released views use <base>_<STACK>_<VT> (INVx1_FSPR_RVT, INVx1_BPR_LVT).
+SUFFIX = re.compile(r"_(?:FSPR|BPR)_(?:RVT|LVT)$")
+CELL_HEAD = re.compile(r'^([ \t]*cell[ \t]*\([ \t]*)"?([A-Za-z0-9_]+)"?([ \t]*\)[ \t]*\{[ \t]*\n)', re.M)
+
+
+def base_name(name):
+    """Released cell name -> base name (INVx1_FSPR_LVT -> INVx1); a base name is returned unchanged."""
+    return SUFFIX.sub("", name)
+
+
+def release_name(name, flavor, vt):
+    """Base name -> released name (INVx1, fspr, lvt -> INVx1_FSPR_LVT)."""
+    return "%s_%s_%s" % (base_name(name), flavor.upper(), vt.upper())
+
+
+def release_cells(text, flavor, vt):
+    """Give every cell group of a Liberty text its released name and set
+    threshold_voltage_group ("RVT" / "LVT") as the first attribute of the cell."""
+    def sub(m):
+        indent = re.match(r"[ \t]*", m.group(1)).group(0)
+        return '%s%s%s%s  threshold_voltage_group : "%s";\n' % (
+            m.group(1), release_name(m.group(2), flavor, vt), m.group(3), indent, vt.upper())
+    text = re.sub(r'^[ \t]*threshold_voltage_group[ \t]*:[^\n]*\n', "", text, flags=re.M)
+    return CELL_HEAD.sub(sub, text)
+
+
 def cells(text):
     """Map cell name -> cell group text."""
     return {n: text[s:e] for n, s, e in top_groups(text, "cell")}

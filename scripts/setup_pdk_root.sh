@@ -7,12 +7,10 @@
 #   scripts/setup_pdk_root.sh <PDK_ROOT> [rvt|lvt]
 #
 # The second argument selects the threshold voltage (default: rvt).
-# rvt copies the RVT Liberty (*_rvt_*.lib, *_rvt_*.db) and the NDMs in
-# NDM/. lvt copies the LVT Liberty (*_lvt_*.lib, *_lvt_*.db) and the NDM
-# in NDM_LVT/. Only one Vt is copied, because the Innovus and ICC2
-# scripts load every Liberty file and NDM in their directory, and the
-# RVT and LVT libraries have the same cell names. The tie and filler
-# add-on files (*_tiefill.*) are copied for both.
+# rvt copies the RVT cell LEF (*_rvt.lef), Liberty (*_rvt_nldm.lib,
+# *_rvt_nldm.db) and NDM (NDM/*_rvt.ndm); lvt copies the LVT files
+# (*_lvt.lef, *_lvt_nldm.*, NDM_LVT/*_lvt.ndm). The tie and filler
+# add-on files (*_tiefill.*, RVT cells) are copied for both.
 #
 # The script copies the PDK files from this repository into
 # <PDK_ROOT>. It does not make symbolic links, so the result does not
@@ -39,7 +37,7 @@ set -euo pipefail
 usage() {
     echo "Usage: $(basename "$0") <PDK_ROOT> [rvt|lvt]" >&2
     echo "  Copies the Front-side PDK files of this repository into <PDK_ROOT>." >&2
-    echo "  rvt (default) or lvt selects the Liberty files and the NDM." >&2
+    echo "  rvt (default) or lvt selects the cell LEF, Liberty files and NDM." >&2
 }
 
 if [ "$#" -lt 1 ] || [ "$#" -gt 2 ] || [ -z "$1" ] || [ "$1" = "-h" ] || [ "$1" = "--help" ]; then
@@ -66,10 +64,8 @@ die() { echo "ERROR: $*" >&2; exit 1; }
 # The glob is relative to the repository root.
 SPECS=(
     "2d_tech_lef|PnR-Cadence/Front-side Version/TECH-LEF/*.lef"
-    "2d_lef|PnR-Cadence/Front-side Version/LEF/*.lef"
-    "2d_db|PnR-Cadence/Front-side Version/LIB/*_${VT}_nldm.lib"
+    "2d_lef|PnR-Cadence/Front-side Version/LEF/*_tiefill.lef"
     "2d_db|PnR-Cadence/Front-side Version/LIB/*_tiefill.lib"
-    "2d_db|PnR-Synopsys/Front-side Version/LIB_DB/*_${VT}_nldm.db"
     "2d_db|PnR-Synopsys/Front-side Version/LIB_DB/*_tiefill.db"
     "2d_tch|PnR-Cadence/Front-side Version/QRC/*.tch"
     "2d_tch|PnR-Cadence/Front-side Version/QRC/*.layermap"
@@ -77,11 +73,14 @@ SPECS=(
     "2d_tf|PnR-Synopsys/Front-side Version/TF/*.tf"
     "2d_tluplus|PnR-Synopsys/Front-side Version/ITF/*.tluplus"
 )
-if [ "$VT" = rvt ]; then
-    SPECS+=("2d_ndm|PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR.ndm")
-else
-    SPECS+=("2d_ndm|PnR-Synopsys/Front-side Version/NDM_LVT/*.ndm")
-fi
+NDM_SUBDIR=NDM
+[ "$VT" = lvt ] && NDM_SUBDIR=NDM_LVT
+SPECS+=(
+    "2d_lef|PnR-Cadence/Front-side Version/LEF/*_${VT}.lef"
+    "2d_db|PnR-Cadence/Front-side Version/LIB/*_${VT}_nldm.lib"
+    "2d_db|PnR-Synopsys/Front-side Version/LIB_DB/*_${VT}_nldm.db"
+    "2d_ndm|PnR-Synopsys/Front-side Version/${NDM_SUBDIR}/*_${VT}.ndm"
+)
 # OpenPiton SRAM macros. These are optional: the script skips a
 # directory that is not in the repository.
 for d in 2d_hard_lef 2d_hard_lib 2d_hard_ndm; do

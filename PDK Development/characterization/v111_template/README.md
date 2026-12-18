@@ -191,7 +191,8 @@ new `max_transition`. The factor 0.9 keeps a margin to `max_transition`.
 
 ### 7. Library conventions
 
-The same as main for each stack: cell names (`MUXI2x1`), pins and functions
+The same as main for each stack: cell base names (`MUXI2x1`; the
+released libraries add `_<STACK>_<VT>`, see "Run it"), pins and functions
 (checked against the reference Liberty), header style, units, thresholds and the
 operating condition `PVT_0P7V_25C` (TT, 0.7 V, 25 C). Cell `area` = LEF SIZE
 width x height.
@@ -277,9 +278,16 @@ python3 "$F" run --work /path/final_bpr --jobs 6 --threads 2
 # 4. merge (areas from the LEF, interfaces checked against a reference Liberty)
 python3 "$F" merge --work /path/final_bpr --template template_bpr_rvt.json \
     --reference "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_nldm.lib" \
-    --lef "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef" \
+    --lef "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_rvt.lef" \
     --name 3nm_GAA_BPR_rvt_nldm --out 3nm_GAA_BPR_rvt_nldm.lib --drop-inf-removal
 ```
+
+Cell names: the characterization runs use the base names (`INVx1`; Liberate netlists, `cells.py`).
+`merge` and `new_cells_add_to_lib.py` write the released names `<base>_<STACK>_<VT>`
+(`INVx1_BPR_RVT`, stack and Vt from the template file) and add `threshold_voltage_group`
+(`RVT` / `LVT`) to each cell (`liberty.release_cells`). They read the reference Liberty and the LEF
+by base name. After a new library, copy it to the `PnR-*` trees and run
+`scripts/build_std_db_ndm.sh` for the `.db` and NDM files.
 
 `--vt lvt` selects the published LVT card. The same steps make the LVT libraries.
 
@@ -344,7 +352,11 @@ Reproduction: with the committed scripts and template files, `stage`
 writes the same `run.tcl`, netlist and model files as the runs of the
 committed libraries (72/72), `merge` gives the 57-cell libraries of
 #108/#109 byte for byte, and `new_cells_add_to_lib.py` then gives the
-committed `.lib` files byte for byte (all 10 copies).
+committed `.lib` files byte for byte (all 10 copies). The released cell
+names were added after this check; the naming step gives the committed
+files from the libraries with base names (checked for all four libraries,
+and `new_cells_add_to_lib.py` end to end on the 17 new cells other than
+ICGx1; the Liberate runs were not repeated).
 
 Checks: `new_cells_add_to_lib.py` passes for all four libraries (smallest
 output transition of the new cells >= `index_1` low; transition at

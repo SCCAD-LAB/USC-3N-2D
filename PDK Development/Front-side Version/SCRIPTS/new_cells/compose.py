@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Compose new FSPR cells from existing clean FSPR layouts.
 usage: compose.py <fspr.gds> <fspr.cdl> <out.gds> <out.cdl> [cell ...]
+<fspr.gds> / <fspr.cdl>: the RVT views (GDS/3nm_GAA_FSPR_144nm_rvt.gds, CDL/3nm_GAA_FSPR_144nm_rvt.cdl).
+Cells are named <base>_<STACK>_<VT> (AND2x2_FSPR_RVT); the specs below use base names.
 Parts are flattened copies of existing cells (optionally mirrored in x),
 abutted on the 42 nm (168 unit) grid. Inter-part nets use M1 bridges or
 V1 + M2 straps. Units: GDS database units of 0.25 nm."""
@@ -12,6 +14,13 @@ H = 576
 GCUT = (10, 0)
 RAIL_GCUT_Y = None  # BPR: ((-52, 52), (428, 532)) so the rail GCut covers the LIG rail strip
 RAILTXT = PINTXT  # layer of the VDD / VSS labels (BPR: MBPR label layer)
+STACK = "FSPR"  # cell names <base>_<STACK>_<VT> (BPR: compose_bpr.py)
+VT = "RVT"  # the layout is the same for RVT and LVT; add_to_repo.py writes the LVT copies
+
+
+def rel(name):
+    """Base name -> released cell name (INVx1 -> INVx1_FSPR_RVT)."""
+    return "%s_%s_%s" % (name, STACK, VT)
 
 
 def strip_m2(xs, y):
@@ -141,7 +150,7 @@ def read_cdl(path):
 def build_cdl(name, sp, subs):
     lines, n = [], 0
     for i, ((cell, _, _), nm) in enumerate(zip(sp["parts"], sp["nets"])):
-        ports, devs = subs[cell]
+        ports, devs = subs[rel(cell)]
         for d in devs:
             t = d.split()
             if not t[0].upper().startswith("M"):
@@ -154,14 +163,14 @@ def build_cdl(name, sp, subs):
                 return "p%d_%s" % (i, x)
             lines.append("M%d %s %s %s %s" % (n, mp(t[1]), mp(t[2]), mp(t[3]), " ".join(t[4:])))
             n += 1
-    return ".SUBCKT %s %s\n%s\n.ENDS %s\n" % (name, " ".join(sp["ports"]), "\n".join(lines), name)
+    return ".SUBCKT %s %s\n%s\n.ENDS %s\n" % (rel(name), " ".join(sp["ports"]), "\n".join(lines), rel(name))
 
 
 def build_gds(src, out, name, sp):
-    top = out.create_cell(name)
+    top = out.create_cell(rel(name))
     regs = {}
     for cell, ox, mir in sp["parts"]:
-        c = src.cell(cell)
+        c = src.cell(rel(cell))
         w = c.dbbox().width()  # not used; widths come from the spec
         t = k.Trans(k.Trans.M90, ox + W[cell], 0) if mir else k.Trans(ox, 0)
         for li in src.layer_indexes():

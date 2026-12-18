@@ -306,6 +306,14 @@ class Macro:
     pins: dict[str, tuple[str, str]] = field(default_factory=dict)  # name -> (direction, use)
 
 
+SUFFIX = re.compile(r"_(?:FSPR|BPR)_(?:RVT|LVT)$")
+
+
+def base_name(name: str) -> str:
+    """Released cell name -> name used in these pages (INVx1_FSPR_RVT -> INVx1)."""
+    return SUFFIX.sub("", name)
+
+
 def parse_lef(path: Path) -> dict[str, Macro]:
     macros: dict[str, Macro] = {}
     cur: Macro | None = None
@@ -565,16 +573,23 @@ class Docs:
         self.cells: dict[str, dict[str, Cell]] = {}
         self.lefs: dict[str, dict[str, Macro]] = {}
         self.sites: dict[str, tuple[float, float] | None] = {}
+        self.suffixes: dict[str, list[tuple[str, list[str]]]] = {}
+        self.raw: dict[str, dict[str, str]] = {}  # base name -> cell name in the library files
         for v in self.variants:
             # `liberty` / `lef` is one path or a list (main library first, then add-on libraries).
             libs = [parse_liberty((REPO / p).read_text(errors="replace")) for p in as_list(v["liberty"])]
             self.libs[v["key"]] = libs[0]  # units, corner and operating point come from the main library
             self.cells[v["key"]] = {}
-            for lib in libs:
-                self.cells[v["key"]].update(parse_cells(lib)[0])
+            self.suffixes[v["key"]] = []  # (Liberty path, cell-name suffixes in it)
+            self.raw[v["key"]] = {}
+            for p, lib in zip(as_list(v["liberty"]), libs):
+                lc = parse_cells(lib)[0]
+                self.cells[v["key"]].update({base_name(n): c for n, c in lc.items()})
+                self.raw[v["key"]].update({base_name(n): n for n in lc})
+                self.suffixes[v["key"]].append((p, sorted({n[len(base_name(n)):] for n in lc})))
             self.lefs[v["key"]] = {}
             for p in as_list(v["lef"]):
-                self.lefs[v["key"]].update(parse_lef(REPO / p))
+                self.lefs[v["key"]].update({base_name(n): m for n, m in parse_lef(REPO / p).items()})
             self.sites[v["key"]] = parse_site(REPO / v["tech_lef"], v.get("site", "coreSite"))
         v0 = self.variants[0]
         self.variant = v0
@@ -606,6 +621,24 @@ class Docs:
         if not self.repo_url:
             return code(text)
         return f"[{code(text)}]({self.repo_url}/{urllib.parse.quote(rel)})"
+
+    def rel(self, name: str) -> str:
+        """Cell name as in the library files of this datasheet (INVx1 -> INVx1_FSPR_LVT). Planned cells get
+        the suffix of the main library."""
+        v = self.vkeys[0]
+        if name in self.raw[v]:
+            return self.raw[v][name]
+        s0 = self.suffixes[v][0][1]
+        return name + (s0[0] if len(s0) == 1 else "")
+
+    def cell_names_row(self, v: dict) -> str:
+        """Cell-name pattern of the main library; add-on libraries with another suffix are named."""
+        (p0, s0), *rest = self.suffixes[v["key"]]
+        out = ", ".join(code(f"<cell>{s}") for s in s0) + ", e.g. " + code(f"INVx1{s0[0]}" if s0 else "INVx1")
+        for p, s in rest:
+            if s != s0:
+                out += "; " + Path(p).name + ": " + ", ".join(code(f"<cell>{x}") for x in s)
+        return out
 
     def first_cell(self, name: str) -> Cell | None:
         for v in self.vkeys:
@@ -768,7 +801,7 @@ class Docs:
             if planned:
                 parts.append(f"{d} (planned)")
             else:
-                parts.append(f"[{d}](#{name.lower()})" if links else d)
+                parts.append(f"[{d}](#{self.rel(name).lower()})" if links else d)
         return " · ".join(parts) or "–"
 
     def header_table(self, fam: str) -> list[str]:
@@ -824,7 +857,7 @@ class Docs:
         rows = []
         for name, planned in self.drive_entries(fam):
             if planned:
-                rows.append([f"{name} (**planned**)", "", "", "", "", ""])
+                rows.append([f"{self.rel(name)} (**planned**)", "", "", "", "", ""])
                 continue
             per = {v: self.cells[v].get(name) for v in self.vkeys}
             cap = " / ".join(fmt(max((p.cap or 0) for p in x.inputs) if x and x.inputs else None)
@@ -839,7 +872,7 @@ class Docs:
                       for t in ("cell_rise", "cell_fall") if t in a.tables]
                 ds = [d for d in ds if d is not None]
                 dly.append(fmt(max(ds), ".3g") if ds else "–")
-            rows.append([f"[{name}](#{name.lower()})", wd, area, cap, leak, " / ".join(dly)])
+            rows.append([f"[{self.rel(name)}](#{self.rel(name).lower()})", wd, area, cap, leak, " / ".join(dly)])
         out += ["## Drive strengths", "",
                 f"Delay is the worst `cell_rise` / `cell_fall` over all arcs at input slew "
                 f"{fmt(self.slew)} ps and load {fmt(self.load)} fF.", "",
@@ -850,7 +883,7 @@ class Docs:
         return "\n".join(out)
 
     def cell_section(self, cell: str) -> list[str]:
-        out = [f"## {cell}", ""]
+        out = [f"## {self.rel(cell)}", ""]
         cd = CELL_DESC_DIR / f"{cell}.md"
         if cd.exists():
             _, cbody = read_description(cd)
@@ -871,8 +904,8 @@ class Docs:
         out += ["### Physical", "", md_table(["Property", "Value"], rows, ["l", "r"]), ""]
         img = self.layout_image(self.variant, cell)
         if img:
-            out += [f"{fence(3)}{{image}} {img}", f":alt: {cell} layout", ":width: 160px", fence(3), "",
-                    f"*{cell} layout (Virtuoso snapshot)*", ""]
+            out += [f"{fence(3)}{{image}} {img}", f":alt: {self.rel(cell)} layout", ":width: 160px", fence(3), "",
+                    f"*{self.rel(cell)} layout (Virtuoso snapshot)*", ""]
 
         # pins
         prow = []
@@ -980,6 +1013,7 @@ class Docs:
             ["Datasheet", code(self.ds_id)],
             ["Variant", f"{v['key']}: {v['name']}"],
             ["Threshold voltage", v.get("vt", "RVT")],
+            ["Cell names", self.cell_names_row(v)],
             ["Process corner", v.get("corner", "TT")],
             ["Site (W × H)", f"{fmt(site[0])} × {fmt(site[1])} µm" if site else "–"],
             ["Liberty", ", ".join(self.src_link(p, Path(p).name) for p in as_list(v["liberty"]))],

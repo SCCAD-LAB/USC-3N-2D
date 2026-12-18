@@ -371,7 +371,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
     index_1 ("1.1, 2.4, 5.26, 11.5, 25.1, 54.9, 120");
     index_2 ("0.23, 0.679, 2.004, 5.917, 17.47, 51.56, 152.2");
   }
-  cell (AND2x1) {
+  cell (AND2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 6493.55;
     pg_pin (VDD) {
@@ -759,7 +760,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AND3x1) {
+  cell (AND3x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 6138.24;
     pg_pin (VDD) {
@@ -1507,7 +1509,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AND4x1) {
+  cell (AND4x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 5607.55;
     pg_pin (VDD) {
@@ -2879,7 +2882,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI21x1) {
+  cell (AOI21x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.02016;
     cell_leakage_power : 4105.63;
     pg_pin (VDD) {
@@ -3958,7 +3962,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI221x1) {
+  cell (AOI221x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 4603.63;
     pg_pin (VDD) {
@@ -8735,7 +8740,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI222x1) {
+  cell (AOI222x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 5925.04;
     pg_pin (VDD) {
@@ -18895,7 +18901,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI22x1) {
+  cell (AOI22x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 5061.4;
     pg_pin (VDD) {
@@ -21559,7 +21566,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI311x1) {
+  cell (AOI311x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 3805.29;
     pg_pin (VDD) {
@@ -25375,7 +25383,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI31x1) {
+  cell (AOI31x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 4116.62;
     pg_pin (VDD) {
@@ -27409,7 +27418,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (BUFx1) {
+  cell (BUFx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.02016;
     cell_leakage_power : 5933.58;
     pg_pin (VDD) {
@@ -27585,7 +27595,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.220828, 0.321542);
     }
   }
-  cell (BUFx10) {
+  cell (BUFx10_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.10584;
     cell_leakage_power : 59332.4;
     pg_pin (VDD) {
@@ -27761,7 +27772,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.82273, 3.1252);
     }
   }
-  cell (BUFx2) {
+  cell (BUFx2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 11867.2;
     pg_pin (VDD) {
@@ -27937,7 +27949,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.422025, 0.628817);
     }
   }
-  cell (BUFx3) {
+  cell (BUFx3_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 14834.8;
     pg_pin (VDD) {
@@ -28113,7 +28126,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.423631, 0.628947);
     }
   }
-  cell (BUFx4) {
+  cell (BUFx4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04536;
     cell_leakage_power : 23734.4;
     pg_pin (VDD) {
@@ -28289,7 +28303,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.822984, 1.2505);
     }
   }
-  cell (BUFx5) {
+  cell (BUFx5_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0504;
     cell_leakage_power : 26701.9;
     pg_pin (VDD) {
@@ -28465,7 +28480,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.823718, 1.25021);
     }
   }
-  cell (BUFx6) {
+  cell (BUFx6_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.06552;
     cell_leakage_power : 35601.2;
     pg_pin (VDD) {
@@ -28641,7 +28657,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.19786, 1.87204);
     }
   }
-  cell (BUFx7) {
+  cell (BUFx7_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.07056;
     cell_leakage_power : 38568.5;
     pg_pin (VDD) {
@@ -28817,7 +28834,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.19537, 1.87185);
     }
   }
-  cell (BUFx8) {
+  cell (BUFx8_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.08568;
     cell_leakage_power : 47467.3;
     pg_pin (VDD) {
@@ -28993,7 +29011,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.53421, 2.49592);
     }
   }
-  cell (DFFHQNx1) {
+  cell (DFFHQNx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.08568;
     cell_leakage_power : 15970.4;
     pg_pin (VDD) {
@@ -29530,7 +29549,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
     }
   }
-  cell (DFFHx1) {
+  cell (DFFHx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.12096;
     cell_leakage_power : 16574.5;
     pg_pin (VDD) {
@@ -32124,7 +32144,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       preset : "SET";
     }
   }
-  cell (DHLx1) {
+  cell (DHLx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.06048;
     cell_leakage_power : 13397.8;
     pg_pin (VDD) {
@@ -32654,7 +32675,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
     }
   }
-  cell (INVx1) {
+  cell (INVx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.01008;
     cell_leakage_power : 2966.12;
     pg_pin (VDD) {
@@ -32830,7 +32852,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.228461, 0.330342);
     }
   }
-  cell (INVx10) {
+  cell (INVx10_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.05544;
     cell_leakage_power : 29659.9;
     pg_pin (VDD) {
@@ -33006,7 +33029,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.86149, 3.13145);
     }
   }
-  cell (INVx12) {
+  cell (INVx12_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.06552;
     cell_leakage_power : 35590.7;
     pg_pin (VDD) {
@@ -33182,7 +33206,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (2.11263, 3.75293);
     }
   }
-  cell (INVx14) {
+  cell (INVx14_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0756;
     cell_leakage_power : 41521.3;
     pg_pin (VDD) {
@@ -33358,7 +33383,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (2.31721, 4.36632);
     }
   }
-  cell (INVx16) {
+  cell (INVx16_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.08568;
     cell_leakage_power : 47451.3;
     pg_pin (VDD) {
@@ -33534,7 +33560,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (2.50253, 4.99677);
     }
   }
-  cell (INVx2) {
+  cell (INVx2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.01512;
     cell_leakage_power : 5932.22;
     pg_pin (VDD) {
@@ -33710,7 +33737,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.42335, 0.643049);
     }
   }
-  cell (INVx3) {
+  cell (INVx3_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.02016;
     cell_leakage_power : 8898.26;
     pg_pin (VDD) {
@@ -33886,7 +33914,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.624912, 0.947759);
     }
   }
-  cell (INVx4) {
+  cell (INVx4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 11864.3;
     pg_pin (VDD) {
@@ -34062,7 +34091,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.818464, 1.26456);
     }
   }
-  cell (INVx5) {
+  cell (INVx5_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 14830.4;
     pg_pin (VDD) {
@@ -34238,7 +34268,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.01528, 1.57013);
     }
   }
-  cell (INVx6) {
+  cell (INVx6_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 17796.4;
     pg_pin (VDD) {
@@ -34414,7 +34445,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.20015, 1.88656);
     }
   }
-  cell (INVx7) {
+  cell (INVx7_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 20762.3;
     pg_pin (VDD) {
@@ -34590,7 +34622,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.38148, 2.19179);
     }
   }
-  cell (INVx8) {
+  cell (INVx8_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04536;
     cell_leakage_power : 23728.2;
     pg_pin (VDD) {
@@ -34766,7 +34799,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (1.54647, 2.50877);
     }
   }
-  cell (MUXI2x1) {
+  cell (MUXI2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 8374.71;
     pg_pin (VDD) {
@@ -36059,7 +36093,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NAND2x1) {
+  cell (NAND2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.01512;
     cell_leakage_power : 3264.11;
     pg_pin (VDD) {
@@ -36447,7 +36482,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NAND2x2) {
+  cell (NAND2x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 6528.17;
     pg_pin (VDD) {
@@ -36835,7 +36871,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NAND3x1) {
+  cell (NAND3x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.02016;
     cell_leakage_power : 2778.1;
     pg_pin (VDD) {
@@ -37583,7 +37620,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NAND3x2) {
+  cell (NAND3x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 5556.11;
     pg_pin (VDD) {
@@ -38363,7 +38401,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NAND4x1) {
+  cell (NAND4x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 2182.38;
     pg_pin (VDD) {
@@ -39735,7 +39774,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NOR2x1) {
+  cell (NOR2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.01512;
     cell_leakage_power : 3347.44;
     pg_pin (VDD) {
@@ -40123,7 +40163,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NOR2x2) {
+  cell (NOR2x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 6694.84;
     pg_pin (VDD) {
@@ -40511,7 +40552,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NOR3x1) {
+  cell (NOR3x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.02016;
     cell_leakage_power : 2928.63;
     pg_pin (VDD) {
@@ -41259,7 +41301,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NOR3x2) {
+  cell (NOR3x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 5857.2;
     pg_pin (VDD) {
@@ -42039,7 +42082,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NOR4x1) {
+  cell (NOR4x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 2366.1;
     pg_pin (VDD) {
@@ -43411,7 +43455,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI21x1) {
+  cell (OAI21x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.02016;
     cell_leakage_power : 4090.26;
     pg_pin (VDD) {
@@ -44490,7 +44535,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI221x1) {
+  cell (OAI221x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 4551.73;
     pg_pin (VDD) {
@@ -49267,7 +49313,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI222x1) {
+  cell (OAI222x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 5981.79;
     pg_pin (VDD) {
@@ -59427,7 +59474,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI22x1) {
+  cell (OAI22x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 5153.58;
     pg_pin (VDD) {
@@ -62091,7 +62139,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI311x1) {
+  cell (OAI311x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 3727.28;
     pg_pin (VDD) {
@@ -65907,7 +65956,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI31x1) {
+  cell (OAI31x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 4160.06;
     pg_pin (VDD) {
@@ -67941,7 +67991,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OR2x1) {
+  cell (OR2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0252;
     cell_leakage_power : 6054.38;
     pg_pin (VDD) {
@@ -68329,7 +68380,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OR3x1) {
+  cell (OR3x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 5504.98;
     pg_pin (VDD) {
@@ -69077,7 +69129,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OR4x1) {
+  cell (OR4x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 4876.8;
     pg_pin (VDD) {
@@ -70449,7 +70502,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (XNOR2x1) {
+  cell (XNOR2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04536;
     cell_leakage_power : 11817.1;
     pg_pin (VDD) {
@@ -71023,7 +71077,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.446931, 0.691084);
     }
   }
-  cell (XNOR3x1) {
+  cell (XNOR3x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0756;
     cell_leakage_power : 23641.8;
     pg_pin (VDD) {
@@ -72608,7 +72663,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.454167, 0.698048);
     }
   }
-  cell (XOR2x1) {
+  cell (XOR2x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04536;
     cell_leakage_power : 11817.1;
     pg_pin (VDD) {
@@ -73182,7 +73238,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.399885, 0.686413);
     }
   }
-  cell (XOR3x1) {
+  cell (XOR3x1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0756;
     cell_leakage_power : 23641.8;
     pg_pin (VDD) {
@@ -74767,7 +74824,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.401429, 0.68699);
     }
   }
-  cell (AND2x2) {
+  cell (AND2x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 9723.05;
     pg_pin (VDD) {
@@ -75155,7 +75213,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AND2x4) {
+  cell (AND2x4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 16181.8;
     pg_pin (VDD) {
@@ -75543,7 +75602,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AND3x2) {
+  cell (AND3x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 9498.41;
     pg_pin (VDD) {
@@ -76291,7 +76351,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (AOI21x2) {
+  cell (AOI21x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 8211.25;
     pg_pin (VDD) {
@@ -77370,7 +77431,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (BUFx12) {
+  cell (BUFx12_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.08568;
     cell_leakage_power : 44506.2;
     pg_pin (VDD) {
@@ -77546,7 +77608,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.654568, 0.947424);
     }
   }
-  cell (BUFx16) {
+  cell (BUFx16_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.11088;
     cell_leakage_power : 59339.2;
     pg_pin (VDD) {
@@ -77722,7 +77785,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.863286, 1.26408);
     }
   }
-  cell (DFFHQNx2) {
+  cell (DFFHQNx2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.11088;
     cell_leakage_power : 24872.9;
     pg_pin (VDD) {
@@ -78259,7 +78323,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       power_down_function : "(!VDD) + (VSS)";
     }
   }
-  cell (HBx1) {
+  cell (HBx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 11868.5;
     pg_pin (VDD) {
@@ -78435,7 +78500,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.228356, 0.330346);
     }
   }
-  cell (HBx2) {
+  cell (HBx2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.08064;
     cell_leakage_power : 23738.5;
     pg_pin (VDD) {
@@ -78611,7 +78677,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.228358, 0.330346);
     }
   }
-  cell (HBx3) {
+  cell (HBx3_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.12096;
     cell_leakage_power : 35608.4;
     pg_pin (VDD) {
@@ -78787,7 +78854,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.228358, 0.330346);
     }
   }
-  cell (HBx4) {
+  cell (HBx4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.16128;
     cell_leakage_power : 47478.3;
     pg_pin (VDD) {
@@ -78963,7 +79031,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       fall_capacitance_range (0.228358, 0.330346);
     }
   }
-  cell (ICGx1) {
+  cell (ICGx1_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     clock_gating_integrated_cell : "latch_posedge_precontrol";
     statetable ("CK EN SE", "IQ") {
       table : "L L L : - : L, \
@@ -79968,7 +80037,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NAND2x4) {
+  cell (NAND2x4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0504;
     cell_leakage_power : 13056.3;
     pg_pin (VDD) {
@@ -80356,7 +80426,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (NOR2x4) {
+  cell (NOR2x4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.0504;
     cell_leakage_power : 13389.7;
     pg_pin (VDD) {
@@ -80744,7 +80815,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OAI21x2) {
+  cell (OAI21x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 8180.51;
     pg_pin (VDD) {
@@ -81823,7 +81895,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OR2x2) {
+  cell (OR2x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03024;
     cell_leakage_power : 8761.33;
     pg_pin (VDD) {
@@ -82211,7 +82284,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OR2x4) {
+  cell (OR2x4_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.04032;
     cell_leakage_power : 14175.1;
     pg_pin (VDD) {
@@ -82599,7 +82673,8 @@ library (3nm_GAA_BPR_lvt_nldm) {
       }
     }
   }
-  cell (OR3x2) {
+  cell (OR3x2_BPR_LVT) {
+    threshold_voltage_group : "LVT";
     area : 0.03528;
     cell_leakage_power : 8081.35;
     pg_pin (VDD) {

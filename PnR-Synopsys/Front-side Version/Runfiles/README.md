@@ -80,7 +80,7 @@ scripts/setup_pdk_root.sh /path/to/sccad_fspr_lvt lvt
 export PDK_ROOT=/path/to/sccad_fspr_lvt
 ```
 
-This copies the LVT Liberty (`*_lvt_nldm.lib`, `*_lvt_nldm.db`) to `2d_db` and the LVT NDM (`PnR-Synopsys/Front-side Version/NDM_LVT/`) to `2d_ndm`. The tie and filler add-on files (`*_tiefill.*`) and all other files are the same as for RVT. Do not put RVT and LVT files in one `PDK_ROOT`: the scripts load every Liberty file in `2d_db` and every NDM in `2d_ndm`, and the RVT and LVT libraries have the same cell names. For ICC2 only, you can also keep an RVT `PDK_ROOT` and set `NDM_DIR` to a directory that contains only the LVT NDM, for example `export NDM_DIR="/path/to/USC-3N-2D/PnR-Synopsys/Front-side Version/NDM_LVT"` (ICC2 accepts paths with spaces). The NDM contains the LVT timing.
+This copies the LVT cell LEF (`*_lvt.lef`), Liberty (`*_lvt_nldm.lib`, `*_lvt_nldm.db`) and NDM (`PnR-Synopsys/Front-side Version/NDM_LVT/`) instead of the RVT files. The tie and filler add-on files (`*_tiefill.*`, RVT cells) and all other files are the same as for RVT. Cell names carry the Vt (`INVx1_FSPR_RVT`, `INVx1_FSPR_LVT`). The sample netlists and the CTS cell lists of the Innovus scripts (`cts_buf`, `cts_inv`) use RVT cells: for an LVT run, replace `_FSPR_RVT` by `_FSPR_LVT` in both.
 
 **Paths with spaces.** Innovus cannot read a LEF or Liberty file whose path contains a space. This is also true through a symbolic link, because Innovus reads the real path. In this case the Innovus scripts stop with an `[ERROR]` message. Thus, for Innovus, use a `PDK_ROOT` path without spaces. Do not point `PDK_ROOT`, or symbolic links in it, into the repository: the repository directories contain spaces (`Front-side Version`). The ICC2 scripts accept PDK paths with spaces.
 

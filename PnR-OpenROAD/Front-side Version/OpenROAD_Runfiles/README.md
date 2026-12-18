@@ -92,7 +92,7 @@ check_openroad_inputs.tcl Fast input-load smoke test
   |-- 3nm/3nm.vars
   |-- design_configs/<design>.tcl
   |     |-- $PDK_ROOT/PnR-OpenROAD/Front-side Version/TECH-LEF/3nm_GAA_FSPR.tech.lef
-  |     |-- $PDK_ROOT/PnR-OpenROAD/Front-side Version/LEF/3nm_GAA_FSPR.lef
+  |     |-- $PDK_ROOT/PnR-OpenROAD/Front-side Version/LEF/3nm_GAA_FSPR_rvt.lef
   |     |-- $PDK_ROOT/PnR-OpenROAD/Front-side Version/LIB/3nm_GAA_FSPR_rvt_nldm.lib
   |     |-- $PDK_ROOT/PnR-OpenROAD/Front-side Version/RC/setRC.tcl
   |     |-- 3nm/3nm.pdn.tcl
@@ -117,7 +117,7 @@ Use `-convert_sites` on `read_def`.
 Copy the files to a path without spaces first:
 
 ```tcl
-create_lib -technology 3nm_GAA_FSPR.tf -ref_libs 3nm_GAA_FSPR.ndm ecg_lib
+create_lib -technology 3nm_GAA_FSPR.tf -ref_libs 3nm_GAA_FSPR_rvt.ndm ecg_lib
 read_verilog -top point_scalar_mult ecg_3nm_route-tcl.v
 link_block
 read_def -convert_sites {{coreSite core}} ecg_3nm_route-tcl.def

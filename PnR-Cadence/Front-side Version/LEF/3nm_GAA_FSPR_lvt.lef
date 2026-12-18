@@ -1,0 +1,5440 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+PROPERTYDEFINITIONS
+  MACRO pathCL STRING ;
+  MACRO arrayDisplay STRING ;
+  MACRO instLabel STRING ;
+  MACRO startLevel INTEGER ;
+  MACRO stopLevel INTEGER ;
+  MACRO scrollPercent INTEGER ;
+  MACRO gridSpacing REAL ;
+  MACRO gridMultiple INTEGER ;
+  MACRO xSnapSpacing REAL ;
+  MACRO ySnapSpacing REAL ;
+  MACRO snapMode STRING ;
+  MACRO segSnapMode STRING ;
+  MACRO instanceDrawingMode STRING ;
+  MACRO lppVisibilityMode STRING ;
+  MACRO filterSize REAL ;
+  MACRO filterSizeDrawingStyle STRING ;
+  MACRO displayResolution STRING ;
+  MACRO dimmingScope STRING ;
+  MACRO dimmingIntensity INTEGER ;
+  MACRO autoZoomMode STRING ;
+  MACRO autoZoomScale INTEGER ;
+  MACRO mergeScope STRING ;
+  LAYER LEF58_TYPE STRING ;
+END PROPERTYDEFINITIONS
+
+UNITS
+  DATABASE MICRONS 4000 ;
+END UNITS
+MANUFACTURINGGRID 0.00025 ;
+LAYER well
+  TYPE MASTERSLICE ;
+  PROPERTY LEF58_TYPE "TYPE NWELL ;" ;
+END well
+
+LAYER Gate
+  TYPE MASTERSLICE ;
+END Gate
+
+LAYER Active
+  TYPE MASTERSLICE ;
+  PROPERTY LEF58_TYPE "TYPE DIFFUSION ;" ;
+END Active
+
+LAYER LISD
+  TYPE MASTERSLICE ;
+  PROPERTY LEF58_TYPE "TYPE MEOL ;" ;
+END LISD
+
+LAYER LIG
+  TYPE MASTERSLICE ;
+  PROPERTY LEF58_TYPE "TYPE MEOL ;" ;
+END LIG
+
+
+MACRO AND2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND2x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.069 0.02275 0.141 0.03475 ;
+      RECT 0.141 0.02275 0.153 0.078 ;
+      RECT 0.057 0.02275 0.069 0.118 ;
+  END
+END AND2x1_FSPR_LVT
+
+MACRO AND2x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND2x2_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.237 0.03475 ;
+        RECT 0.225 0.03475 0.237 0.10925 ;
+        RECT 0.183 0.10925 0.237 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.099 0.02275 0.111 0.066 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.099 0.066 0.195 0.078 ;
+      RECT 0.099 0.078 0.111 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.057 0.10925 0.099 0.12125 ;
+  END
+END AND2x2_FSPR_LVT
+
+MACRO AND2x4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND2x4_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.321 0.03475 ;
+        RECT 0.309 0.03475 0.321 0.12125 ;
+        RECT 0.183 0.10925 0.309 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.099 0.02275 0.111 0.066 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.099 0.066 0.279 0.078 ;
+      RECT 0.099 0.078 0.111 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.057 0.10925 0.099 0.12125 ;
+  END
+END AND2x4_FSPR_LVT
+
+MACRO AND3x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND3x1_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.237 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.141 0.02275 0.153 0.12125 ;
+      RECT 0.153 0.066 0.195 0.078 ;
+      RECT 0.057 0.10925 0.141 0.12125 ;
+  END
+END AND3x1_FSPR_LVT
+
+MACRO AND3x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND3x2_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.279 0.03475 ;
+        RECT 0.267 0.03475 0.279 0.10925 ;
+        RECT 0.225 0.10925 0.279 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.066 ;
+      RECT 0.141 0.066 0.237 0.078 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.183 0.078 0.195 0.12125 ;
+      RECT 0.057 0.10925 0.141 0.12125 ;
+  END
+END AND3x2_FSPR_LVT
+
+MACRO AND4x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND4x1_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.0935 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.267 0.02275 0.279 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.183 0.026 0.195 0.12125 ;
+      RECT 0.195 0.066 0.237 0.078 ;
+      RECT 0.057 0.10925 0.183 0.12125 ;
+  END
+END AND4x1_FSPR_LVT
+
+MACRO AOI21x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI21x1_FSPR_LVT 0 0 ;
+  SIZE 0.168 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.0935 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.177 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.177 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.141 0.03475 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.111 0.12125 ;
+  END
+END AOI21x1_FSPR_LVT
+
+MACRO AOI21x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI21x2_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.0935 ;
+        RECT 0.309 0.02275 0.321 0.0935 ;
+      LAYER M2 ;
+        RECT 0.011 0.02675 0.325 0.03875 ;
+      LAYER V1 ;
+        RECT 0.015 0.02675 0.027 0.03875 ;
+        RECT 0.309 0.02675 0.321 0.03875 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0945 ;
+        RECT 0.267 0.02275 0.279 0.0945 ;
+      LAYER M2 ;
+        RECT 0.053 0.0785 0.283 0.0905 ;
+      LAYER V1 ;
+        RECT 0.057 0.0785 0.069 0.0905 ;
+        RECT 0.267 0.0785 0.279 0.0905 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+        RECT 0.225 0.0505 0.237 0.0935 ;
+      LAYER M2 ;
+        RECT 0.095 0.0545 0.241 0.0665 ;
+      LAYER V1 ;
+        RECT 0.099 0.0545 0.111 0.0665 ;
+        RECT 0.225 0.0545 0.237 0.0665 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.141 0.03475 ;
+        RECT 0.141 0.02275 0.153 0.066 ;
+        RECT 0.183 0.02275 0.237 0.03475 ;
+        RECT 0.183 0.03475 0.195 0.12125 ;
+        RECT 0.141 0.066 0.183 0.078 ;
+        RECT 0.141 0.078 0.153 0.12125 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.111 0.12125 ;
+      RECT 0.225 0.10925 0.321 0.12125 ;
+  END
+END AOI21x2_FSPR_LVT
+
+MACRO AOI221x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI221x1_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.0935 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.0505 0.237 0.0935 ;
+    END
+  END D
+  PIN E
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+    END
+  END E
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.183 0.03475 ;
+        RECT 0.195 0.02275 0.237 0.03475 ;
+        RECT 0.183 0.02275 0.195 0.0965 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.111 0.12125 ;
+      RECT 0.141 0.10925 0.237 0.12125 ;
+  END
+END AOI221x1_FSPR_LVT
+
+MACRO AOI222x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI222x1_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.066 ;
+        RECT 0.162 0.0475 0.174 0.0675 ;
+        RECT 0.111 0.0505 0.162 0.066 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.211 0.0505 0.223 0.089 ;
+    END
+  END D
+  PIN E
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.239 0.0505 0.251 0.0935 ;
+    END
+  END E
+  PIN F
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.309 0.0505 0.321 0.0935 ;
+    END
+  END F
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.267 0.03475 ;
+        RECT 0.279 0.02275 0.321 0.03475 ;
+        RECT 0.267 0.02275 0.279 0.0965 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.186 0.0765 0.198 0.0965 ;
+      RECT 0.111 0.0795 0.186 0.0935 ;
+      RECT 0.099 0.0795 0.111 0.12125 ;
+      RECT 0.057 0.10925 0.099 0.12125 ;
+      RECT 0.141 0.10925 0.321 0.12125 ;
+  END
+END AOI222x1_FSPR_LVT
+
+MACRO AOI22x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI22x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.0935 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.0935 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.141 0.03475 ;
+        RECT 0.141 0.02275 0.153 0.0965 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.195 0.12125 ;
+  END
+END AOI22x1_FSPR_LVT
+
+MACRO AOI311x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI311x1_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.0935 ;
+    END
+  END D
+  PIN E
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.0505 0.195 0.12125 ;
+    END
+  END E
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.225 0.03475 ;
+        RECT 0.225 0.02275 0.237 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.10925 0.153 0.12125 ;
+  END
+END AOI311x1_FSPR_LVT
+
+MACRO AOI31x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI31x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.0935 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.183 0.03475 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.10925 0.153 0.12125 ;
+  END
+END AOI31x1_FSPR_LVT
+
+MACRO BUFx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx1_FSPR_LVT 0 0 ;
+  SIZE 0.168 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.177 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.177 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.026 0.069 0.118 ;
+      RECT 0.069 0.066 0.111 0.078 ;
+  END
+END BUFx1_FSPR_LVT
+
+MACRO BUFx10_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx10_FSPR_LVT 0 0 ;
+  SIZE 0.882 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.405 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.891 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.891 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.477 0.02275 0.855 0.03475 ;
+        RECT 0.855 0.02275 0.867 0.12125 ;
+        RECT 0.477 0.10925 0.855 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.435 0.03475 ;
+      RECT 0.435 0.02275 0.447 0.12125 ;
+      RECT 0.447 0.066 0.825 0.078 ;
+      RECT 0.057 0.10925 0.435 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx10_FSPR_LVT
+
+MACRO BUFx12_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx12_FSPR_LVT 0 0 ;
+  SIZE 0.714 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.111 0.078 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.699 0.03475 ;
+        RECT 0.687 0.03475 0.699 0.12125 ;
+        RECT 0.225 0.10925 0.687 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.723 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.723 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.141 0.03475 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.066 ;
+      RECT 0.141 0.066 0.657 0.078 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.183 0.078 0.195 0.12125 ;
+      RECT 0.057 0.10925 0.141 0.12125 ;
+  END
+END BUFx12_FSPR_LVT
+
+MACRO BUFx16_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx16_FSPR_LVT 0 0 ;
+  SIZE 0.924 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.153 0.078 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.267 0.02275 0.909 0.03475 ;
+        RECT 0.897 0.03475 0.909 0.12125 ;
+        RECT 0.267 0.10925 0.897 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.933 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.933 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.183 0.03475 ;
+      RECT 0.183 0.02275 0.195 0.066 ;
+      RECT 0.225 0.02275 0.237 0.066 ;
+      RECT 0.183 0.066 0.867 0.078 ;
+      RECT 0.183 0.078 0.195 0.12125 ;
+      RECT 0.225 0.078 0.237 0.12125 ;
+      RECT 0.057 0.10925 0.183 0.12125 ;
+  END
+END BUFx16_FSPR_LVT
+
+MACRO BUFx2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx2_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.069 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.183 0.03475 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+        RECT 0.141 0.10925 0.183 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.099 0.03475 ;
+      RECT 0.099 0.02275 0.111 0.12125 ;
+      RECT 0.111 0.066 0.153 0.078 ;
+      RECT 0.057 0.10925 0.099 0.12125 ;
+  END
+END BUFx2_FSPR_LVT
+
+MACRO BUFx3_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx3_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.069 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.225 0.03475 ;
+        RECT 0.225 0.02275 0.237 0.12125 ;
+        RECT 0.141 0.10925 0.225 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.099 0.03475 ;
+      RECT 0.099 0.02275 0.111 0.12125 ;
+      RECT 0.111 0.066 0.195 0.078 ;
+      RECT 0.057 0.10925 0.099 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx3_FSPR_LVT
+
+MACRO BUFx4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx4_FSPR_LVT 0 0 ;
+  SIZE 0.378 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.153 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.387 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.387 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.351 0.03475 ;
+        RECT 0.351 0.02275 0.363 0.12125 ;
+        RECT 0.225 0.10925 0.351 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.183 0.03475 ;
+      RECT 0.183 0.02275 0.195 0.12125 ;
+      RECT 0.195 0.066 0.321 0.078 ;
+      RECT 0.057 0.10925 0.183 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx4_FSPR_LVT
+
+MACRO BUFx5_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx5_FSPR_LVT 0 0 ;
+  SIZE 0.42 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.153 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.429 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.429 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.393 0.03475 ;
+        RECT 0.393 0.02275 0.405 0.12125 ;
+        RECT 0.225 0.10925 0.393 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.183 0.03475 ;
+      RECT 0.183 0.02275 0.195 0.12125 ;
+      RECT 0.195 0.066 0.363 0.078 ;
+      RECT 0.057 0.10925 0.183 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx5_FSPR_LVT
+
+MACRO BUFx6_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx6_FSPR_LVT 0 0 ;
+  SIZE 0.546 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.237 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.555 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.555 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.309 0.02275 0.519 0.03475 ;
+        RECT 0.519 0.02275 0.531 0.12125 ;
+        RECT 0.309 0.10925 0.519 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.267 0.03475 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.279 0.066 0.489 0.078 ;
+      RECT 0.057 0.10925 0.267 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx6_FSPR_LVT
+
+MACRO BUFx7_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx7_FSPR_LVT 0 0 ;
+  SIZE 0.588 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.237 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.597 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.597 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.309 0.02275 0.561 0.03475 ;
+        RECT 0.561 0.02275 0.573 0.12125 ;
+        RECT 0.309 0.10925 0.561 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.267 0.03475 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.279 0.066 0.531 0.078 ;
+      RECT 0.057 0.10925 0.267 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx7_FSPR_LVT
+
+MACRO BUFx8_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFx8_FSPR_LVT 0 0 ;
+  SIZE 0.714 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.321 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.723 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.723 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.393 0.02275 0.687 0.03475 ;
+        RECT 0.687 0.02275 0.699 0.12125 ;
+        RECT 0.393 0.10925 0.687 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.351 0.03475 ;
+      RECT 0.351 0.02275 0.363 0.12125 ;
+      RECT 0.363 0.066 0.657 0.078 ;
+      RECT 0.057 0.10925 0.351 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END BUFx8_FSPR_LVT
+
+MACRO DFFHQNx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DFFHQNx1_FSPR_LVT 0 0 ;
+  SIZE 0.714 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN CK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.043 0.02275 0.055 0.12125 ;
+    END
+  END CK
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END D
+  PIN QN
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.687 0.02275 0.699 0.12125 ;
+    END
+  END QN
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.723 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.723 0.006 ;
+    END
+  END VSS
+
+  OBS
+    LAYER M1 ;
+      RECT 0.33 0.02275 0.393 0.03475 ;
+      RECT 0.435 0.02275 0.477 0.03475 ;
+      RECT 0.54 0.02275 0.603 0.03475 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.393 0.02275 0.405 0.12125 ;
+      RECT 0.477 0.02275 0.489 0.12125 ;
+      RECT 0.603 0.02275 0.615 0.12125 ;
+      RECT 0.015 0.026 0.027 0.118 ;
+      RECT 0.099 0.026 0.111 0.118 ;
+      RECT 0.279 0.04675 0.351 0.0635 ;
+      RECT 0.351 0.04675 0.363 0.0675 ;
+      RECT 0.071 0.0475 0.083 0.078 ;
+      RECT 0.225 0.0475 0.237 0.078 ;
+      RECT 0.435 0.0475 0.447 0.078 ;
+      RECT 0.183 0.066 0.195 0.0965 ;
+      RECT 0.561 0.066 0.573 0.0965 ;
+      RECT 0.645 0.066 0.657 0.0965 ;
+      RECT 0.309 0.07075 0.321 0.0995 ;
+      RECT 0.489 0.078 0.561 0.0935 ;
+      RECT 0.225 0.10925 0.267 0.12125 ;
+    LAYER M2 ;
+      RECT 0.015 0.0515 0.447 0.0635 ;
+      RECT 0.099 0.0805 0.321 0.0925 ;
+      RECT 0.561 0.0805 0.657 0.0925 ;
+    LAYER V1 ;
+      RECT 0.015 0.0515 0.027 0.0635 ;
+      RECT 0.071 0.0515 0.083 0.0635 ;
+      RECT 0.225 0.0515 0.237 0.0635 ;
+      RECT 0.435 0.0515 0.447 0.0635 ;
+      RECT 0.099 0.0805 0.111 0.0925 ;
+      RECT 0.183 0.0805 0.195 0.0925 ;
+      RECT 0.309 0.0805 0.321 0.0925 ;
+      RECT 0.561 0.0805 0.573 0.0925 ;
+      RECT 0.645 0.0805 0.657 0.0925 ;
+  END
+END DFFHQNx1_FSPR_LVT
+
+MACRO DFFHQNx2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DFFHQNx2_FSPR_LVT 0 0 ;
+  SIZE 0.924 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN CK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.043 0.02275 0.055 0.12125 ;
+    END
+  END CK
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END D
+  PIN QN
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.855 0.02275 0.909 0.03475 ;
+        RECT 0.897 0.03475 0.909 0.10925 ;
+        RECT 0.855 0.10925 0.909 0.12125 ;
+    END
+  END QN
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.933 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.933 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.267 0.02275 0.279 0.05875 ;
+      RECT 0.33 0.02275 0.405 0.03475 ;
+      RECT 0.435 0.02275 0.489 0.03475 ;
+      RECT 0.54 0.02275 0.615 0.03475 ;
+      RECT 0.687 0.02275 0.699 0.066 ;
+      RECT 0.729 0.02275 0.741 0.12125 ;
+      RECT 0.771 0.02275 0.783 0.066 ;
+      RECT 0.813 0.02275 0.825 0.066 ;
+      RECT 0.015 0.026 0.027 0.118 ;
+      RECT 0.099 0.026 0.111 0.118 ;
+      RECT 0.393 0.03475 0.405 0.12125 ;
+      RECT 0.477 0.03475 0.489 0.078 ;
+      RECT 0.603 0.03475 0.615 0.12125 ;
+      RECT 0.279 0.04675 0.351 0.05875 ;
+      RECT 0.351 0.04675 0.363 0.0675 ;
+      RECT 0.071 0.0475 0.083 0.078 ;
+      RECT 0.225 0.0475 0.237 0.078 ;
+      RECT 0.435 0.0475 0.447 0.078 ;
+      RECT 0.267 0.05875 0.279 0.10925 ;
+      RECT 0.183 0.066 0.195 0.0965 ;
+      RECT 0.561 0.066 0.573 0.0965 ;
+      RECT 0.645 0.066 0.657 0.0965 ;
+      RECT 0.687 0.066 0.729 0.078 ;
+      RECT 0.771 0.066 0.867 0.078 ;
+      RECT 0.309 0.07075 0.321 0.0995 ;
+      RECT 0.477 0.078 0.561 0.0935 ;
+      RECT 0.687 0.078 0.699 0.12125 ;
+      RECT 0.771 0.078 0.783 0.12125 ;
+      RECT 0.813 0.078 0.825 0.12125 ;
+      RECT 0.477 0.0935 0.489 0.12125 ;
+      RECT 0.225 0.10925 0.279 0.12125 ;
+    LAYER M2 ;
+      RECT 0.015 0.0515 0.447 0.0635 ;
+      RECT 0.099 0.0805 0.321 0.0925 ;
+      RECT 0.561 0.0805 0.657 0.0925 ;
+    LAYER V1 ;
+      RECT 0.015 0.0515 0.027 0.0635 ;
+      RECT 0.071 0.0515 0.083 0.0635 ;
+      RECT 0.225 0.0515 0.237 0.0635 ;
+      RECT 0.435 0.0515 0.447 0.0635 ;
+      RECT 0.099 0.0805 0.111 0.0925 ;
+      RECT 0.183 0.0805 0.195 0.0925 ;
+      RECT 0.309 0.0805 0.321 0.0925 ;
+      RECT 0.561 0.0805 0.573 0.0925 ;
+      RECT 0.645 0.0805 0.657 0.0925 ;
+  END
+END DFFHQNx2_FSPR_LVT
+
+MACRO DFFHx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DFFHx1_FSPR_LVT 0 0 ;
+  SIZE 1.008 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN CK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.043 0.02275 0.055 0.126 ;
+        RECT 0.225 0.066 0.237 0.126 ;
+      LAYER M2 ;
+        RECT 0.037 0.11 0.243 0.122 ;
+      LAYER V1 ;
+        RECT 0.043 0.11 0.055 0.122 ;
+        RECT 0.225 0.11 0.237 0.122 ;
+    END
+  END CK
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END D
+  PIN QN
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.981 0.02275 0.993 0.12125 ;
+    END
+  END QN
+  PIN RESET
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.414 0.10925 0.51 0.12125 ;
+        RECT 0.624 0.10925 0.72 0.12125 ;
+      LAYER M2 ;
+        RECT 0.498 0.10925 0.636 0.12125 ;
+      LAYER V1 ;
+        RECT 0.498 0.10925 0.51 0.12125 ;
+        RECT 0.624 0.10925 0.636 0.12125 ;
+    END
+  END RESET
+  PIN SET
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.456 0.02275 0.51 0.03475 ;
+        RECT 0.624 0.02275 0.762 0.03475 ;
+      LAYER M2 ;
+        RECT 0.498 0.02275 0.636 0.03475 ;
+      LAYER V1 ;
+        RECT 0.498 0.02275 0.51 0.03475 ;
+        RECT 0.624 0.02275 0.636 0.03475 ;
+    END
+  END SET
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 1.017 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 1.017 0.006 ;
+    END
+  END VSS
+
+  OBS
+    LAYER M1 ;
+      RECT 0.588 0.01875 0.594 0.03875 ;
+      RECT 0.582 0.01875 0.588 0.0965 ;
+      RECT 0.225 0.02275 0.267 0.03475 ;
+      RECT 0.309 0.02275 0.405 0.03475 ;
+      RECT 0.546 0.02275 0.576 0.03475 ;
+      RECT 0.774 0.02275 0.867 0.03475 ;
+      RECT 0.576 0.02275 0.582 0.0965 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.897 0.02275 0.909 0.12125 ;
+      RECT 0.015 0.026 0.027 0.118 ;
+      RECT 0.099 0.026 0.111 0.118 ;
+      RECT 0.071 0.0475 0.083 0.078 ;
+      RECT 0.183 0.0475 0.195 0.078 ;
+      RECT 0.309 0.0475 0.321 0.078 ;
+      RECT 0.86 0.0475 0.872 0.078 ;
+      RECT 0.546 0.0475 0.558 0.12125 ;
+      RECT 0.372 0.0515 0.528 0.0635 ;
+      RECT 0.645 0.0515 0.783 0.0635 ;
+      RECT 0.825 0.062 0.83 0.082 ;
+      RECT 0.818 0.062 0.825 0.0965 ;
+      RECT 0.813 0.0635 0.818 0.0965 ;
+      RECT 0.909 0.066 0.951 0.078 ;
+      RECT 0.477 0.0765 0.489 0.0965 ;
+      RECT 0.604 0.0765 0.616 0.0965 ;
+      RECT 0.666 0.0765 0.678 0.0965 ;
+      RECT 0.363 0.078 0.477 0.0935 ;
+      RECT 0.616 0.078 0.666 0.0935 ;
+      RECT 0.678 0.078 0.76 0.0935 ;
+      RECT 0.351 0.078 0.363 0.12125 ;
+      RECT 0.76 0.078 0.772 0.12125 ;
+      RECT 0.279 0.10925 0.351 0.12125 ;
+      RECT 0.772 0.10925 0.897 0.12125 ;
+    LAYER M2 ;
+      RECT 0.015 0.0515 0.872 0.0635 ;
+      RECT 0.099 0.0805 0.825 0.0925 ;
+    LAYER V1 ;
+      RECT 0.015 0.0515 0.027 0.0635 ;
+      RECT 0.071 0.0515 0.083 0.0635 ;
+      RECT 0.183 0.0515 0.195 0.0635 ;
+      RECT 0.309 0.0515 0.321 0.0635 ;
+      RECT 0.546 0.0515 0.558 0.0635 ;
+      RECT 0.86 0.0515 0.872 0.0635 ;
+      RECT 0.099 0.0805 0.111 0.0925 ;
+      RECT 0.225 0.0805 0.237 0.0925 ;
+      RECT 0.576 0.0805 0.588 0.0925 ;
+      RECT 0.813 0.0805 0.825 0.0925 ;
+  END
+END DFFHx1_FSPR_LVT
+
+
+MACRO DHLx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DHLx1_FSPR_LVT 0 0 ;
+  SIZE 0.504 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN CK
+    DIRECTION INPUT ;
+    USE CLOCK ;
+    PORT
+      LAYER M1 ;
+        RECT 0.043 0.02275 0.055 0.12125 ;
+    END
+  END CK
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END D
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.477 0.02275 0.489 0.12125 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.513 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.513 0.006 ;
+    END
+  END VSS
+
+  OBS
+    LAYER M1 ;
+      RECT 0.393 0.02275 0.405 0.12125 ;
+      RECT 0.267 0.026 0.279 0.046 ;
+      RECT 0.015 0.026 0.027 0.118 ;
+      RECT 0.099 0.026 0.111 0.118 ;
+      RECT 0.237 0.02875 0.267 0.04325 ;
+      RECT 0.225 0.02875 0.237 0.12125 ;
+      RECT 0.304 0.03325 0.309 0.05325 ;
+      RECT 0.309 0.03325 0.321 0.0645 ;
+      RECT 0.071 0.0445 0.083 0.078 ;
+      RECT 0.183 0.0445 0.195 0.078 ;
+      RECT 0.351 0.0475 0.363 0.0675 ;
+      RECT 0.363 0.0505 0.393 0.066 ;
+      RECT 0.262 0.062 0.267 0.082 ;
+      RECT 0.267 0.062 0.274 0.0965 ;
+      RECT 0.274 0.066 0.279 0.0965 ;
+      RECT 0.435 0.066 0.447 0.0995 ;
+      RECT 0.279 0.0765 0.3 0.0965 ;
+      RECT 0.351 0.0795 0.363 0.0995 ;
+      RECT 0.342 0.0795 0.351 0.10925 ;
+      RECT 0.33 0.0795 0.342 0.12125 ;
+      RECT 0.237 0.10925 0.33 0.12125 ;
+    LAYER M2 ;
+      RECT 0.015 0.0485 0.321 0.0635 ;
+      RECT 0.099 0.0805 0.279 0.0925 ;
+      RECT 0.33 0.0805 0.447 0.0955 ;
+    LAYER V1 ;
+      RECT 0.015 0.0485 0.027 0.0635 ;
+      RECT 0.071 0.0485 0.083 0.0635 ;
+      RECT 0.183 0.0485 0.195 0.0635 ;
+      RECT 0.309 0.0485 0.321 0.0635 ;
+      RECT 0.099 0.0805 0.111 0.0925 ;
+      RECT 0.267 0.0805 0.279 0.0925 ;
+      RECT 0.33 0.0805 0.342 0.0955 ;
+      RECT 0.435 0.0805 0.447 0.0955 ;
+  END
+END DHLx1_FSPR_LVT
+
+MACRO HBx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN HBx1_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.309 0.02275 0.321 0.12125 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.069 0.066 ;
+      RECT 0.099 0.02275 0.111 0.12125 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.12125 ;
+      RECT 0.225 0.02275 0.237 0.066 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.057 0.066 0.099 0.078 ;
+      RECT 0.141 0.066 0.183 0.078 ;
+      RECT 0.225 0.066 0.267 0.078 ;
+      RECT 0.057 0.078 0.069 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.225 0.078 0.237 0.12125 ;
+  END
+END HBx1_FSPR_LVT
+
+MACRO HBx2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN HBx2_FSPR_LVT 0 0 ;
+  SIZE 0.672 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.681 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.681 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.645 0.02275 0.657 0.12125 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.069 0.066 ;
+      RECT 0.099 0.02275 0.111 0.12125 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.12125 ;
+      RECT 0.225 0.02275 0.237 0.066 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.309 0.02275 0.321 0.066 ;
+      RECT 0.351 0.02275 0.363 0.12125 ;
+      RECT 0.393 0.02275 0.405 0.066 ;
+      RECT 0.435 0.02275 0.447 0.12125 ;
+      RECT 0.477 0.02275 0.489 0.066 ;
+      RECT 0.519 0.02275 0.531 0.12125 ;
+      RECT 0.561 0.02275 0.573 0.066 ;
+      RECT 0.603 0.02275 0.615 0.12125 ;
+      RECT 0.057 0.066 0.099 0.078 ;
+      RECT 0.141 0.066 0.183 0.078 ;
+      RECT 0.225 0.066 0.267 0.078 ;
+      RECT 0.309 0.066 0.351 0.078 ;
+      RECT 0.393 0.066 0.435 0.078 ;
+      RECT 0.477 0.066 0.519 0.078 ;
+      RECT 0.561 0.066 0.603 0.078 ;
+      RECT 0.057 0.078 0.069 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.225 0.078 0.237 0.12125 ;
+      RECT 0.309 0.078 0.321 0.12125 ;
+      RECT 0.393 0.078 0.405 0.12125 ;
+      RECT 0.477 0.078 0.489 0.12125 ;
+      RECT 0.561 0.078 0.573 0.12125 ;
+  END
+END HBx2_FSPR_LVT
+
+MACRO HBx3_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN HBx3_FSPR_LVT 0 0 ;
+  SIZE 1.008 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 1.017 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 1.017 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.981 0.02275 0.993 0.12125 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.069 0.066 ;
+      RECT 0.099 0.02275 0.111 0.12125 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.12125 ;
+      RECT 0.225 0.02275 0.237 0.066 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.309 0.02275 0.321 0.066 ;
+      RECT 0.351 0.02275 0.363 0.12125 ;
+      RECT 0.393 0.02275 0.405 0.066 ;
+      RECT 0.435 0.02275 0.447 0.12125 ;
+      RECT 0.477 0.02275 0.489 0.066 ;
+      RECT 0.519 0.02275 0.531 0.12125 ;
+      RECT 0.561 0.02275 0.573 0.066 ;
+      RECT 0.603 0.02275 0.615 0.12125 ;
+      RECT 0.645 0.02275 0.657 0.066 ;
+      RECT 0.687 0.02275 0.699 0.12125 ;
+      RECT 0.729 0.02275 0.741 0.066 ;
+      RECT 0.771 0.02275 0.783 0.12125 ;
+      RECT 0.813 0.02275 0.825 0.066 ;
+      RECT 0.855 0.02275 0.867 0.12125 ;
+      RECT 0.897 0.02275 0.909 0.066 ;
+      RECT 0.939 0.02275 0.951 0.12125 ;
+      RECT 0.057 0.066 0.099 0.078 ;
+      RECT 0.141 0.066 0.183 0.078 ;
+      RECT 0.225 0.066 0.267 0.078 ;
+      RECT 0.309 0.066 0.351 0.078 ;
+      RECT 0.393 0.066 0.435 0.078 ;
+      RECT 0.477 0.066 0.519 0.078 ;
+      RECT 0.561 0.066 0.603 0.078 ;
+      RECT 0.645 0.066 0.687 0.078 ;
+      RECT 0.729 0.066 0.771 0.078 ;
+      RECT 0.813 0.066 0.855 0.078 ;
+      RECT 0.897 0.066 0.939 0.078 ;
+      RECT 0.057 0.078 0.069 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.225 0.078 0.237 0.12125 ;
+      RECT 0.309 0.078 0.321 0.12125 ;
+      RECT 0.393 0.078 0.405 0.12125 ;
+      RECT 0.477 0.078 0.489 0.12125 ;
+      RECT 0.561 0.078 0.573 0.12125 ;
+      RECT 0.645 0.078 0.657 0.12125 ;
+      RECT 0.729 0.078 0.741 0.12125 ;
+      RECT 0.813 0.078 0.825 0.12125 ;
+      RECT 0.897 0.078 0.909 0.12125 ;
+  END
+END HBx3_FSPR_LVT
+
+MACRO HBx4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN HBx4_FSPR_LVT 0 0 ;
+  SIZE 1.344 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 1.353 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 1.353 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 1.317 0.02275 1.329 0.12125 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.069 0.066 ;
+      RECT 0.099 0.02275 0.111 0.12125 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.12125 ;
+      RECT 0.225 0.02275 0.237 0.066 ;
+      RECT 0.267 0.02275 0.279 0.12125 ;
+      RECT 0.309 0.02275 0.321 0.066 ;
+      RECT 0.351 0.02275 0.363 0.12125 ;
+      RECT 0.393 0.02275 0.405 0.066 ;
+      RECT 0.435 0.02275 0.447 0.12125 ;
+      RECT 0.477 0.02275 0.489 0.066 ;
+      RECT 0.519 0.02275 0.531 0.12125 ;
+      RECT 0.561 0.02275 0.573 0.066 ;
+      RECT 0.603 0.02275 0.615 0.12125 ;
+      RECT 0.645 0.02275 0.657 0.066 ;
+      RECT 0.687 0.02275 0.699 0.12125 ;
+      RECT 0.729 0.02275 0.741 0.066 ;
+      RECT 0.771 0.02275 0.783 0.12125 ;
+      RECT 0.813 0.02275 0.825 0.066 ;
+      RECT 0.855 0.02275 0.867 0.12125 ;
+      RECT 0.897 0.02275 0.909 0.066 ;
+      RECT 0.939 0.02275 0.951 0.12125 ;
+      RECT 0.981 0.02275 0.993 0.066 ;
+      RECT 1.023 0.02275 1.035 0.12125 ;
+      RECT 1.065 0.02275 1.077 0.066 ;
+      RECT 1.107 0.02275 1.119 0.12125 ;
+      RECT 1.149 0.02275 1.161 0.066 ;
+      RECT 1.191 0.02275 1.203 0.12125 ;
+      RECT 1.233 0.02275 1.245 0.066 ;
+      RECT 1.275 0.02275 1.287 0.12125 ;
+      RECT 0.057 0.066 0.099 0.078 ;
+      RECT 0.141 0.066 0.183 0.078 ;
+      RECT 0.225 0.066 0.267 0.078 ;
+      RECT 0.309 0.066 0.351 0.078 ;
+      RECT 0.393 0.066 0.435 0.078 ;
+      RECT 0.477 0.066 0.519 0.078 ;
+      RECT 0.561 0.066 0.603 0.078 ;
+      RECT 0.645 0.066 0.687 0.078 ;
+      RECT 0.729 0.066 0.771 0.078 ;
+      RECT 0.813 0.066 0.855 0.078 ;
+      RECT 0.897 0.066 0.939 0.078 ;
+      RECT 0.981 0.066 1.023 0.078 ;
+      RECT 1.065 0.066 1.107 0.078 ;
+      RECT 1.149 0.066 1.191 0.078 ;
+      RECT 1.233 0.066 1.275 0.078 ;
+      RECT 0.057 0.078 0.069 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.225 0.078 0.237 0.12125 ;
+      RECT 0.309 0.078 0.321 0.12125 ;
+      RECT 0.393 0.078 0.405 0.12125 ;
+      RECT 0.477 0.078 0.489 0.12125 ;
+      RECT 0.561 0.078 0.573 0.12125 ;
+      RECT 0.645 0.078 0.657 0.12125 ;
+      RECT 0.729 0.078 0.741 0.12125 ;
+      RECT 0.813 0.078 0.825 0.12125 ;
+      RECT 0.897 0.078 0.909 0.12125 ;
+      RECT 0.981 0.078 0.993 0.12125 ;
+      RECT 1.065 0.078 1.077 0.12125 ;
+      RECT 1.149 0.078 1.161 0.12125 ;
+      RECT 1.233 0.078 1.245 0.12125 ;
+  END
+END HBx4_FSPR_LVT
+
+MACRO ICGx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN ICGx1_FSPR_LVT 0 0 ;
+  SIZE 1.008 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN CK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.939 0.02275 0.951 0.1235 ;
+        RECT 0.813 0.0505 0.825 0.1235 ;
+      LAYER M2 ;
+        RECT 0.809 0.1075 0.955 0.1195 ;
+      LAYER V1 ;
+        RECT 0.813 0.1075 0.825 0.1195 ;
+        RECT 0.939 0.1075 0.951 0.1195 ;
+    END
+  END CK
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END EN
+  PIN GCLK
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.897 0.02275 0.909 0.12125 ;
+    END
+  END GCLK
+  PIN SE
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END SE
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 1.017 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 1.017 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.253 0.01875 0.265 0.12125 ;
+      RECT 0.981 0.01875 0.993 0.12125 ;
+      RECT 0.183 0.02275 0.195 0.1235 ;
+      RECT 0.351 0.02275 0.363 0.1235 ;
+      RECT 0.603 0.02275 0.615 0.12125 ;
+      RECT 0.687 0.02275 0.699 0.066 ;
+      RECT 0.729 0.02275 0.741 0.12125 ;
+      RECT 0.771 0.02275 0.855 0.03475 ;
+      RECT 0.855 0.02275 0.867 0.078 ;
+      RECT 0.057 0.026 0.069 0.10925 ;
+      RECT 0.225 0.026 0.237 0.118 ;
+      RECT 0.309 0.026 0.321 0.118 ;
+      RECT 0.477 0.026 0.489 0.046 ;
+      RECT 0.435 0.02875 0.477 0.04325 ;
+      RECT 0.514 0.03325 0.531 0.05325 ;
+      RECT 0.771 0.03475 0.783 0.118 ;
+      RECT 0.435 0.04325 0.447 0.10925 ;
+      RECT 0.281 0.0445 0.293 0.078 ;
+      RECT 0.393 0.0445 0.405 0.078 ;
+      RECT 0.561 0.0475 0.573 0.0505 ;
+      RECT 0.561 0.0505 0.603 0.066 ;
+      RECT 0.519 0.05325 0.531 0.0645 ;
+      RECT 0.472 0.062 0.484 0.082 ;
+      RECT 0.141 0.066 0.153 0.12125 ;
+      RECT 0.484 0.066 0.489 0.082 ;
+      RECT 0.561 0.066 0.573 0.0675 ;
+      RECT 0.645 0.066 0.657 0.0995 ;
+      RECT 0.687 0.066 0.729 0.078 ;
+      RECT 0.489 0.0765 0.51 0.0965 ;
+      RECT 0.687 0.078 0.699 0.12125 ;
+      RECT 0.54 0.0795 0.573 0.0995 ;
+      RECT 0.477 0.082 0.489 0.0965 ;
+      RECT 0.54 0.0995 0.561 0.10925 ;
+      RECT 0.057 0.10925 0.141 0.12125 ;
+      RECT 0.435 0.10925 0.552 0.12125 ;
+    LAYER M2 ;
+      RECT 0.249 0.02275 0.997 0.03475 ;
+      RECT 0.225 0.0485 0.531 0.0605 ;
+      RECT 0.309 0.0805 0.489 0.0925 ;
+      RECT 0.54 0.0835 0.657 0.0955 ;
+      RECT 0.179 0.1075 0.367 0.1195 ;
+    LAYER V1 ;
+      RECT 0.253 0.02275 0.265 0.03475 ;
+      RECT 0.981 0.02275 0.993 0.03475 ;
+      RECT 0.225 0.0485 0.237 0.0605 ;
+      RECT 0.281 0.0485 0.293 0.0605 ;
+      RECT 0.393 0.0485 0.405 0.0605 ;
+      RECT 0.519 0.0485 0.531 0.0605 ;
+      RECT 0.309 0.0805 0.321 0.0925 ;
+      RECT 0.477 0.0805 0.489 0.0925 ;
+      RECT 0.54 0.0835 0.552 0.0955 ;
+      RECT 0.645 0.0835 0.657 0.0955 ;
+      RECT 0.183 0.1075 0.195 0.1195 ;
+      RECT 0.351 0.1075 0.363 0.1195 ;
+  END
+END ICGx1_FSPR_LVT
+
+MACRO INVx1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx1_FSPR_LVT 0 0 ;
+  SIZE 0.084 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.093 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.093 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.12125 ;
+    END
+  END Y
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END INVx1_FSPR_LVT
+
+MACRO INVx10_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx10_FSPR_LVT 0 0 ;
+  SIZE 0.462 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.405 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.471 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.471 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.435 0.03475 ;
+        RECT 0.435 0.02275 0.447 0.12125 ;
+        RECT 0.057 0.10925 0.435 0.12125 ;
+    END
+  END Y
+END INVx10_FSPR_LVT
+
+MACRO INVx12_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx12_FSPR_LVT 0 0 ;
+  SIZE 0.546 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.489 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.555 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.555 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.519 0.03475 ;
+        RECT 0.519 0.02275 0.531 0.12125 ;
+        RECT 0.057 0.10925 0.519 0.12125 ;
+    END
+  END Y
+END INVx12_FSPR_LVT
+
+MACRO INVx14_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx14_FSPR_LVT 0 0 ;
+  SIZE 0.63 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.573 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.639 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.639 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.603 0.03475 ;
+        RECT 0.603 0.02275 0.615 0.12125 ;
+        RECT 0.057 0.10925 0.603 0.12125 ;
+    END
+  END Y
+END INVx14_FSPR_LVT
+
+MACRO INVx16_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx16_FSPR_LVT 0 0 ;
+  SIZE 0.714 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.657 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.723 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.723 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.687 0.03475 ;
+        RECT 0.687 0.02275 0.699 0.12125 ;
+        RECT 0.057 0.10925 0.687 0.12125 ;
+    END
+  END Y
+END INVx16_FSPR_LVT
+
+MACRO INVx2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx2_FSPR_LVT 0 0 ;
+  SIZE 0.126 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.069 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.135 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.135 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.099 0.03475 ;
+        RECT 0.099 0.02275 0.111 0.12125 ;
+        RECT 0.057 0.10925 0.099 0.12125 ;
+    END
+  END Y
+END INVx2_FSPR_LVT
+
+MACRO INVx3_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx3_FSPR_LVT 0 0 ;
+  SIZE 0.168 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.111 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.177 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.177 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.141 0.03475 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+        RECT 0.057 0.10925 0.141 0.12125 ;
+    END
+  END Y
+END INVx3_FSPR_LVT
+
+MACRO INVx4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx4_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.153 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.183 0.03475 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+        RECT 0.057 0.10925 0.183 0.12125 ;
+    END
+  END Y
+END INVx4_FSPR_LVT
+
+MACRO INVx5_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx5_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.195 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.225 0.03475 ;
+        RECT 0.225 0.02275 0.237 0.12125 ;
+        RECT 0.057 0.10925 0.225 0.12125 ;
+    END
+  END Y
+END INVx5_FSPR_LVT
+
+MACRO INVx6_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx6_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.237 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.267 0.03475 ;
+        RECT 0.267 0.02275 0.279 0.12125 ;
+        RECT 0.057 0.10925 0.267 0.12125 ;
+    END
+  END Y
+END INVx6_FSPR_LVT
+
+MACRO INVx7_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx7_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.279 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.309 0.03475 ;
+        RECT 0.309 0.02275 0.321 0.12125 ;
+        RECT 0.057 0.10925 0.309 0.12125 ;
+    END
+  END Y
+END INVx7_FSPR_LVT
+
+MACRO INVx8_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVx8_FSPR_LVT 0 0 ;
+  SIZE 0.378 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.027 0.066 0.321 0.078 ;
+    END
+  END A
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.387 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.387 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.351 0.03475 ;
+        RECT 0.351 0.02275 0.363 0.12125 ;
+        RECT 0.057 0.10925 0.351 0.12125 ;
+    END
+  END Y
+END INVx8_FSPR_LVT
+
+MACRO MUXI2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN MUXI2x1_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.0935 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.267 0.0505 0.279 0.12125 ;
+    END
+  END B
+  PIN S
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.0935 ;
+        RECT 0.069 0.066 0.111 0.078 ;
+    END
+  END S
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.0475 0.237 0.12125 ;
+        RECT 0.015 0.10925 0.225 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.279 0.03475 ;
+      RECT 0.141 0.066 0.195 0.078 ;
+  END
+END MUXI2x1_FSPR_LVT
+
+MACRO NAND2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND2x1_FSPR_LVT 0 0 ;
+  SIZE 0.126 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.135 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.135 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.12125 ;
+        RECT 0.057 0.10925 0.099 0.12125 ;
+    END
+  END Y
+END NAND2x1_FSPR_LVT
+
+MACRO NAND2x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND2x2_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.03625 0.0475 0.048 0.0675 ;
+        RECT 0.078 0.0475 0.09 0.0675 ;
+        RECT 0.036 0.0475 0.03625 0.06775 ;
+        RECT 0.048 0.0505 0.078 0.066 ;
+        RECT 0.027 0.0505 0.036 0.06775 ;
+        RECT 0.015 0.0505 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.12 0.0475 0.132 0.0675 ;
+        RECT 0.162 0.0475 0.17375 0.0675 ;
+        RECT 0.17375 0.0475 0.174 0.06775 ;
+        RECT 0.132 0.0505 0.162 0.066 ;
+        RECT 0.174 0.0505 0.183 0.06775 ;
+        RECT 0.183 0.0505 0.195 0.12125 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.08275 0.069 0.12125 ;
+        RECT 0.141 0.08275 0.153 0.12125 ;
+        RECT 0.069 0.10925 0.141 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.018 0.195 0.03475 ;
+  END
+END NAND2x2_FSPR_LVT
+
+MACRO NAND2x4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND2x4_FSPR_LVT 0 0 ;
+  SIZE 0.42 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.036 0.0475 0.048 0.0505 ;
+        RECT 0.078 0.0475 0.09 0.0675 ;
+        RECT 0.33 0.0475 0.342 0.0505 ;
+        RECT 0.372 0.0475 0.38375 0.0675 ;
+        RECT 0.38375 0.0475 0.384 0.06775 ;
+        RECT 0.015 0.0505 0.078 0.066 ;
+        RECT 0.33 0.0505 0.372 0.066 ;
+        RECT 0.384 0.0505 0.405 0.06775 ;
+        RECT 0.015 0.066 0.03625 0.06775 ;
+        RECT 0.03625 0.066 0.048 0.0675 ;
+        RECT 0.33 0.066 0.342 0.0675 ;
+        RECT 0.015 0.06775 0.027 0.12125 ;
+        RECT 0.393 0.06775 0.405 0.12125 ;
+      LAYER M2 ;
+        RECT 0.011 0.0545 0.409 0.0665 ;
+      LAYER V1 ;
+        RECT 0.015 0.0545 0.027 0.0665 ;
+        RECT 0.393 0.0545 0.405 0.0665 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.12 0.0475 0.132 0.0505 ;
+        RECT 0.162 0.0475 0.174 0.0505 ;
+        RECT 0.246 0.0475 0.258 0.0505 ;
+        RECT 0.288 0.0475 0.3 0.0675 ;
+        RECT 0.12 0.0505 0.195 0.066 ;
+        RECT 0.225 0.0505 0.288 0.066 ;
+        RECT 0.12 0.066 0.132 0.0675 ;
+        RECT 0.162 0.066 0.17375 0.0675 ;
+        RECT 0.17375 0.066 0.225 0.06775 ;
+        RECT 0.225 0.066 0.24625 0.06775 ;
+        RECT 0.24625 0.066 0.258 0.0675 ;
+        RECT 0.183 0.06775 0.225 0.078 ;
+        RECT 0.225 0.06775 0.237 0.12125 ;
+        RECT 0.183 0.078 0.195 0.12125 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.429 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.429 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.08275 0.069 0.10925 ;
+        RECT 0.141 0.08275 0.153 0.12125 ;
+        RECT 0.267 0.08275 0.279 0.10925 ;
+        RECT 0.351 0.08275 0.363 0.12125 ;
+        RECT 0.057 0.10925 0.141 0.12125 ;
+        RECT 0.267 0.10925 0.351 0.12125 ;
+      LAYER M2 ;
+        RECT 0.053 0.10525 0.367 0.11725 ;
+      LAYER V1 ;
+        RECT 0.057 0.10525 0.069 0.11725 ;
+        RECT 0.351 0.10525 0.363 0.11725 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.02275 0.195 0.03475 ;
+      RECT 0.225 0.02275 0.405 0.03475 ;
+  END
+END NAND2x4_FSPR_LVT
+
+MACRO NAND3x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND3x1_FSPR_LVT 0 0 ;
+  SIZE 0.168 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.177 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.177 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+        RECT 0.057 0.10925 0.141 0.12125 ;
+    END
+  END Y
+END NAND3x1_FSPR_LVT
+
+MACRO NAND3x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND3x2_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.0505 0.027 0.0935 ;
+        RECT 0.027 0.066 0.09 0.078 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.162 0.0475 0.174 0.0675 ;
+        RECT 0.174 0.0505 0.235 0.0645 ;
+        RECT 0.235 0.0505 0.247 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.12 0.0505 0.132 0.0935 ;
+        RECT 0.204 0.0765 0.216 0.0965 ;
+        RECT 0.132 0.0795 0.204 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.267 0.0505 0.279 0.12125 ;
+        RECT 0.015 0.10925 0.267 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.018 0.279 0.03475 ;
+  END
+END NAND3x2_FSPR_LVT
+
+MACRO NAND4x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND4x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.069 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.0935 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+        RECT 0.057 0.10925 0.183 0.12125 ;
+    END
+  END Y
+END NAND4x1_FSPR_LVT
+
+MACRO NOR2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR2x1_FSPR_LVT 0 0 ;
+  SIZE 0.126 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.135 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.135 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.099 0.03475 ;
+        RECT 0.099 0.02275 0.111 0.12125 ;
+    END
+  END Y
+END NOR2x1_FSPR_LVT
+
+MACRO NOR2x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR2x2_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.0935 ;
+        RECT 0.027 0.07625 0.036 0.0935 ;
+        RECT 0.036 0.07625 0.03625 0.0965 ;
+        RECT 0.03625 0.0765 0.048 0.0965 ;
+        RECT 0.078 0.0765 0.09 0.0965 ;
+        RECT 0.048 0.078 0.078 0.0935 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.0935 ;
+        RECT 0.174 0.07625 0.183 0.0935 ;
+        RECT 0.17375 0.07625 0.174 0.0965 ;
+        RECT 0.12 0.0765 0.132 0.0965 ;
+        RECT 0.162 0.0765 0.17375 0.0965 ;
+        RECT 0.132 0.078 0.162 0.0935 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.069 0.02275 0.141 0.03475 ;
+        RECT 0.057 0.02275 0.069 0.06125 ;
+        RECT 0.141 0.02275 0.153 0.06125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.195 0.12125 ;
+  END
+END NOR2x2_FSPR_LVT
+
+MACRO NOR2x4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR2x4_FSPR_LVT 0 0 ;
+  SIZE 0.42 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.07625 ;
+        RECT 0.393 0.02275 0.405 0.07625 ;
+        RECT 0.015 0.07625 0.03625 0.078 ;
+        RECT 0.38375 0.07625 0.384 0.0965 ;
+        RECT 0.384 0.07625 0.405 0.0935 ;
+        RECT 0.03625 0.0765 0.048 0.078 ;
+        RECT 0.078 0.0765 0.09 0.0965 ;
+        RECT 0.33 0.0765 0.342 0.078 ;
+        RECT 0.372 0.0765 0.38375 0.0965 ;
+        RECT 0.015 0.078 0.078 0.0935 ;
+        RECT 0.33 0.078 0.372 0.0935 ;
+        RECT 0.036 0.0935 0.048 0.0965 ;
+        RECT 0.33 0.0935 0.342 0.0965 ;
+      LAYER M2 ;
+        RECT 0.011 0.0775 0.409 0.0895 ;
+      LAYER V1 ;
+        RECT 0.015 0.0775 0.027 0.0895 ;
+        RECT 0.393 0.0775 0.405 0.0895 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.05 ;
+        RECT 0.225 0.02275 0.237 0.07625 ;
+        RECT 0.183 0.05 0.225 0.062 ;
+        RECT 0.183 0.062 0.195 0.07625 ;
+        RECT 0.17375 0.07625 0.174 0.0965 ;
+        RECT 0.174 0.07625 0.195 0.0935 ;
+        RECT 0.225 0.07625 0.24625 0.078 ;
+        RECT 0.12 0.0765 0.132 0.078 ;
+        RECT 0.162 0.0765 0.17375 0.0965 ;
+        RECT 0.24625 0.0765 0.258 0.078 ;
+        RECT 0.288 0.0765 0.3 0.0965 ;
+        RECT 0.12 0.078 0.162 0.0935 ;
+        RECT 0.225 0.078 0.288 0.0935 ;
+        RECT 0.12 0.0935 0.132 0.0965 ;
+        RECT 0.246 0.0935 0.258 0.0965 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.429 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.429 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.141 0.03475 ;
+        RECT 0.141 0.02275 0.153 0.06125 ;
+        RECT 0.267 0.02275 0.351 0.03475 ;
+        RECT 0.351 0.02275 0.363 0.06125 ;
+        RECT 0.057 0.03475 0.069 0.06125 ;
+        RECT 0.267 0.03475 0.279 0.06125 ;
+      LAYER M2 ;
+        RECT 0.053 0.02675 0.367 0.03875 ;
+      LAYER V1 ;
+        RECT 0.057 0.02675 0.069 0.03875 ;
+        RECT 0.351 0.02675 0.363 0.03875 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.195 0.12125 ;
+      RECT 0.225 0.10925 0.405 0.12125 ;
+  END
+END NOR2x4_FSPR_LVT
+
+MACRO NOR3x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR3x1_FSPR_LVT 0 0 ;
+  SIZE 0.168 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.177 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.177 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.141 0.03475 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+    END
+  END Y
+END NOR3x1_FSPR_LVT
+
+MACRO NOR3x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR3x2_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.0505 0.027 0.0935 ;
+        RECT 0.027 0.066 0.09 0.078 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.235 0.0505 0.247 0.0935 ;
+        RECT 0.162 0.0765 0.174 0.0965 ;
+        RECT 0.174 0.0795 0.235 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.204 0.0475 0.216 0.0675 ;
+        RECT 0.132 0.0505 0.204 0.0645 ;
+        RECT 0.12 0.0505 0.132 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.267 0.03475 ;
+        RECT 0.267 0.02275 0.279 0.0935 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.10925 0.279 0.12125 ;
+  END
+END NOR3x2_FSPR_LVT
+
+MACRO NOR4x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR4x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.12125 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.02275 0.183 0.03475 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+    END
+  END Y
+END NOR4x1_FSPR_LVT
+
+MACRO OAI21x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI21x1_FSPR_LVT 0 0 ;
+  SIZE 0.168 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.0505 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.177 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.177 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.12125 ;
+        RECT 0.099 0.10925 0.141 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.02275 0.111 0.03475 ;
+  END
+END OAI21x1_FSPR_LVT
+
+MACRO OAI21x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI21x2_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.0505 0.027 0.12125 ;
+        RECT 0.309 0.0505 0.321 0.12125 ;
+      LAYER M2 ;
+        RECT 0.011 0.1025 0.325 0.1145 ;
+      LAYER V1 ;
+        RECT 0.015 0.1025 0.027 0.1145 ;
+        RECT 0.309 0.1025 0.321 0.1145 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+        RECT 0.267 0.0505 0.279 0.12125 ;
+      LAYER M2 ;
+        RECT 0.053 0.0785 0.283 0.0905 ;
+      LAYER V1 ;
+        RECT 0.057 0.0785 0.069 0.0905 ;
+        RECT 0.267 0.0785 0.279 0.0905 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+        RECT 0.225 0.0505 0.237 0.0935 ;
+      LAYER M2 ;
+        RECT 0.095 0.0545 0.241 0.0665 ;
+      LAYER V1 ;
+        RECT 0.099 0.0545 0.111 0.0665 ;
+        RECT 0.225 0.0545 0.237 0.0665 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.02275 0.153 0.066 ;
+        RECT 0.183 0.02275 0.195 0.10925 ;
+        RECT 0.141 0.066 0.183 0.078 ;
+        RECT 0.141 0.078 0.153 0.12125 ;
+        RECT 0.099 0.10925 0.141 0.12125 ;
+        RECT 0.183 0.10925 0.237 0.12125 ;
+    END
+  END Y
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.02275 0.111 0.03475 ;
+      RECT 0.225 0.02275 0.321 0.03475 ;
+  END
+END OAI21x2_FSPR_LVT
+
+MACRO OAI221x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI221x1_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.0505 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.0505 0.237 0.0935 ;
+    END
+  END D
+  PIN E
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+    END
+  END E
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.0475 0.195 0.12125 ;
+        RECT 0.099 0.10925 0.183 0.12125 ;
+        RECT 0.195 0.10925 0.237 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.02275 0.111 0.03475 ;
+      RECT 0.141 0.02275 0.237 0.03475 ;
+  END
+END OAI221x1_FSPR_LVT
+
+MACRO OAI222x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI222x1_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.162 0.0765 0.174 0.0965 ;
+        RECT 0.111 0.078 0.162 0.0935 ;
+        RECT 0.099 0.078 0.111 0.12125 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.211 0.055 0.223 0.0935 ;
+    END
+  END D
+  PIN E
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.239 0.0505 0.251 0.0935 ;
+    END
+  END E
+  PIN F
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.309 0.0505 0.321 0.0935 ;
+    END
+  END F
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.267 0.0475 0.279 0.12125 ;
+        RECT 0.141 0.10925 0.267 0.12125 ;
+        RECT 0.279 0.10925 0.321 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.099 0.03475 ;
+      RECT 0.141 0.02275 0.321 0.03475 ;
+      RECT 0.099 0.02275 0.111 0.0645 ;
+      RECT 0.186 0.0475 0.198 0.0675 ;
+      RECT 0.111 0.0505 0.186 0.0645 ;
+  END
+END OAI222x1_FSPR_LVT
+
+MACRO OAI22x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI22x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.0505 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.0935 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.0505 0.195 0.12125 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0475 0.153 0.12125 ;
+        RECT 0.099 0.10925 0.141 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.02275 0.195 0.03475 ;
+  END
+END OAI22x1_FSPR_LVT
+
+MACRO OAI311x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI311x1_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.0935 ;
+    END
+  END D
+  PIN E
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.0935 ;
+    END
+  END E
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.237 0.12125 ;
+        RECT 0.141 0.10925 0.225 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.153 0.03475 ;
+  END
+END OAI311x1_FSPR_LVT
+
+MACRO OAI31x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI31x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.0935 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+        RECT 0.141 0.10925 0.183 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.153 0.03475 ;
+  END
+END OAI31x1_FSPR_LVT
+
+MACRO OR2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR2x1_FSPR_LVT 0 0 ;
+  SIZE 0.21 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.02275 0.111 0.0935 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.219 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.219 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.195 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.026 0.069 0.12125 ;
+      RECT 0.141 0.066 0.153 0.12125 ;
+      RECT 0.069 0.10925 0.141 0.12125 ;
+  END
+END OR2x1_FSPR_LVT
+
+MACRO OR2x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR2x2_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.237 0.03475 ;
+        RECT 0.225 0.03475 0.237 0.10925 ;
+        RECT 0.183 0.10925 0.237 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.099 0.03475 ;
+      RECT 0.099 0.02275 0.111 0.066 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.099 0.066 0.195 0.078 ;
+      RECT 0.099 0.078 0.111 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+  END
+END OR2x2_FSPR_LVT
+
+MACRO OR2x4_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR2x4_FSPR_LVT 0 0 ;
+  SIZE 0.336 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.183 0.02275 0.321 0.03475 ;
+        RECT 0.309 0.03475 0.321 0.12125 ;
+        RECT 0.183 0.10925 0.309 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.345 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.345 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.099 0.03475 ;
+      RECT 0.099 0.02275 0.111 0.066 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.099 0.066 0.279 0.078 ;
+      RECT 0.099 0.078 0.111 0.12125 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+  END
+END OR2x4_FSPR_LVT
+
+MACRO OR3x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR3x1_FSPR_LVT 0 0 ;
+  SIZE 0.252 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.261 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.261 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.237 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.141 0.03475 ;
+      RECT 0.141 0.02275 0.153 0.118 ;
+      RECT 0.153 0.066 0.195 0.078 ;
+  END
+END OR3x1_FSPR_LVT
+
+MACRO OR3x2_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR3x2_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.225 0.02275 0.279 0.03475 ;
+        RECT 0.267 0.03475 0.279 0.10925 ;
+        RECT 0.225 0.10925 0.279 0.12125 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.141 0.03475 ;
+      RECT 0.141 0.02275 0.153 0.066 ;
+      RECT 0.183 0.02275 0.195 0.066 ;
+      RECT 0.141 0.066 0.237 0.078 ;
+      RECT 0.141 0.078 0.153 0.12125 ;
+      RECT 0.183 0.078 0.195 0.12125 ;
+  END
+END OR3x2_FSPR_LVT
+
+MACRO OR4x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR4x1_FSPR_LVT 0 0 ;
+  SIZE 0.294 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.057 0.0505 0.069 0.12125 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.099 0.0505 0.111 0.12125 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.141 0.0505 0.153 0.12125 ;
+    END
+  END D
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.303 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.303 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.267 0.02275 0.279 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.183 0.03475 ;
+      RECT 0.183 0.02275 0.195 0.118 ;
+      RECT 0.195 0.066 0.237 0.078 ;
+  END
+END OR4x1_FSPR_LVT
+
+MACRO XNOR2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN XNOR2x1_FSPR_LVT 0 0 ;
+  SIZE 0.378 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.12 0.0475 0.132 0.0675 ;
+        RECT 0.027 0.0505 0.12 0.066 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.246 0.02275 0.351 0.03475 ;
+        RECT 0.351 0.02275 0.363 0.12125 ;
+        RECT 0.162 0.10925 0.351 0.12125 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.387 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.387 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.186 0.0765 0.198 0.0965 ;
+        RECT 0.132 0.0795 0.186 0.0935 ;
+        RECT 0.12 0.0795 0.132 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.216 0.03475 ;
+      RECT 0.162 0.0475 0.174 0.0675 ;
+      RECT 0.174 0.0505 0.225 0.0645 ;
+      RECT 0.225 0.0505 0.237 0.0935 ;
+      RECT 0.237 0.0765 0.246 0.0935 ;
+      RECT 0.246 0.0765 0.258 0.0965 ;
+      RECT 0.309 0.0765 0.321 0.0965 ;
+      RECT 0.258 0.078 0.309 0.0935 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END XNOR2x1_FSPR_LVT
+
+MACRO XNOR3x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN XNOR3x1_FSPR_LVT 0 0 ;
+  SIZE 0.63 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.078 0.0475 0.09 0.0675 ;
+        RECT 0.036 0.0475 0.048 0.12125 ;
+        RECT 0.048 0.0505 0.078 0.066 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.372 0.0475 0.384 0.0675 ;
+        RECT 0.33 0.0475 0.342 0.0935 ;
+        RECT 0.342 0.0505 0.372 0.066 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.498 0.02275 0.603 0.03475 ;
+        RECT 0.603 0.02275 0.615 0.12125 ;
+        RECT 0.414 0.10925 0.603 0.12125 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.639 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.639 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.144 0.0765 0.156 0.0965 ;
+        RECT 0.09 0.0795 0.144 0.0935 ;
+        RECT 0.078 0.0795 0.09 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.015 0.02275 0.174 0.03475 ;
+      RECT 0.204 0.02275 0.258 0.03475 ;
+      RECT 0.309 0.02275 0.468 0.03475 ;
+      RECT 0.12 0.0475 0.132 0.0675 ;
+      RECT 0.414 0.0475 0.426 0.0675 ;
+      RECT 0.132 0.0505 0.183 0.0645 ;
+      RECT 0.426 0.0505 0.477 0.0645 ;
+      RECT 0.183 0.0505 0.195 0.0935 ;
+      RECT 0.477 0.0505 0.489 0.0935 ;
+      RECT 0.195 0.0765 0.204 0.0935 ;
+      RECT 0.489 0.0765 0.498 0.0935 ;
+      RECT 0.204 0.0765 0.216 0.0965 ;
+      RECT 0.267 0.0765 0.279 0.0965 ;
+      RECT 0.438 0.0765 0.45 0.0965 ;
+      RECT 0.498 0.0765 0.51 0.0965 ;
+      RECT 0.56 0.0765 0.572 0.0965 ;
+      RECT 0.216 0.078 0.267 0.0935 ;
+      RECT 0.51 0.078 0.56 0.0935 ;
+      RECT 0.384 0.0795 0.438 0.0935 ;
+      RECT 0.372 0.0795 0.384 0.12125 ;
+      RECT 0.12 0.10925 0.372 0.12125 ;
+  END
+END XNOR3x1_FSPR_LVT
+
+MACRO XOR2x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN XOR2x1_FSPR_LVT 0 0 ;
+  SIZE 0.378 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.015 0.02275 0.027 0.12125 ;
+        RECT 0.12 0.0475 0.132 0.0675 ;
+        RECT 0.027 0.0505 0.12 0.066 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.351 0.02275 0.363 0.12125 ;
+        RECT 0.162 0.0475 0.174 0.0675 ;
+        RECT 0.174 0.0505 0.225 0.0645 ;
+        RECT 0.225 0.0505 0.237 0.0935 ;
+        RECT 0.237 0.0765 0.246 0.0935 ;
+        RECT 0.246 0.0765 0.258 0.0965 ;
+        RECT 0.258 0.078 0.351 0.0935 ;
+    END
+  END B
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.387 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.387 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.186 0.0765 0.198 0.0965 ;
+        RECT 0.132 0.0795 0.186 0.0935 ;
+        RECT 0.12 0.0795 0.132 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.057 0.02275 0.216 0.03475 ;
+      RECT 0.246 0.02275 0.321 0.03475 ;
+      RECT 0.162 0.10925 0.321 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END XOR2x1_FSPR_LVT
+
+MACRO XOR3x1_FSPR_LVT
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN XOR3x1_FSPR_LVT 0 0 ;
+  SIZE 0.63 BY 0.144 ;
+  SYMMETRY X Y ;
+  SITE coreSite ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.078 0.0475 0.09 0.0675 ;
+        RECT 0.036 0.0475 0.048 0.12125 ;
+        RECT 0.048 0.0505 0.078 0.066 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.33 0.0475 0.342 0.0675 ;
+        RECT 0.372 0.0475 0.384 0.0675 ;
+        RECT 0.342 0.0505 0.351 0.0675 ;
+        RECT 0.363 0.0505 0.372 0.0675 ;
+        RECT 0.351 0.0505 0.363 0.0935 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.603 0.02275 0.615 0.12125 ;
+        RECT 0.414 0.0475 0.426 0.0675 ;
+        RECT 0.426 0.0505 0.477 0.0645 ;
+        RECT 0.477 0.0505 0.489 0.0935 ;
+        RECT 0.489 0.0765 0.498 0.0935 ;
+        RECT 0.498 0.0765 0.51 0.0965 ;
+        RECT 0.51 0.078 0.603 0.0935 ;
+    END
+  END C
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 0.138 0.639 0.15 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M1 ;
+        RECT -0.009 -0.006 0.639 0.006 ;
+    END
+  END VSS
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M1 ;
+        RECT 0.144 0.0765 0.156 0.0965 ;
+        RECT 0.09 0.0795 0.144 0.0935 ;
+        RECT 0.078 0.0795 0.09 0.12125 ;
+    END
+  END Y
+
+  OBS
+    LAYER M1 ;
+      RECT 0.498 0.018 0.573 0.03475 ;
+      RECT 0.015 0.02275 0.174 0.03475 ;
+      RECT 0.204 0.02275 0.279 0.03475 ;
+      RECT 0.309 0.02275 0.468 0.03475 ;
+      RECT 0.12 0.0475 0.132 0.0675 ;
+      RECT 0.132 0.0485 0.183 0.0645 ;
+      RECT 0.183 0.0485 0.195 0.0955 ;
+      RECT 0.195 0.0765 0.204 0.0955 ;
+      RECT 0.204 0.0765 0.216 0.0965 ;
+      RECT 0.246 0.0765 0.258 0.0965 ;
+      RECT 0.438 0.0765 0.45 0.0965 ;
+      RECT 0.216 0.078 0.246 0.0955 ;
+      RECT 0.258 0.078 0.309 0.0955 ;
+      RECT 0.395 0.0795 0.438 0.0955 ;
+      RECT 0.309 0.0795 0.321 0.12125 ;
+      RECT 0.383 0.0795 0.395 0.12125 ;
+      RECT 0.12 0.10925 0.279 0.12125 ;
+      RECT 0.321 0.10925 0.383 0.12125 ;
+      RECT 0.414 0.10925 0.573 0.12125 ;
+  END
+
+  PROPERTY pathCL "yes" ;
+  PROPERTY arrayDisplay "Full" ;
+  PROPERTY instLabel "master" ;
+  PROPERTY startLevel 0 ;
+  PROPERTY stopLevel 0 ;
+  PROPERTY scrollPercent 25 ;
+  PROPERTY gridSpacing 1 ;
+  PROPERTY gridMultiple 5 ;
+  PROPERTY xSnapSpacing 0.001 ;
+  PROPERTY ySnapSpacing 0.001 ;
+  PROPERTY snapMode "orthogonal" ;
+  PROPERTY segSnapMode "orthogonal" ;
+  PROPERTY instanceDrawingMode "BBox" ;
+  PROPERTY lppVisibilityMode "donotCheckValidity" ;
+  PROPERTY filterSize 6 ;
+  PROPERTY filterSizeDrawingStyle "empty" ;
+  PROPERTY displayResolution "Medium" ;
+  PROPERTY dimmingScope "none" ;
+  PROPERTY dimmingIntensity 50 ;
+  PROPERTY autoZoomMode "Pan" ;
+  PROPERTY autoZoomScale 90 ;
+  PROPERTY mergeScope "pcells" ;
+END XOR3x1_FSPR_LVT
+
+END LIBRARY

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""gds_append.py <base.gds> <new.gds> <out.gds>: append the structures of new.gds to base.gds.
-Existing bytes of base.gds are kept; structures with the same name in base are replaced.
-Both files must have the same UNITS record."""
+"""gds_append.py <base.gds> <new.gds> <out.gds> [<old suffix> <new suffix>]: append the structures of
+new.gds to base.gds. Existing bytes of base.gds are kept; structures with the same name in base are
+replaced. Both files must have the same UNITS record.
+With the suffix pair (e.g. _FSPR_RVT _FSPR_LVT), the structure names of new.gds (and references to
+them) ending in <old suffix> get <new suffix>: the LVT views have the same layout as the RVT views."""
 import struct, sys
 
 
@@ -13,6 +15,20 @@ def records(b):
             break
         yield i, b[i + 2], b[i:i + n]
         i += n
+
+
+def resuffix(b, old, new):
+    """Rename STRNAME (0x06) and SNAME (0x12) records ending in old to end in new."""
+    out = bytearray()
+    for off, rt, rec in records(b):
+        if rt in (0x06, 0x12):
+            name = rec[4:].rstrip(b"\0").decode()
+            if name.endswith(old):
+                s = (name[:-len(old)] + new).encode()
+                s += b"\0" * (len(s) % 2)
+                rec = struct.pack(">H", len(s) + 4) + rec[2:4] + s
+        out += rec
+    return bytes(out)
 
 
 def split(b):
@@ -35,6 +51,8 @@ def split(b):
 
 
 base, new = open(sys.argv[1], "rb").read(), open(sys.argv[2], "rb").read()
+if len(sys.argv) == 6:
+    new = resuffix(new, sys.argv[4], sys.argv[5])
 h1, s1, u1 = split(base)
 h2, s2, u2 = split(new)
 assert u1 == u2, "UNITS differ"

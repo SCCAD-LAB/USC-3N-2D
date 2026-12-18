@@ -21,7 +21,7 @@ categories = [
 # Items that apply to the whole library rather than one family.
 roadmap = [
   { priority = "P2", item = "Low-drive sizes (below x1) for area and power." },
-  { priority = "P2", item = "More Vt flavours (LVT SPICE models already exist) and nanosheet widths." },
+  { priority = "P2", item = "More Vt flavours (HVT, SLVT) and nanosheet widths." },
 ]
 
 [output]
@@ -41,7 +41,15 @@ functions come from the Liberty files. Footprints come from the cell LEFs. Every
 with all its drive strengths. Cells that are planned but not in the library yet are marked **Planned**.
 """
 naming = """
-Cells are named `<FAMILY>x<N>`, where `xN` is the drive strength relative to `x1` (e.g. `NAND2x2`).
+Cells are named `<FAMILY>x<N>_<STACK>_<VT>`, e.g. `NAND2x2_FSPR_RVT` or `NAND2x2_BPR_LVT`: `xN` is the
+drive strength relative to `x1`, `<STACK>` is `FSPR` or `BPR`, and `<VT>` is `RVT` or `LVT`. These are
+the names in the Liberty, LEF, GDS and CDL files (see *Cell names* in the library table above).
+Family names (`NAND2`) and the family descriptions, which are shared by all datasheets, leave out the
+suffix: `INVx1` in a description is `INVx1_<STACK>_<VT>` in each datasheet.
+The LVT libraries differ from RVT only in timing: the layout, the LVS netlist and the SPICE cards are
+not changed for LVT (the LVT GDS, CDL and LEF are copies of the RVT files with the LVT names, and no
+Vt layer is drawn). The tie and filler cells are RVT only; the LVT datasheets list them with their RVT
+names.
 Inputs are named `A`, `B`, `C`, … in the order of the Boolean function, and the output is `Y`.
 Flip-flops and latches use `D`, `CK`, `Q` / `QN`, and `SET` / `RESET` for the asynchronous controls.
 Tie cells drive `H` (TIEHI) or `L` (TIELO). Filler cells have no signal pins.
@@ -93,7 +101,24 @@ liberty = [
   "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_rvt_tiefill.lib",
 ]
 lef = [
-  "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR.lef",
+  "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR_rvt.lef",
+  "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR_tiefill.lef",
+]
+tech_lef = "PnR-Cadence/Front-side Version/TECH-LEF/3nm_GAA_FSPR.tech.lef"
+cell_views = "PDK Development/Front-side Version/STD-CELLS"
+
+[[variants]]
+key = "FSPR"
+vt = "LVT"
+corner = "TT"
+name = "Front-side power rail (6-track)"
+# Main library first, then the tie/fill add-on library (RVT only: the tie and filler cells have no LVT version).
+liberty = [
+  "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_lvt_nldm.lib",
+  "PnR-Cadence/Front-side Version/LIB/3nm_GAA_FSPR_rvt_tiefill.lib",
+]
+lef = [
+  "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR_lvt.lef",
   "PnR-Cadence/Front-side Version/LEF/3nm_GAA_FSPR_tiefill.lef",
 ]
 tech_lef = "PnR-Cadence/Front-side Version/TECH-LEF/3nm_GAA_FSPR.tech.lef"
@@ -110,7 +135,24 @@ liberty = [
   "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_tiefill.lib",
 ]
 lef = [
-  "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef",
+  "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_rvt.lef",
+  "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_tiefill.lef",
+]
+tech_lef = "PnR-Cadence/Dual-side Version/TECH-LEF/3nm_GAA_BPR.tech.lef"
+cell_views = "PDK Development/Dual-side Version/STD-CELLS"
+
+[[variants]]
+key = "BPR"
+vt = "LVT"
+corner = "TT"
+name = "Buried power rail, dual-side (5-track)"
+# Main library first, then the tie/fill add-on library (RVT only: the tie and filler cells have no LVT version).
+liberty = [
+  "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_lvt_nldm.lib",
+  "PnR-Cadence/Dual-side Version/LIB/3nm_GAA_BPR_rvt_tiefill.lib",
+]
+lef = [
+  "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_lvt.lef",
   "PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_tiefill.lef",
 ]
 tech_lef = "PnR-Cadence/Dual-side Version/TECH-LEF/3nm_GAA_BPR.tech.lef"

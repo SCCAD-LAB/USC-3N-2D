@@ -41,7 +41,8 @@ library (3nm_GAA_FSPR_rvt_tiefill) {
     voltage : 0.7;
   }
   default_operating_conditions : PVT_0P7V_25C;
-  cell (TIEHIx1) {
+  cell (TIEHIx1_FSPR_RVT) {
+    threshold_voltage_group : "RVT";
     area : 0.012096;
     cell_leakage_power : 5.52509e-06;
     pg_pin (VDD) {
@@ -67,7 +68,8 @@ library (3nm_GAA_FSPR_rvt_tiefill) {
       related_ground_pin : VSS;
     }
   }
-  cell (TIELOx1) {
+  cell (TIELOx1_FSPR_RVT) {
+    threshold_voltage_group : "RVT";
     area : 0.012096;
     cell_leakage_power : 4.25007e-07;
     pg_pin (VDD) {
@@ -93,7 +95,8 @@ library (3nm_GAA_FSPR_rvt_tiefill) {
       related_ground_pin : VSS;
     }
   }
-  cell (FILLx1) {
+  cell (FILLx1_FSPR_RVT) {
+    threshold_voltage_group : "RVT";
     area : 0.006048;
     cell_leakage_power : 0;
     pg_pin (VDD) {
@@ -105,7 +108,8 @@ library (3nm_GAA_FSPR_rvt_tiefill) {
       voltage_name : "VSS";
     }
   }
-  cell (FILLx2) {
+  cell (FILLx2_FSPR_RVT) {
+    threshold_voltage_group : "RVT";
     area : 0.012096;
     cell_leakage_power : 0;
     pg_pin (VDD) {
@@ -117,7 +121,8 @@ library (3nm_GAA_FSPR_rvt_tiefill) {
       voltage_name : "VSS";
     }
   }
-  cell (FILLx4) {
+  cell (FILLx4_FSPR_RVT) {
+    threshold_voltage_group : "RVT";
     area : 0.024192;
     cell_leakage_power : 0;
     pg_pin (VDD) {
@@ -129,7 +134,8 @@ library (3nm_GAA_FSPR_rvt_tiefill) {
       voltage_name : "VSS";
     }
   }
-  cell (FILLx8) {
+  cell (FILLx8_FSPR_RVT) {
+    threshold_voltage_group : "RVT";
     area : 0.048384;
     cell_leakage_power : 0;
     pg_pin (VDD) {

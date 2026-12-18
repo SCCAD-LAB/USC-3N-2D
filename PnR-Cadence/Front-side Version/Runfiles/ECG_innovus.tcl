@@ -3346,8 +3346,8 @@ sumRpt log/${outName}_preCTS.summary.rpt.gz
 #---------------------------------------------------------------------
 # CTS specification (inlined from $::env(build_name).ctsvar)
 #---------------------------------------------------------------------
-set cts_buf  {BUFx8 BUFx7 BUFx6 BUFx5 BUFx4 BUFx3 BUFx2 BUFx10 BUFx1}
-set cts_inv  {INVx8 INVx7 INVx6 INVx5 INVx4 INVx3 INVx2 INVx16 INVx14 INVx12 INVx10 INVx1}
+set cts_buf  {BUFx8_FSPR_RVT BUFx7_FSPR_RVT BUFx6_FSPR_RVT BUFx5_FSPR_RVT BUFx4_FSPR_RVT BUFx3_FSPR_RVT BUFx2_FSPR_RVT BUFx10_FSPR_RVT BUFx1_FSPR_RVT}
+set cts_inv  {INVx8_FSPR_RVT INVx7_FSPR_RVT INVx6_FSPR_RVT INVx5_FSPR_RVT INVx4_FSPR_RVT INVx3_FSPR_RVT INVx2_FSPR_RVT INVx16_FSPR_RVT INVx14_FSPR_RVT INVx12_FSPR_RVT INVx10_FSPR_RVT INVx1_FSPR_RVT}
 set max_skew  auto
 set max_trans auto
 set max_fo    16

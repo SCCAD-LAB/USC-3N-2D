@@ -1,9 +1,12 @@
 # Front-side (FSPR) standard-cell GDS
 
-`3nm_GAA_FSPR_144nm.gds`: 75 standard cells, 6-track, 144 nm cell height
-(57 original cells and 18 cells added in v2.0, see below).
+`3nm_GAA_FSPR_144nm_rvt.gds` and `3nm_GAA_FSPR_144nm_lvt.gds`: 75 standard cells, 6-track, 144 nm
+cell height (57 original cells and 18 cells added in v2.0, see below). The two files have the
+same layout; the structure names carry the Vt (`INVx1_FSPR_RVT`, `INVx1_FSPR_LVT`). No Vt layer is
+drawn. `../SCRIPTS/new_cells/add_to_repo.py` adds new cells to both files.
 
-- sha256: `f6729b2196316881f09a1651065517501719de113275039e85f093f4c04b2e2d`
+- sha256: RVT `8b7abb6140cac106c5d0e257765fdaf88f4474162c22f45ae4ab23324de6687f`,
+  LVT `11e3a74c03c892b8f12114924f7d518ac72d1cdeb8940103f72142a4d99e7b3a`
 - Top structures: 75. The names are the LEF `FOREIGN` names.
 - Cell boundary (layer 100) equals the LEF `SIZE` for all 75 cells.
 
@@ -74,8 +77,8 @@ Checks of the 18 new cells:
 
 ## LEF
 
-The FSPR cell LEF (`PnR-{Cadence,Synopsys,OpenROAD}/Front-side Version/LEF/3nm_GAA_FSPR.lef`,
-three identical copies) is updated with this GDS. The pin and OBS shapes
+The FSPR cell LEF (`PnR-{Cadence,Synopsys,OpenROAD}/Front-side Version/LEF/3nm_GAA_FSPR_{rvt,lvt}.lef`,
+three identical copies of each) is updated with this GDS. The pin and OBS shapes
 come from this layout. For the 57 original cells, `MACRO` names, `SIZE`,
 `FOREIGN`, `CLASS`, `SITE`, `SYMMETRY`, pin names, `DIRECTION` and `USE`
 do not change. For the 18 cells added in v2.0, a PIN has all M1, M2 and V1
@@ -98,12 +101,13 @@ shapes of its net (as DFFHx1 `CK`). The other shapes are OBS.
   and `GCLK`), as DFFHQNx1 and DFFHx1. DHLx1 `CK` has `USE CLOCK` (older
   LEF; not changed here).
 
-The Synopsys NDM (`PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR.ndm`)
-is built from this LEF. Rebuild the NDM after you update the LEF.
+The Synopsys NDMs (`PnR-Synopsys/Front-side Version/NDM/3nm_GAA_FSPR_rvt.ndm`,
+`NDM_LVT/3nm_GAA_FSPR_lvt.ndm`) are built from this LEF. Rebuild them after you update the LEF
+(`scripts/build_std_db_ndm.sh`).
 
 ## LVS netlist
 
-`../CDL/3nm_GAA_FSPR_144nm.cdl`: one `.SUBCKT` per cell. The port order is
+`../CDL/3nm_GAA_FSPR_144nm_{rvt,lvt}.cdl`: one `.SUBCKT` per cell. The port order is
 the same as the LEF pin set. Devices are 3-terminal (drain gate source),
 as the LVS deck extracts them. Device W and L are the values that ICV
 extracts from this GDS: L = 12 nm; W = 40 nm (1004 devices), 20 nm (61) or
@@ -120,15 +124,15 @@ Virtuoso CDL out of each schematic is equal to the cell in this netlist
 
 ## Verification
 
-- LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 75/75 PASS.
+- LVS: `../LVS/ICV_3nm.rs` with `../CDL/3nm_GAA_FSPR_144nm.cdl`: 75/75 PASS (checked before the Vt suffix was added; the rename changes only names).
 - DRC: `../DRC/sccad3nm_main.drc.rs` with the layer-number fix in #33: 75/75 clean.
 - Innovus 25.1: tech LEF + cell LEF load with 0 errors (75 cells).
 
 Example LVS run (ICV does not accept paths with spaces such as `Front-side Version`; copy the GDS, CDL and `LVS/ICV_3nm.rs` to a directory without spaces first):
 
 ```
-icv -i 3nm_GAA_FSPR_144nm.gds -c INVx1 -f GDSII \
-    -s 3nm_GAA_FSPR_144nm.cdl -sf SPICE -stc INVx1 ICV_3nm.rs
+icv -i 3nm_GAA_FSPR_144nm_rvt.gds -c INVx1_FSPR_RVT -f GDSII \
+    -s 3nm_GAA_FSPR_144nm_rvt.cdl -sf SPICE -stc INVx1_FSPR_RVT ICV_3nm.rs
 ```
 
 The OpenAccess layout views in `../STD-CELLS` are imported from this GDS (see `../STD-CELLS/README.md`).
@@ -139,7 +143,8 @@ The 18 cells added in v2.0 do not have OpenAccess views yet.
 `3nm_GAA_FSPR_144nm_tiefill.gds` holds six more Front-side cells. They are
 in separate files, so the main GDS, CDL and LEF above do not change.
 
-- sha256: `b69337c02bd19f50be6730195fa851386974d76d1dd16d8d7edcb61ef3fbc159`
+- sha256: `6bc3e2940b39f074527e4b22a5d9674e905497fcdef0c21b150d3015634cdea6`
+- Structure names carry the suffix `_FSPR_RVT` (`TIEHIx1_FSPR_RVT`, ...).
 
 | Cell | Width | Contents |
 |------|-------|----------|
