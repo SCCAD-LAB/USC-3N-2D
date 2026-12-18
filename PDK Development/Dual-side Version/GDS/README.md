@@ -1,9 +1,11 @@
 # Dual-side (BPR) standard-cell GDS
 
-`3nm_GAA_BPR_120nm.gds` holds the 75 Dual-side (BPR, 5-track, 120 nm row)
-standard cells: the 57 original cells and 18 cells added in v2.0 (see
+`3nm_GAA_BPR_120nm_rvt.gds` and `3nm_GAA_BPR_120nm_lvt.gds` hold the 75 Dual-side (BPR, 5-track,
+120 nm row) standard cells: the 57 original cells and 18 cells added in v2.0 (see
 "Cells added in v2.0"). Each cell is one top structure. Structure names match the
-MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR.lef`.
+MACRO names in `PnR-Cadence/Dual-side Version/LEF/3nm_GAA_BPR_{rvt,lvt}.lef` and carry the Vt
+(`INVx1_BPR_RVT`, `INVx1_BPR_LVT`). The two files have the same layout (no Vt layer is drawn);
+`../SCRIPTS/new_cells/add_to_repo_bpr.py` adds new cells to both files.
 
 ## Source
 
@@ -130,7 +132,7 @@ FSPR versions.
 
 Checks (main DRC and LVS decks, with the VBPR-LISD connection of #104):
 
-- DRC: 75/75 clean. LVS with `../CDL/3nm_GAA_BPR_120nm.cdl`: 75/75 PASS.
+- DRC: 75/75 clean. LVS with `../CDL/3nm_GAA_BPR_120nm.cdl`: 75/75 PASS (before the Vt suffix was added; the rename changes only names).
 - Port names, including VDD/VSS (the deck matches ports by topology, so a
   separate script compares the gate and source/drain connections of each
   named port): 75/75. CDL W and L equal the extracted W and L.

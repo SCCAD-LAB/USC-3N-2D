@@ -22,4 +22,6 @@ Result with Liberate 25.13 and Spectre 25.10: `function` "1" (TIEHIx1) and "0"
 (TIELOx1); `cell_leakage_power` 5.52509e-06 pW and 4.25007e-07 pW.
 For the released Liberty, `driver_type` and the `when` leakage groups that
 Liberate writes were removed (as for the BPR tie cells), and the FILL cells
-were added by hand (area only, leakage 0).
+were added by hand (area only, leakage 0). The released cells are named
+`<base>_FSPR_RVT` (`TIEHIx1_FSPR_RVT`) with `threshold_voltage_group : "RVT"`,
+also by hand: Liberate writes the base names of `cells.sp`.

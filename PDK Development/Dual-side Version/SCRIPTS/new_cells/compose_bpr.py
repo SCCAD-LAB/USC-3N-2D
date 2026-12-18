@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Compose the new BPR (120 nm row) cells from existing clean BPR layouts.
 usage: compose_bpr.py <bpr.gds> <bpr.cdl> <out.gds> <out.cdl> [cell ...]
+<bpr.gds> / <bpr.cdl>: the RVT views (3nm_GAA_BPR_120nm_rvt.*); cells are named <base>_BPR_RVT.
 Same method as compose.py (FSPR). The rails are on MBPR (no M1 rails); M1
 strips span y 72..408; gate contacts are at y 216..264."""
 import os, sys
@@ -11,6 +12,7 @@ import klayout.db as k  # noqa: E402
 F.H = 480
 F.RAILTXT = (15, 251)
 F.RAIL_GCUT_Y = ((-52, 52), (428, 532))  # as 54 of the 57 BPR cells
+F.STACK = "BPR"  # cell names <base>_BPR_RVT
 W = F.W
 strip_m2, mirr = F.strip_m2, F.mirr
 Y0 = 216  # bridge band (gate-contact row)

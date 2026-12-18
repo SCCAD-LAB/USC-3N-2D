@@ -3,6 +3,7 @@
 
 Geometry follows INVx1 in 3nm_GAA_BPR_120nm.gds (nm units below).
 Usage: gen_gds.py <out.gds>
+Cell names: <base>_BPR_RVT (TIEHIx1_BPR_RVT); the tie and filler cells are RVT only.
 """
 import sys
 import gdstk
@@ -48,7 +49,7 @@ def dummy_gate(c, x):
 
 def fill(lib, n):
     w = n * PP
-    c = lib.new_cell(f"FILLx{n}")
+    c = lib.new_cell(f"FILLx{n}_BPR_RVT")
     common(c, w)
     for k in range(n + 1):
         dummy_gate(c, k * PP)
@@ -64,7 +65,7 @@ def tie(lib, name, hi):
            MN0 L net0 VSS (NMOS source bottom-left, drain bottom-right = L).
     """
     w = 84
-    c = lib.new_cell(name)
+    c = lib.new_cell(name + "_BPR_RVT")
     common(c, w)
     dummy_gate(c, 0)
     dummy_gate(c, 84)

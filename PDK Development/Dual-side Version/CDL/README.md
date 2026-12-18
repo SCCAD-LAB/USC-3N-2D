@@ -1,7 +1,7 @@
 # Dual-side (BPR) cell netlist
 
-`3nm_GAA_BPR_120nm.cdl` is the LVS source netlist of the 75 Dual-side (BPR)
-cells in `../GDS/3nm_GAA_BPR_120nm.gds` (57 original cells and 18 cells
+`3nm_GAA_BPR_120nm_rvt.cdl` and `3nm_GAA_BPR_120nm_lvt.cdl` are the LVS source netlists of the 75
+Dual-side (BPR) cells in `../GDS/3nm_GAA_BPR_120nm_{rvt,lvt}.gds` (57 original cells and 18 cells
 added in v2.0).
 
 - One `.SUBCKT` per cell. The port order is the LEF pin order. For the 57
@@ -38,6 +38,6 @@ Example LVS run (ICV does not accept paths with spaces; copy the files
 first):
 
 ```
-icv -i 3nm_GAA_BPR_120nm.gds -c INVx1 -f GDSII \
-    -s 3nm_GAA_BPR_120nm.cdl -sf SPICE -stc INVx1 ICV_3nm.rs
+icv -i 3nm_GAA_BPR_120nm_rvt.gds -c INVx1_BPR_RVT -f GDSII \
+    -s 3nm_GAA_BPR_120nm_rvt.cdl -sf SPICE -stc INVx1_BPR_RVT ICV_3nm.rs
 ```

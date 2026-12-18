@@ -1,29 +1,29 @@
 * Dual-side (BPR, 5T, 120 nm) tie and filler cells -- LVS source netlist
 *.SCALE METER
-.subckt TIEHIx1 H VDD VSS
+.subckt TIEHIx1_BPR_RVT H VDD VSS
 *.PININFO H:O VDD:B VSS:B
 MM0 net0 net0 VSS nmos_rvt W=30.0n L=12n M=1
 MM1 H net0 VDD pmos_rvt W=30.0n L=12n M=1
-.ends TIEHIx1
+.ends TIEHIx1_BPR_RVT
 
-.subckt TIELOx1 L VDD VSS
+.subckt TIELOx1_BPR_RVT L VDD VSS
 *.PININFO L:O VDD:B VSS:B
 MM0 L net0 VSS nmos_rvt W=30.0n L=12n M=1
 MM1 net0 net0 VDD pmos_rvt W=30.0n L=12n M=1
-.ends TIELOx1
+.ends TIELOx1_BPR_RVT
 
-.subckt FILLx1 VDD VSS
+.subckt FILLx1_BPR_RVT VDD VSS
 *.PININFO VDD:B VSS:B
-.ends FILLx1
+.ends FILLx1_BPR_RVT
 
-.subckt FILLx2 VDD VSS
+.subckt FILLx2_BPR_RVT VDD VSS
 *.PININFO VDD:B VSS:B
-.ends FILLx2
+.ends FILLx2_BPR_RVT
 
-.subckt FILLx4 VDD VSS
+.subckt FILLx4_BPR_RVT VDD VSS
 *.PININFO VDD:B VSS:B
-.ends FILLx4
+.ends FILLx4_BPR_RVT
 
-.subckt FILLx8 VDD VSS
+.subckt FILLx8_BPR_RVT VDD VSS
 *.PININFO VDD:B VSS:B
-.ends FILLx8
+.ends FILLx8_BPR_RVT
